@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29",
+ "generated": "2026-11-30",
  "projects": {
   "28 Chidlom": {
    "added": "2026-11-28",
@@ -147,6 +147,13 @@
    "lat": 13.714014,
    "lng": 100.602101,
    "source": "OpenStreetMap: Hasu Haus, Phra Khanong Nuea Subdistrict, Vadhana District, Bangkok, Thailand"
+  },
+  "Hive Sukhumvit 65": {
+   "added": "2026-11-30",
+   "kind": "project",
+   "lat": 13.720771,
+   "lng": 100.588161,
+   "source": "OpenStreetMap: Hive Sukhumvit 65, ซอยสุขุมวิท 65 (Nominatim way 331963854)"
   },
   "IDEO Mobi Sukhumvit 81": {
    "added": "2026-11-28",

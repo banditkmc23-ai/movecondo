@@ -9,7 +9,7 @@
    "station": "BTS อ่อนนุช",
    "walk": 2,
    "count": 6,
-   "soon": 1,
+   "soon": 0,
    "priceMin": 17000,
    "priceMax": 29000,
    "rooms": [
@@ -17,8 +17,8 @@
     "MC-089",
     "MC-222",
     "MC-001",
-    "MC-312",
-    "MC-344"
+    "MC-344",
+    "MC-312"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/aspire-onnut-station/"
   },
@@ -103,11 +103,12 @@
    "areaSlug": "on-nut",
    "station": "BTS อ่อนนุช",
    "walk": 2,
-   "count": 2,
+   "count": 3,
    "soon": 0,
-   "priceMin": 17000,
+   "priceMin": 14000,
    "priceMax": 24000,
    "rooms": [
+    "MC-372",
     "MC-322",
     "MC-006"
    ],
@@ -227,14 +228,15 @@
    "areaSlug": "on-nut",
    "station": "BTS อ่อนนุช",
    "walk": 10,
-   "count": 3,
+   "count": 4,
    "soon": 0,
    "priceMin": 13000,
-   "priceMax": 15500,
+   "priceMax": 16000,
    "rooms": [
     "MC-043",
     "MC-017",
-    "MC-323"
+    "MC-323",
+    "MC-373"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-base-park-west/"
   },
@@ -339,19 +341,19 @@
    "slug": "xt-ekkamai",
    "area": "เอกมัย",
    "areaSlug": "ekkamai",
-   "station": "BTS เอกมัย",
-   "walk": null,
+   "station": "BTS ทองหล่อ",
+   "walk": 23,
    "count": 6,
-   "soon": 1,
+   "soon": 0,
    "priceMin": 18000,
    "priceMax": 43000,
    "rooms": [
+    "MC-250",
     "MC-365",
     "MC-074",
     "MC-334",
     "MC-025",
-    "MC-301",
-    "MC-250"
+    "MC-301"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/xt-ekkamai/"
   },
@@ -816,12 +818,13 @@
    "areaSlug": "bangna",
    "station": "BTS ปุณณวิถี",
    "walk": 8,
-   "count": 2,
+   "count": 3,
    "soon": 0,
    "priceMin": 16000,
    "priceMax": 18000,
    "rooms": [
     "MC-226",
+    "MC-371",
     "MC-069"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/whizdom-connect-sukhumvit/"
@@ -2118,7 +2121,7 @@
    "station": "MRT เพชรบุรี",
    "walk": null,
    "count": 10,
-   "soon": 2,
+   "soon": 0,
    "priceMin": 26000,
    "priceMax": 60000,
    "rooms": [
@@ -2126,11 +2129,11 @@
     "MC-273",
     "MC-272",
     "MC-284",
+    "MC-346",
     "MC-355",
     "MC-271",
     "MC-303",
     "MC-283",
-    "MC-346",
     "MC-345"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/supalai-oriental-sukhumvit-39/"
@@ -2290,12 +2293,12 @@
    "station": "BTS พระโขนง",
    "walk": 8,
    "count": 2,
-   "soon": 1,
+   "soon": 0,
    "priceMin": 14000,
    "priceMax": 20000,
    "rooms": [
-    "MC-315",
-    "MC-343"
+    "MC-343",
+    "MC-315"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/aspire-sukhumvit-rama-4/"
   },
@@ -2410,6 +2413,22 @@
     "MC-339"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-excel-hideaway-sukhumvit-50/"
+  },
+  {
+   "name": "Hive Sukhumvit 65",
+   "slug": "hive-sukhumvit-65",
+   "area": "เอกมัย",
+   "areaSlug": "ekkamai",
+   "station": "BTS เอกมัย",
+   "walk": 6,
+   "count": 1,
+   "soon": 0,
+   "priceMin": 16500,
+   "priceMax": 16500,
+   "rooms": [
+    "MC-370"
+   ],
+   "url": "https://banditkmc23-ai.github.io/movecondo/condo/hive-sukhumvit-65/"
   },
   {
    "name": "VTARA 36",
