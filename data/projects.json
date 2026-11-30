@@ -323,12 +323,11 @@
    "areaSlug": "phrakhanong",
    "station": "BTS พระโขนง",
    "walk": 4,
-   "count": 5,
+   "count": 4,
    "soon": 0,
-   "priceMin": 15000,
+   "priceMin": 16000,
    "priceMax": 20000,
    "rooms": [
-    "MC-330",
     "MC-362",
     "MC-093",
     "MC-022",
@@ -418,15 +417,13 @@
    "areaSlug": "phrakhanong",
    "station": "BTS พระโขนง",
    "walk": 5,
-   "count": 9,
+   "count": 7,
    "soon": 0,
    "priceMin": 16000,
    "priceMax": 35000,
    "rooms": [
     "MC-032",
-    "MC-326",
     "MC-035",
-    "MC-293",
     "MC-051",
     "MC-174",
     "MC-214",
@@ -564,12 +561,13 @@
    "areaSlug": "on-nut",
    "station": "BTS อ่อนนุช",
    "walk": 2,
-   "count": 1,
+   "count": 2,
    "soon": 0,
    "priceMin": 17000,
-   "priceMax": 17000,
+   "priceMax": 18000,
    "rooms": [
-    "MC-049"
+    "MC-049",
+    "MC-376"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-president-sukhumvit-81/"
   },
@@ -935,22 +933,6 @@
     "MC-149"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/life-rama-4-asoke/"
-  },
-  {
-   "name": "Mycondo Sukhumvit 52",
-   "slug": "mycondo-sukhumvit-52",
-   "area": "อ่อนนุช",
-   "areaSlug": "on-nut",
-   "station": "BTS อ่อนนุช",
-   "walk": 4,
-   "count": 1,
-   "soon": 0,
-   "priceMin": 12000,
-   "priceMax": 12000,
-   "rooms": [
-    "MC-080"
-   ],
-   "url": "https://banditkmc23-ai.github.io/movecondo/condo/mycondo-sukhumvit-52/"
   },
   {
    "name": "The Tree Sukhumvit 71",
@@ -2242,11 +2224,12 @@
    "areaSlug": "on-nut",
    "station": "BTS อ่อนนุช",
    "walk": 5,
-   "count": 1,
+   "count": 2,
    "soon": 0,
-   "priceMin": 23000,
+   "priceMin": 13000,
    "priceMax": 23000,
    "rooms": [
+    "MC-375",
     "MC-309"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-tree-onnut-station/"
@@ -2429,6 +2412,22 @@
     "MC-370"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/hive-sukhumvit-65/"
+  },
+  {
+   "name": "VIA 61",
+   "slug": "via-61",
+   "area": "เอกมัย",
+   "areaSlug": "ekkamai",
+   "station": "BTS เอกมัย",
+   "walk": 7,
+   "count": 1,
+   "soon": 0,
+   "priceMin": 65000,
+   "priceMax": 65000,
+   "rooms": [
+    "MC-374"
+   ],
+   "url": "https://banditkmc23-ai.github.io/movecondo/condo/via-61/"
   },
   {
    "name": "VTARA 36",
