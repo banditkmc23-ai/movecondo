@@ -36,6 +36,9 @@ create table private.stats_admins (
   email text primary key check (email = lower(email)),
   added_at timestamptz not null default now()
 );
+alter table private.stats_admins enable row level security;
+revoke all on table private.stats_admins from public, anon, authenticated;
+-- No policies: only SECURITY DEFINER private.is_stats_admin() (owner postgres) and superusers can read the allowlist.
 
 CREATE OR REPLACE FUNCTION private.is_stats_admin()
  RETURNS boolean

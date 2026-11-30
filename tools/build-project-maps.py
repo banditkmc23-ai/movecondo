@@ -28,6 +28,7 @@ MISSING = "data/project-coords-missing.json"
 START, END = "<!-- pmap:start -->", "<!-- pmap:end -->"
 SEC_RE = re.compile(r"\n?[ \t]*" + re.escape(START) + r".*?" + re.escape(END) + r"[ \t]*\n?", re.S)
 BAN = re.compile(r"MC-\d{3}")
+MAP_V = "20261130s1"
 
 def read(p):
     with open(p, encoding="utf-8") as f:
@@ -114,8 +115,7 @@ def station_block(pins, station):
             f'      {END}\n')
 
 def ensure_assets(s, pre):
-    tok = re.search(r"assets/app\.js\?v=([^\"']+)", s)
-    tok = tok.group(1) if tok else "1"
+    tok = MAP_V
     s = re.sub(r'\n?[ \t]*<script src="[^"]*assets/project-map\.js[^"]*" defer></script>', "", s)
     tag = f'<script src="{pre}assets/project-map.js?v={tok}" defer></script>'
     m = re.search(r'<script src="[^"]*assets/app\.js[^"]*" defer></script>', s)
@@ -242,8 +242,7 @@ def patch_index():
     """Home/search SPA: floating map pill + card map tiles (assets/map-fab.js, reuses project-map.js)."""
     path = "index.html"
     s = read(path)
-    tok = re.search(r"assets/app\.js\?v=([^\"']+)", s)
-    tok = tok.group(1) if tok else "1"
+    tok = MAP_V
     s2 = re.sub(r'\n?[ \t]*<script src="assets/(?:project-map|map-fab)\.js[^"]*" defer></script>', "", s)
     tags = (f'  <script src="assets/project-map.js?v={tok}" defer></script>\n'
             f'  <script src="assets/map-fab.js?v={tok}" defer></script>\n')

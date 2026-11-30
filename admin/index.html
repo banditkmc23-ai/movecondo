@@ -225,6 +225,34 @@
       <div class="card"><h2>สิ่งที่ลูกค้าเลือกใน “จับคู่ห้อง”</h2><div id="i-match"></div></div>
     </div>
 
+    <div class="sec-h">แผนที่</div>
+    <div class="grid two">
+      <div class="card"><h2>เปิดแผนที่</h2>
+        <div class="mini" style="grid-template-columns:repeat(2,1fr)">
+          <div><b id="mp-open">–</b><span>ครั้งที่เปิด</span></div>
+          <div><b id="mp-open-p">–</b><span>คนที่เปิด</span></div>
+        </div>
+        <div class="sec-title">เปิดจากหน้าไหน</div><div id="mp-places"></div></div>
+      <div class="card"><h2>กดหมุดโครงการ</h2>
+        <div class="mini" style="grid-template-columns:repeat(2,1fr)">
+          <div><b id="mp-pin">–</b><span>ครั้งที่กด</span></div>
+          <div><b id="mp-pin-p">–</b><span>คนที่กด</span></div>
+        </div>
+        <div class="sec-title">โครงการที่ถูกกดหมุด</div><div id="mp-pins"></div></div>
+      <div class="card"><h2>กดการ์ดบนแผนที่</h2>
+        <div class="mini" style="grid-template-columns:repeat(2,1fr)">
+          <div><b id="mp-card">–</b><span>ครั้งที่กด</span></div>
+          <div><b id="mp-card-p">–</b><span>คนที่กด</span></div>
+        </div>
+        <div id="mp-cards"></div></div>
+      <div class="card"><h2>กดไอคอนแผนที่บนการ์ดห้อง</h2>
+        <div class="mini" style="grid-template-columns:repeat(2,1fr)">
+          <div><b id="mp-tile">–</b><span>ครั้งที่กด</span></div>
+          <div><b id="mp-tile-p">–</b><span>คนที่กด</span></div>
+        </div>
+        <div id="mp-tiles"></div></div>
+    </div>
+
     <div class="sec-h">Conversion</div>
     <div class="grid two">
       <div class="card"><h2>กดทัก LINE</h2>
@@ -448,6 +476,35 @@
     var lp = {}; (x.line_by || []).forEach(function (l) { var k = l.room && rooms[l.room] ? rooms[l.room].project + " · " + l.room : pageName(l.path); lp[k] = (lp[k] || 0) + l.count; });
     rows($("l-list"), Object.keys(lp).map(function (k) { return { label: esc(k), v: lp[k], unit: "ครั้ง" }; }).sort(function (a, b) { return b.v - a.v; }).slice(0, 10), "ยังไม่มีคนกดทัก LINE");
     rows($("i-swipes"), (x.swipes || []).filter(function (s) { return rooms[s.room]; }).slice(0, 10).map(function (s) { var i = rooms[s.room]; return { label: esc(i.project) + " <small>" + esc(s.room) + "</small>", v: s.swipes, unit: "ครั้ง", sub: s.people + " คน" }; }), "ยังไม่มีข้อมูล");
+
+    var placeTh = { home: "หน้าแรก", search: "ผลการค้นหา", station: "หน้าสถานี", project: "หน้าโครงการ", room: "หน้าห้อง" };
+    function projLabel(slug) {
+      var s = String(slug || ""), hit = "";
+      Object.keys(rooms).forEach(function (id) {
+        if (hit) return;
+        var n = rooms[id].project || "";
+        var sl = String(n).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+        if (sl === s) hit = n;
+      });
+      return hit || s;
+    }
+    function roomLabel(code) {
+      var i = rooms[code];
+      return i ? esc(i.project) + " <small>" + esc(code) + "</small>" : esc(code);
+    }
+    $("mp-open").textContent = fmt.format(x.map_open_total || 0);
+    $("mp-open-p").textContent = fmt.format(x.map_open_people || 0);
+    var pl = x.map_open_by_place || {}, plRows = Object.keys(pl).map(function (k) { return { label: esc(placeTh[k] || k), v: pl[k], unit: "ครั้ง" }; }).sort(function (a, b) { return b.v - a.v; });
+    rows($("mp-places"), plRows, "ยังไม่มีคนเปิดแผนที่");
+    $("mp-pin").textContent = fmt.format(x.map_pin_total || 0);
+    $("mp-pin-p").textContent = fmt.format(x.map_pin_people || 0);
+    rows($("mp-pins"), (x.map_pins || []).slice(0, 10).map(function (p) { return { label: esc(projLabel(p.slug)), v: p.count, unit: "ครั้ง", sub: p.people + " คน" }; }), "ยังไม่มีคนกดหมุด");
+    $("mp-card").textContent = fmt.format(x.map_card_total || 0);
+    $("mp-card-p").textContent = fmt.format(x.map_card_people || 0);
+    rows($("mp-cards"), (x.map_cards || []).filter(function (r) { return rooms[r.room]; }).slice(0, 10).map(function (r) { return { label: roomLabel(r.room), v: r.count, unit: "ครั้ง", sub: r.people + " คน" }; }), "ยังไม่มีคนกดการ์ดบนแผนที่");
+    $("mp-tile").textContent = fmt.format(x.map_tile_total || 0);
+    $("mp-tile-p").textContent = fmt.format(x.map_tile_people || 0);
+    rows($("mp-tiles"), (x.map_tiles || []).filter(function (r) { return rooms[r.room]; }).slice(0, 10).map(function (r) { return { label: roomLabel(r.room), v: r.count, unit: "ครั้ง", sub: r.people + " คน" }; }), "ยังไม่มีคนกดไอคอนแผนที่บนการ์ด");
   }
   function load() {
     $("updated").textContent = "กำลังโหลด…";

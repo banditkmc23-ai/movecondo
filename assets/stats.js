@@ -47,9 +47,14 @@
       if (h === "#/") h = "";
       return (location.pathname + h).slice(0, 200);
     }
+    var queued = [];
     function ev(name, props) {
-      if (!pv) return;
+      if (!pv) { if (queued.length < 20) queued.push([name, props || {}]); return; }
       post("events", { name: name, path: curPath, visitor_hash: vid, session_id: sid, pv_id: pv, props: props || {} });
+    }
+    function flushQueue() {
+      var q = queued; queued = [];
+      for (var i = 0; i < q.length; i++) ev(q[i][0], q[i][1]);
     }
     // ---- visible, active time ------------------------------------------------
     var acc = 0, tickAt = 0, lastAct = now();
@@ -84,6 +89,7 @@
       var lang = (d.documentElement.lang || "th").slice(0, 2) === "en" ? "en" : "th";
       post("visits", { path: p, lang: lang, referrer_host: ref, device: mobile ? "mobile" : "desktop", visitor_hash: vid, session_id: sid, pv_id: pv });
       ref = null; // referrer only on the first page of the visit
+      flushQueue();
       searchCheck();
     }
     d.addEventListener("visibilitychange", function () { if (d.visibilityState === "hidden") flush(); else { session(); tickAt = now(); lastAct = now(); } });
@@ -176,6 +182,12 @@
     d.addEventListener("mc:ad", function (e) {
       var id = String((e.detail || {}).id || "").toLowerCase().replace(/[^a-z0-9_-]/g, "").slice(0, 40);
       if (id) sendSearch("ad:" + id, 0, "all");
+    });
+    // ---- map actions (names allowed on public.events) ----
+    d.addEventListener("mc:stats", function (e) {
+      var x = e.detail || {}, name = x.name;
+      if (!name) return;
+      ev(name, x.props || {});
     });
     // ---- start -----------------------------------------------------------------
     function go() { (w.requestIdleCallback || function (f) { setTimeout(f, 1500); })(pageview, { timeout: 4000 }); }

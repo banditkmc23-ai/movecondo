@@ -16,6 +16,13 @@
   function isEn() {
     return document.documentElement.lang === "en" || /[?&]lang=en\b/.test(location.search);
   }
+  function track(name, props) {
+    try { document.dispatchEvent(new CustomEvent("mc:stats", { detail: { name: name, props: props || {} } })); } catch (e) {}
+  }
+  function slugFromUrl(url) {
+    var m = String(url || "").match(/\/condo\/([a-z0-9-]{2,80})\/?/);
+    return m ? m[1] : "";
+  }
   var T = {
     th: { rooms: "ห้องว่าง", mo: "/เดือน", view: "ดูโครงการ", station: "สถานี", fail: "โหลดแผนที่ไม่สำเร็จ ลองกด “เปิดใน Google Maps” แทน", project: "โครงการ" },
     en: { rooms: "rooms available", mo: "/mo", view: "View project", station: "Station", fail: "Map could not load. Please use “Open in Google Maps” instead.", project: "Project" }
@@ -69,6 +76,7 @@
     if (el.__pmap) return; el.__pmap = 1;
     var lat = parseFloat(el.getAttribute("data-lat")), lng = parseFloat(el.getAttribute("data-lng"));
     if (!isFinite(lat) || !isFinite(lng)) return;
+    track("map_open", { place: /\/rooms\//.test(location.pathname) ? "room" : "project", n: 1 });
     loadLeaflet().then(function (L) {
       el.innerHTML = "";
       var map = baseMap(L, el);
@@ -97,6 +105,13 @@
         var a = document.createElement("a"); a.href = p.url + (isEn() ? "?lang=en" : ""); a.className = "pmap-pop-link"; a.textContent = t("view") + " →";
         box.appendChild(a);
         m.bindPopup(box, { closeButton: true, maxWidth: 240 });
+        m.on("click", function () {
+          var slug = slugFromUrl(p.url);
+          if (!slug) return;
+          var props = { slug: slug, place: "station" };
+          if (p.n) props.n = Math.min(Number(p.n) || 0, 999);
+          track("map_pin", props);
+        });
         pts.push([p.lat, p.lng]);
       });
       var st = data.station;
@@ -136,6 +151,9 @@
       if (open) {
         shell.removeAttribute("hidden");
         var c = shell.querySelector("[data-pmap-multi]");
+        var n = 0;
+        try { n = ((JSON.parse(c.getAttribute("data-pins") || "{}").pins) || []).length; } catch (err) {}
+        track("map_open", { place: "station", n: Math.min(n, 999) });
         if (c.__pmap && c.__map) c.__map.invalidateSize(); else initMulti(c);
         try { shell.scrollIntoView({ block: "nearest", behavior: "smooth" }); } catch (e) {}
       } else shell.setAttribute("hidden", "");

@@ -9,7 +9,7 @@ Counts **people** today; ready to count **AI assistants and bots** once the site
 | Owner dashboard | `/movecondo/admin/` (noindex, not linked, not in sitemap/llms files) | live |
 | Edge counter (AI/bots) | `tools/stats/cloudflare-worker.js` | **not deployed** – needs custom domain on Cloudflare |
 
-## What is tracked (v2)
+## What is tracked (v2–v3)
 * `visits`: one row per page view (path, TH/EN, referrer host, mobile/desktop, daily visitor id,
   30-minute session id, page-view id).
 * `events` (insert-only, strict per-event checks):
@@ -20,6 +20,11 @@ Counts **people** today; ready to count **AI assistants and bots** once the site
   * `match` {areas, type, size, walk, contract, bmin, bmax, must}: จับคู่ห้อง choices (site-defined values only).
   * `line_click` {room, place}: LINE button clicks.
   * `photo_swipe` {room, n}: user swipes/clicks in a room's photo carousel (auto-advance not counted).
+  * `map_open` {place, n}: full-screen or page map opened (`home`, `search`, `station`, `project`, `room`); `n` is the pin count when known.
+  * `map_pin` {slug, n, place}: a condo project pin was tapped (project URL slug only, never a unit).
+  * `map_card` {room, place}: a room card in the map carousel was tapped.
+  * `map_tile` {room}: the small map icon on a listing card was tapped.
+  The site has no favorites / heart control, so there is no favorite event.
 * Dashboard RPCs (admin allowlist only): `stats_summary(days)`, `stats_insights(days)`.
   Room names, areas and prices are joined in the dashboard from `rooms.json`.
 
@@ -31,9 +36,12 @@ It skips `navigator.webdriver`, bot-like user agents, and any browser where the 
 ## Security model
 * `public.visits` has RLS. `anon` may only INSERT selected columns, and only rows with
   `visitor_kind='human'`, `source='js'`, `agent_name is null`. `anon` cannot SELECT/UPDATE/DELETE.
+* `private.stats_admins` has RLS enabled and no policies. `anon` / `authenticated` have no
+  grants on the table. Access is only through `private.is_stats_admin()` (`SECURITY DEFINER`,
+  owner `postgres`) used by the dashboard RPCs.
 * Reading is limited to signed-in users whose email is in `private.stats_admins`
   (checked by `private.is_stats_admin()`); the dashboard calls RPC `public.stats_summary(days)`
-  which returns aggregates only.
+  and `public.stats_insights(days)` which return aggregates only.
 * Only the publishable key is in the repo. The service-role key is never committed.
 
 ## Add the owner (one line, Supabase SQL editor or MCP `execute_sql`)
@@ -60,4 +68,4 @@ The dashboard's "AI ที่เข้าเว็บ" card switches on automati
 Free projects pause after ~7 days with too little database activity; normal site traffic keeps it awake.
 A paused project can be resumed from the Supabase dashboard within 90 days (data kept).
 
-Schema: `tools/stats/schema.sql` (v1) and `tools/stats/schema-v2-events.sql` (v2).
+Schema: `tools/stats/schema.sql` (v1), `tools/stats/schema-v2-events.sql` (v2), and `tools/stats/schema-v3-map-events.sql` (v3: admin RLS + map events).

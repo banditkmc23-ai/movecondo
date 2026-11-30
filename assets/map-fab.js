@@ -18,6 +18,18 @@
   function t(k) { return (en() ? T.en : T.th)[k]; }
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function trunc(s, n) { s = String(s); return s.length > n ? s.slice(0, n - 1) + "…" : s; }
+  function track(name, props) {
+    try { document.dispatchEvent(new CustomEvent("mc:stats", { detail: { name: name, props: props || {} } })); } catch (e) {}
+  }
+  function projSlug(name) {
+    var map = window.PROJECT_SLUGS || {};
+    var sl = map[name] || String(name || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+    return /^[a-z0-9-]{2,80}$/.test(sl) ? sl : "";
+  }
+  function mapPlace() {
+    var r = B() && B().route();
+    return r === "search" ? "search" : "home";
+  }
 
   var I = {
     map: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3 6.5v13L9 17l6 3 6-2.5v-13L15 7 9 4z"/><path d="M9 4v13M15 7v13"/></svg>',
@@ -100,7 +112,9 @@
     ov.querySelector(".mcmap-rail").addEventListener("scroll", onRailScroll, { passive: true });
     ov.querySelector(".mcmap-rail").addEventListener("click", function (e) {
       var c = e.target.closest(".mcmap-rc"); if (!c) return;
-      // tap on a card that is not centred yet only opens the room page (like a normal link)
+      var href = c.getAttribute("href") || "";
+      var m = /\/rooms\/(mc-\d{3})/i.exec(href);
+      if (m) track("map_card", { room: m[1].toUpperCase(), place: "rail" });
     });
     ov.addEventListener("click", function (e) {
       if (e.target.closest("[data-mm-list]")) { e.preventDefault(); close(); }
@@ -158,7 +172,14 @@
     pins.forEach(function (p) {
       var m = L.marker([p.lat, p.lng], { icon: pillIcon(p, selected === p.name), title: p.name, alt: p.name, keyboard: true, zIndexOffset: selected === p.name ? 1000 : 0 });
       m.__p = p; markers[p.name] = m;
-      m.on("click", function () { selectProject(p.name, { scroll: true }); });
+      m.on("click", function () {
+        selectProject(p.name, { scroll: true });
+        var slug = projSlug(p.name);
+        if (!slug) return;
+        var props = { slug: slug, place: mapPlace() };
+        if (p.rooms && p.rooms.length) props.n = Math.min(p.rooms.length, 999);
+        track("map_pin", props);
+      });
       group.addLayer(m); pts.push([p.lat, p.lng]);
     });
     map.addLayer(group);
@@ -289,6 +310,7 @@
         map.invalidateSize();
         drawPins(true);
         if (!pins.length) toast(t("empty"));
+        if (!wasOpen) track("map_open", { place: mapPlace(), n: Math.min(pins.length, 999) });
         if (focusName && markers[focusName]) {
           prog(); map.setView([markers[focusName].__p.lat, markers[focusName].__p.lng], 16);
           setTimeout(function () { renderRail(focusName); selectProject(focusName, {}); }, 80);
@@ -342,6 +364,9 @@
     var b = e.target.closest && e.target.closest(".card-map");
     if (!b) return;
     e.preventDefault(); e.stopPropagation();
+    var holder = b.closest("[data-listing]");
+    var room = holder && holder.getAttribute("data-listing");
+    if (room && /^MC-\d{3}$/.test(room)) track("map_tile", { room: room });
     var name = b.getAttribute("data-map-project");
     if (openState) { selectProject(name, {}); return; }
     open(name);
