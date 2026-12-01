@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "count": 22,
   "stations": [
     {
@@ -94,7 +94,7 @@
       "system": "BTS",
       "line_th": "สายสุขุมวิท",
       "count": 57,
-      "soon": 1,
+      "soon": 0,
       "priceMin": 17500,
       "priceMax": 120000,
       "walkMin": 1,
@@ -418,15 +418,16 @@
       "name_en": "Phetchaburi MRT",
       "system": "MRT",
       "line_th": "สายสีน้ำเงิน",
-      "count": 7,
+      "count": 8,
       "soon": 0,
-      "priceMin": 15000,
+      "priceMin": 14500,
       "priceMax": 34000,
       "walkMin": 4,
       "rooms": [
         "MC-320",
         "MC-290",
         "MC-020",
+        "MC-377",
         "MC-316",
         "MC-019",
         "MC-055",

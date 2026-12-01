@@ -6,7 +6,7 @@
     <atom:link href="https://banditkmc23-ai.github.io/movecondo/feed.xml" rel="self" type="application/rss+xml" />
     <description>คอนโดให้เช่าใกล้รถไฟฟ้าในกรุงเทพฯ · Condos for rent near BTS/MRT in Bangkok</description>
     <language>th</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:00:00 +0700</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:00:00 +0700</lastBuildDate>
     <item>
       <title>Aspire Onnut Station · 1 ห้องนอน 34 ตร.ม. · 21,000 บาท/เดือน · ย่านอ่อนนุช</title>
       <link>https://banditkmc23-ai.github.io/movecondo/rooms/mc-001/</link>
@@ -3151,10 +3151,10 @@ Supalai Oriental Sukhumvit 39 (Phrom Phong): 2 bedrooms, 77.12 sq.m., 33,000 THB
       <title>VTARA 36 · 2 ห้องนอน 46 ตร.ม. · 28,000 บาท/เดือน · ย่านทองหล่อ</title>
       <link>https://banditkmc23-ai.github.io/movecondo/rooms/mc-347/</link>
       <guid isPermaLink="true">https://banditkmc23-ai.github.io/movecondo/rooms/mc-347/</guid>
-      <pubDate>Thu, 26 Nov 2026 09:00:00 +0700</pubDate>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0700</pubDate>
       <category>ทองหล่อ</category>
-      <description>ห้อง 2 ห้องนอน ขนาด 46 ตร.ม. ที่ VTARA 36 ย่านทองหล่อ วิวเมือง เครื่องซักผ้า ว่างตั้งแต่ 2 ธ.ค. 2569 · เข้าอยู่ได้ 2 ธ.ค. · เดินประมาณ 11 นาทีถึง BTS ทองหล่อ (มีรถ shuttle)
-VTARA 36 (Thonglor): 2 bedrooms, 46 sq.m., 28,000 THB/month, Available from 2 Dec, about 11 min walk to BTS Thong Lo (shuttle available). 2-bedroom, 46 sq.m. at VTARA 36, Thonglor. City view, Washing machine. Available from 2 Dec 2026.</description>
+      <description>ห้อง 2 ห้องนอน ขนาด 46 ตร.ม. ที่ VTARA 36 ย่านทองหล่อ วิวเมือง เครื่องซักผ้า · ว่าง · เดินประมาณ 11 นาทีถึง BTS ทองหล่อ (มีรถ shuttle)
+VTARA 36 (Thonglor): 2 bedrooms, 46 sq.m., 28,000 THB/month, Available, about 11 min walk to BTS Thong Lo (shuttle available). 2-bedroom, 46 sq.m. at VTARA 36, Thonglor. City view, Washing machine.</description>
       <enclosure url="https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-347/1.webp" type="image/webp" length="0" />
     </item>
     <item>
@@ -3446,6 +3446,16 @@ The Tree Onnut Station (On Nut): 1 bedroom, 29 sq.m., 13,000 THB/month, Availabl
       <description>ห้อง 1 ห้องนอน ขนาด 35 ตร.ม. ที่ The President Sukhumvit 81 ย่านอ่อนนุช · ว่าง · เดินประมาณ 2 นาทีถึง BTS อ่อนนุช
 The President Sukhumvit 81 (On Nut): 1 bedroom, 35 sq.m., 18,000 THB/month, Available, about 2 min walk to BTS On Nut. 1-bedroom, 35 sq.m. at The President Sukhumvit 81, On Nut.</description>
       <enclosure url="https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-376/1.webp" type="image/webp" length="0" />
+    </item>
+    <item>
+      <title>The Niche Pride Thonglor-Petchaburi · 1 ห้องนอน 35 ตร.ม. · 14,500 บาท/เดือน · ย่านทองหล่อ</title>
+      <link>https://banditkmc23-ai.github.io/movecondo/rooms/mc-377/</link>
+      <guid isPermaLink="true">https://banditkmc23-ai.github.io/movecondo/rooms/mc-377/</guid>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0700</pubDate>
+      <category>ทองหล่อ</category>
+      <description>ห้อง 1 ห้องนอน ขนาด 35 ตร.ม. ที่ The Niche Pride Thonglor-Petchaburi ย่านทองหล่อ · ว่าง · เดินประมาณ 28 นาทีถึง MRT เพชรบุรี
+The Niche Pride Thonglor-Petchaburi (Thonglor): 1 bedroom, 35 sq.m., 14,500 THB/month, Available, about 28 min walk to MRT Phetchaburi. 1-bedroom, 35 sq.m. at The Niche Pride Thonglor-Petchaburi, Thonglor.</description>
+      <enclosure url="https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-377/1.webp" type="image/webp" length="0" />
     </item>
   </channel>
 </rss>

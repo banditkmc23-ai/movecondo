@@ -265,11 +265,12 @@
    "areaSlug": "thonglor",
    "station": "MRT เพชรบุรี",
    "walk": 28,
-   "count": 4,
+   "count": 5,
    "soon": 0,
-   "priceMin": 15000,
+   "priceMin": 14500,
    "priceMax": 18000,
    "rooms": [
+    "MC-377",
     "MC-316",
     "MC-019",
     "MC-092",
@@ -2398,6 +2399,22 @@
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-excel-hideaway-sukhumvit-50/"
   },
   {
+   "name": "VTARA 36",
+   "slug": "vtara-36",
+   "area": "ทองหล่อ",
+   "areaSlug": "thonglor",
+   "station": "BTS ทองหล่อ",
+   "walk": 11,
+   "count": 1,
+   "soon": 0,
+   "priceMin": 28000,
+   "priceMax": 28000,
+   "rooms": [
+    "MC-347"
+   ],
+   "url": "https://banditkmc23-ai.github.io/movecondo/condo/vtara-36/"
+  },
+  {
    "name": "Hive Sukhumvit 65",
    "slug": "hive-sukhumvit-65",
    "area": "เอกมัย",
@@ -2428,22 +2445,6 @@
     "MC-374"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/via-61/"
-  },
-  {
-   "name": "VTARA 36",
-   "slug": "vtara-36",
-   "area": "ทองหล่อ",
-   "areaSlug": "thonglor",
-   "station": "BTS ทองหล่อ",
-   "walk": 11,
-   "count": 1,
-   "soon": 1,
-   "priceMin": 28000,
-   "priceMax": 28000,
-   "rooms": [
-    "MC-347"
-   ],
-   "url": "https://banditkmc23-ai.github.io/movecondo/condo/vtara-36/"
   }
  ]
 }

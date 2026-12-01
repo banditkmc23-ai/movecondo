@@ -6,7 +6,7 @@
   },
   "home": "https://banditkmc23-ai.github.io/movecondo/",
   "home_en": "https://banditkmc23-ai.github.io/movecondo/?lang=en",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "currency": "THB",
   "contact": {
     "line": "https://line.me/R/ti/p/%40576yhgtz"
@@ -110,7 +110,7 @@
       "th": "ทองหล่อ",
       "en": "Thonglor",
       "url": "https://banditkmc23-ai.github.io/movecondo/areas/thonglor/",
-      "rooms": 68
+      "rooms": 69
     }
   ],
   "projects": [
@@ -262,8 +262,8 @@
       "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-niche-pride-thonglor-petchaburi/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/the-niche-pride-thonglor-petchaburi/?lang=en",
       "area_th": "ทองหล่อ",
-      "rooms": 4,
-      "price_min": 15000,
+      "rooms": 5,
+      "price_min": 14500,
       "price_max": 18000,
       "station_th": "MRT เพชรบุรี",
       "walk_min": 28
@@ -1622,6 +1622,17 @@
       "walk_min": 14
     },
     {
+      "name": "VTARA 36",
+      "url": "https://banditkmc23-ai.github.io/movecondo/condo/vtara-36/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/vtara-36/?lang=en",
+      "area_th": "ทองหล่อ",
+      "rooms": 1,
+      "price_min": 28000,
+      "price_max": 28000,
+      "station_th": "BTS ทองหล่อ",
+      "walk_min": 11
+    },
+    {
       "name": "Hive Sukhumvit 65",
       "url": "https://banditkmc23-ai.github.io/movecondo/condo/hive-sukhumvit-65/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/hive-sukhumvit-65/?lang=en",
@@ -1642,17 +1653,6 @@
       "price_max": 65000,
       "station_th": "BTS เอกมัย",
       "walk_min": 7
-    },
-    {
-      "name": "VTARA 36",
-      "url": "https://banditkmc23-ai.github.io/movecondo/condo/vtara-36/",
-      "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/vtara-36/?lang=en",
-      "area_th": "ทองหล่อ",
-      "rooms": 1,
-      "price_min": 28000,
-      "price_max": 28000,
-      "station_th": "BTS ทองหล่อ",
-      "walk_min": 11
     }
   ],
   "rooms": [
@@ -34135,15 +34135,15 @@
         "th": "1 ปี",
         "en": "1 year"
       },
-      "availability": "available_from",
-      "available_from": "2026-12-02",
+      "availability": "available_now",
+      "available_from": null,
       "status": {
-        "th": "เข้าอยู่ได้ 2 ธ.ค.",
-        "en": "Available from 2 Dec"
+        "th": "ว่าง",
+        "en": "Available"
       },
       "move_in": {
-        "th": "ว่าง 2 ธ.ค. 2569",
-        "en": "Available 2 Dec 2026"
+        "th": "สอบถามวันเข้าอยู่",
+        "en": "Ask for move-in date"
       },
       "nearest_station": {
         "th": "BTS ทองหล่อ",
@@ -34154,8 +34154,8 @@
       "shuttle_to_station": true,
       "building_location": null,
       "summary": {
-        "th": "ห้อง 2 ห้องนอน ขนาด 46 ตร.ม. ที่ VTARA 36 ย่านทองหล่อ วิวเมือง เครื่องซักผ้า ว่างตั้งแต่ 2 ธ.ค. 2569",
-        "en": "2-bedroom, 46 sq.m. at VTARA 36, Thonglor. City view, Washing machine. Available from 2 Dec 2026."
+        "th": "ห้อง 2 ห้องนอน ขนาด 46 ตร.ม. ที่ VTARA 36 ย่านทองหล่อ วิวเมือง เครื่องซักผ้า",
+        "en": "2-bedroom, 46 sq.m. at VTARA 36, Thonglor. City view, Washing machine."
       },
       "features": [
         {
@@ -34217,7 +34217,7 @@
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-347/14.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-347/15.webp"
       ],
-      "last_verified": "2026-11-26",
+      "last_verified": "2026-12-02",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/vtara-36/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
@@ -36475,6 +36475,76 @@
       ],
       "last_verified": "2026-12-01",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/the-president-sukhumvit-81/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
+      "id": "MC-377",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-377/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-377/?lang=en",
+      "project": "The Niche Pride Thonglor-Petchaburi",
+      "area": {
+        "th": "ทองหล่อ",
+        "en": "Thonglor",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/thonglor/"
+      },
+      "type": {
+        "th": "1 ห้องนอน",
+        "en": "1 bedroom"
+      },
+      "bedrooms": 1,
+      "size_sqm": 35,
+      "floor": {
+        "th": "ชั้น 6",
+        "en": "Floor 6"
+      },
+      "rent_thb_per_month": 14500,
+      "currency": "THB",
+      "deposit": null,
+      "advance_rent": null,
+      "minimum_lease": null,
+      "availability": "available_now",
+      "available_from": null,
+      "status": {
+        "th": "ว่าง",
+        "en": "Available"
+      },
+      "move_in": {
+        "th": "สอบถามวันเข้าอยู่",
+        "en": "Ask for move-in date"
+      },
+      "nearest_station": {
+        "th": "MRT เพชรบุรี",
+        "en": "MRT Phetchaburi",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/mrt-phetchaburi/"
+      },
+      "walk_minutes_to_station": 28,
+      "shuttle_to_station": false,
+      "building_location": {
+        "lat": 13.7446969,
+        "lng": 100.5833205,
+        "approximate": false,
+        "note": "Project building location, not a unit."
+      },
+      "summary": {
+        "th": "ห้อง 1 ห้องนอน ขนาด 35 ตร.ม. ที่ The Niche Pride Thonglor-Petchaburi ย่านทองหล่อ",
+        "en": "1-bedroom, 35 sq.m. at The Niche Pride Thonglor-Petchaburi, Thonglor."
+      },
+      "features": [],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-377/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-377/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-377/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-377/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-377/5.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-377/6.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-377/7.webp"
+      ],
+      "last_verified": "2026-12-02",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/the-niche-pride-thonglor-petchaburi/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
         "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"

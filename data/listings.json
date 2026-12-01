@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T01:28:57+07:00",
+  "generated": "2026-12-02T01:28:57+07:00",
   "rooms": [
     {
       "id": "MC-001",
@@ -14504,19 +14504,19 @@
       "floor": "8",
       "floorRange": "8",
       "floorBand": null,
-      "status": "OCCUPIED",
-      "statusLabel": "กำลังจะว่าง · ว่าง 2 ธ.ค.",
-      "available": "2026-12-02",
+      "status": "AVAILABLE",
+      "statusLabel": "ว่าง",
+      "available": null,
       "pets": false,
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-02",
       "posted": "2026-11-02",
       "amenities": [
         "วิวเมือง",
         "พร้อมเข้าอยู่",
         "เครื่องซักผ้า"
       ],
-      "description": "ห้อง 2 ห้องนอน ขนาด 46 ตร.ม. ที่ VTARA 36 ย่านทองหล่อ วิวเมือง เครื่องซักผ้า ว่างตั้งแต่ 2 ธ.ค. 2569",
-      "descriptionEn": "2-bedroom, 46 sq.m. at VTARA 36, Thonglor. City view, Washing machine. Available from 2 Dec 2026.",
+      "description": "ห้อง 2 ห้องนอน ขนาด 46 ตร.ม. ที่ VTARA 36 ย่านทองหล่อ วิวเมือง เครื่องซักผ้า",
+      "descriptionEn": "2-bedroom, 46 sq.m. at VTARA 36, Thonglor. City view, Washing machine.",
       "photos": [
         "images/rooms/mc-347/1.webp",
         "images/rooms/mc-347/2.webp",
@@ -15897,6 +15897,48 @@
         "images/rooms/mc-376/11.webp",
         "images/rooms/mc-376/12.webp",
         "images/rooms/mc-376/13.webp"
+      ],
+      "unverified": []
+    },
+    {
+      "id": "MC-377",
+      "slug": "mc-377",
+      "project": "The Niche Pride Thonglor-Petchaburi",
+      "area": "ทองหล่อ",
+      "areaSlug": "thonglor",
+      "station": "MRT เพชรบุรี",
+      "walk": 28,
+      "walkSource": "existing MoveCondo listing for this project",
+      "lat": 13.7446969,
+      "lng": 100.5833205,
+      "coordApprox": false,
+      "coordSource": "existing MoveCondo listing (OpenStreetMap)",
+      "price": 14500,
+      "deposit": null,
+      "size": 35,
+      "sizeLabel": "35 ตร.ม.",
+      "type": "1 ห้องนอน",
+      "beds": "1 ห้องนอน",
+      "floor": "6",
+      "floorRange": "6",
+      "floorBand": null,
+      "status": "AVAILABLE",
+      "statusLabel": "ว่าง",
+      "available": null,
+      "pets": false,
+      "lastVerified": "2026-12-02",
+      "posted": "2026-12-01",
+      "amenities": [],
+      "description": "ห้อง 1 ห้องนอน ขนาด 35 ตร.ม. ที่ The Niche Pride Thonglor-Petchaburi ย่านทองหล่อ",
+      "descriptionEn": "1-bedroom, 35 sq.m. at The Niche Pride Thonglor-Petchaburi, Thonglor.",
+      "photos": [
+        "images/rooms/mc-377/1.webp",
+        "images/rooms/mc-377/2.webp",
+        "images/rooms/mc-377/3.webp",
+        "images/rooms/mc-377/4.webp",
+        "images/rooms/mc-377/5.webp",
+        "images/rooms/mc-377/6.webp",
+        "images/rooms/mc-377/7.webp"
       ],
       "unverified": []
     }
