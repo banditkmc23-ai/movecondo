@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02",
+ "generated": "2026-12-03",
  "projects": {
   "28 Chidlom": {
    "added": "2026-11-28",
@@ -7,6 +7,13 @@
    "lat": 13.746839,
    "lng": 100.543841,
    "source": "OpenStreetMap: 28 Chidlom, 28, Lumphini Subdistrict, Pathum Wan District, Bangkok, 10330, Thail"
+  },
+  "59 Heritage": {
+   "added": "2026-12-03",
+   "kind": "project",
+   "lat": 13.724465,
+   "lng": 100.581736,
+   "source": "OpenStreetMap: 59 Heritage, ซอยสุขุมวิท 59, แขวงคลองตันเหนือ, เขตวัฒนา (Nominatim way 324275312)"
   },
   "Ashton Asoke-Rama 9": {
    "added": "2026-11-28",

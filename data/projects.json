@@ -121,16 +121,18 @@
    "areaSlug": "on-nut",
    "station": "BTS อ่อนนุช",
    "walk": 14,
-   "count": 13,
+   "count": 15,
    "soon": 1,
    "priceMin": 20000,
    "priceMax": 26000,
    "rooms": [
     "MC-008",
     "MC-327",
+    "MC-381",
     "MC-028",
     "MC-036",
     "MC-037",
+    "MC-379",
     "MC-009",
     "MC-121",
     "MC-279",
@@ -341,9 +343,9 @@
    "slug": "xt-ekkamai",
    "area": "เอกมัย",
    "areaSlug": "ekkamai",
-   "station": "BTS ทองหล่อ",
-   "walk": 23,
-   "count": 6,
+   "station": "BTS เอกมัย",
+   "walk": null,
+   "count": 7,
    "soon": 0,
    "priceMin": 18000,
    "priceMax": 43000,
@@ -353,6 +355,7 @@
     "MC-074",
     "MC-334",
     "MC-025",
+    "MC-378",
     "MC-301"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/xt-ekkamai/"
@@ -2445,6 +2448,22 @@
     "MC-374"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/via-61/"
+  },
+  {
+   "name": "59 Heritage",
+   "slug": "59-heritage",
+   "area": "ทองหล่อ",
+   "areaSlug": "thonglor",
+   "station": "BTS ทองหล่อ",
+   "walk": 6,
+   "count": 1,
+   "soon": 0,
+   "priceMin": 18000,
+   "priceMax": 18000,
+   "rooms": [
+    "MC-380"
+   ],
+   "url": "https://banditkmc23-ai.github.io/movecondo/condo/59-heritage/"
   }
  ]
 }

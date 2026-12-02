@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02",
+  "generated": "2026-12-03",
   "count": 22,
   "stations": [
     {
@@ -10,7 +10,7 @@
       "name_en": "On Nut BTS",
       "system": "BTS",
       "line_th": "สายสุขุมวิท",
-      "count": 67,
+      "count": 69,
       "soon": 4,
       "priceMin": 12000,
       "priceMax": 50000,
@@ -64,9 +64,11 @@
         "MC-101",
         "MC-073",
         "MC-327",
+        "MC-381",
         "MC-028",
         "MC-036",
         "MC-037",
+        "MC-379",
         "MC-121",
         "MC-279",
         "MC-349",
@@ -93,7 +95,7 @@
       "name_en": "Thong Lo BTS",
       "system": "BTS",
       "line_th": "สายสุขุมวิท",
-      "count": 57,
+      "count": 58,
       "soon": 0,
       "priceMin": 17500,
       "priceMax": 120000,
@@ -116,6 +118,7 @@
         "MC-136",
         "MC-128",
         "MC-044",
+        "MC-380",
         "MC-260",
         "MC-292",
         "MC-329",
@@ -264,7 +267,7 @@
       "name_en": "Ekkamai BTS",
       "system": "BTS",
       "line_th": "สายสุขุมวิท",
-      "count": 22,
+      "count": 23,
       "soon": 0,
       "priceMin": 16500,
       "priceMax": 80000,
@@ -291,7 +294,8 @@
         "MC-117",
         "MC-231",
         "MC-066",
-        "MC-321"
+        "MC-321",
+        "MC-378"
       ]
     },
     {

@@ -6,7 +6,7 @@
   },
   "home": "https://banditkmc23-ai.github.io/movecondo/",
   "home_en": "https://banditkmc23-ai.github.io/movecondo/?lang=en",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "currency": "THB",
   "contact": {
     "line": "https://line.me/R/ti/p/%40576yhgtz"
@@ -54,7 +54,7 @@
       "th": "เอกมัย",
       "en": "Ekkamai",
       "url": "https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/",
-      "rooms": 35
+      "rooms": 36
     },
     {
       "slug": "huai-khwang",
@@ -68,7 +68,7 @@
       "th": "อ่อนนุช",
       "en": "On Nut",
       "url": "https://banditkmc23-ai.github.io/movecondo/areas/on-nut/",
-      "rooms": 79
+      "rooms": 81
     },
     {
       "slug": "phrakhanong",
@@ -110,7 +110,7 @@
       "th": "ทองหล่อ",
       "en": "Thonglor",
       "url": "https://banditkmc23-ai.github.io/movecondo/areas/thonglor/",
-      "rooms": 69
+      "rooms": 70
     }
   ],
   "projects": [
@@ -185,7 +185,7 @@
       "url": "https://banditkmc23-ai.github.io/movecondo/condo/kawa-haus/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/kawa-haus/?lang=en",
       "area_th": "อ่อนนุช",
-      "rooms": 13,
+      "rooms": 15,
       "price_min": 20000,
       "price_max": 26000,
       "station_th": "BTS อ่อนนุช",
@@ -306,11 +306,11 @@
       "url": "https://banditkmc23-ai.github.io/movecondo/condo/xt-ekkamai/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/xt-ekkamai/?lang=en",
       "area_th": "เอกมัย",
-      "rooms": 6,
+      "rooms": 7,
       "price_min": 18000,
       "price_max": 43000,
-      "station_th": "BTS ทองหล่อ",
-      "walk_min": 23
+      "station_th": "BTS เอกมัย",
+      "walk_min": null
     },
     {
       "name": "Mori Haus",
@@ -1653,6 +1653,17 @@
       "price_max": 65000,
       "station_th": "BTS เอกมัย",
       "walk_min": 7
+    },
+    {
+      "name": "59 Heritage",
+      "url": "https://banditkmc23-ai.github.io/movecondo/condo/59-heritage/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/59-heritage/?lang=en",
+      "area_th": "ทองหล่อ",
+      "rooms": 1,
+      "price_min": 18000,
+      "price_max": 18000,
+      "station_th": "BTS ทองหล่อ",
+      "walk_min": 6
     }
   ],
   "rooms": [
@@ -33634,10 +33645,9 @@
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-342/3.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-342/4.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-342/5.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-342/6.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-342/7.webp"
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-342/6.webp"
       ],
-      "last_verified": "2026-11-26",
+      "last_verified": "2026-12-03",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/aspire-sukhumvit-48/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
@@ -35120,11 +35130,9 @@
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-358/3.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-358/4.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-358/5.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-358/6.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-358/7.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-358/8.webp"
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-358/6.webp"
       ],
-      "last_verified": "2026-11-28",
+      "last_verified": "2026-12-03",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/edge-sukhumvit-23/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
@@ -35783,19 +35791,9 @@
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-367/12.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-367/13.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-367/14.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-367/15.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-367/16.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-367/17.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-367/18.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-367/19.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-367/20.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-367/21.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-367/22.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-367/23.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-367/24.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-367/25.webp"
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-367/15.webp"
       ],
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-12-03",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/noble-form-thonglor/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
@@ -35944,11 +35942,9 @@
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-369/13.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-369/14.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-369/15.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-369/16.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-369/17.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-369/18.webp"
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-369/16.webp"
       ],
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-12-03",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/noble-around-ari/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
@@ -36102,13 +36098,9 @@
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-371/5.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-371/6.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-371/7.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-371/8.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-371/9.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-371/10.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-371/11.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-371/12.webp"
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-371/8.webp"
       ],
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-03",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/whizdom-connect-sukhumvit/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
@@ -36328,10 +36320,9 @@
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-374/11.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-374/12.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-374/13.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-374/14.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-374/15.webp"
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-374/14.webp"
       ],
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-03",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/via-61/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
@@ -36545,6 +36536,309 @@
       ],
       "last_verified": "2026-12-02",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/the-niche-pride-thonglor-petchaburi/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
+      "id": "MC-378",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-378/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-378/?lang=en",
+      "project": "XT Ekkamai",
+      "area": {
+        "th": "เอกมัย",
+        "en": "Ekkamai",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/"
+      },
+      "type": {
+        "th": "2 ห้องนอน",
+        "en": "2 bedrooms"
+      },
+      "bedrooms": 2,
+      "size_sqm": 57.0,
+      "floor": {
+        "th": "ชั้น 11",
+        "en": "Floor 11"
+      },
+      "rent_thb_per_month": 39000,
+      "currency": "THB",
+      "deposit": null,
+      "advance_rent": null,
+      "minimum_lease": null,
+      "availability": "available_now",
+      "available_from": null,
+      "status": {
+        "th": "ว่าง",
+        "en": "Available"
+      },
+      "move_in": {
+        "th": "สอบถามวันเข้าอยู่",
+        "en": "Ask for move-in date"
+      },
+      "nearest_station": {
+        "th": "BTS เอกมัย",
+        "en": "BTS Ekkamai",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-ekkamai/"
+      },
+      "walk_minutes_to_station": null,
+      "shuttle_to_station": false,
+      "building_location": {
+        "lat": 13.734015,
+        "lng": 100.586611,
+        "approximate": false,
+        "note": "Project building location, not a unit."
+      },
+      "summary": {
+        "th": "ห้อง 2 ห้องนอน ขนาด 57 ตร.ม. ที่ XT Ekkamai ย่านเอกมัย",
+        "en": "2-bedroom, 57 sq.m. at XT Ekkamai, Ekkamai."
+      },
+      "features": [],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-378/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-378/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-378/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-378/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-378/5.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-378/6.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-378/7.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-378/8.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-378/9.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-378/10.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-378/11.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-378/12.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-378/13.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-378/14.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-378/15.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-378/16.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-378/17.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-378/18.webp"
+      ],
+      "last_verified": "2026-12-03",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/xt-ekkamai/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
+      "id": "MC-379",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-379/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-379/?lang=en",
+      "project": "Kawa Haus",
+      "area": {
+        "th": "อ่อนนุช",
+        "en": "On Nut",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/on-nut/"
+      },
+      "type": {
+        "th": "1 ห้องนอน",
+        "en": "1 bedroom"
+      },
+      "bedrooms": 1,
+      "size_sqm": 37.0,
+      "floor": {
+        "th": "ชั้น 3",
+        "en": "Floor 3"
+      },
+      "rent_thb_per_month": 22000,
+      "currency": "THB",
+      "deposit": null,
+      "advance_rent": null,
+      "minimum_lease": null,
+      "availability": "available_now",
+      "available_from": null,
+      "status": {
+        "th": "ว่าง",
+        "en": "Available"
+      },
+      "move_in": {
+        "th": "สอบถามวันเข้าอยู่",
+        "en": "Ask for move-in date"
+      },
+      "nearest_station": {
+        "th": "BTS อ่อนนุช",
+        "en": "BTS On Nut",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-on-nut/"
+      },
+      "walk_minutes_to_station": 18,
+      "shuttle_to_station": false,
+      "building_location": {
+        "lat": 13.7150067,
+        "lng": 100.6052636,
+        "approximate": false,
+        "note": "Project building location, not a unit."
+      },
+      "summary": {
+        "th": "ห้อง 1 ห้องนอน ขนาด 37 ตร.ม. ที่ Kawa Haus ย่านอ่อนนุช",
+        "en": "1-bedroom, 37 sq.m. at Kawa Haus, On Nut."
+      },
+      "features": [],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-379/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-379/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-379/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-379/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-379/5.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-379/6.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-379/7.webp"
+      ],
+      "last_verified": "2026-12-03",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/kawa-haus/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
+      "id": "MC-380",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-380/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-380/?lang=en",
+      "project": "59 Heritage",
+      "area": {
+        "th": "ทองหล่อ",
+        "en": "Thonglor",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/thonglor/"
+      },
+      "type": {
+        "th": "1 ห้องนอน",
+        "en": "1 bedroom"
+      },
+      "bedrooms": 1,
+      "size_sqm": 36.0,
+      "floor": {
+        "th": "ชั้น 15",
+        "en": "Floor 15"
+      },
+      "rent_thb_per_month": 18000,
+      "currency": "THB",
+      "deposit": null,
+      "advance_rent": null,
+      "minimum_lease": null,
+      "availability": "available_now",
+      "available_from": null,
+      "status": {
+        "th": "ว่าง",
+        "en": "Available"
+      },
+      "move_in": {
+        "th": "สอบถามวันเข้าอยู่",
+        "en": "Ask for move-in date"
+      },
+      "nearest_station": {
+        "th": "BTS ทองหล่อ",
+        "en": "BTS Thong Lo",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-thong-lo/"
+      },
+      "walk_minutes_to_station": 6,
+      "shuttle_to_station": false,
+      "building_location": {
+        "lat": 13.724465,
+        "lng": 100.581736,
+        "approximate": false,
+        "note": "Project building location, not a unit."
+      },
+      "summary": {
+        "th": "ห้อง 1 ห้องนอน ขนาด 36 ตร.ม. ที่ 59 Heritage ย่านทองหล่อ",
+        "en": "1-bedroom, 36 sq.m. at 59 Heritage, Thonglor."
+      },
+      "features": [],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-380/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-380/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-380/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-380/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-380/5.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-380/6.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-380/7.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-380/8.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-380/9.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-380/10.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-380/11.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-380/12.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-380/13.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-380/14.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-380/15.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-380/16.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-380/17.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-380/18.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-380/19.webp"
+      ],
+      "last_verified": "2026-12-03",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/59-heritage/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
+      "id": "MC-381",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-381/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-381/?lang=en",
+      "project": "Kawa Haus",
+      "area": {
+        "th": "อ่อนนุช",
+        "en": "On Nut",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/on-nut/"
+      },
+      "type": {
+        "th": "1 ห้องนอน",
+        "en": "1 bedroom"
+      },
+      "bedrooms": 1,
+      "size_sqm": 37.0,
+      "floor": {
+        "th": "ชั้น 3",
+        "en": "Floor 3"
+      },
+      "rent_thb_per_month": 20000,
+      "currency": "THB",
+      "deposit": null,
+      "advance_rent": null,
+      "minimum_lease": null,
+      "availability": "available_now",
+      "available_from": null,
+      "status": {
+        "th": "ว่าง",
+        "en": "Available"
+      },
+      "move_in": {
+        "th": "สอบถามวันเข้าอยู่",
+        "en": "Ask for move-in date"
+      },
+      "nearest_station": {
+        "th": "BTS อ่อนนุช",
+        "en": "BTS On Nut",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-on-nut/"
+      },
+      "walk_minutes_to_station": 18,
+      "shuttle_to_station": false,
+      "building_location": {
+        "lat": 13.7150067,
+        "lng": 100.6052636,
+        "approximate": false,
+        "note": "Project building location, not a unit."
+      },
+      "summary": {
+        "th": "ห้อง 1 ห้องนอน ขนาด 37 ตร.ม. ที่ Kawa Haus ย่านอ่อนนุช",
+        "en": "1-bedroom, 37 sq.m. at Kawa Haus, On Nut."
+      },
+      "features": [],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-381/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-381/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-381/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-381/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-381/5.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-381/6.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-381/7.webp"
+      ],
+      "last_verified": "2026-12-03",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/kawa-haus/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
         "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
