@@ -18,10 +18,10 @@ os.chdir(ROOT)
 
 BASE = "https://banditkmc23-ai.github.io/movecondo/"
 LINE_URL = "https://line.me/R/ti/p/%40576yhgtz"
-ASSET_V = "20261128m3"
+ASSET_V = "20261202n3"
 I18N_CSS_V = "20261112i1"
-CAROUSEL_V = "20261117dc1"
-ADS_V = "20261128m3"
+CAROUSEL_V = "20261118r4"
+ADS_V = "20261118r4"
 STATS_V = "20261130s1"
 PROPERTY_TYPES = ("condo", "house", "land", "office", "warehouse", "other")
 TYPE_TH = {"condo": "คอนโด", "house": "บ้าน", "land": "ที่ดิน", "office": "ออฟฟิศ", "warehouse": "โกดัง", "other": "อื่น ๆ"}
@@ -918,7 +918,7 @@ def detail_page(l):
     if l["stationDistanceM"] is not None:
         facts.append(('<span class="t-th">ระยะทาง</span><span class="t-en">Distance</span>', f'<span class="t-th">{l["stationDistanceM"]:,} ม.</span><span class="t-en">{l["stationDistanceM"]:,} m</span>'))
     if l["area"]:
-        area_h = f'<a href="{rel}areas/{esc(l["areaSlug"])}/">ย่าน{esc(l["area"])}</a>' if l["areaSlug"] and os.path.isdir(f"areas/{l['areaSlug']}") else esc(l["area"])
+        area_h = f'<a href="{rel}areas/{esc(l["areaSlug"])}/"><span class="t-th">ย่าน{esc(l["area"])}</span><span class="t-en">{esc(l.get("areaEn") or l["area"])}</span></a>' if l["areaSlug"] and os.path.isdir(f"areas/{l['areaSlug']}") else f'<span class="t-th">{esc(l["area"])}</span><span class="t-en">{esc(l.get("areaEn") or l["area"])}</span>'
         facts.append(('<span class="t-th">ย่าน</span><span class="t-en">Area</span>', area_h))
     if l.get("saleWithTenant") and l.get("currentRentPerMonth"):
         facts.append(('<span class="t-th">ค่าเช่าปัจจุบัน</span><span class="t-en">Current rent</span>', f'<span class="t-th">{int(l["currentRentPerMonth"]):,} บาท/เดือน</span><span class="t-en">{int(l["currentRentPerMonth"]):,} THB/month</span>'))
@@ -928,7 +928,7 @@ def detail_page(l):
     updated_th = thai_date(l["lastVerified"])
     updated_en = en_date(l["lastVerified"])
     updated = f'<p class="room-facts-updated"><span class="t-th">ข้อมูลล่าสุด {updated_th}</span><span class="t-en">Last verified {updated_en}</span></p>' if updated_th else ""
-    area_crumb = f'<a href="{rel}areas/{esc(l["areaSlug"])}/">ย่าน{esc(l["area"])}</a> <span aria-hidden="true">/</span> ' if l["areaSlug"] and os.path.isdir(f"areas/{l['areaSlug']}") else (f'<span>ย่าน{esc(l["area"])}</span> <span aria-hidden="true">/</span> ' if l["area"] else "")
+    area_crumb = f'<a href="{rel}areas/{esc(l["areaSlug"])}/"><span class="t-th">ย่าน{esc(l["area"])}</span><span class="t-en">{esc(l.get("areaEn") or l["area"])}</span></a> <span aria-hidden="true">/</span> ' if l["areaSlug"] and os.path.isdir(f"areas/{l['areaSlug']}") else (f'<span>ย่าน{esc(l["area"])}</span> <span aria-hidden="true">/</span> ' if l["area"] else "")
     main = f'''    <nav class="crumbs" aria-label="เส้นทาง"><a href="{rel}"><span class="t-th">หน้าแรก</span><span class="t-en">Home</span></a> <span aria-hidden="true">/</span> <a href="{rel}buy/"><span class="t-th">ประกาศขาย</span><span class="t-en">For sale</span></a> <span aria-hidden="true">/</span> {area_crumb}<span>{esc(l["project"])}</span></nav>
     <header class="room-intro">
       <h1>{esc(l["project"])}</h1>

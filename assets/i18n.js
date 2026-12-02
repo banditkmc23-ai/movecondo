@@ -365,6 +365,9 @@
   }
 
   var RULES = [
+    [/^(\d+) ประกาศขาย$/, function (m) { return m[1] + plural(m[1], " sale listing", " sale listings"); }],
+    [/^พบ (\d+) ประกาศขาย$/, function (m) { return m[1] + plural(m[1], " sale listing found", " sale listings found"); }],
+    [/^([\d,]+) ม\. ถึง (.+)$/, function (m) { return m[1] + " m to " + name(m[2]); }],
     [/^ดูทั้งหมด \((\d+)\)$/, function (m) { return "See all (" + m[1] + ")"; }],
     [/^ดูห้องทั้งหมด \((\d+)\)$/, function (m) { return "All rooms (" + m[1] + ")"; }],
     [/^ดูห้องทั้งหมด (\d+) ห้อง$/, function (m) { return "See all " + m[1] + " rooms"; }],

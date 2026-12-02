@@ -205,3 +205,10 @@ Sale listings are data-driven. Do not invent or publish example listings as real
 ```
 
 Noble State 39 ชั้น 12A เป็นประกาศขายบนเว็บแล้ว (ขายอย่างเดียว ไม่มี `rentRoomSlug`) ค่าธรรมเนียมการโอนเป็นผู้ซื้อ 50% ผู้ขาย 50% ตามที่เจ้าของบอก ใส่ใน `transferCosts.transferFee` ของรายการนี้ได้เลย
+
+## ประกาศขายจำนวนมากจาก MAX / Bulk sale listings from MAX (2026-12-02)
+
+- ประกาศขายทั้งหมดอ่านจาก `data/sale-listings.json` เท่านั้น การ sync รายคืนของ Webba ไม่แตะไฟล์นี้หรือ `images/sale/` และ `build-agent-files.py` เรียก `build-sale-pages.py` ทุกครั้ง จึงสร้างหน้า `/buy/` และแพตช์ราคาขายบนหน้าห้องเช่าให้ใหม่เอง
+- ห้องที่เป็นห้องเดียวกับห้องเช่าที่เผยแพร่แล้วใส่ `rentRoomSlug` และใช้รูปที่คัดกรองแล้วจากหน้าห้องเช่า (คัดลอกไว้ใน `images/sale/<slug>/`)
+- ห้องขายอย่างเดียวใช้รูปจาก MAX ที่คัดกรองใบหน้า/ข้อความ/ลายน้ำแล้วด้วยมือ
+- ผู้ดูแลรายคืน: `python3 /workspace/movecondo-data/rooms248/sale_sync.py <units.json> [--apply]` รายงานห้องขายที่หลุดสถานะ AVAILABLE ราคาเปลี่ยน และห้องใหม่ที่มีราคาขายแต่ยังไม่ลงเว็บ (ห้องใหม่ต้องคัดรูปก่อนลงเสมอ)
