@@ -89,6 +89,35 @@
       "lastVerified": "2026-12-02"
     },
     {
+      "slug": "aspire-sukhumvit-48-1-bed-38-5-sqm",
+      "propertyType": "condo",
+      "project": "Aspire Sukhumvit 48",
+      "area": "พระโขนง",
+      "areaEn": "Phra Khanong",
+      "areaSlug": "phrakhanong",
+      "station": "BTS พระโขนง",
+      "stationEn": "BTS Phra Khanong",
+      "stationDistanceM": 600,
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "size": 38.5,
+      "floor": "24",
+      "salePrice": 3100000,
+      "rentRoomSlug": "mc-268",
+      "photos": [
+        "images/sale/aspire-sukhumvit-48-1-bed-38-5-sqm/1.webp",
+        "images/sale/aspire-sukhumvit-48-1-bed-38-5-sqm/2.webp",
+        "images/sale/aspire-sukhumvit-48-1-bed-38-5-sqm/3.webp",
+        "images/sale/aspire-sukhumvit-48-1-bed-38-5-sqm/4.webp",
+        "images/sale/aspire-sukhumvit-48-1-bed-38-5-sqm/5.webp",
+        "images/sale/aspire-sukhumvit-48-1-bed-38-5-sqm/6.webp",
+        "images/sale/aspire-sukhumvit-48-1-bed-38-5-sqm/7.webp"
+      ],
+      "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 38.5 ตร.ม. ชั้น 24 ที่ Aspire Sukhumvit 48 ย่านพระโขนง ใกล้ BTS พระโขนง 600 เมตร จุดเด่น: เครื่องใช้ไฟฟ้าครบ",
+      "descriptionEn": "A 1-bedroom, 1-bathroom condo of 38.5 sq.m. on floor 24 at Aspire Sukhumvit 48 in Phra Khanong, 600 m from BTS Phra Khanong. Appliances included.",
+      "lastVerified": "2026-12-02"
+    },
+    {
       "slug": "aspire-sukhumvit-48-2-bed",
       "propertyType": "condo",
       "project": "Aspire Sukhumvit 48",

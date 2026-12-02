@@ -18,7 +18,7 @@ os.chdir(ROOT)
 
 BASE = "https://banditkmc23-ai.github.io/movecondo/"
 LINE_URL = "https://line.me/R/ti/p/%40576yhgtz"
-ASSET_V = "20261202n3"
+ASSET_V = "20261202n4"
 I18N_CSS_V = "20261112i1"
 CAROUSEL_V = "20261118r4"
 ADS_V = "20261118r4"
