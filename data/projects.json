@@ -2012,13 +2012,14 @@
    "area": "บางนา",
    "areaSlug": "bangna",
    "station": "BTS ปุณณวิถี",
-   "walk": null,
-   "count": 2,
+   "walk": 4,
+   "count": 3,
    "soon": 1,
    "priceMin": 14000,
    "priceMax": 50000,
    "rooms": [
     "MC-225",
+    "MC-390",
     "MC-348"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-line-sukhumvit-101/"
@@ -2252,12 +2253,13 @@
    "areaSlug": "ekkamai",
    "station": "BTS เอกมัย",
    "walk": 2,
-   "count": 3,
+   "count": 4,
    "soon": 0,
    "priceMin": 36000,
    "priceMax": 50000,
    "rooms": [
     "MC-311",
+    "MC-389",
     "MC-368",
     "MC-360"
    ],

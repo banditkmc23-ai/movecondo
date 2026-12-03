@@ -6,7 +6,7 @@
     <atom:link href="https://banditkmc23-ai.github.io/movecondo/feed.xml" rel="self" type="application/rss+xml" />
     <description>คอนโดให้เช่าใกล้รถไฟฟ้าในกรุงเทพฯ · Condos for rent near BTS/MRT in Bangkok</description>
     <language>th</language>
-    <lastBuildDate>Thu, 03 Dec 2026 09:00:00 +0700</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:00:00 +0700</lastBuildDate>
     <item>
       <title>Aspire Onnut Station · 1 ห้องนอน 34 ตร.ม. · 21,000 บาท/เดือน · ย่านอ่อนนุช</title>
       <link>https://banditkmc23-ai.github.io/movecondo/rooms/mc-001/</link>
@@ -3566,6 +3566,26 @@ IDEO Rama 9-Asoke (Rama 9): 1 bedroom, 36 sq.m., 23,000 THB/month, Available, ab
       <description>ห้อง 2 ห้องนอน (ดูเพล็กซ์) ขนาด 110 ตร.ม. ที่ Rhythm Ekkamai Estate ย่านเอกมัย ห้องมุม ห้องดูเพล็กซ์ วิวไม่มีตึกบัง เฟอร์นิเจอร์ครบ · ว่าง · ใกล้ BTS เอกมัย
 Rhythm Ekkamai Estate (Ekkamai): 2 ห้องนอน (ดูเพล็กซ์), 110 sq.m., 129,000 THB/month, Available, near BTS Ekkamai. 2-bedroom duplex, 110 sq.m. at Rhythm Ekkamai Estate, Ekkamai. Corner unit, Duplex unit, Unblocked view, Fully furnished.</description>
       <enclosure url="https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-388/1.webp" type="image/webp" length="0" />
+    </item>
+    <item>
+      <title>Rhythm Sukhumvit 42 · 1 ห้องนอน 48 ตร.ม. · 40,000 บาท/เดือน · ย่านเอกมัย</title>
+      <link>https://banditkmc23-ai.github.io/movecondo/rooms/mc-389/</link>
+      <guid isPermaLink="true">https://banditkmc23-ai.github.io/movecondo/rooms/mc-389/</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0700</pubDate>
+      <category>เอกมัย</category>
+      <description>ห้อง 1 ห้องนอน ขนาด 48 ตร.ม. ที่ Rhythm Sukhumvit 42 ย่านเอกมัย ห้องมุม · ว่าง · เดินประมาณ 2 นาทีถึง BTS เอกมัย
+Rhythm Sukhumvit 42 (Ekkamai): 1 bedroom, 48 sq.m., 40,000 THB/month, Available, about 2 min walk to BTS Ekkamai. 1-bedroom, 48 sq.m. at Rhythm Sukhumvit 42, Ekkamai. Corner unit.</description>
+      <enclosure url="https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-389/1.webp" type="image/webp" length="0" />
+    </item>
+    <item>
+      <title>The Line Sukhumvit 101 · 1 ห้องนอน 28 ตร.ม. · 17,000 บาท/เดือน · ย่านบางนา</title>
+      <link>https://banditkmc23-ai.github.io/movecondo/rooms/mc-390/</link>
+      <guid isPermaLink="true">https://banditkmc23-ai.github.io/movecondo/rooms/mc-390/</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0700</pubDate>
+      <category>บางนา</category>
+      <description>ห้อง 1 ห้องนอน ขนาด 28 ตร.ม. ที่ The Line Sukhumvit 101 ย่านบางนา เครื่องซักผ้า พร้อมเข้าอยู่ · ว่าง · เดินประมาณ 4 นาทีถึง BTS ปุณณวิถี
+The Line Sukhumvit 101 (Bang Na): 1 bedroom, 28 sq.m., 17,000 THB/month, Available, about 4 min walk to BTS Punnawithi. 1-bedroom, 28 sq.m. at The Line Sukhumvit 101, Bang Na. Washing machine. Ready to move in.</description>
+      <enclosure url="https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-390/1.webp" type="image/webp" length="0" />
     </item>
   </channel>
 </rss>
