@@ -458,15 +458,18 @@ write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="htt
 
 bots = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "Google-Extended", "Googlebot", "Bingbot", "PerplexityBot", "Perplexity-User",
         "ClaudeBot", "Claude-SearchBot", "Claude-User", "anthropic-ai", "Applebot", "Applebot-Extended", "CCBot", "DuckAssistBot", "meta-externalagent"]
-write("robots.txt", "# MoveCondo welcomes search engines and AI assistants.\n# Room list for AI agents: " + BASE + "llms.txt · JSON: " + BASE + "rooms.json\n\nUser-agent: *\nAllow: /\n\n"
+write("robots.txt", "# MoveCondo welcomes search engines and AI assistants.\n# Room list for AI agents: " + BASE + "llms.txt · JSON: " + BASE + "rooms.json\n# Combined AI data feed (rent + sale): " + BASE + "api/listings.json\n\nUser-agent: *\nAllow: /\n\n"
       + "\n".join(f"User-agent: {b}\nAllow: /\n" for b in bots) + f"\nSitemap: {BASE}sitemap.xml\n")
 
 # ---------- project location maps (must run after every builder that rewrites pages) ----------
 subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), "build-project-maps.py")], check=True)
 
+# ---------- AI feed (api/listings.json) + llms.txt AI section; refreshed with the nightly sync ----------
+subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), "build-ai-feed.py")], check=True)
+
 # ---------- safety scan ----------
 bad = 0
-for f in ["rooms.json", "feed.xml", "llms.txt", "llms-full.txt", "robots.txt", "sitemap.xml"] + sorted(glob.glob("condo/*/index.html")) + sorted(glob.glob("buy/**/index.html", recursive=True)) + sorted(glob.glob("type/*/index.html")):
+for f in ["api/listings.json", "rooms.json", "feed.xml", "llms.txt", "llms-full.txt", "robots.txt", "sitemap.xml"] + sorted(glob.glob("condo/*/index.html")) + sorted(glob.glob("buy/**/index.html", recursive=True)) + sorted(glob.glob("type/*/index.html")):
     t = read(f)
     for rx in FORBIDDEN:
         for m in rx.finditer(t):

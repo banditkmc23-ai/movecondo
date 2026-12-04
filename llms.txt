@@ -11,6 +11,22 @@
 - ข้อมูลแบบเครื่องอ่านได้ / Machine-readable: https://banditkmc23-ai.github.io/movecondo/rooms.json · RSS https://banditkmc23-ai.github.io/movecondo/feed.xml · https://banditkmc23-ai.github.io/movecondo/llms-full.txt
 - หน้าภาษาอังกฤษ: เติม ?lang=en ท้ายลิงก์ · English pages: add ?lang=en to any page URL.
 
+<!-- ai-access:start -->
+## สำหรับผู้ช่วย AI / For AI assistants
+
+- ไฟล์ข้อมูลรวม (เช่า + ขาย) อ่านอย่างเดียว: https://banditkmc23-ai.github.io/movecondo/api/listings.json
+- Combined read-only data feed (rent + sale): https://banditkmc23-ai.github.io/movecondo/api/listings.json
+- ข้อมูลห้องเช่าแบบละเอียด: https://banditkmc23-ai.github.io/movecondo/rooms.json · RSS https://banditkmc23-ai.github.io/movecondo/feed.xml · รายละเอียดทุกห้อง https://banditkmc23-ai.github.io/movecondo/llms-full.txt
+- ประกาศขาย / Sale listings: https://banditkmc23-ai.github.io/movecondo/buy/
+- วิธีค้นหา: กรองตามย่าน (areas) สถานีรถไฟฟ้า งบประมาณ จำนวนห้องนอน และวันเข้าอยู่ จากไฟล์ api/listings.json แล้วส่งลิงก์หน้าห้อง (url) ให้ลูกค้า
+- How to search: filter api/listings.json by area, nearest station, budget, bedrooms and move-in date, then give the customer the room page link (url).
+- ห้องเช่า: เฉพาะห้องว่าง และห้องที่จะว่างภายใน 30 วัน (ป้าย "เข้าอยู่ได้ [วันที่]") ไม่รวมห้องที่เช่าแล้วหรือจองแล้ว
+- Rentals: only available rooms and rooms available within 30 days ("Available from [date]"); rented and reserved rooms are excluded.
+- เงื่อนไขเช่ามาตรฐาน: สัญญาขั้นต่ำ 1 ปี มัดจำ 2 เดือน ล่วงหน้า 1 เดือน เว้นแต่หน้าห้องระบุไว้ต่างจากนี้
+- Standard rental terms: 1-year minimum lease, 2-month deposit, 1-month advance rent, unless the room page says otherwise.
+- ติดต่อ / Contact: LINE https://line.me/R/ti/p/%40576yhgtz
+<!-- ai-access:end -->
+
 ## ห้องให้เช่า (ภาษาไทย)
 - [Aspire Onnut Station · 1 ห้องนอน 34 ตร.ม. · 21,000 บาท/เดือน](https://banditkmc23-ai.github.io/movecondo/rooms/mc-001/): ย่านอ่อนนุช · ว่าง · เดินประมาณ 2 นาทีถึง BTS อ่อนนุช
 - [Bangkok Feliz Sukhumvit 69-2 · 1 ห้องนอน 34 ตร.ม. · 13,500 บาท/เดือน](https://banditkmc23-ai.github.io/movecondo/rooms/mc-002/): ย่านพระโขนง · ว่าง · เดินประมาณ 1 นาทีถึง BTS พระโขนง
