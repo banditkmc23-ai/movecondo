@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T01:24:29+07:00",
+  "generated": "2026-12-05T01:20:28+07:00",
   "rooms": [
     {
       "id": "MC-001",
@@ -10836,19 +10836,19 @@
       "floor": "34",
       "floorRange": "34",
       "floorBand": null,
-      "status": "OCCUPIED",
-      "statusLabel": "กำลังจะว่าง · ว่าง 5 ธ.ค.",
-      "available": "2026-12-05",
+      "status": "AVAILABLE",
+      "statusLabel": "ว่าง",
+      "available": null,
       "pets": false,
-      "lastVerified": "2026-11-18",
+      "lastVerified": "2026-12-05",
       "posted": "2026-11-11",
       "amenities": [
         "เครื่องซักผ้า",
         "สระว่ายน้ำ",
         "ฟิตเนส"
       ],
-      "description": "ห้อง 1 ห้องนอน ขนาด 35 ตร.ม. ที่ The Base Sukhumvit 77 ย่านอ่อนนุช เครื่องซักผ้า ว่างตั้งแต่ 5 ธ.ค. 2569",
-      "descriptionEn": "1-bedroom, 35 sq.m. at The Base Sukhumvit 77, On Nut. Washing machine. Available from 5 Dec 2026.",
+      "description": "ห้อง 1 ห้องนอน ขนาด 35 ตร.ม. ที่ The Base Sukhumvit 77 ย่านอ่อนนุช เครื่องซักผ้า",
+      "descriptionEn": "1-bedroom, 35 sq.m. at The Base Sukhumvit 77, On Nut. Washing machine.",
       "photos": [
         "images/rooms/mc-267/1.webp",
         "images/rooms/mc-267/2.webp",
@@ -16612,6 +16612,96 @@
         "images/rooms/mc-390/12.webp"
       ],
       "unverified": []
+    },
+    {
+      "id": "MC-391",
+      "slug": "mc-391",
+      "project": "The Icon III Thonglor",
+      "area": "ทองหล่อ",
+      "areaSlug": "thonglor",
+      "station": "BTS ทองหล่อ",
+      "walk": null,
+      "walkSource": null,
+      "lat": null,
+      "lng": null,
+      "coordApprox": false,
+      "coordSource": null,
+      "price": 37500,
+      "deposit": "2 months",
+      "size": 90.0,
+      "sizeLabel": "90 ตร.ม.",
+      "type": "1 ห้องนอน",
+      "beds": "1 ห้องนอน",
+      "floor": "18",
+      "floorRange": "18",
+      "floorBand": null,
+      "status": "AVAILABLE",
+      "statusLabel": "ว่าง",
+      "available": null,
+      "pets": false,
+      "lastVerified": "2026-12-05",
+      "posted": "2026-12-04",
+      "amenities": [
+        "ห้องมุม",
+        "พร้อมเข้าอยู่",
+        "เฟอร์นิเจอร์ครบ"
+      ],
+      "description": "ห้อง 1 ห้องนอน ขนาด 90 ตร.ม. ที่ The Icon III Thonglor ย่านทองหล่อ ห้องมุม เฟอร์นิเจอร์ครบ พร้อมเข้าอยู่",
+      "descriptionEn": "1-bedroom, 90 sq.m. at The Icon III Thonglor, Thonglor. Corner unit, Fully furnished. Ready to move in.",
+      "photos": [
+        "images/rooms/mc-391/1.webp",
+        "images/rooms/mc-391/2.webp",
+        "images/rooms/mc-391/3.webp",
+        "images/rooms/mc-391/4.webp",
+        "images/rooms/mc-391/5.webp",
+        "images/rooms/mc-391/6.webp"
+      ],
+      "unverified": []
+    },
+    {
+      "id": "MC-392",
+      "slug": "mc-392",
+      "project": "The Tree Sukhumvit 64",
+      "area": "บางนา",
+      "areaSlug": "bangna",
+      "station": "BTS ปุณณวิถี",
+      "walk": 5,
+      "walkSource": "source description: เดิน 5 นาทีถึง BTS ปุณณวิถี",
+      "lat": null,
+      "lng": null,
+      "coordApprox": false,
+      "coordSource": null,
+      "price": 15000,
+      "deposit": "2 months",
+      "size": 38.5,
+      "sizeLabel": "38.5 ตร.ม.",
+      "type": "1 ห้องนอน",
+      "beds": "1 ห้องนอน",
+      "floor": null,
+      "floorRange": null,
+      "floorBand": null,
+      "status": "AVAILABLE",
+      "statusLabel": "ว่าง",
+      "available": null,
+      "pets": false,
+      "lastVerified": "2026-12-05",
+      "posted": "2026-12-04",
+      "amenities": [
+        "พร้อมเข้าอยู่",
+        "เฟอร์นิเจอร์ครบ",
+        "เครื่องซักผ้า"
+      ],
+      "description": "ห้อง 1 ห้องนอน ขนาด 38.5 ตร.ม. ที่ The Tree Sukhumvit 64 ย่านบางนา เฟอร์นิเจอร์ครบ เครื่องซักผ้า พร้อมเข้าอยู่",
+      "descriptionEn": "1-bedroom, 38.5 sq.m. at The Tree Sukhumvit 64, Bang Na. Fully furnished, Washing machine. Ready to move in.",
+      "photos": [
+        "images/rooms/mc-392/1.webp",
+        "images/rooms/mc-392/2.webp",
+        "images/rooms/mc-392/3.webp",
+        "images/rooms/mc-392/4.webp"
+      ],
+      "unverified": [
+        "floor (band only)"
+      ]
     }
   ]
 }

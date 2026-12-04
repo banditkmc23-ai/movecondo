@@ -494,7 +494,7 @@
    "station": "BTS อ่อนนุช",
    "walk": 6,
    "count": 9,
-   "soon": 3,
+   "soon": 2,
    "priceMin": 12000,
    "priceMax": 26000,
    "rooms": [
@@ -503,9 +503,9 @@
     "MC-040",
     "MC-357",
     "MC-169",
+    "MC-267",
     "MC-070",
     "MC-359",
-    "MC-267",
     "MC-181"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-base-sukhumvit-77/"
@@ -2473,6 +2473,38 @@
     "MC-380"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/59-heritage/"
+  },
+  {
+   "name": "The Icon III Thonglor",
+   "slug": "the-icon-iii-thonglor",
+   "area": "ทองหล่อ",
+   "areaSlug": "thonglor",
+   "station": "BTS ทองหล่อ",
+   "walk": null,
+   "count": 1,
+   "soon": 0,
+   "priceMin": 37500,
+   "priceMax": 37500,
+   "rooms": [
+    "MC-391"
+   ],
+   "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-icon-iii-thonglor/"
+  },
+  {
+   "name": "The Tree Sukhumvit 64",
+   "slug": "the-tree-sukhumvit-64",
+   "area": "บางนา",
+   "areaSlug": "bangna",
+   "station": "BTS ปุณณวิถี",
+   "walk": 5,
+   "count": 1,
+   "soon": 0,
+   "priceMin": 15000,
+   "priceMax": 15000,
+   "rooms": [
+    "MC-392"
+   ],
+   "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-tree-sukhumvit-64/"
   }
  ]
 }

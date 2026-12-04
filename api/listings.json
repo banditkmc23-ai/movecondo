@@ -4,7 +4,7 @@
   "th": "ข้อมูลประกาศห้องเช่าและขายของ MoveCondo สำหรับผู้ช่วย AI อ่านอย่างเดียว อัปเดตทุกคืน",
   "en": "Read-only MoveCondo listings feed (rent and sale) for AI assistants. Refreshed nightly."
  },
- "generated": "2026-12-04",
+ "generated": "2026-12-05",
  "currency": "THB",
  "home": "https://banditkmc23-ai.github.io/movecondo/",
  "home_en": "https://banditkmc23-ai.github.io/movecondo/?lang=en",
@@ -35,11 +35,11 @@
   }
  },
  "counts": {
-  "total": 362,
-  "rent": 353,
+  "total": 364,
+  "rent": 355,
   "sale": 56,
   "sale_and_rent": 47,
-  "coming_soon_within_30_days": 5
+  "coming_soon_within_30_days": 4
  },
  "fields": {
   "id": "Page slug (use url as the stable identifier). / slug ของหน้าห้อง",
@@ -70,7 +70,7 @@
    "th": "บางนา",
    "en": "Bang Na",
    "url": "https://banditkmc23-ai.github.io/movecondo/areas/bangna/",
-   "rent_listings": 16,
+   "rent_listings": 17,
    "sale_listings": 1
   },
   {
@@ -158,7 +158,7 @@
    "th": "ทองหล่อ",
    "en": "Thonglor",
    "url": "https://banditkmc23-ai.github.io/movecondo/areas/thonglor/",
-   "rent_listings": 71,
+   "rent_listings": 72,
    "sale_listings": 10
   }
  ],
@@ -824,6 +824,12 @@
    "sale_listings": 0
   },
   {
+   "name": "The Icon III Thonglor",
+   "area_th": "ทองหล่อ",
+   "rent_listings": 1,
+   "sale_listings": 0
+  },
+  {
    "name": "The Line Sukhumvit 101",
    "area_th": "บางนา",
    "rent_listings": 3,
@@ -940,6 +946,12 @@
   {
    "name": "The Tree Pattanakarn-Ekkamai",
    "area_th": "เอกมัย",
+   "rent_listings": 1,
+   "sale_listings": 0
+  },
+  {
+   "name": "The Tree Sukhumvit 64",
+   "area_th": "บางนา",
    "rent_listings": 1,
    "sale_listings": 0
   },
@@ -15099,11 +15111,11 @@
    "rent_thb_per_month": 16000,
    "sale_price_thb": null,
    "badge": {
-    "th": "เข้าอยู่ได้ 5 ธ.ค.",
-    "en": "Available from 5 Dec"
+    "th": "ว่าง",
+    "en": "Available"
    },
-   "availability": "available_from",
-   "available_from": "2026-12-05",
+   "availability": "available_now",
+   "available_from": null,
    "photos": [
     "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-267/1.webp",
     "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-267/2.webp",
@@ -15126,7 +15138,7 @@
      "en": "1 year"
     }
    },
-   "last_verified": "2026-11-18"
+   "last_verified": "2026-12-05"
   },
   {
    "id": "mc-268",
@@ -21709,6 +21721,125 @@
     }
    },
    "last_verified": "2026-12-04"
+  },
+  {
+   "id": "mc-391",
+   "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-391/",
+   "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-391/?lang=en",
+   "offers": [
+    "rent"
+   ],
+   "project": "The Icon III Thonglor",
+   "area": {
+    "th": "ทองหล่อ",
+    "en": "Thonglor",
+    "slug": "thonglor"
+   },
+   "nearest_station": {
+    "th": "BTS ทองหล่อ",
+    "en": "BTS Thong Lo"
+   },
+   "walk_minutes_to_station": null,
+   "station_distance_m": null,
+   "shuttle_to_station": false,
+   "bedrooms": 1,
+   "room_type": {
+    "th": "1 ห้องนอน",
+    "en": "1 bedroom"
+   },
+   "size_sqm": 90.0,
+   "floor": {
+    "th": "ชั้น 18",
+    "en": "Floor 18"
+   },
+   "rent_thb_per_month": 37500,
+   "sale_price_thb": null,
+   "badge": {
+    "th": "ว่าง",
+    "en": "Available"
+   },
+   "availability": "available_now",
+   "available_from": null,
+   "photos": [
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-391/1.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-391/2.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-391/3.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-391/4.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-391/5.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-391/6.webp"
+   ],
+   "rent_terms": {
+    "deposit": {
+     "th": "2 เดือน",
+     "en": "2 months"
+    },
+    "advance_rent": {
+     "th": "1 เดือน",
+     "en": "1 month"
+    },
+    "minimum_lease": {
+     "th": "1 ปี",
+     "en": "1 year"
+    }
+   },
+   "last_verified": "2026-12-05"
+  },
+  {
+   "id": "mc-392",
+   "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-392/",
+   "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-392/?lang=en",
+   "offers": [
+    "rent"
+   ],
+   "project": "The Tree Sukhumvit 64",
+   "area": {
+    "th": "บางนา",
+    "en": "Bang Na",
+    "slug": "bangna"
+   },
+   "nearest_station": {
+    "th": "BTS ปุณณวิถี",
+    "en": "BTS Punnawithi"
+   },
+   "walk_minutes_to_station": 5,
+   "station_distance_m": null,
+   "shuttle_to_station": false,
+   "bedrooms": 1,
+   "room_type": {
+    "th": "1 ห้องนอน",
+    "en": "1 bedroom"
+   },
+   "size_sqm": 38.5,
+   "floor": null,
+   "rent_thb_per_month": 15000,
+   "sale_price_thb": null,
+   "badge": {
+    "th": "ว่าง",
+    "en": "Available"
+   },
+   "availability": "available_now",
+   "available_from": null,
+   "photos": [
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-392/1.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-392/2.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-392/3.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-392/4.webp"
+   ],
+   "rent_terms": {
+    "deposit": {
+     "th": "2 เดือน",
+     "en": "2 months"
+    },
+    "advance_rent": {
+     "th": "1 เดือน",
+     "en": "1 month"
+    },
+    "minimum_lease": {
+     "th": "1 ปี",
+     "en": "1 year"
+    }
+   },
+   "last_verified": "2026-12-05"
   },
   {
    "id": "noble-state-39-1-bed",
