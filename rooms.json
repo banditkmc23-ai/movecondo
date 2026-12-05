@@ -6,7 +6,7 @@
   },
   "home": "https://banditkmc23-ai.github.io/movecondo/",
   "home_en": "https://banditkmc23-ai.github.io/movecondo/?lang=en",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "currency": "THB",
   "contact": {
     "line": "https://line.me/R/ti/p/%40576yhgtz"
@@ -35186,15 +35186,15 @@
       "deposit": null,
       "advance_rent": null,
       "minimum_lease": null,
-      "availability": "available_from",
-      "available_from": "2026-12-06",
+      "availability": "available_now",
+      "available_from": null,
       "status": {
-        "th": "เข้าอยู่ได้ 6 ธ.ค.",
-        "en": "Available from 6 Dec"
+        "th": "ว่าง",
+        "en": "Available"
       },
       "move_in": {
-        "th": "ว่าง 6 ธ.ค. 2569",
-        "en": "Available 6 Dec 2026"
+        "th": "สอบถามวันเข้าอยู่",
+        "en": "Ask for move-in date"
       },
       "nearest_station": {
         "th": "BTS อ่อนนุช",
@@ -35210,8 +35210,8 @@
         "note": "Project building location, not a unit."
       },
       "summary": {
-        "th": "ห้อง 1 ห้องนอน ขนาด 31 ตร.ม. ที่ The Base Sukhumvit 77 ย่านอ่อนนุช ว่างตั้งแต่ 6 ธ.ค. 2569",
-        "en": "1-bedroom, 31 sq.m. at The Base Sukhumvit 77, On Nut. Available from 6 Dec 2026."
+        "th": "ห้อง 1 ห้องนอน ขนาด 31 ตร.ม. ที่ The Base Sukhumvit 77 ย่านอ่อนนุช",
+        "en": "1-bedroom, 31 sq.m. at The Base Sukhumvit 77, On Nut."
       },
       "features": [],
       "petsAllowed": false,
@@ -35225,7 +35225,7 @@
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-359/7.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-359/8.webp"
       ],
-      "last_verified": "2026-11-28",
+      "last_verified": "2026-12-06",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/the-base-sukhumvit-77/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",

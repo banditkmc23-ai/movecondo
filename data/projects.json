@@ -495,7 +495,7 @@
    "station": "BTS อ่อนนุช",
    "walk": 6,
    "count": 9,
-   "soon": 2,
+   "soon": 1,
    "priceMin": 12000,
    "priceMax": 26000,
    "rooms": [
@@ -503,10 +503,10 @@
     "MC-210",
     "MC-040",
     "MC-357",
+    "MC-359",
     "MC-169",
     "MC-267",
     "MC-070",
-    "MC-359",
     "MC-181"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-base-sukhumvit-77/"

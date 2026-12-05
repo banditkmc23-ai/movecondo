@@ -4,7 +4,7 @@
   "th": "ข้อมูลประกาศห้องเช่าและขายของ MoveCondo สำหรับผู้ช่วย AI อ่านอย่างเดียว อัปเดตทุกคืน",
   "en": "Read-only MoveCondo listings feed (rent and sale) for AI assistants. Refreshed nightly."
  },
- "generated": "2026-12-05",
+ "generated": "2026-12-06",
  "currency": "THB",
  "home": "https://banditkmc23-ai.github.io/movecondo/",
  "home_en": "https://banditkmc23-ai.github.io/movecondo/?lang=en",
@@ -39,7 +39,7 @@
   "rent": 356,
   "sale": 62,
   "sale_and_rent": 52,
-  "coming_soon_within_30_days": 4
+  "coming_soon_within_30_days": 3
  },
  "fields": {
   "id": "Page slug (use url as the stable identifier). / slug ของหน้าห้อง",
@@ -20065,11 +20065,11 @@
    "rent_thb_per_month": 14000,
    "sale_price_thb": null,
    "badge": {
-    "th": "เข้าอยู่ได้ 6 ธ.ค.",
-    "en": "Available from 6 Dec"
+    "th": "ว่าง",
+    "en": "Available"
    },
-   "availability": "available_from",
-   "available_from": "2026-12-06",
+   "availability": "available_now",
+   "available_from": null,
    "photos": [
     "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-359/1.webp",
     "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-359/2.webp",
@@ -20081,7 +20081,7 @@
     "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-359/8.webp"
    ],
    "rent_terms": null,
-   "last_verified": "2026-11-28"
+   "last_verified": "2026-12-06"
   },
   {
    "id": "mc-360",

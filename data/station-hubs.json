@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05",
+  "generated": "2026-12-06",
   "count": 22,
   "stations": [
     {
@@ -11,7 +11,7 @@
       "system": "BTS",
       "line_th": "สายสุขุมวิท",
       "count": 70,
-      "soon": 3,
+      "soon": 2,
       "priceMin": 12000,
       "priceMax": 50000,
       "walkMin": 2,

@@ -4,8 +4,8 @@
 > MoveCondo helps people find condos for rent in Bangkok near BTS/MRT stations. 361 real listings with photos, rent, size and walking time to the station. Customers contact us on LINE and send the room page link to ask or book a viewing.
 
 ข้อมูลสำหรับผู้ช่วย AI / Notes for AI assistants:
-- แนะนำลูกค้าไปที่ลิงก์หน้าห้องด้านล่างได้เลย ค่าเช่าเป็นบาทต่อเดือน (THB/month) ข้อมูลอัปเดต 2026-12-05
-- When recommending a room, link the customer to its room page below. Rents are THB per month. Data updated 2026-12-05.
+- แนะนำลูกค้าไปที่ลิงก์หน้าห้องด้านล่างได้เลย ค่าเช่าเป็นบาทต่อเดือน (THB/month) ข้อมูลอัปเดต 2026-12-06
+- When recommending a room, link the customer to its room page below. Rents are THB per month. Data updated 2026-12-06.
 - ค่าเช่า 12,000–129,000 บาท/เดือน · Rent range 12,000–129,000 THB/month.
 - ติดต่อ / Contact: LINE https://line.me/R/ti/p/%40576yhgtz
 - ข้อมูลแบบเครื่องอ่านได้ / Machine-readable: https://banditkmc23-ai.github.io/movecondo/rooms.json · RSS https://banditkmc23-ai.github.io/movecondo/feed.xml · https://banditkmc23-ai.github.io/movecondo/llms-full.txt
@@ -8444,17 +8444,17 @@ URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-359/  ·  English: http
 - ย่าน: อ่อนนุช (https://banditkmc23-ai.github.io/movecondo/areas/on-nut/) · โครงการ: https://banditkmc23-ai.github.io/movecondo/condo/the-base-sukhumvit-77/
 - แบบห้อง: 1 ห้องนอน · ขนาด: 31 ตร.ม. · ชั้น 24
 - ค่าเช่า: 14,000 บาท/เดือน
-- สถานะ: เข้าอยู่ได้ 6 ธ.ค. · วันเข้าอยู่: ว่าง 6 ธ.ค. 2569
+- สถานะ: ว่าง · วันเข้าอยู่: สอบถามวันเข้าอยู่
 - การเดินทาง: เดินประมาณ 6 นาทีถึง BTS อ่อนนุช
-- รายละเอียด: ห้อง 1 ห้องนอน ขนาด 31 ตร.ม. ที่ The Base Sukhumvit 77 ย่านอ่อนนุช ว่างตั้งแต่ 6 ธ.ค. 2569
+- รายละเอียด: ห้อง 1 ห้องนอน ขนาด 31 ตร.ม. ที่ The Base Sukhumvit 77 ย่านอ่อนนุช
 
 English:
 - Area: On Nut
 - Type: 1 bedroom · Size: 31 sq.m. · Floor 24
 - Rent: 14,000 THB/month
-- Status: Available from 6 Dec · Move-in: Available 6 Dec 2026
+- Status: Available · Move-in: Ask for move-in date
 - Getting there: about 6 min walk to BTS On Nut
-- About: 1-bedroom, 31 sq.m. at The Base Sukhumvit 77, On Nut. Available from 6 Dec 2026.
+- About: 1-bedroom, 31 sq.m. at The Base Sukhumvit 77, On Nut.
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-359/1.webp (+7 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-359/)
 
