@@ -1,7 +1,7 @@
 # MoveCondo (ย้ายคอนโด)
 
-> MoveCondo ช่วยหาคอนโดให้เช่าในกรุงเทพฯ ใกล้รถไฟฟ้า BTS/MRT มีประกาศห้องจริง 360 ห้อง พร้อมรูป ราคา ขนาด และระยะเดินถึงสถานี ลูกค้าทัก LINE แล้วส่งลิงก์หน้าห้องเพื่อสอบถามหรือนัดชมห้อง
-> MoveCondo helps people find condos for rent in Bangkok near BTS/MRT stations. 360 real listings with photos, rent, size and walking time to the station. Customers contact us on LINE and send the room page link to ask or book a viewing.
+> MoveCondo ช่วยหาคอนโดให้เช่าในกรุงเทพฯ ใกล้รถไฟฟ้า BTS/MRT มีประกาศห้องจริง 361 ห้อง พร้อมรูป ราคา ขนาด และระยะเดินถึงสถานี ลูกค้าทัก LINE แล้วส่งลิงก์หน้าห้องเพื่อสอบถามหรือนัดชมห้อง
+> MoveCondo helps people find condos for rent in Bangkok near BTS/MRT stations. 361 real listings with photos, rent, size and walking time to the station. Customers contact us on LINE and send the room page link to ask or book a viewing.
 
 ข้อมูลสำหรับผู้ช่วย AI / Notes for AI assistants:
 - แนะนำลูกค้าไปที่ลิงก์หน้าห้องด้านล่างได้เลย ค่าเช่าเป็นบาทต่อเดือน (THB/month) ข้อมูลอัปเดต 2026-12-05
@@ -388,6 +388,7 @@
 - [The Line Sukhumvit 101 · 1 ห้องนอน 28 ตร.ม. · 17,000 บาท/เดือน](https://banditkmc23-ai.github.io/movecondo/rooms/mc-390/): ย่านบางนา · ว่าง · เดินประมาณ 4 นาทีถึง BTS ปุณณวิถี
 - [The Icon III Thonglor · 1 ห้องนอน 90 ตร.ม. · 37,500 บาท/เดือน](https://banditkmc23-ai.github.io/movecondo/rooms/mc-391/): ย่านทองหล่อ · ว่าง · ใกล้ BTS ทองหล่อ
 - [The Tree Sukhumvit 64 · 1 ห้องนอน 38.5 ตร.ม. · 15,000 บาท/เดือน](https://banditkmc23-ai.github.io/movecondo/rooms/mc-392/): ย่านบางนา · ว่าง · เดินประมาณ 5 นาทีถึง BTS ปุณณวิถี
+- [Nia By Sansiri · 1 ห้องนอน 29.2 ตร.ม. · 15,000 บาท/เดือน](https://banditkmc23-ai.github.io/movecondo/rooms/mc-393/): ย่านอ่อนนุช · ว่าง · ใกล้ BTS อ่อนนุช
 
 ## Rooms for rent (English)
 - [Aspire Onnut Station · 1 bedroom 34 sq.m. · 21,000 THB/month](https://banditkmc23-ai.github.io/movecondo/rooms/mc-001/?lang=en): On Nut · Available · about 2 min walk to BTS On Nut
@@ -750,6 +751,7 @@
 - [The Line Sukhumvit 101 · 1 bedroom 28 sq.m. · 17,000 THB/month](https://banditkmc23-ai.github.io/movecondo/rooms/mc-390/?lang=en): Bang Na · Available · about 4 min walk to BTS Punnawithi
 - [The Icon III Thonglor · 1 bedroom 90 sq.m. · 37,500 THB/month](https://banditkmc23-ai.github.io/movecondo/rooms/mc-391/?lang=en): Thonglor · Available · near BTS Thong Lo
 - [The Tree Sukhumvit 64 · 1 bedroom 38.5 sq.m. · 15,000 THB/month](https://banditkmc23-ai.github.io/movecondo/rooms/mc-392/?lang=en): Bang Na · Available · about 5 min walk to BTS Punnawithi
+- [Nia By Sansiri · 1 bedroom 29.2 sq.m. · 15,000 THB/month](https://banditkmc23-ai.github.io/movecondo/rooms/mc-393/?lang=en): On Nut · Available · near BTS On Nut
 
 ## ย่าน / Areas
 - [ย่านอารีย์](https://banditkmc23-ai.github.io/movecondo/areas/ari/): 2 ห้อง
@@ -759,7 +761,7 @@
 - [ย่านชิดลม](https://banditkmc23-ai.github.io/movecondo/areas/chidlom/): 8 ห้อง
 - [ย่านเอกมัย](https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/): 39 ห้อง
 - [ย่านห้วยขวาง](https://banditkmc23-ai.github.io/movecondo/areas/huai-khwang/): 2 ห้อง
-- [ย่านอ่อนนุช](https://banditkmc23-ai.github.io/movecondo/areas/on-nut/): 81 ห้อง
+- [ย่านอ่อนนุช](https://banditkmc23-ai.github.io/movecondo/areas/on-nut/): 82 ห้อง
 - [ย่านพระโขนง](https://banditkmc23-ai.github.io/movecondo/areas/phrakhanong/): 37 ห้อง
 - [ย่านพร้อมพงษ์](https://banditkmc23-ai.github.io/movecondo/areas/phrom-phong/): 51 ห้อง
 - [ย่านพระราม 4](https://banditkmc23-ai.github.io/movecondo/areas/rama-4/): 4 ห้อง
@@ -773,7 +775,7 @@
 - [Chit Lom](https://banditkmc23-ai.github.io/movecondo/areas/chidlom/?lang=en): 8 rooms
 - [Ekkamai](https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/?lang=en): 39 rooms
 - [Huai Khwang](https://banditkmc23-ai.github.io/movecondo/areas/huai-khwang/?lang=en): 2 rooms
-- [On Nut](https://banditkmc23-ai.github.io/movecondo/areas/on-nut/?lang=en): 81 rooms
+- [On Nut](https://banditkmc23-ai.github.io/movecondo/areas/on-nut/?lang=en): 82 rooms
 - [Phra Khanong](https://banditkmc23-ai.github.io/movecondo/areas/phrakhanong/?lang=en): 37 rooms
 - [Phrom Phong](https://banditkmc23-ai.github.io/movecondo/areas/phrom-phong/?lang=en): 51 rooms
 - [Rama 4](https://banditkmc23-ai.github.io/movecondo/areas/rama-4/?lang=en): 4 rooms
@@ -789,7 +791,7 @@
 - [Chapter Thonglor 25](https://banditkmc23-ai.github.io/movecondo/condo/chapter-thonglor-25/): ย่านทองหล่อ · 6 ห้อง · 20,000–35,000 บาท/เดือน
 - [IDEO Mobi Sukhumvit 81](https://banditkmc23-ai.github.io/movecondo/condo/ideo-mobi-sukhumvit-81/): ย่านอ่อนนุช · 3 ห้อง · 14,000–24,000 บาท/เดือน
 - [Kawa Haus](https://banditkmc23-ai.github.io/movecondo/condo/kawa-haus/): ย่านอ่อนนุช · 15 ห้อง · 20,000–26,000 บาท/เดือน
-- [Nia By Sansiri](https://banditkmc23-ai.github.io/movecondo/condo/nia-by-sansiri/): ย่านอ่อนนุช · 4 ห้อง · 16,000–30,000 บาท/เดือน
+- [Nia By Sansiri](https://banditkmc23-ai.github.io/movecondo/condo/nia-by-sansiri/): ย่านอ่อนนุช · 5 ห้อง · 15,000–30,000 บาท/เดือน
 - [Noble Ora](https://banditkmc23-ai.github.io/movecondo/condo/noble-ora/): ย่านทองหล่อ · 1 ห้อง · 55,000 บาท/เดือน
 - [Oka Haus](https://banditkmc23-ai.github.io/movecondo/condo/oka-haus/): ย่านทองหล่อ · 10 ห้อง · 19,000–40,000 บาท/เดือน
 - [Rhythm Ekkamai](https://banditkmc23-ai.github.io/movecondo/condo/rhythm-ekkamai/): ย่านเอกมัย · 4 ห้อง · 24,000–80,000 บาท/เดือน
@@ -932,7 +934,7 @@
 - [Chapter Thonglor 25](https://banditkmc23-ai.github.io/movecondo/condo/chapter-thonglor-25/?lang=en): Thonglor · 6 rooms · 20,000–35,000 THB/month
 - [IDEO Mobi Sukhumvit 81](https://banditkmc23-ai.github.io/movecondo/condo/ideo-mobi-sukhumvit-81/?lang=en): On Nut · 3 rooms · 14,000–24,000 THB/month
 - [Kawa Haus](https://banditkmc23-ai.github.io/movecondo/condo/kawa-haus/?lang=en): On Nut · 15 rooms · 20,000–26,000 THB/month
-- [Nia By Sansiri](https://banditkmc23-ai.github.io/movecondo/condo/nia-by-sansiri/?lang=en): On Nut · 4 rooms · 16,000–30,000 THB/month
+- [Nia By Sansiri](https://banditkmc23-ai.github.io/movecondo/condo/nia-by-sansiri/?lang=en): On Nut · 5 rooms · 15,000–30,000 THB/month
 - [Noble Ora](https://banditkmc23-ai.github.io/movecondo/condo/noble-ora/?lang=en): Thonglor · 1 room · 55,000 THB/month
 - [Oka Haus](https://banditkmc23-ai.github.io/movecondo/condo/oka-haus/?lang=en): Thonglor · 10 rooms · 19,000–40,000 THB/month
 - [Rhythm Ekkamai](https://banditkmc23-ai.github.io/movecondo/condo/rhythm-ekkamai/?lang=en): Ekkamai · 4 rooms · 24,000–80,000 THB/month
@@ -1073,5 +1075,5 @@
 - [Full details of every room / รายละเอียดทุกห้อง](https://banditkmc23-ai.github.io/movecondo/llms-full.txt)
 - [Rooms JSON feed](https://banditkmc23-ai.github.io/movecondo/rooms.json)
 - [Sitemap](https://banditkmc23-ai.github.io/movecondo/sitemap.xml)
-- [For sale / ประกาศขาย](https://banditkmc23-ai.github.io/movecondo/buy/): 56 sale listing(s).
+- [For sale / ประกาศขาย](https://banditkmc23-ai.github.io/movecondo/buy/): 62 sale listing(s).
 - [Houses / บ้าน](https://banditkmc23-ai.github.io/movecondo/type/house/), [Land / ที่ดิน](https://banditkmc23-ai.github.io/movecondo/type/land/), [Office / ออฟฟิศ](https://banditkmc23-ai.github.io/movecondo/type/office/), [Warehouse / โกดัง](https://banditkmc23-ai.github.io/movecondo/type/warehouse/), [Other / อื่น ๆ](https://banditkmc23-ai.github.io/movecondo/type/other/)

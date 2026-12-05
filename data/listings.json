@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T01:20:28+07:00",
+  "generated": "2026-12-05T22:16:43+07:00",
   "rooms": [
     {
       "id": "MC-001",
@@ -16702,6 +16702,50 @@
       "unverified": [
         "floor (band only)"
       ]
+    },
+    {
+      "id": "MC-393",
+      "slug": "mc-393",
+      "project": "Nia By Sansiri",
+      "area": "อ่อนนุช",
+      "areaSlug": "on-nut",
+      "station": "BTS อ่อนนุช",
+      "walk": null,
+      "walkSource": null,
+      "lat": 13.7146889,
+      "lng": 100.5998564,
+      "coordApprox": false,
+      "coordSource": "existing MoveCondo listing (OpenStreetMap)",
+      "price": 15000,
+      "deposit": null,
+      "size": 29.2,
+      "sizeLabel": "29.2 ตร.ม.",
+      "type": "1 ห้องนอน",
+      "beds": "1 ห้องนอน",
+      "floor": "6",
+      "floorRange": "6",
+      "floorBand": null,
+      "status": "AVAILABLE",
+      "statusLabel": "ว่าง",
+      "available": null,
+      "pets": false,
+      "lastVerified": "2026-12-05",
+      "posted": "2026-12-05",
+      "amenities": [
+        "พร้อมเข้าอยู่",
+        "เฟอร์นิเจอร์ครบ"
+      ],
+      "description": "ห้อง 1 ห้องนอน ขนาด 29.2 ตร.ม. ที่ Nia By Sansiri ย่านอ่อนนุช เฟอร์นิเจอร์ครบ พร้อมเข้าอยู่",
+      "descriptionEn": "1-bedroom, 29.2 sq.m. at Nia By Sansiri, On Nut. Fully furnished. Ready to move in.",
+      "photos": [
+        "images/rooms/mc-393/1.webp",
+        "images/rooms/mc-393/2.webp",
+        "images/rooms/mc-393/3.webp",
+        "images/rooms/mc-393/4.webp",
+        "images/rooms/mc-393/5.webp",
+        "images/rooms/mc-393/6.webp"
+      ],
+      "unverified": []
     }
   ]
 }
