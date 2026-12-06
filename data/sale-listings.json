@@ -1577,7 +1577,8 @@
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 38.33 ตร.ม. ชั้น 21 ที่ Aspire Sukhumvit 48 ย่านพระโขนง ใกล้ BTS พระโขนง เฟอร์นิเจอร์ครบ",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 38.33 sq.m. on floor 21 at Aspire Sukhumvit 48 in Phra Khanong, near BTS Phra Khanong. Fully furnished.",
       "lastVerified": "2026-12-05",
-      "rentRoomSlug": "mc-384"
+      "rentRoomSlug": "mc-384",
+      "status": "hidden"
     },
     {
       "slug": "aspire-sukhumvit-48-1-bed-38-33-sqm-floor-22",
@@ -1606,7 +1607,8 @@
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 38.33 ตร.ม. ชั้น 22 ที่ Aspire Sukhumvit 48 ย่านพระโขนง ใกล้ BTS พระโขนง เฟอร์นิเจอร์ครบ",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 38.33 sq.m. on floor 22 at Aspire Sukhumvit 48 in Phra Khanong, near BTS Phra Khanong. Fully furnished.",
       "lastVerified": "2026-12-05",
-      "rentRoomSlug": "mc-385"
+      "rentRoomSlug": "mc-385",
+      "status": "hidden"
     },
     {
       "slug": "park-origin-24-phrom-phong-1-bed-29-62-sqm",

@@ -1337,11 +1337,12 @@
    "areaSlug": "phrom-phong",
    "station": "BTS พร้อมพงษ์",
    "walk": 6,
-   "count": 9,
+   "count": 10,
    "soon": 0,
-   "priceMin": 30000,
+   "priceMin": 27000,
    "priceMax": 65000,
    "rooms": [
+    "MC-394",
     "MC-223",
     "MC-187",
     "MC-180",
@@ -1688,11 +1689,12 @@
    "areaSlug": "rama-9",
    "station": "MRT พระราม 9",
    "walk": 5,
-   "count": 1,
+   "count": 2,
    "soon": 0,
-   "priceMin": 56000,
+   "priceMin": 23000,
    "priceMax": 56000,
    "rooms": [
+    "MC-395",
     "MC-166"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/one9five-asoke-rama-9/"
@@ -1704,7 +1706,7 @@
    "areaSlug": "phrakhanong",
    "station": "BTS พระโขนง",
    "walk": 7,
-   "count": 9,
+   "count": 7,
    "soon": 0,
    "priceMin": 12000,
    "priceMax": 16000,
@@ -1715,8 +1717,6 @@
     "MC-170",
     "MC-268",
     "MC-383",
-    "MC-384",
-    "MC-385",
     "MC-342"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/aspire-sukhumvit-48/"

@@ -4,8 +4,8 @@
 > MoveCondo helps people find condos for rent in Bangkok near BTS/MRT stations. 361 real listings with photos, rent, size and walking time to the station. Customers contact us on LINE and send the room page link to ask or book a viewing.
 
 ข้อมูลสำหรับผู้ช่วย AI / Notes for AI assistants:
-- แนะนำลูกค้าไปที่ลิงก์หน้าห้องด้านล่างได้เลย ค่าเช่าเป็นบาทต่อเดือน (THB/month) ข้อมูลอัปเดต 2026-12-06
-- When recommending a room, link the customer to its room page below. Rents are THB per month. Data updated 2026-12-06.
+- แนะนำลูกค้าไปที่ลิงก์หน้าห้องด้านล่างได้เลย ค่าเช่าเป็นบาทต่อเดือน (THB/month) ข้อมูลอัปเดต 2026-12-07
+- When recommending a room, link the customer to its room page below. Rents are THB per month. Data updated 2026-12-07.
 - ค่าเช่า 12,000–129,000 บาท/เดือน · Rent range 12,000–129,000 THB/month.
 - ติดต่อ / Contact: LINE https://line.me/R/ti/p/%40576yhgtz
 - ข้อมูลแบบเครื่องอ่านได้ / Machine-readable: https://banditkmc23-ai.github.io/movecondo/rooms.json · RSS https://banditkmc23-ai.github.io/movecondo/feed.xml · https://banditkmc23-ai.github.io/movecondo/llms-full.txt
@@ -379,8 +379,6 @@
 - [Kawa Haus · 1 ห้องนอน 37 ตร.ม. · 20,000 บาท/เดือน](https://banditkmc23-ai.github.io/movecondo/rooms/mc-381/): ย่านอ่อนนุช · ว่าง · เดินประมาณ 18 นาทีถึง BTS อ่อนนุช
 - [The Reserve Sukhumvit 61 · 2 ห้องนอน 125 ตร.ม. · 110,000 บาท/เดือน](https://banditkmc23-ai.github.io/movecondo/rooms/mc-382/): ย่านเอกมัย · ว่าง · เดินประมาณ 15 นาทีถึง BTS เอกมัย
 - [Aspire Sukhumvit 48 · 1 ห้องนอน 38.33 ตร.ม. · 15,000 บาท/เดือน](https://banditkmc23-ai.github.io/movecondo/rooms/mc-383/): ย่านพระโขนง · ว่าง · เดินประมาณ 8 นาทีถึง BTS พระโขนง
-- [Aspire Sukhumvit 48 · 1 ห้องนอน 38.33 ตร.ม. · 15,000 บาท/เดือน](https://banditkmc23-ai.github.io/movecondo/rooms/mc-384/): ย่านพระโขนง · ว่าง · เดินประมาณ 8 นาทีถึง BTS พระโขนง
-- [Aspire Sukhumvit 48 · 1 ห้องนอน 38.33 ตร.ม. · 15,000 บาท/เดือน](https://banditkmc23-ai.github.io/movecondo/rooms/mc-385/): ย่านพระโขนง · ว่าง · เดินประมาณ 8 นาทีถึง BTS พระโขนง
 - [Beatniq Sukhumvit 32 · 1 ห้องนอน 57 ตร.ม. · 61,000 บาท/เดือน](https://banditkmc23-ai.github.io/movecondo/rooms/mc-386/): ย่านทองหล่อ · ว่าง · ใกล้ BTS พร้อมพงษ์
 - [IDEO Rama 9-Asoke · 1 ห้องนอน 36 ตร.ม. · 23,000 บาท/เดือน](https://banditkmc23-ai.github.io/movecondo/rooms/mc-387/): ย่านพระราม 9 · ว่าง · เดินประมาณ 5 นาทีถึง MRT พระราม 9
 - [Rhythm Ekkamai Estate · 2 ห้องนอน (ดูเพล็กซ์) 110 ตร.ม. · 129,000 บาท/เดือน](https://banditkmc23-ai.github.io/movecondo/rooms/mc-388/): ย่านเอกมัย · ว่าง · ใกล้ BTS เอกมัย
@@ -389,6 +387,8 @@
 - [The Icon III Thonglor · 1 ห้องนอน 90 ตร.ม. · 37,500 บาท/เดือน](https://banditkmc23-ai.github.io/movecondo/rooms/mc-391/): ย่านทองหล่อ · ว่าง · ใกล้ BTS ทองหล่อ
 - [The Tree Sukhumvit 64 · 1 ห้องนอน 38.5 ตร.ม. · 15,000 บาท/เดือน](https://banditkmc23-ai.github.io/movecondo/rooms/mc-392/): ย่านบางนา · ว่าง · เดินประมาณ 5 นาทีถึง BTS ปุณณวิถี
 - [Nia By Sansiri · 1 ห้องนอน 29.2 ตร.ม. · 15,000 บาท/เดือน](https://banditkmc23-ai.github.io/movecondo/rooms/mc-393/): ย่านอ่อนนุช · ว่าง · ใกล้ BTS อ่อนนุช
+- [Noble State 39 · 1 ห้องนอน 30 ตร.ม. · 27,000 บาท/เดือน](https://banditkmc23-ai.github.io/movecondo/rooms/mc-394/): ย่านพร้อมพงษ์ · ว่าง · เดินประมาณ 6 นาทีถึง BTS พร้อมพงษ์
+- [One9Five Asoke-Rama 9 · สตูดิโอ 27 ตร.ม. · 23,000 บาท/เดือน](https://banditkmc23-ai.github.io/movecondo/rooms/mc-395/): ย่านพระราม 9 · ว่าง · เดินประมาณ 5 นาทีถึง MRT พระราม 9
 
 ## Rooms for rent (English)
 - [Aspire Onnut Station · 1 bedroom 34 sq.m. · 21,000 THB/month](https://banditkmc23-ai.github.io/movecondo/rooms/mc-001/?lang=en): On Nut · Available · about 2 min walk to BTS On Nut
@@ -742,8 +742,6 @@
 - [Kawa Haus · 1 bedroom 37 sq.m. · 20,000 THB/month](https://banditkmc23-ai.github.io/movecondo/rooms/mc-381/?lang=en): On Nut · Available · about 18 min walk to BTS On Nut
 - [The Reserve Sukhumvit 61 · 2 bedrooms 125 sq.m. · 110,000 THB/month](https://banditkmc23-ai.github.io/movecondo/rooms/mc-382/?lang=en): Ekkamai · Available · about 15 min walk to BTS Ekkamai
 - [Aspire Sukhumvit 48 · 1 bedroom 38.33 sq.m. · 15,000 THB/month](https://banditkmc23-ai.github.io/movecondo/rooms/mc-383/?lang=en): Phra Khanong · Available · about 8 min walk to BTS Phra Khanong
-- [Aspire Sukhumvit 48 · 1 bedroom 38.33 sq.m. · 15,000 THB/month](https://banditkmc23-ai.github.io/movecondo/rooms/mc-384/?lang=en): Phra Khanong · Available · about 8 min walk to BTS Phra Khanong
-- [Aspire Sukhumvit 48 · 1 bedroom 38.33 sq.m. · 15,000 THB/month](https://banditkmc23-ai.github.io/movecondo/rooms/mc-385/?lang=en): Phra Khanong · Available · about 8 min walk to BTS Phra Khanong
 - [Beatniq Sukhumvit 32 · 1 bedroom 57 sq.m. · 61,000 THB/month](https://banditkmc23-ai.github.io/movecondo/rooms/mc-386/?lang=en): Thonglor · Available · near BTS Phrom Phong
 - [IDEO Rama 9-Asoke · 1 bedroom 36 sq.m. · 23,000 THB/month](https://banditkmc23-ai.github.io/movecondo/rooms/mc-387/?lang=en): Rama 9 · Available · about 5 min walk to MRT Phra Ram 9
 - [Rhythm Ekkamai Estate · 2 ห้องนอน (ดูเพล็กซ์) 110 sq.m. · 129,000 THB/month](https://banditkmc23-ai.github.io/movecondo/rooms/mc-388/?lang=en): Ekkamai · Available · near BTS Ekkamai
@@ -752,6 +750,8 @@
 - [The Icon III Thonglor · 1 bedroom 90 sq.m. · 37,500 THB/month](https://banditkmc23-ai.github.io/movecondo/rooms/mc-391/?lang=en): Thonglor · Available · near BTS Thong Lo
 - [The Tree Sukhumvit 64 · 1 bedroom 38.5 sq.m. · 15,000 THB/month](https://banditkmc23-ai.github.io/movecondo/rooms/mc-392/?lang=en): Bang Na · Available · about 5 min walk to BTS Punnawithi
 - [Nia By Sansiri · 1 bedroom 29.2 sq.m. · 15,000 THB/month](https://banditkmc23-ai.github.io/movecondo/rooms/mc-393/?lang=en): On Nut · Available · near BTS On Nut
+- [Noble State 39 · 1 bedroom 30 sq.m. · 27,000 THB/month](https://banditkmc23-ai.github.io/movecondo/rooms/mc-394/?lang=en): Phrom Phong · Available · about 6 min walk to BTS Phrom Phong
+- [One9Five Asoke-Rama 9 · Studio 27 sq.m. · 23,000 THB/month](https://banditkmc23-ai.github.io/movecondo/rooms/mc-395/?lang=en): Rama 9 · Available · about 5 min walk to MRT Phra Ram 9
 
 ## ย่าน / Areas
 - [ย่านอารีย์](https://banditkmc23-ai.github.io/movecondo/areas/ari/): 2 ห้อง
@@ -762,10 +762,10 @@
 - [ย่านเอกมัย](https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/): 39 ห้อง
 - [ย่านห้วยขวาง](https://banditkmc23-ai.github.io/movecondo/areas/huai-khwang/): 2 ห้อง
 - [ย่านอ่อนนุช](https://banditkmc23-ai.github.io/movecondo/areas/on-nut/): 82 ห้อง
-- [ย่านพระโขนง](https://banditkmc23-ai.github.io/movecondo/areas/phrakhanong/): 37 ห้อง
-- [ย่านพร้อมพงษ์](https://banditkmc23-ai.github.io/movecondo/areas/phrom-phong/): 51 ห้อง
+- [ย่านพระโขนง](https://banditkmc23-ai.github.io/movecondo/areas/phrakhanong/): 35 ห้อง
+- [ย่านพร้อมพงษ์](https://banditkmc23-ai.github.io/movecondo/areas/phrom-phong/): 52 ห้อง
 - [ย่านพระราม 4](https://banditkmc23-ai.github.io/movecondo/areas/rama-4/): 4 ห้อง
-- [ย่านพระราม 9](https://banditkmc23-ai.github.io/movecondo/areas/rama-9/): 28 ห้อง
+- [ย่านพระราม 9](https://banditkmc23-ai.github.io/movecondo/areas/rama-9/): 29 ห้อง
 - [ย่านสามย่าน-สีลม](https://banditkmc23-ai.github.io/movecondo/areas/samyan-silom/): 3 ห้อง
 - [ย่านทองหล่อ](https://banditkmc23-ai.github.io/movecondo/areas/thonglor/): 72 ห้อง
 - [Ari](https://banditkmc23-ai.github.io/movecondo/areas/ari/?lang=en): 2 rooms
@@ -776,10 +776,10 @@
 - [Ekkamai](https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/?lang=en): 39 rooms
 - [Huai Khwang](https://banditkmc23-ai.github.io/movecondo/areas/huai-khwang/?lang=en): 2 rooms
 - [On Nut](https://banditkmc23-ai.github.io/movecondo/areas/on-nut/?lang=en): 82 rooms
-- [Phra Khanong](https://banditkmc23-ai.github.io/movecondo/areas/phrakhanong/?lang=en): 37 rooms
-- [Phrom Phong](https://banditkmc23-ai.github.io/movecondo/areas/phrom-phong/?lang=en): 51 rooms
+- [Phra Khanong](https://banditkmc23-ai.github.io/movecondo/areas/phrakhanong/?lang=en): 35 rooms
+- [Phrom Phong](https://banditkmc23-ai.github.io/movecondo/areas/phrom-phong/?lang=en): 52 rooms
 - [Rama 4](https://banditkmc23-ai.github.io/movecondo/areas/rama-4/?lang=en): 4 rooms
-- [Rama 9](https://banditkmc23-ai.github.io/movecondo/areas/rama-9/?lang=en): 28 rooms
+- [Rama 9](https://banditkmc23-ai.github.io/movecondo/areas/rama-9/?lang=en): 29 rooms
 - [Sam Yan–Silom](https://banditkmc23-ai.github.io/movecondo/areas/samyan-silom/?lang=en): 3 rooms
 - [Thonglor](https://banditkmc23-ai.github.io/movecondo/areas/thonglor/?lang=en): 72 rooms
 
@@ -858,7 +858,7 @@
 - [Ramada by Wyndham (Siamese) Sukhumvit 87](https://banditkmc23-ai.github.io/movecondo/condo/ramada-by-wyndham-siamese-sukhumvit-87/): ย่านอ่อนนุช · 1 ห้อง · 25,000 บาท/เดือน
 - [The Reserve Sukhumvit 61](https://banditkmc23-ai.github.io/movecondo/condo/the-reserve-sukhumvit-61/): ย่านเอกมัย · 2 ห้อง · 55,000–110,000 บาท/เดือน
 - [Edge Sukhumvit 23](https://banditkmc23-ai.github.io/movecondo/condo/edge-sukhumvit-23/): ย่านอโศก · 3 ห้อง · 25,000–38,000 บาท/เดือน
-- [Noble State 39](https://banditkmc23-ai.github.io/movecondo/condo/noble-state-39/): ย่านพร้อมพงษ์ · 9 ห้อง · 30,000–65,000 บาท/เดือน
+- [Noble State 39](https://banditkmc23-ai.github.io/movecondo/condo/noble-state-39/): ย่านพร้อมพงษ์ · 10 ห้อง · 27,000–65,000 บาท/เดือน
 - [Siri At Sukhumvit](https://banditkmc23-ai.github.io/movecondo/condo/siri-at-sukhumvit/): ย่านทองหล่อ · 3 ห้อง · 35,000–37,000 บาท/เดือน
 - [Skyrise Sukhumvit 64](https://banditkmc23-ai.github.io/movecondo/condo/skyrise-sukhumvit-64/): ย่านบางนา · 1 ห้อง · 24,000 บาท/เดือน
 - [Beatniq Sukhumvit 32](https://banditkmc23-ai.github.io/movecondo/condo/beatniq-sukhumvit-32/): ย่านทองหล่อ · 5 ห้อง · 52,000–65,000 บาท/เดือน
@@ -878,8 +878,8 @@
 - [The Room Sukhumvit 79](https://banditkmc23-ai.github.io/movecondo/condo/the-room-sukhumvit-79/): ย่านอ่อนนุช · 1 ห้อง · 25,000 บาท/เดือน
 - [The Base Petchburi-Thonglor](https://banditkmc23-ai.github.io/movecondo/condo/the-base-petchburi-thonglor/): ย่านทองหล่อ · 2 ห้อง · 18,000 บาท/เดือน
 - [Ideo Morph 38](https://banditkmc23-ai.github.io/movecondo/condo/ideo-morph-38/): ย่านทองหล่อ · 1 ห้อง · 32,000 บาท/เดือน
-- [One9Five Asoke-Rama 9](https://banditkmc23-ai.github.io/movecondo/condo/one9five-asoke-rama-9/): ย่านพระราม 9 · 1 ห้อง · 56,000 บาท/เดือน
-- [Aspire Sukhumvit 48](https://banditkmc23-ai.github.io/movecondo/condo/aspire-sukhumvit-48/): ย่านพระโขนง · 9 ห้อง · 12,000–16,000 บาท/เดือน
+- [One9Five Asoke-Rama 9](https://banditkmc23-ai.github.io/movecondo/condo/one9five-asoke-rama-9/): ย่านพระราม 9 · 2 ห้อง · 23,000–56,000 บาท/เดือน
+- [Aspire Sukhumvit 48](https://banditkmc23-ai.github.io/movecondo/condo/aspire-sukhumvit-48/): ย่านพระโขนง · 7 ห้อง · 12,000–16,000 บาท/เดือน
 - [Sense Sukhumvit](https://banditkmc23-ai.github.io/movecondo/condo/sense-sukhumvit/): ย่านบางนา · 1 ห้อง · 16,000 บาท/เดือน
 - [Life Sukhumvit 65](https://banditkmc23-ai.github.io/movecondo/condo/life-sukhumvit-65/): ย่านพระโขนง · 2 ห้อง · 20,000–35,000 บาท/เดือน
 - [The Clover Thonglor 18](https://banditkmc23-ai.github.io/movecondo/condo/the-clover-thonglor-18/): ย่านทองหล่อ · 1 ห้อง · 19,000 บาท/เดือน
@@ -1001,7 +1001,7 @@
 - [Ramada by Wyndham (Siamese) Sukhumvit 87](https://banditkmc23-ai.github.io/movecondo/condo/ramada-by-wyndham-siamese-sukhumvit-87/?lang=en): On Nut · 1 room · 25,000 THB/month
 - [The Reserve Sukhumvit 61](https://banditkmc23-ai.github.io/movecondo/condo/the-reserve-sukhumvit-61/?lang=en): Ekkamai · 2 rooms · 55,000–110,000 THB/month
 - [Edge Sukhumvit 23](https://banditkmc23-ai.github.io/movecondo/condo/edge-sukhumvit-23/?lang=en): Asok · 3 rooms · 25,000–38,000 THB/month
-- [Noble State 39](https://banditkmc23-ai.github.io/movecondo/condo/noble-state-39/?lang=en): Phrom Phong · 9 rooms · 30,000–65,000 THB/month
+- [Noble State 39](https://banditkmc23-ai.github.io/movecondo/condo/noble-state-39/?lang=en): Phrom Phong · 10 rooms · 27,000–65,000 THB/month
 - [Siri At Sukhumvit](https://banditkmc23-ai.github.io/movecondo/condo/siri-at-sukhumvit/?lang=en): Thonglor · 3 rooms · 35,000–37,000 THB/month
 - [Skyrise Sukhumvit 64](https://banditkmc23-ai.github.io/movecondo/condo/skyrise-sukhumvit-64/?lang=en): Bang Na · 1 room · 24,000 THB/month
 - [Beatniq Sukhumvit 32](https://banditkmc23-ai.github.io/movecondo/condo/beatniq-sukhumvit-32/?lang=en): Thonglor · 5 rooms · 52,000–65,000 THB/month
@@ -1021,8 +1021,8 @@
 - [The Room Sukhumvit 79](https://banditkmc23-ai.github.io/movecondo/condo/the-room-sukhumvit-79/?lang=en): On Nut · 1 room · 25,000 THB/month
 - [The Base Petchburi-Thonglor](https://banditkmc23-ai.github.io/movecondo/condo/the-base-petchburi-thonglor/?lang=en): Thonglor · 2 rooms · 18,000 THB/month
 - [Ideo Morph 38](https://banditkmc23-ai.github.io/movecondo/condo/ideo-morph-38/?lang=en): Thonglor · 1 room · 32,000 THB/month
-- [One9Five Asoke-Rama 9](https://banditkmc23-ai.github.io/movecondo/condo/one9five-asoke-rama-9/?lang=en): Rama 9 · 1 room · 56,000 THB/month
-- [Aspire Sukhumvit 48](https://banditkmc23-ai.github.io/movecondo/condo/aspire-sukhumvit-48/?lang=en): Phra Khanong · 9 rooms · 12,000–16,000 THB/month
+- [One9Five Asoke-Rama 9](https://banditkmc23-ai.github.io/movecondo/condo/one9five-asoke-rama-9/?lang=en): Rama 9 · 2 rooms · 23,000–56,000 THB/month
+- [Aspire Sukhumvit 48](https://banditkmc23-ai.github.io/movecondo/condo/aspire-sukhumvit-48/?lang=en): Phra Khanong · 7 rooms · 12,000–16,000 THB/month
 - [Sense Sukhumvit](https://banditkmc23-ai.github.io/movecondo/condo/sense-sukhumvit/?lang=en): Bang Na · 1 room · 16,000 THB/month
 - [Life Sukhumvit 65](https://banditkmc23-ai.github.io/movecondo/condo/life-sukhumvit-65/?lang=en): Phra Khanong · 2 rooms · 20,000–35,000 THB/month
 - [The Clover Thonglor 18](https://banditkmc23-ai.github.io/movecondo/condo/the-clover-thonglor-18/?lang=en): Thonglor · 1 room · 19,000 THB/month
@@ -1075,5 +1075,5 @@
 - [Full details of every room / รายละเอียดทุกห้อง](https://banditkmc23-ai.github.io/movecondo/llms-full.txt)
 - [Rooms JSON feed](https://banditkmc23-ai.github.io/movecondo/rooms.json)
 - [Sitemap](https://banditkmc23-ai.github.io/movecondo/sitemap.xml)
-- [For sale / ประกาศขาย](https://banditkmc23-ai.github.io/movecondo/buy/): 62 sale listing(s).
+- [For sale / ประกาศขาย](https://banditkmc23-ai.github.io/movecondo/buy/): 60 sale listing(s).
 - [Houses / บ้าน](https://banditkmc23-ai.github.io/movecondo/type/house/), [Land / ที่ดิน](https://banditkmc23-ai.github.io/movecondo/type/land/), [Office / ออฟฟิศ](https://banditkmc23-ai.github.io/movecondo/type/office/), [Warehouse / โกดัง](https://banditkmc23-ai.github.io/movecondo/type/warehouse/), [Other / อื่น ๆ](https://banditkmc23-ai.github.io/movecondo/type/other/)

@@ -6,7 +6,7 @@
   },
   "home": "https://banditkmc23-ai.github.io/movecondo/",
   "home_en": "https://banditkmc23-ai.github.io/movecondo/?lang=en",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "currency": "THB",
   "contact": {
     "line": "https://line.me/R/ti/p/%40576yhgtz"
@@ -75,14 +75,14 @@
       "th": "พระโขนง",
       "en": "Phra Khanong",
       "url": "https://banditkmc23-ai.github.io/movecondo/areas/phrakhanong/",
-      "rooms": 37
+      "rooms": 35
     },
     {
       "slug": "phrom-phong",
       "th": "พร้อมพงษ์",
       "en": "Phrom Phong",
       "url": "https://banditkmc23-ai.github.io/movecondo/areas/phrom-phong/",
-      "rooms": 51
+      "rooms": 52
     },
     {
       "slug": "rama-4",
@@ -96,7 +96,7 @@
       "th": "พระราม 9",
       "en": "Rama 9",
       "url": "https://banditkmc23-ai.github.io/movecondo/areas/rama-9/",
-      "rooms": 28
+      "rooms": 29
     },
     {
       "slug": "samyan-silom",
@@ -933,8 +933,8 @@
       "url": "https://banditkmc23-ai.github.io/movecondo/condo/noble-state-39/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/noble-state-39/?lang=en",
       "area_th": "พร้อมพงษ์",
-      "rooms": 9,
-      "price_min": 30000,
+      "rooms": 10,
+      "price_min": 27000,
       "price_max": 65000,
       "station_th": "BTS พร้อมพงษ์",
       "walk_min": 6
@@ -1153,8 +1153,8 @@
       "url": "https://banditkmc23-ai.github.io/movecondo/condo/one9five-asoke-rama-9/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/one9five-asoke-rama-9/?lang=en",
       "area_th": "พระราม 9",
-      "rooms": 1,
-      "price_min": 56000,
+      "rooms": 2,
+      "price_min": 23000,
       "price_max": 56000,
       "station_th": "MRT พระราม 9",
       "walk_min": 5
@@ -1164,7 +1164,7 @@
       "url": "https://banditkmc23-ai.github.io/movecondo/condo/aspire-sukhumvit-48/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/aspire-sukhumvit-48/?lang=en",
       "area_th": "พระโขนง",
-      "rooms": 9,
+      "rooms": 7,
       "price_min": 12000,
       "price_max": 16000,
       "station_th": "BTS พระโขนง",
@@ -20122,10 +20122,9 @@
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-187/2.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-187/3.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-187/4.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-187/5.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-187/6.webp"
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-187/5.webp"
       ],
-      "last_verified": "2026-11-13",
+      "last_verified": "2026-12-07",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/noble-state-39/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
@@ -23361,10 +23360,9 @@
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-223/1.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-223/2.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-223/3.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-223/4.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-223/5.webp"
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-223/4.webp"
       ],
-      "last_verified": "2026-11-13",
+      "last_verified": "2026-12-07",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/noble-state-39/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
@@ -37057,240 +37055,9 @@
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-383/8.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-383/9.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-383/10.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-383/11.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-383/12.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-383/13.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-383/14.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-383/15.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-383/16.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-383/17.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-383/18.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-383/19.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-383/20.webp"
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-383/11.webp"
       ],
-      "last_verified": "2026-12-03",
-      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/aspire-sukhumvit-48/",
-      "contact": {
-        "line": "https://line.me/R/ti/p/%40576yhgtz",
-        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
-      }
-    },
-    {
-      "id": "MC-384",
-      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-384/",
-      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-384/?lang=en",
-      "project": "Aspire Sukhumvit 48",
-      "area": {
-        "th": "พระโขนง",
-        "en": "Phra Khanong",
-        "url": "https://banditkmc23-ai.github.io/movecondo/areas/phrakhanong/"
-      },
-      "type": {
-        "th": "1 ห้องนอน",
-        "en": "1 bedroom"
-      },
-      "bedrooms": 1,
-      "size_sqm": 38.33,
-      "floor": {
-        "th": "ชั้น 21",
-        "en": "Floor 21"
-      },
-      "rent_thb_per_month": 15000,
-      "currency": "THB",
-      "deposit": {
-        "th": "2 เดือน",
-        "en": "2 months"
-      },
-      "advance_rent": {
-        "th": "1 เดือน",
-        "en": "1 month"
-      },
-      "minimum_lease": {
-        "th": "1 ปี",
-        "en": "1 year"
-      },
-      "availability": "available_now",
-      "available_from": null,
-      "status": {
-        "th": "ว่าง",
-        "en": "Available"
-      },
-      "move_in": {
-        "th": "สอบถามวันเข้าอยู่",
-        "en": "Ask for move-in date"
-      },
-      "nearest_station": {
-        "th": "BTS พระโขนง",
-        "en": "BTS Phra Khanong",
-        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-phra-khanong/"
-      },
-      "walk_minutes_to_station": 8,
-      "shuttle_to_station": false,
-      "building_location": {
-        "lat": 13.710354,
-        "lng": 100.594084,
-        "approximate": false,
-        "note": "Project building location, not a unit."
-      },
-      "summary": {
-        "th": "ห้อง 1 ห้องนอน ขนาด 38.33 ตร.ม. ที่ Aspire Sukhumvit 48 ย่านพระโขนง วิวเมือง เฟอร์นิเจอร์ครบ",
-        "en": "1-bedroom, 38.33 sq.m. at Aspire Sukhumvit 48, Phra Khanong. City view, Fully furnished."
-      },
-      "features": [
-        {
-          "group": {
-            "th": "ไฮไลต์ห้อง",
-            "en": "Room highlights"
-          },
-          "items": [
-            {
-              "th": "วิวเมือง",
-              "en": "City view"
-            }
-          ]
-        },
-        {
-          "group": {
-            "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า",
-            "en": "Furniture & appliances"
-          },
-          "items": [
-            {
-              "th": "เฟอร์นิเจอร์ครบ",
-              "en": "Fully furnished"
-            }
-          ]
-        }
-      ],
-      "petsAllowed": false,
-      "images": [
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-384/1.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-384/2.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-384/3.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-384/4.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-384/5.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-384/6.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-384/7.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-384/8.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-384/9.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-384/10.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-384/11.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-384/12.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-384/13.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-384/14.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-384/15.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-384/16.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-384/17.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-384/18.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-384/19.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-384/20.webp"
-      ],
-      "last_verified": "2026-12-03",
-      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/aspire-sukhumvit-48/",
-      "contact": {
-        "line": "https://line.me/R/ti/p/%40576yhgtz",
-        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
-      }
-    },
-    {
-      "id": "MC-385",
-      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-385/",
-      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-385/?lang=en",
-      "project": "Aspire Sukhumvit 48",
-      "area": {
-        "th": "พระโขนง",
-        "en": "Phra Khanong",
-        "url": "https://banditkmc23-ai.github.io/movecondo/areas/phrakhanong/"
-      },
-      "type": {
-        "th": "1 ห้องนอน",
-        "en": "1 bedroom"
-      },
-      "bedrooms": 1,
-      "size_sqm": 38.33,
-      "floor": {
-        "th": "ชั้น 22",
-        "en": "Floor 22"
-      },
-      "rent_thb_per_month": 15000,
-      "currency": "THB",
-      "deposit": {
-        "th": "2 เดือน",
-        "en": "2 months"
-      },
-      "advance_rent": {
-        "th": "1 เดือน",
-        "en": "1 month"
-      },
-      "minimum_lease": {
-        "th": "1 ปี",
-        "en": "1 year"
-      },
-      "availability": "available_now",
-      "available_from": null,
-      "status": {
-        "th": "ว่าง",
-        "en": "Available"
-      },
-      "move_in": {
-        "th": "สอบถามวันเข้าอยู่",
-        "en": "Ask for move-in date"
-      },
-      "nearest_station": {
-        "th": "BTS พระโขนง",
-        "en": "BTS Phra Khanong",
-        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-phra-khanong/"
-      },
-      "walk_minutes_to_station": 8,
-      "shuttle_to_station": false,
-      "building_location": {
-        "lat": 13.710354,
-        "lng": 100.594084,
-        "approximate": false,
-        "note": "Project building location, not a unit."
-      },
-      "summary": {
-        "th": "ห้อง 1 ห้องนอน ขนาด 38.33 ตร.ม. ที่ Aspire Sukhumvit 48 ย่านพระโขนง เฟอร์นิเจอร์ครบ",
-        "en": "1-bedroom, 38.33 sq.m. at Aspire Sukhumvit 48, Phra Khanong. Fully furnished."
-      },
-      "features": [
-        {
-          "group": {
-            "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า",
-            "en": "Furniture & appliances"
-          },
-          "items": [
-            {
-              "th": "เฟอร์นิเจอร์ครบ",
-              "en": "Fully furnished"
-            }
-          ]
-        }
-      ],
-      "petsAllowed": false,
-      "images": [
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-385/1.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-385/2.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-385/3.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-385/4.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-385/5.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-385/6.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-385/7.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-385/8.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-385/9.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-385/10.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-385/11.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-385/12.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-385/13.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-385/14.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-385/15.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-385/16.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-385/17.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-385/18.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-385/19.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-385/20.webp"
-      ],
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-07",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/aspire-sukhumvit-48/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
@@ -38191,6 +37958,227 @@
       ],
       "last_verified": "2026-12-05",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/nia-by-sansiri/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
+      "id": "MC-394",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-394/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-394/?lang=en",
+      "project": "Noble State 39",
+      "area": {
+        "th": "พร้อมพงษ์",
+        "en": "Phrom Phong",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/phrom-phong/"
+      },
+      "type": {
+        "th": "1 ห้องนอน",
+        "en": "1 bedroom"
+      },
+      "bedrooms": 1,
+      "size_sqm": 30.0,
+      "floor": {
+        "th": "ชั้น 35",
+        "en": "Floor 35"
+      },
+      "rent_thb_per_month": 27000,
+      "currency": "THB",
+      "deposit": {
+        "th": "2 เดือน",
+        "en": "2 months"
+      },
+      "advance_rent": {
+        "th": "1 เดือน",
+        "en": "1 month"
+      },
+      "minimum_lease": {
+        "th": "1 ปี",
+        "en": "1 year"
+      },
+      "availability": "available_now",
+      "available_from": null,
+      "status": {
+        "th": "ว่าง",
+        "en": "Available"
+      },
+      "move_in": {
+        "th": "พร้อมเข้าอยู่",
+        "en": "Ready to move in"
+      },
+      "nearest_station": {
+        "th": "BTS พร้อมพงษ์",
+        "en": "BTS Phrom Phong",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-phrom-phong/"
+      },
+      "walk_minutes_to_station": 6,
+      "shuttle_to_station": false,
+      "building_location": {
+        "lat": 13.734296,
+        "lng": 100.570718,
+        "approximate": false,
+        "note": "Project building location, not a unit."
+      },
+      "summary": {
+        "th": "ห้อง 1 ห้องนอน ขนาด 30 ตร.ม. ที่ Noble State 39 ย่านพร้อมพงษ์ เฟอร์นิเจอร์ครบ เครื่องซักผ้า พร้อมเข้าอยู่",
+        "en": "1-bedroom, 30 sq.m. at Noble State 39, Phrom Phong. Fully furnished, Washing machine. Ready to move in."
+      },
+      "features": [
+        {
+          "group": {
+            "th": "ไฮไลต์ห้อง",
+            "en": "Room highlights"
+          },
+          "items": [
+            {
+              "th": "พร้อมเข้าอยู่",
+              "en": "Ready to move in"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า",
+            "en": "Furniture & appliances"
+          },
+          "items": [
+            {
+              "th": "เฟอร์นิเจอร์ครบ",
+              "en": "Fully furnished"
+            },
+            {
+              "th": "เครื่องซักผ้า",
+              "en": "Washing machine"
+            }
+          ]
+        }
+      ],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-394/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-394/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-394/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-394/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-394/5.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-394/6.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-394/7.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-394/8.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-394/9.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-394/10.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-394/11.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-394/12.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-394/13.webp"
+      ],
+      "last_verified": "2026-12-07",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/noble-state-39/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
+      "id": "MC-395",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-395/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-395/?lang=en",
+      "project": "One9Five Asoke-Rama 9",
+      "area": {
+        "th": "พระราม 9",
+        "en": "Rama 9",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/rama-9/"
+      },
+      "type": {
+        "th": "สตูดิโอ",
+        "en": "Studio"
+      },
+      "bedrooms": 0,
+      "size_sqm": 27.0,
+      "floor": {
+        "th": "ชั้น 33",
+        "en": "Floor 33"
+      },
+      "rent_thb_per_month": 23000,
+      "currency": "THB",
+      "deposit": {
+        "th": "2 เดือน",
+        "en": "2 months"
+      },
+      "advance_rent": {
+        "th": "1 เดือน",
+        "en": "1 month"
+      },
+      "minimum_lease": {
+        "th": "1 ปี",
+        "en": "1 year"
+      },
+      "availability": "available_now",
+      "available_from": null,
+      "status": {
+        "th": "ว่าง",
+        "en": "Available"
+      },
+      "move_in": {
+        "th": "พร้อมเข้าอยู่",
+        "en": "Ready to move in"
+      },
+      "nearest_station": {
+        "th": "MRT พระราม 9",
+        "en": "MRT Phra Ram 9",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/mrt-phra-ram-9/"
+      },
+      "walk_minutes_to_station": 5,
+      "shuttle_to_station": false,
+      "building_location": {
+        "lat": 13.757425,
+        "lng": 100.568316,
+        "approximate": false,
+        "note": "Project building location, not a unit."
+      },
+      "summary": {
+        "th": "ห้อง สตูดิโอ ขนาด 27 ตร.ม. ที่ One9Five Asoke-Rama 9 ย่านพระราม 9 ห้องมุม เฟอร์นิเจอร์ครบ พร้อมเข้าอยู่",
+        "en": "Studio, 27 sq.m. at One9Five Asoke-Rama 9, Rama 9. Corner unit, Fully furnished. Ready to move in."
+      },
+      "features": [
+        {
+          "group": {
+            "th": "ไฮไลต์ห้อง",
+            "en": "Room highlights"
+          },
+          "items": [
+            {
+              "th": "ห้องมุม",
+              "en": "Corner unit"
+            },
+            {
+              "th": "พร้อมเข้าอยู่",
+              "en": "Ready to move in"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า",
+            "en": "Furniture & appliances"
+          },
+          "items": [
+            {
+              "th": "เฟอร์นิเจอร์ครบ",
+              "en": "Fully furnished"
+            }
+          ]
+        }
+      ],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-395/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-395/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-395/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-395/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-395/5.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-395/6.webp"
+      ],
+      "last_verified": "2026-12-07",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/one9five-asoke-rama-9/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
         "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
