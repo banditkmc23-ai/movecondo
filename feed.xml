@@ -6,7 +6,7 @@
     <atom:link href="https://banditkmc23-ai.github.io/movecondo/feed.xml" rel="self" type="application/rss+xml" />
     <description>คอนโดให้เช่าใกล้รถไฟฟ้าในกรุงเทพฯ · Condos for rent near BTS/MRT in Bangkok</description>
     <language>th</language>
-    <lastBuildDate>Mon, 07 Dec 2026 09:00:00 +0700</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 09:00:00 +0700</lastBuildDate>
     <item>
       <title>Aspire Onnut Station · 1 ห้องนอน 34 ตร.ม. · 21,000 บาท/เดือน · ย่านอ่อนนุช</title>
       <link>https://banditkmc23-ai.github.io/movecondo/rooms/mc-001/</link>
@@ -3616,6 +3616,26 @@ Noble State 39 (Phrom Phong): 1 bedroom, 30 sq.m., 27,000 THB/month, Available, 
       <description>ห้อง สตูดิโอ ขนาด 27 ตร.ม. ที่ One9Five Asoke-Rama 9 ย่านพระราม 9 ห้องมุม เฟอร์นิเจอร์ครบ พร้อมเข้าอยู่ · ว่าง · เดินประมาณ 5 นาทีถึง MRT พระราม 9
 One9Five Asoke-Rama 9 (Rama 9): Studio, 27 sq.m., 23,000 THB/month, Available, about 5 min walk to MRT Phra Ram 9. Studio, 27 sq.m. at One9Five Asoke-Rama 9, Rama 9. Corner unit, Fully furnished. Ready to move in.</description>
       <enclosure url="https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-395/1.webp" type="image/webp" length="0" />
+    </item>
+    <item>
+      <title>The Base Sukhumvit 77 · 1 ห้องนอน 31 ตร.ม. · 12,000 บาท/เดือน · ย่านอ่อนนุช</title>
+      <link>https://banditkmc23-ai.github.io/movecondo/rooms/mc-396/</link>
+      <guid isPermaLink="true">https://banditkmc23-ai.github.io/movecondo/rooms/mc-396/</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0700</pubDate>
+      <category>อ่อนนุช</category>
+      <description>ห้อง 1 ห้องนอน ขนาด 31 ตร.ม. ที่ The Base Sukhumvit 77 ย่านอ่อนนุช หันทิศตะวันออก เครื่องใช้ไฟฟ้าครบ เครื่องซักผ้า พร้อมเข้าอยู่ · ว่าง · เดินประมาณ 6 นาทีถึง BTS อ่อนนุช
+The Base Sukhumvit 77 (On Nut): 1 bedroom, 31 sq.m., 12,000 THB/month, Available, about 6 min walk to BTS On Nut. 1-bedroom, 31 sq.m. at The Base Sukhumvit 77, On Nut. East-facing, Appliances included, Washing machine. Ready to move in.</description>
+      <enclosure url="https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-396/1.webp" type="image/webp" length="0" />
+    </item>
+    <item>
+      <title>Blocs 77 · 1 ห้องนอน 40 ตร.ม. · 20,000 บาท/เดือน · ย่านอ่อนนุช</title>
+      <link>https://banditkmc23-ai.github.io/movecondo/rooms/mc-397/</link>
+      <guid isPermaLink="true">https://banditkmc23-ai.github.io/movecondo/rooms/mc-397/</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0700</pubDate>
+      <category>อ่อนนุช</category>
+      <description>ห้อง 1 ห้องนอน ขนาด 40 ตร.ม. ที่ Blocs 77 ย่านอ่อนนุช เครื่องใช้ไฟฟ้าครบ เครื่องซักผ้า พร้อมเข้าอยู่ · ว่าง · เดินประมาณ 9 นาทีถึง BTS อ่อนนุช
+Blocs 77 (On Nut): 1 bedroom, 40 sq.m., 20,000 THB/month, Available, about 9 min walk to BTS On Nut. 1-bedroom, 40 sq.m. at Blocs 77, On Nut. Appliances included, Washing machine. Ready to move in.</description>
+      <enclosure url="https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-397/1.webp" type="image/webp" length="0" />
     </item>
   </channel>
 </rss>

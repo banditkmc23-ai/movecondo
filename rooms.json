@@ -6,7 +6,7 @@
   },
   "home": "https://banditkmc23-ai.github.io/movecondo/",
   "home_en": "https://banditkmc23-ai.github.io/movecondo/?lang=en",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "currency": "THB",
   "contact": {
     "line": "https://line.me/R/ti/p/%40576yhgtz"
@@ -68,7 +68,7 @@
       "th": "อ่อนนุช",
       "en": "On Nut",
       "url": "https://banditkmc23-ai.github.io/movecondo/areas/on-nut/",
-      "rooms": 82
+      "rooms": 84
     },
     {
       "slug": "phrakhanong",
@@ -141,7 +141,7 @@
       "url": "https://banditkmc23-ai.github.io/movecondo/condo/blocs-77/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/blocs-77/?lang=en",
       "area_th": "อ่อนนุช",
-      "rooms": 3,
+      "rooms": 4,
       "price_min": 18000,
       "price_max": 30000,
       "station_th": "BTS อ่อนนุช",
@@ -394,7 +394,7 @@
       "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-base-sukhumvit-77/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/the-base-sukhumvit-77/?lang=en",
       "area_th": "อ่อนนุช",
-      "rooms": 9,
+      "rooms": 10,
       "price_min": 12000,
       "price_max": 26000,
       "station_th": "BTS อ่อนนุช",
@@ -38179,6 +38179,260 @@
       ],
       "last_verified": "2026-12-07",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/one9five-asoke-rama-9/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
+      "id": "MC-396",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-396/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-396/?lang=en",
+      "project": "The Base Sukhumvit 77",
+      "area": {
+        "th": "อ่อนนุช",
+        "en": "On Nut",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/on-nut/"
+      },
+      "type": {
+        "th": "1 ห้องนอน",
+        "en": "1 bedroom"
+      },
+      "bedrooms": 1,
+      "size_sqm": 31.0,
+      "floor": {
+        "th": "ชั้น 18",
+        "en": "Floor 18"
+      },
+      "rent_thb_per_month": 12000,
+      "currency": "THB",
+      "deposit": {
+        "th": "2 เดือน",
+        "en": "2 months"
+      },
+      "advance_rent": {
+        "th": "1 เดือน",
+        "en": "1 month"
+      },
+      "minimum_lease": {
+        "th": "1 ปี",
+        "en": "1 year"
+      },
+      "availability": "available_now",
+      "available_from": null,
+      "status": {
+        "th": "ว่าง",
+        "en": "Available"
+      },
+      "move_in": {
+        "th": "พร้อมเข้าอยู่",
+        "en": "Ready to move in"
+      },
+      "nearest_station": {
+        "th": "BTS อ่อนนุช",
+        "en": "BTS On Nut",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-on-nut/"
+      },
+      "walk_minutes_to_station": 6,
+      "shuttle_to_station": false,
+      "building_location": {
+        "lat": 13.710999,
+        "lng": 100.602507,
+        "approximate": false,
+        "note": "Project building location, not a unit."
+      },
+      "summary": {
+        "th": "ห้อง 1 ห้องนอน ขนาด 31 ตร.ม. ที่ The Base Sukhumvit 77 ย่านอ่อนนุช หันทิศตะวันออก เครื่องใช้ไฟฟ้าครบ เครื่องซักผ้า พร้อมเข้าอยู่",
+        "en": "1-bedroom, 31 sq.m. at The Base Sukhumvit 77, On Nut. East-facing, Appliances included, Washing machine. Ready to move in."
+      },
+      "features": [
+        {
+          "group": {
+            "th": "ไฮไลต์ห้อง",
+            "en": "Room highlights"
+          },
+          "items": [
+            {
+              "th": "หันทิศตะวันออก",
+              "en": "East-facing"
+            },
+            {
+              "th": "พร้อมเข้าอยู่",
+              "en": "Ready to move in"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า",
+            "en": "Furniture & appliances"
+          },
+          "items": [
+            {
+              "th": "เครื่องใช้ไฟฟ้าครบ",
+              "en": "Appliances included"
+            },
+            {
+              "th": "เครื่องซักผ้า",
+              "en": "Washing machine"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "ส่วนกลางโครงการ",
+            "en": "Building facilities"
+          },
+          "items": [
+            {
+              "th": "สระว่ายน้ำ",
+              "en": "Swimming pool"
+            },
+            {
+              "th": "ฟิตเนส",
+              "en": "Fitness"
+            },
+            {
+              "th": "ที่จอดรถ",
+              "en": "Parking"
+            }
+          ]
+        }
+      ],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-396/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-396/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-396/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-396/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-396/5.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-396/6.webp"
+      ],
+      "last_verified": "2026-12-08",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/the-base-sukhumvit-77/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
+      "id": "MC-397",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-397/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-397/?lang=en",
+      "project": "Blocs 77",
+      "area": {
+        "th": "อ่อนนุช",
+        "en": "On Nut",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/on-nut/"
+      },
+      "type": {
+        "th": "1 ห้องนอน",
+        "en": "1 bedroom"
+      },
+      "bedrooms": 1,
+      "size_sqm": 40.0,
+      "floor": null,
+      "rent_thb_per_month": 20000,
+      "currency": "THB",
+      "deposit": {
+        "th": "2 เดือน",
+        "en": "2 months"
+      },
+      "advance_rent": {
+        "th": "1 เดือน",
+        "en": "1 month"
+      },
+      "minimum_lease": {
+        "th": "1 ปี",
+        "en": "1 year"
+      },
+      "availability": "available_now",
+      "available_from": null,
+      "status": {
+        "th": "ว่าง",
+        "en": "Available"
+      },
+      "move_in": {
+        "th": "พร้อมเข้าอยู่",
+        "en": "Ready to move in"
+      },
+      "nearest_station": {
+        "th": "BTS อ่อนนุช",
+        "en": "BTS On Nut",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-on-nut/"
+      },
+      "walk_minutes_to_station": 9,
+      "shuttle_to_station": false,
+      "building_location": {
+        "lat": 13.7106321,
+        "lng": 100.6015501,
+        "approximate": false,
+        "note": "Project building location, not a unit."
+      },
+      "summary": {
+        "th": "ห้อง 1 ห้องนอน ขนาด 40 ตร.ม. ที่ Blocs 77 ย่านอ่อนนุช เครื่องใช้ไฟฟ้าครบ เครื่องซักผ้า พร้อมเข้าอยู่",
+        "en": "1-bedroom, 40 sq.m. at Blocs 77, On Nut. Appliances included, Washing machine. Ready to move in."
+      },
+      "features": [
+        {
+          "group": {
+            "th": "ไฮไลต์ห้อง",
+            "en": "Room highlights"
+          },
+          "items": [
+            {
+              "th": "พร้อมเข้าอยู่",
+              "en": "Ready to move in"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า",
+            "en": "Furniture & appliances"
+          },
+          "items": [
+            {
+              "th": "เครื่องใช้ไฟฟ้าครบ",
+              "en": "Appliances included"
+            },
+            {
+              "th": "เครื่องซักผ้า",
+              "en": "Washing machine"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "ส่วนกลางโครงการ",
+            "en": "Building facilities"
+          },
+          "items": [
+            {
+              "th": "สระว่ายน้ำ",
+              "en": "Swimming pool"
+            },
+            {
+              "th": "ฟิตเนส",
+              "en": "Fitness"
+            },
+            {
+              "th": "ที่จอดรถ",
+              "en": "Parking"
+            }
+          ]
+        }
+      ],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-397/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-397/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-397/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-397/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-397/5.webp"
+      ],
+      "last_verified": "2026-12-08",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/blocs-77/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
         "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"

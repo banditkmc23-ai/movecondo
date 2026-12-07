@@ -4,7 +4,7 @@
   "th": "ข้อมูลประกาศห้องเช่าและขายของ MoveCondo สำหรับผู้ช่วย AI อ่านอย่างเดียว อัปเดตทุกคืน",
   "en": "Read-only MoveCondo listings feed (rent and sale) for AI assistants. Refreshed nightly."
  },
- "generated": "2026-12-07",
+ "generated": "2026-12-08",
  "currency": "THB",
  "home": "https://banditkmc23-ai.github.io/movecondo/",
  "home_en": "https://banditkmc23-ai.github.io/movecondo/?lang=en",
@@ -35,8 +35,8 @@
   }
  },
  "counts": {
-  "total": 366,
-  "rent": 356,
+  "total": 368,
+  "rent": 358,
   "sale": 60,
   "sale_and_rent": 50,
   "coming_soon_within_30_days": 3
@@ -110,7 +110,7 @@
    "th": "อ่อนนุช",
    "en": "On Nut",
    "url": "https://banditkmc23-ai.github.io/movecondo/areas/on-nut/",
-   "rent_listings": 79,
+   "rent_listings": 81,
    "sale_listings": 11
   },
   {
@@ -238,7 +238,7 @@
   {
    "name": "Blocs 77",
    "area_th": "อ่อนนุช",
-   "rent_listings": 3,
+   "rent_listings": 4,
    "sale_listings": 1
   },
   {
@@ -778,7 +778,7 @@
   {
    "name": "The Base Sukhumvit 77",
    "area_th": "อ่อนนุช",
-   "rent_listings": 9,
+   "rent_listings": 10,
    "sale_listings": 0
   },
   {
@@ -21869,6 +21869,126 @@
     }
    },
    "last_verified": "2026-12-07"
+  },
+  {
+   "id": "mc-396",
+   "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-396/",
+   "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-396/?lang=en",
+   "offers": [
+    "rent"
+   ],
+   "project": "The Base Sukhumvit 77",
+   "area": {
+    "th": "อ่อนนุช",
+    "en": "On Nut",
+    "slug": "on-nut"
+   },
+   "nearest_station": {
+    "th": "BTS อ่อนนุช",
+    "en": "BTS On Nut"
+   },
+   "walk_minutes_to_station": 6,
+   "station_distance_m": null,
+   "shuttle_to_station": false,
+   "bedrooms": 1,
+   "room_type": {
+    "th": "1 ห้องนอน",
+    "en": "1 bedroom"
+   },
+   "size_sqm": 31.0,
+   "floor": {
+    "th": "ชั้น 18",
+    "en": "Floor 18"
+   },
+   "rent_thb_per_month": 12000,
+   "sale_price_thb": null,
+   "badge": {
+    "th": "ว่าง",
+    "en": "Available"
+   },
+   "availability": "available_now",
+   "available_from": null,
+   "photos": [
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-396/1.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-396/2.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-396/3.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-396/4.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-396/5.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-396/6.webp"
+   ],
+   "rent_terms": {
+    "deposit": {
+     "th": "2 เดือน",
+     "en": "2 months"
+    },
+    "advance_rent": {
+     "th": "1 เดือน",
+     "en": "1 month"
+    },
+    "minimum_lease": {
+     "th": "1 ปี",
+     "en": "1 year"
+    }
+   },
+   "last_verified": "2026-12-08"
+  },
+  {
+   "id": "mc-397",
+   "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-397/",
+   "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-397/?lang=en",
+   "offers": [
+    "rent"
+   ],
+   "project": "Blocs 77",
+   "area": {
+    "th": "อ่อนนุช",
+    "en": "On Nut",
+    "slug": "on-nut"
+   },
+   "nearest_station": {
+    "th": "BTS อ่อนนุช",
+    "en": "BTS On Nut"
+   },
+   "walk_minutes_to_station": 9,
+   "station_distance_m": null,
+   "shuttle_to_station": false,
+   "bedrooms": 1,
+   "room_type": {
+    "th": "1 ห้องนอน",
+    "en": "1 bedroom"
+   },
+   "size_sqm": 40.0,
+   "floor": null,
+   "rent_thb_per_month": 20000,
+   "sale_price_thb": null,
+   "badge": {
+    "th": "ว่าง",
+    "en": "Available"
+   },
+   "availability": "available_now",
+   "available_from": null,
+   "photos": [
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-397/1.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-397/2.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-397/3.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-397/4.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-397/5.webp"
+   ],
+   "rent_terms": {
+    "deposit": {
+     "th": "2 เดือน",
+     "en": "2 months"
+    },
+    "advance_rent": {
+     "th": "1 เดือน",
+     "en": "1 month"
+    },
+    "minimum_lease": {
+     "th": "1 ปี",
+     "en": "1 year"
+    }
+   },
+   "last_verified": "2026-12-08"
   },
   {
    "id": "noble-state-39-1-bed",

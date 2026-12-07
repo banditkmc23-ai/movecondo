@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "count": 22,
   "stations": [
     {
@@ -10,7 +10,7 @@
       "name_en": "On Nut BTS",
       "system": "BTS",
       "line_th": "สายสุขุมวิท",
-      "count": 70,
+      "count": 72,
       "soon": 2,
       "priceMin": 12000,
       "priceMax": 50000,
@@ -35,12 +35,14 @@
         "MC-003",
         "MC-309",
         "MC-159",
+        "MC-396",
         "MC-210",
         "MC-357",
         "MC-359",
         "MC-267",
         "MC-070",
         "MC-286",
+        "MC-397",
         "MC-291",
         "MC-205",
         "MC-040",

@@ -45,13 +45,14 @@
    "areaSlug": "on-nut",
    "station": "BTS อ่อนนุช",
    "walk": 5,
-   "count": 3,
+   "count": 4,
    "soon": 0,
    "priceMin": 18000,
    "priceMax": 30000,
    "rooms": [
     "MC-003",
     "MC-286",
+    "MC-397",
     "MC-291"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/blocs-77/"
@@ -494,12 +495,13 @@
    "areaSlug": "on-nut",
    "station": "BTS อ่อนนุช",
    "walk": 6,
-   "count": 9,
+   "count": 10,
    "soon": 1,
    "priceMin": 12000,
    "priceMax": 26000,
    "rooms": [
     "MC-205",
+    "MC-396",
     "MC-210",
     "MC-040",
     "MC-357",

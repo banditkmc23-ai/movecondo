@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T01:33:07+07:00",
+  "generated": "2026-12-08T01:28:20+07:00",
   "rooms": [
     {
       "id": "MC-001",
@@ -16717,6 +16717,104 @@
         "images/rooms/mc-395/6.webp"
       ],
       "unverified": []
+    },
+    {
+      "id": "MC-396",
+      "slug": "mc-396",
+      "project": "The Base Sukhumvit 77",
+      "area": "อ่อนนุช",
+      "areaSlug": "on-nut",
+      "station": "BTS อ่อนนุช",
+      "walk": 6,
+      "walkSource": "source stationDist",
+      "lat": 13.710999,
+      "lng": 100.602507,
+      "coordApprox": false,
+      "coordSource": "existing MoveCondo listing (OpenStreetMap)",
+      "price": 12000,
+      "deposit": "2 months",
+      "size": 31.0,
+      "sizeLabel": "31 ตร.ม.",
+      "type": "1 ห้องนอน",
+      "beds": "1 ห้องนอน",
+      "floor": "18",
+      "floorRange": "18",
+      "floorBand": null,
+      "status": "AVAILABLE",
+      "statusLabel": "ว่าง",
+      "available": null,
+      "pets": false,
+      "lastVerified": "2026-12-08",
+      "posted": "2026-12-07",
+      "amenities": [
+        "หันทิศตะวันออก",
+        "พร้อมเข้าอยู่",
+        "เครื่องใช้ไฟฟ้าครบ",
+        "เครื่องซักผ้า",
+        "สระว่ายน้ำ",
+        "ฟิตเนส",
+        "ที่จอดรถ"
+      ],
+      "description": "ห้อง 1 ห้องนอน ขนาด 31 ตร.ม. ที่ The Base Sukhumvit 77 ย่านอ่อนนุช หันทิศตะวันออก เครื่องใช้ไฟฟ้าครบ เครื่องซักผ้า พร้อมเข้าอยู่",
+      "descriptionEn": "1-bedroom, 31 sq.m. at The Base Sukhumvit 77, On Nut. East-facing, Appliances included, Washing machine. Ready to move in.",
+      "photos": [
+        "images/rooms/mc-396/1.webp",
+        "images/rooms/mc-396/2.webp",
+        "images/rooms/mc-396/3.webp",
+        "images/rooms/mc-396/4.webp",
+        "images/rooms/mc-396/5.webp",
+        "images/rooms/mc-396/6.webp"
+      ],
+      "unverified": []
+    },
+    {
+      "id": "MC-397",
+      "slug": "mc-397",
+      "project": "Blocs 77",
+      "area": "อ่อนนุช",
+      "areaSlug": "on-nut",
+      "station": "BTS อ่อนนุช",
+      "walk": 9,
+      "walkSource": "estimate: straight-line from OSM building to station x1.3 / 80 m per min",
+      "lat": 13.7106321,
+      "lng": 100.6015501,
+      "coordApprox": false,
+      "coordSource": "existing MoveCondo listing (OpenStreetMap)",
+      "price": 20000,
+      "deposit": "2 months",
+      "size": 40.0,
+      "sizeLabel": "40 ตร.ม.",
+      "type": "1 ห้องนอน",
+      "beds": "1 ห้องนอน",
+      "floor": null,
+      "floorRange": null,
+      "floorBand": null,
+      "status": "AVAILABLE",
+      "statusLabel": "ว่าง",
+      "available": null,
+      "pets": false,
+      "lastVerified": "2026-12-08",
+      "posted": "2026-12-07",
+      "amenities": [
+        "พร้อมเข้าอยู่",
+        "เครื่องใช้ไฟฟ้าครบ",
+        "เครื่องซักผ้า",
+        "สระว่ายน้ำ",
+        "ฟิตเนส",
+        "ที่จอดรถ"
+      ],
+      "description": "ห้อง 1 ห้องนอน ขนาด 40 ตร.ม. ที่ Blocs 77 ย่านอ่อนนุช เครื่องใช้ไฟฟ้าครบ เครื่องซักผ้า พร้อมเข้าอยู่",
+      "descriptionEn": "1-bedroom, 40 sq.m. at Blocs 77, On Nut. Appliances included, Washing machine. Ready to move in.",
+      "photos": [
+        "images/rooms/mc-397/1.webp",
+        "images/rooms/mc-397/2.webp",
+        "images/rooms/mc-397/3.webp",
+        "images/rooms/mc-397/4.webp",
+        "images/rooms/mc-397/5.webp"
+      ],
+      "unverified": [
+        "floor (band only)"
+      ]
     }
   ]
 }
