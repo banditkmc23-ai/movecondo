@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-10",
   "count": 22,
   "stations": [
     {
@@ -10,7 +10,7 @@
       "name_en": "On Nut BTS",
       "system": "BTS",
       "line_th": "สายสุขุมวิท",
-      "count": 72,
+      "count": 71,
       "soon": 2,
       "priceMin": 12000,
       "priceMax": 50000,
@@ -83,7 +83,6 @@
         "MC-026",
         "MC-219",
         "MC-027",
-        "MC-393",
         "MC-052",
         "MC-058",
         "MC-023",
@@ -173,13 +172,14 @@
       "name_en": "Phrom Phong BTS",
       "system": "BTS",
       "line_th": "สายสุขุมวิท",
-      "count": 36,
+      "count": 37,
       "soon": 0,
       "priceMin": 18000,
       "priceMax": 70000,
       "walkMin": 2,
       "rooms": [
         "MC-278",
+        "MC-398",
         "MC-195",
         "MC-175",
         "MC-300",
@@ -225,7 +225,7 @@
       "name_en": "Phra Khanong BTS",
       "system": "BTS",
       "line_th": "สายสุขุมวิท",
-      "count": 33,
+      "count": 34,
       "soon": 0,
       "priceMin": 12000,
       "priceMax": 50000,
@@ -253,6 +253,7 @@
         "MC-168",
         "MC-170",
         "MC-177",
+        "MC-400",
         "MC-268",
         "MC-383",
         "MC-342",
@@ -357,7 +358,7 @@
       "system": "BTS",
       "line_th": "สายสุขุมวิท",
       "count": 14,
-      "soon": 1,
+      "soon": 0,
       "priceMin": 14000,
       "priceMax": 50000,
       "walkMin": 4,
@@ -405,6 +406,31 @@
       ]
     },
     {
+      "id": "mrt-phetchaburi",
+      "slug": "mrt-phetchaburi",
+      "url": "https://banditkmc23-ai.github.io/movecondo/stations/mrt-phetchaburi/",
+      "name_th": "MRT เพชรบุรี",
+      "name_en": "Phetchaburi MRT",
+      "system": "MRT",
+      "line_th": "สายสีน้ำเงิน",
+      "count": 9,
+      "soon": 0,
+      "priceMin": 14500,
+      "priceMax": 34000,
+      "walkMin": 2,
+      "rooms": [
+        "MC-399",
+        "MC-320",
+        "MC-290",
+        "MC-020",
+        "MC-377",
+        "MC-316",
+        "MC-019",
+        "MC-055",
+        "MC-355"
+      ]
+    },
+    {
       "id": "mrt-queen-sirikit",
       "slug": "mrt-queen-sirikit",
       "url": "https://banditkmc23-ai.github.io/movecondo/stations/mrt-queen-sirikit/",
@@ -426,30 +452,6 @@
         "MC-133",
         "MC-090",
         "MC-096"
-      ]
-    },
-    {
-      "id": "mrt-phetchaburi",
-      "slug": "mrt-phetchaburi",
-      "url": "https://banditkmc23-ai.github.io/movecondo/stations/mrt-phetchaburi/",
-      "name_th": "MRT เพชรบุรี",
-      "name_en": "Phetchaburi MRT",
-      "system": "MRT",
-      "line_th": "สายสีน้ำเงิน",
-      "count": 8,
-      "soon": 0,
-      "priceMin": 14500,
-      "priceMax": 34000,
-      "walkMin": 4,
-      "rooms": [
-        "MC-320",
-        "MC-290",
-        "MC-020",
-        "MC-377",
-        "MC-316",
-        "MC-019",
-        "MC-055",
-        "MC-355"
       ]
     },
     {

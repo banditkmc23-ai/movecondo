@@ -152,12 +152,11 @@
    "areaSlug": "on-nut",
    "station": "BTS อ่อนนุช",
    "walk": 13,
-   "count": 5,
+   "count": 4,
    "soon": 0,
-   "priceMin": 15000,
+   "priceMin": 16000,
    "priceMax": 30000,
    "rooms": [
-    "MC-393",
     "MC-052",
     "MC-012",
     "MC-058",
@@ -174,8 +173,8 @@
    "walk": 19,
    "count": 1,
    "soon": 0,
-   "priceMin": 55000,
-   "priceMax": 55000,
+   "priceMin": 50000,
+   "priceMax": 50000,
    "rooms": [
     "MC-013"
    ],
@@ -1708,7 +1707,7 @@
    "areaSlug": "phrakhanong",
    "station": "BTS พระโขนง",
    "walk": 7,
-   "count": 7,
+   "count": 8,
    "soon": 0,
    "priceMin": 12000,
    "priceMax": 16000,
@@ -1716,6 +1715,7 @@
     "MC-177",
     "MC-168",
     "MC-299",
+    "MC-400",
     "MC-170",
     "MC-268",
     "MC-383",
@@ -1884,11 +1884,12 @@
    "areaSlug": "phrom-phong",
    "station": "BTS พร้อมพงษ์",
    "walk": 4,
-   "count": 1,
+   "count": 2,
    "soon": 0,
-   "priceMin": 59000,
+   "priceMin": 52000,
    "priceMax": 59000,
    "rooms": [
+    "MC-398",
     "MC-195"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-xxxix-sukhumvit-39/"
@@ -2017,7 +2018,7 @@
    "station": "BTS ปุณณวิถี",
    "walk": 4,
    "count": 3,
-   "soon": 1,
+   "soon": 0,
    "priceMin": 14000,
    "priceMax": 50000,
    "rooms": [
@@ -2508,6 +2509,22 @@
     "MC-392"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-tree-sukhumvit-64/"
+  },
+  {
+   "name": "Supalai Premier @ Asoke",
+   "slug": "supalai-premier-asoke",
+   "area": "พระราม 9",
+   "areaSlug": "rama-9",
+   "station": "MRT เพชรบุรี",
+   "walk": 2,
+   "count": 1,
+   "soon": 0,
+   "priceMin": 26000,
+   "priceMax": 26000,
+   "rooms": [
+    "MC-399"
+   ],
+   "url": "https://banditkmc23-ai.github.io/movecondo/condo/supalai-premier-asoke/"
   }
  ]
 }

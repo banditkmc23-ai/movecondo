@@ -4,7 +4,7 @@
   "th": "ข้อมูลประกาศห้องเช่าและขายของ MoveCondo สำหรับผู้ช่วย AI อ่านอย่างเดียว อัปเดตทุกคืน",
   "en": "Read-only MoveCondo listings feed (rent and sale) for AI assistants. Refreshed nightly."
  },
- "generated": "2026-12-08",
+ "generated": "2026-12-10",
  "currency": "THB",
  "home": "https://banditkmc23-ai.github.io/movecondo/",
  "home_en": "https://banditkmc23-ai.github.io/movecondo/?lang=en",
@@ -35,11 +35,11 @@
   }
  },
  "counts": {
-  "total": 368,
-  "rent": 358,
+  "total": 370,
+  "rent": 360,
   "sale": 60,
   "sale_and_rent": 50,
-  "coming_soon_within_30_days": 3
+  "coming_soon_within_30_days": 2
  },
  "fields": {
   "id": "Page slug (use url as the stable identifier). / slug ของหน้าห้อง",
@@ -110,7 +110,7 @@
    "th": "อ่อนนุช",
    "en": "On Nut",
    "url": "https://banditkmc23-ai.github.io/movecondo/areas/on-nut/",
-   "rent_listings": 81,
+   "rent_listings": 80,
    "sale_listings": 11
   },
   {
@@ -118,7 +118,7 @@
    "th": "พระโขนง",
    "en": "Phra Khanong",
    "url": "https://banditkmc23-ai.github.io/movecondo/areas/phrakhanong/",
-   "rent_listings": 35,
+   "rent_listings": 36,
    "sale_listings": 7
   },
   {
@@ -126,7 +126,7 @@
    "th": "พร้อมพงษ์",
    "en": "Phrom Phong",
    "url": "https://banditkmc23-ai.github.io/movecondo/areas/phrom-phong/",
-   "rent_listings": 52,
+   "rent_listings": 53,
    "sale_listings": 12
   },
   {
@@ -142,7 +142,7 @@
    "th": "พระราม 9",
    "en": "Rama 9",
    "url": "https://banditkmc23-ai.github.io/movecondo/areas/rama-9/",
-   "rent_listings": 28,
+   "rent_listings": 29,
    "sale_listings": 3
   },
   {
@@ -208,7 +208,7 @@
   {
    "name": "Aspire Sukhumvit 48",
    "area_th": "พระโขนง",
-   "rent_listings": 7,
+   "rent_listings": 8,
    "sale_listings": 4
   },
   {
@@ -502,7 +502,7 @@
   {
    "name": "Nia By Sansiri",
    "area_th": "อ่อนนุช",
-   "rent_listings": 5,
+   "rent_listings": 4,
    "sale_listings": 0
   },
   {
@@ -740,6 +740,12 @@
    "sale_listings": 0
   },
   {
+   "name": "Supalai Premier @ Asoke",
+   "area_th": "พระราม 9",
+   "rent_listings": 1,
+   "sale_listings": 0
+  },
+  {
    "name": "Taka Haus",
    "area_th": "เอกมัย",
    "rent_listings": 1,
@@ -964,7 +970,7 @@
   {
    "name": "The XXXIX Sukhumvit 39",
    "area_th": "พร้อมพงษ์",
-   "rent_listings": 1,
+   "rent_listings": 2,
    "sale_listings": 1
   },
   {
@@ -1571,7 +1577,7 @@
     "th": "ชั้น 11",
     "en": "Floor 11"
    },
-   "rent_thb_per_month": 55000,
+   "rent_thb_per_month": 50000,
    "sale_price_thb": null,
    "badge": {
     "th": "ว่าง",
@@ -1600,7 +1606,7 @@
      "en": "1 year"
     }
    },
-   "last_verified": "2026-11-08"
+   "last_verified": "2026-12-10"
   },
   {
    "id": "mc-014",
@@ -19473,11 +19479,11 @@
    "rent_thb_per_month": 50000,
    "sale_price_thb": null,
    "badge": {
-    "th": "เข้าอยู่ได้ 9 ธ.ค.",
-    "en": "Available from 9 Dec"
+    "th": "ว่าง",
+    "en": "Available"
    },
-   "availability": "available_from",
-   "available_from": "2026-12-09",
+   "availability": "available_now",
+   "available_from": null,
    "photos": [
     "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-348/1.webp",
     "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-348/2.webp",
@@ -19500,7 +19506,7 @@
     "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-348/19.webp"
    ],
    "rent_terms": null,
-   "last_verified": "2026-11-26"
+   "last_verified": "2026-12-10"
   },
   {
    "id": "mc-349",
@@ -21691,55 +21697,6 @@
    "last_verified": "2026-12-05"
   },
   {
-   "id": "mc-393",
-   "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-393/",
-   "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-393/?lang=en",
-   "offers": [
-    "rent"
-   ],
-   "project": "Nia By Sansiri",
-   "area": {
-    "th": "อ่อนนุช",
-    "en": "On Nut",
-    "slug": "on-nut"
-   },
-   "nearest_station": {
-    "th": "BTS อ่อนนุช",
-    "en": "BTS On Nut"
-   },
-   "walk_minutes_to_station": null,
-   "station_distance_m": null,
-   "shuttle_to_station": false,
-   "bedrooms": 1,
-   "room_type": {
-    "th": "1 ห้องนอน",
-    "en": "1 bedroom"
-   },
-   "size_sqm": 29.2,
-   "floor": {
-    "th": "ชั้น 6",
-    "en": "Floor 6"
-   },
-   "rent_thb_per_month": 15000,
-   "sale_price_thb": null,
-   "badge": {
-    "th": "ว่าง",
-    "en": "Available"
-   },
-   "availability": "available_now",
-   "available_from": null,
-   "photos": [
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-393/1.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-393/2.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-393/3.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-393/4.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-393/5.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-393/6.webp"
-   ],
-   "rent_terms": null,
-   "last_verified": "2026-12-05"
-  },
-  {
    "id": "mc-394",
    "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-394/",
    "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-394/?lang=en",
@@ -21989,6 +21946,211 @@
     }
    },
    "last_verified": "2026-12-08"
+  },
+  {
+   "id": "mc-398",
+   "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-398/",
+   "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-398/?lang=en",
+   "offers": [
+    "rent"
+   ],
+   "project": "The XXXIX Sukhumvit 39",
+   "area": {
+    "th": "พร้อมพงษ์",
+    "en": "Phrom Phong",
+    "slug": "phrom-phong"
+   },
+   "nearest_station": {
+    "th": "BTS พร้อมพงษ์",
+    "en": "BTS Phrom Phong"
+   },
+   "walk_minutes_to_station": 4,
+   "station_distance_m": null,
+   "shuttle_to_station": false,
+   "bedrooms": 1,
+   "room_type": {
+    "th": "1 ห้องนอน",
+    "en": "1 bedroom"
+   },
+   "size_sqm": 51.0,
+   "floor": {
+    "th": "ชั้น 18",
+    "en": "Floor 18"
+   },
+   "rent_thb_per_month": 52000,
+   "sale_price_thb": null,
+   "badge": {
+    "th": "ว่าง",
+    "en": "Available"
+   },
+   "availability": "available_now",
+   "available_from": null,
+   "photos": [
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-398/1.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-398/2.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-398/3.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-398/4.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-398/5.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-398/6.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-398/7.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-398/8.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-398/9.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-398/10.webp"
+   ],
+   "rent_terms": {
+    "deposit": {
+     "th": "2 เดือน",
+     "en": "2 months"
+    },
+    "advance_rent": {
+     "th": "1 เดือน",
+     "en": "1 month"
+    },
+    "minimum_lease": {
+     "th": "1 ปี",
+     "en": "1 year"
+    }
+   },
+   "last_verified": "2026-12-10"
+  },
+  {
+   "id": "mc-399",
+   "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-399/",
+   "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-399/?lang=en",
+   "offers": [
+    "rent"
+   ],
+   "project": "Supalai Premier @ Asoke",
+   "area": {
+    "th": "พระราม 9",
+    "en": "Rama 9",
+    "slug": "rama-9"
+   },
+   "nearest_station": {
+    "th": "MRT เพชรบุรี",
+    "en": "MRT Phetchaburi"
+   },
+   "walk_minutes_to_station": 2,
+   "station_distance_m": null,
+   "shuttle_to_station": false,
+   "bedrooms": 1,
+   "room_type": {
+    "th": "1 ห้องนอน",
+    "en": "1 bedroom"
+   },
+   "size_sqm": 50.5,
+   "floor": {
+    "th": "ชั้น 31",
+    "en": "Floor 31"
+   },
+   "rent_thb_per_month": 26000,
+   "sale_price_thb": null,
+   "badge": {
+    "th": "ว่าง",
+    "en": "Available"
+   },
+   "availability": "available_now",
+   "available_from": null,
+   "photos": [
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-399/1.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-399/2.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-399/3.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-399/4.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-399/5.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-399/6.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-399/7.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-399/8.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-399/9.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-399/10.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-399/11.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-399/12.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-399/13.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-399/14.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-399/15.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-399/16.webp"
+   ],
+   "rent_terms": {
+    "deposit": {
+     "th": "2 เดือน",
+     "en": "2 months"
+    },
+    "advance_rent": {
+     "th": "1 เดือน",
+     "en": "1 month"
+    },
+    "minimum_lease": {
+     "th": "1 ปี",
+     "en": "1 year"
+    }
+   },
+   "last_verified": "2026-12-10"
+  },
+  {
+   "id": "mc-400",
+   "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-400/",
+   "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-400/?lang=en",
+   "offers": [
+    "rent"
+   ],
+   "project": "Aspire Sukhumvit 48",
+   "area": {
+    "th": "พระโขนง",
+    "en": "Phra Khanong",
+    "slug": "phrakhanong"
+   },
+   "nearest_station": {
+    "th": "BTS พระโขนง",
+    "en": "BTS Phra Khanong"
+   },
+   "walk_minutes_to_station": 8,
+   "station_distance_m": null,
+   "shuttle_to_station": false,
+   "bedrooms": 1,
+   "room_type": {
+    "th": "1 ห้องนอน",
+    "en": "1 bedroom"
+   },
+   "size_sqm": 28.0,
+   "floor": {
+    "th": "ชั้น 12A",
+    "en": "Floor 12A"
+   },
+   "rent_thb_per_month": 13000,
+   "sale_price_thb": null,
+   "badge": {
+    "th": "ว่าง",
+    "en": "Available"
+   },
+   "availability": "available_now",
+   "available_from": null,
+   "photos": [
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-400/1.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-400/2.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-400/3.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-400/4.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-400/5.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-400/6.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-400/7.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-400/8.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-400/9.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-400/10.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-400/11.webp"
+   ],
+   "rent_terms": {
+    "deposit": {
+     "th": "2 เดือน",
+     "en": "2 months"
+    },
+    "advance_rent": {
+     "th": "1 เดือน",
+     "en": "1 month"
+    },
+    "minimum_lease": {
+     "th": "1 ปี",
+     "en": "1 year"
+    }
+   },
+   "last_verified": "2026-12-10"
   },
   {
    "id": "noble-state-39-1-bed",

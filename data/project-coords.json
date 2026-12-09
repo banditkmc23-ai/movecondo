@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-10",
  "projects": {
   "28 Chidlom": {
    "added": "2026-11-28",
@@ -483,6 +483,13 @@
    "lat": 13.684181,
    "lng": 100.607438,
    "source": "OpenStreetMap: Skyrise Avenue Sukhumvit 64, Phra Khanong Tai Subdistrict, Phra Khanong District"
+  },
+  "Supalai Premier @ Asoke": {
+   "added": "2026-12-10",
+   "kind": "project",
+   "lat": 13.747859,
+   "lng": 100.565308,
+   "source": "OpenStreetMap: Supalai Premier Asoke, ซอยเพชรบุรี 38, แขวงบางกะปิ, เขตห้วยขวาง (Nominatim way 340722261)"
   },
   "The Alcove Thonglor 10": {
    "added": "2026-11-28",
