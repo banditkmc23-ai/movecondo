@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T01:30:31+07:00",
+  "generated": "2026-12-11T01:20:51+07:00",
   "rooms": [
     {
       "id": "MC-001",
@@ -7542,18 +7542,18 @@
       "floor": "24",
       "floorRange": "24",
       "floorBand": null,
-      "status": "AVAILABLE",
-      "statusLabel": "ว่าง",
+      "status": "RESERVED",
+      "statusLabel": "จองแล้ว",
       "available": null,
       "pets": false,
-      "lastVerified": "2026-11-17",
+      "lastVerified": "2026-12-11",
       "posted": "2026-11-05",
       "amenities": [
         "เฟอร์นิเจอร์บิลต์อิน",
         "เครื่องใช้ไฟฟ้าครบ"
       ],
-      "description": "ห้อง 1 ห้องนอน ขนาด 28 ตร.ม. ที่ Aspire Sukhumvit 48 ย่านพระโขนง เฟอร์นิเจอร์บิลต์อิน เครื่องใช้ไฟฟ้าครบ",
-      "descriptionEn": "1-bedroom, 28 sq.m. at Aspire Sukhumvit 48, Phra Khanong. Built-in furniture, Appliances included.",
+      "description": "ห้อง 1 ห้องนอน ขนาด 28 ตร.ม. ที่ Aspire Sukhumvit 48 ย่านพระโขนง เฟอร์นิเจอร์บิลต์อิน เครื่องใช้ไฟฟ้าครบ จองแล้ว",
+      "descriptionEn": "1-bedroom, 28 sq.m. at Aspire Sukhumvit 48, Phra Khanong. Built-in furniture, Appliances included. Reserved.",
       "photos": [
         "images/rooms/mc-177/1.webp",
         "images/rooms/mc-177/2.webp",
@@ -7725,11 +7725,11 @@
       "floor": null,
       "floorRange": null,
       "floorBand": null,
-      "status": "OCCUPIED",
-      "statusLabel": "กำลังจะว่าง · ว่าง 11 ธ.ค.",
-      "available": "2026-12-11",
+      "status": "AVAILABLE",
+      "statusLabel": "ว่าง",
+      "available": null,
       "pets": false,
-      "lastVerified": "2026-11-28",
+      "lastVerified": "2026-12-11",
       "posted": "2026-11-05",
       "amenities": [
         "ห้องมุม",
@@ -10854,51 +10854,6 @@
         "images/rooms/mc-267/4.webp",
         "images/rooms/mc-267/5.webp",
         "images/rooms/mc-267/6.webp"
-      ],
-      "unverified": []
-    },
-    {
-      "id": "MC-268",
-      "slug": "mc-268",
-      "project": "Aspire Sukhumvit 48",
-      "area": "พระโขนง",
-      "areaSlug": "phrakhanong",
-      "station": "BTS พระโขนง",
-      "walk": 8,
-      "walkSource": "source stationDist",
-      "lat": 13.710354,
-      "lng": 100.594084,
-      "coordApprox": false,
-      "coordSource": "existing MoveCondo listing (OpenStreetMap)",
-      "price": 15000,
-      "deposit": "2 months",
-      "size": 38.5,
-      "sizeLabel": "38.5 ตร.ม.",
-      "type": "1 ห้องนอน",
-      "beds": "1 ห้องนอน",
-      "floor": "24",
-      "floorRange": "24",
-      "floorBand": null,
-      "status": "AVAILABLE",
-      "statusLabel": "ว่าง",
-      "available": null,
-      "pets": false,
-      "lastVerified": "2026-11-29",
-      "posted": "2026-11-12",
-      "amenities": [
-        "พร้อมเข้าอยู่",
-        "เครื่องใช้ไฟฟ้าครบ"
-      ],
-      "description": "ห้อง 1 ห้องนอน ขนาด 38.5 ตร.ม. ที่ Aspire Sukhumvit 48 ย่านพระโขนง เครื่องใช้ไฟฟ้าครบ",
-      "descriptionEn": "1-bedroom, 38.5 sq.m. at Aspire Sukhumvit 48, Phra Khanong. Appliances included.",
-      "photos": [
-        "images/rooms/mc-268/1.webp",
-        "images/rooms/mc-268/2.webp",
-        "images/rooms/mc-268/3.webp",
-        "images/rooms/mc-268/4.webp",
-        "images/rooms/mc-268/5.webp",
-        "images/rooms/mc-268/6.webp",
-        "images/rooms/mc-268/7.webp"
       ],
       "unverified": []
     },

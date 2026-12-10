@@ -6,7 +6,7 @@
   },
   "home": "https://banditkmc23-ai.github.io/movecondo/",
   "home_en": "https://banditkmc23-ai.github.io/movecondo/?lang=en",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "currency": "THB",
   "contact": {
     "line": "https://line.me/R/ti/p/%40576yhgtz"
@@ -75,7 +75,7 @@
       "th": "พระโขนง",
       "en": "Phra Khanong",
       "url": "https://banditkmc23-ai.github.io/movecondo/areas/phrakhanong/",
-      "rooms": 36
+      "rooms": 35
     },
     {
       "slug": "phrom-phong",
@@ -1164,7 +1164,7 @@
       "url": "https://banditkmc23-ai.github.io/movecondo/condo/aspire-sukhumvit-48/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/aspire-sukhumvit-48/?lang=en",
       "area_th": "พระโขนง",
-      "rooms": 8,
+      "rooms": 7,
       "price_min": 12000,
       "price_max": 16000,
       "station_th": "BTS พระโขนง",
@@ -19039,11 +19039,11 @@
         "th": "1 ปี",
         "en": "1 year"
       },
-      "availability": "available_now",
+      "availability": "reserved",
       "available_from": null,
       "status": {
-        "th": "ว่าง",
-        "en": "Available"
+        "th": "จองแล้ว",
+        "en": "Reserved"
       },
       "move_in": {
         "th": "สอบถามวันเข้าอยู่",
@@ -19063,8 +19063,8 @@
         "note": "Project building location, not a unit."
       },
       "summary": {
-        "th": "ห้อง 1 ห้องนอน ขนาด 28 ตร.ม. ที่ Aspire Sukhumvit 48 ย่านพระโขนง เฟอร์นิเจอร์บิลต์อิน เครื่องใช้ไฟฟ้าครบ",
-        "en": "1-bedroom, 28 sq.m. at Aspire Sukhumvit 48, Phra Khanong. Built-in furniture, Appliances included."
+        "th": "ห้อง 1 ห้องนอน ขนาด 28 ตร.ม. ที่ Aspire Sukhumvit 48 ย่านพระโขนง เฟอร์นิเจอร์บิลต์อิน เครื่องใช้ไฟฟ้าครบ จองแล้ว",
+        "en": "1-bedroom, 28 sq.m. at Aspire Sukhumvit 48, Phra Khanong. Built-in furniture, Appliances included. Reserved."
       },
       "features": [
         {
@@ -19093,7 +19093,7 @@
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-177/5.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-177/6.webp"
       ],
-      "last_verified": "2026-11-17",
+      "last_verified": "2026-12-11",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/aspire-sukhumvit-48/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
@@ -19434,15 +19434,15 @@
       "deposit": null,
       "advance_rent": null,
       "minimum_lease": null,
-      "availability": "available_from",
-      "available_from": "2026-12-11",
+      "availability": "available_now",
+      "available_from": null,
       "status": {
-        "th": "เข้าอยู่ได้ 11 ธ.ค.",
-        "en": "Available from 11 Dec"
+        "th": "ว่าง",
+        "en": "Available"
       },
       "move_in": {
-        "th": "ว่าง 11 ธ.ค. 2569",
-        "en": "Available 11 Dec 2026"
+        "th": "สอบถามวันเข้าอยู่",
+        "en": "Ask for move-in date"
       },
       "nearest_station": {
         "th": "BTS อ่อนนุช",
@@ -19506,7 +19506,7 @@
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-181/11.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-181/12.webp"
       ],
-      "last_verified": "2026-11-28",
+      "last_verified": "2026-12-11",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/the-base-sukhumvit-77/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
@@ -26496,110 +26496,6 @@
       ],
       "last_verified": "2026-12-05",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/the-base-sukhumvit-77/",
-      "contact": {
-        "line": "https://line.me/R/ti/p/%40576yhgtz",
-        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
-      }
-    },
-    {
-      "id": "MC-268",
-      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-268/",
-      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-268/?lang=en",
-      "project": "Aspire Sukhumvit 48",
-      "area": {
-        "th": "พระโขนง",
-        "en": "Phra Khanong",
-        "url": "https://banditkmc23-ai.github.io/movecondo/areas/phrakhanong/"
-      },
-      "type": {
-        "th": "1 ห้องนอน",
-        "en": "1 bedroom"
-      },
-      "bedrooms": 1,
-      "size_sqm": 38.5,
-      "floor": {
-        "th": "ชั้น 24",
-        "en": "Floor 24"
-      },
-      "rent_thb_per_month": 15000,
-      "currency": "THB",
-      "deposit": {
-        "th": "2 เดือน",
-        "en": "2 months"
-      },
-      "advance_rent": {
-        "th": "1 เดือน",
-        "en": "1 month"
-      },
-      "minimum_lease": {
-        "th": "1 ปี",
-        "en": "1 year"
-      },
-      "availability": "available_now",
-      "available_from": null,
-      "status": {
-        "th": "ว่าง",
-        "en": "Available"
-      },
-      "move_in": {
-        "th": "สอบถามวันเข้าอยู่",
-        "en": "Ask for move-in date"
-      },
-      "nearest_station": {
-        "th": "BTS พระโขนง",
-        "en": "BTS Phra Khanong",
-        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-phra-khanong/"
-      },
-      "walk_minutes_to_station": 8,
-      "shuttle_to_station": false,
-      "building_location": {
-        "lat": 13.710354,
-        "lng": 100.594084,
-        "approximate": false,
-        "note": "Project building location, not a unit."
-      },
-      "summary": {
-        "th": "ห้อง 1 ห้องนอน ขนาด 38.5 ตร.ม. ที่ Aspire Sukhumvit 48 ย่านพระโขนง เครื่องใช้ไฟฟ้าครบ",
-        "en": "1-bedroom, 38.5 sq.m. at Aspire Sukhumvit 48, Phra Khanong. Appliances included."
-      },
-      "features": [
-        {
-          "group": {
-            "th": "ไฮไลต์ห้อง",
-            "en": "Room highlights"
-          },
-          "items": [
-            {
-              "th": "พร้อมเข้าอยู่",
-              "en": "Ready to move in"
-            }
-          ]
-        },
-        {
-          "group": {
-            "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า",
-            "en": "Furniture & appliances"
-          },
-          "items": [
-            {
-              "th": "เครื่องใช้ไฟฟ้าครบ",
-              "en": "Appliances included"
-            }
-          ]
-        }
-      ],
-      "petsAllowed": false,
-      "images": [
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-268/1.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-268/2.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-268/3.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-268/4.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-268/5.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-268/6.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-268/7.webp"
-      ],
-      "last_verified": "2026-11-29",
-      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/aspire-sukhumvit-48/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
         "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"

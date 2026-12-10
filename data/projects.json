@@ -495,7 +495,7 @@
    "station": "BTS อ่อนนุช",
    "walk": 6,
    "count": 10,
-   "soon": 1,
+   "soon": 0,
    "priceMin": 12000,
    "priceMax": 26000,
    "rooms": [
@@ -1707,7 +1707,7 @@
    "areaSlug": "phrakhanong",
    "station": "BTS พระโขนง",
    "walk": 7,
-   "count": 8,
+   "count": 7,
    "soon": 0,
    "priceMin": 12000,
    "priceMax": 16000,
@@ -1717,7 +1717,6 @@
     "MC-299",
     "MC-400",
     "MC-170",
-    "MC-268",
     "MC-383",
     "MC-342"
    ],

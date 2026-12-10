@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "count": 22,
   "stations": [
     {
@@ -11,7 +11,7 @@
       "system": "BTS",
       "line_th": "สายสุขุมวิท",
       "count": 71,
-      "soon": 2,
+      "soon": 1,
       "priceMin": 12000,
       "priceMax": 50000,
       "walkMin": 2,
@@ -225,7 +225,7 @@
       "name_en": "Phra Khanong BTS",
       "system": "BTS",
       "line_th": "สายสุขุมวิท",
-      "count": 34,
+      "count": 33,
       "soon": 0,
       "priceMin": 12000,
       "priceMax": 50000,
@@ -254,7 +254,6 @@
         "MC-170",
         "MC-177",
         "MC-400",
-        "MC-268",
         "MC-383",
         "MC-342",
         "MC-315",

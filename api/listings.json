@@ -4,7 +4,7 @@
   "th": "ข้อมูลประกาศห้องเช่าและขายของ MoveCondo สำหรับผู้ช่วย AI อ่านอย่างเดียว อัปเดตทุกคืน",
   "en": "Read-only MoveCondo listings feed (rent and sale) for AI assistants. Refreshed nightly."
  },
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "currency": "THB",
  "home": "https://banditkmc23-ai.github.io/movecondo/",
  "home_en": "https://banditkmc23-ai.github.io/movecondo/?lang=en",
@@ -35,11 +35,11 @@
   }
  },
  "counts": {
-  "total": 370,
-  "rent": 360,
-  "sale": 60,
-  "sale_and_rent": 50,
-  "coming_soon_within_30_days": 2
+  "total": 368,
+  "rent": 358,
+  "sale": 59,
+  "sale_and_rent": 49,
+  "coming_soon_within_30_days": 1
  },
  "fields": {
   "id": "Page slug (use url as the stable identifier). / slug ของหน้าห้อง",
@@ -118,8 +118,8 @@
    "th": "พระโขนง",
    "en": "Phra Khanong",
    "url": "https://banditkmc23-ai.github.io/movecondo/areas/phrakhanong/",
-   "rent_listings": 36,
-   "sale_listings": 7
+   "rent_listings": 34,
+   "sale_listings": 6
   },
   {
    "slug": "phrom-phong",
@@ -208,8 +208,8 @@
   {
    "name": "Aspire Sukhumvit 48",
    "area_th": "พระโขนง",
-   "rent_listings": 8,
-   "sale_listings": 4
+   "rent_listings": 6,
+   "sale_listings": 3
   },
   {
    "name": "Aspire Sukhumvit-Rama 4",
@@ -11023,68 +11023,6 @@
    "last_verified": "2026-11-13"
   },
   {
-   "id": "mc-177",
-   "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-177/",
-   "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-177/?lang=en",
-   "offers": [
-    "rent"
-   ],
-   "project": "Aspire Sukhumvit 48",
-   "area": {
-    "th": "พระโขนง",
-    "en": "Phra Khanong",
-    "slug": "phrakhanong"
-   },
-   "nearest_station": {
-    "th": "BTS พระโขนง",
-    "en": "BTS Phra Khanong"
-   },
-   "walk_minutes_to_station": 8,
-   "station_distance_m": null,
-   "shuttle_to_station": false,
-   "bedrooms": 1,
-   "room_type": {
-    "th": "1 ห้องนอน",
-    "en": "1 bedroom"
-   },
-   "size_sqm": 28.0,
-   "floor": {
-    "th": "ชั้น 24",
-    "en": "Floor 24"
-   },
-   "rent_thb_per_month": 12000,
-   "sale_price_thb": null,
-   "badge": {
-    "th": "ว่าง",
-    "en": "Available"
-   },
-   "availability": "available_now",
-   "available_from": null,
-   "photos": [
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-177/1.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-177/2.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-177/3.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-177/4.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-177/5.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-177/6.webp"
-   ],
-   "rent_terms": {
-    "deposit": {
-     "th": "2 เดือน",
-     "en": "2 months"
-    },
-    "advance_rent": {
-     "th": "1 เดือน",
-     "en": "1 month"
-    },
-    "minimum_lease": {
-     "th": "1 ปี",
-     "en": "1 year"
-    }
-   },
-   "last_verified": "2026-11-17"
-  },
-  {
    "id": "mc-178",
    "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-178/",
    "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-178/?lang=en",
@@ -11284,11 +11222,11 @@
    "rent_thb_per_month": 26000,
    "sale_price_thb": null,
    "badge": {
-    "th": "เข้าอยู่ได้ 11 ธ.ค.",
-    "en": "Available from 11 Dec"
+    "th": "ว่าง",
+    "en": "Available"
    },
-   "availability": "available_from",
-   "available_from": "2026-12-11",
+   "availability": "available_now",
+   "available_from": null,
    "photos": [
     "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-181/1.webp",
     "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-181/2.webp",
@@ -11304,7 +11242,7 @@
     "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-181/12.webp"
    ],
    "rent_terms": null,
-   "last_verified": "2026-11-28"
+   "last_verified": "2026-12-11"
   },
   {
    "id": "mc-182",
@@ -15143,73 +15081,6 @@
     }
    },
    "last_verified": "2026-12-05"
-  },
-  {
-   "id": "mc-268",
-   "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-268/",
-   "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-268/?lang=en",
-   "offers": [
-    "rent",
-    "sale"
-   ],
-   "project": "Aspire Sukhumvit 48",
-   "area": {
-    "th": "พระโขนง",
-    "en": "Phra Khanong",
-    "slug": "phrakhanong"
-   },
-   "nearest_station": {
-    "th": "BTS พระโขนง",
-    "en": "BTS Phra Khanong"
-   },
-   "walk_minutes_to_station": 8,
-   "station_distance_m": 600,
-   "shuttle_to_station": false,
-   "bedrooms": 1,
-   "room_type": {
-    "th": "1 ห้องนอน",
-    "en": "1 bedroom"
-   },
-   "size_sqm": 38.5,
-   "floor": {
-    "th": "ชั้น 24",
-    "en": "Floor 24"
-   },
-   "rent_thb_per_month": 15000,
-   "sale_price_thb": 3100000,
-   "badge": {
-    "th": "ว่าง",
-    "en": "Available"
-   },
-   "availability": "available_now",
-   "available_from": null,
-   "photos": [
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-268/1.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-268/2.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-268/3.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-268/4.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-268/5.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-268/6.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-268/7.webp"
-   ],
-   "rent_terms": {
-    "deposit": {
-     "th": "2 เดือน",
-     "en": "2 months"
-    },
-    "advance_rent": {
-     "th": "1 เดือน",
-     "en": "1 month"
-    },
-    "minimum_lease": {
-     "th": "1 ปี",
-     "en": "1 year"
-    }
-   },
-   "last_verified": "2026-11-29",
-   "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/aspire-sukhumvit-48-1-bed-38-5-sqm/",
-   "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/aspire-sukhumvit-48-1-bed-38-5-sqm/?lang=en",
-   "sale_property_type": "condo"
   },
   {
    "id": "mc-269",
