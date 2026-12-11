@@ -125,9 +125,8 @@
    "count": 15,
    "soon": 1,
    "priceMin": 20000,
-   "priceMax": 26000,
+   "priceMax": 55000,
    "rooms": [
-    "MC-008",
     "MC-327",
     "MC-381",
     "MC-028",
@@ -137,11 +136,12 @@
     "MC-009",
     "MC-121",
     "MC-279",
+    "MC-349",
     "MC-364",
     "MC-041",
     "MC-351",
     "MC-261",
-    "MC-349"
+    "MC-403"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/kawa-haus/"
   },
@@ -152,12 +152,13 @@
    "areaSlug": "on-nut",
    "station": "BTS อ่อนนุช",
    "walk": 13,
-   "count": 4,
+   "count": 5,
    "soon": 0,
    "priceMin": 16000,
    "priceMax": 30000,
    "rooms": [
     "MC-052",
+    "MC-401",
     "MC-012",
     "MC-058",
     "MC-023"
@@ -204,25 +205,6 @@
     "MC-220"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/oka-haus/"
-  },
-  {
-   "name": "Rhythm Ekkamai",
-   "slug": "rhythm-ekkamai",
-   "area": "เอกมัย",
-   "areaSlug": "ekkamai",
-   "station": "BTS เอกมัย",
-   "walk": 4,
-   "count": 4,
-   "soon": 0,
-   "priceMin": 24000,
-   "priceMax": 80000,
-   "rooms": [
-    "MC-015",
-    "MC-156",
-    "MC-155",
-    "MC-289"
-   ],
-   "url": "https://banditkmc23-ai.github.io/movecondo/condo/rhythm-ekkamai/"
   },
   {
    "name": "The Base Park West",
@@ -722,11 +704,12 @@
    "areaSlug": "on-nut",
    "station": "BTS อ่อนนุช",
    "walk": 15,
-   "count": 2,
+   "count": 3,
    "soon": 0,
-   "priceMin": 16000,
+   "priceMin": 15500,
    "priceMax": 16000,
    "rooms": [
+    "MC-402",
     "MC-062",
     "MC-341"
    ],
@@ -1635,6 +1618,24 @@
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/grand-park-view-asoke/"
   },
   {
+   "name": "Rhythm Ekkamai",
+   "slug": "rhythm-ekkamai",
+   "area": "เอกมัย",
+   "areaSlug": "ekkamai",
+   "station": "BTS เอกมัย",
+   "walk": 6,
+   "count": 3,
+   "soon": 0,
+   "priceMin": 38000,
+   "priceMax": 80000,
+   "rooms": [
+    "MC-156",
+    "MC-155",
+    "MC-289"
+   ],
+   "url": "https://banditkmc23-ai.github.io/movecondo/condo/rhythm-ekkamai/"
+  },
+  {
    "name": "The Room Sukhumvit 79",
    "slug": "the-room-sukhumvit-79",
    "area": "อ่อนนุช",
@@ -2524,6 +2525,22 @@
     "MC-399"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/supalai-premier-asoke/"
+  },
+  {
+   "name": "The Fine Bangkok Thonglor-Ekamai",
+   "slug": "the-fine-bangkok-thonglor-ekamai",
+   "area": "เอกมัย",
+   "areaSlug": "ekkamai",
+   "station": "BTS เอกมัย",
+   "walk": null,
+   "count": 1,
+   "soon": 0,
+   "priceMin": 70000,
+   "priceMax": 70000,
+   "rooms": [
+    "MC-404"
+   ],
+   "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-fine-bangkok-thonglor-ekamai/"
   }
  ]
 }
