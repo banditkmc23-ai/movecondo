@@ -6,7 +6,7 @@
     <atom:link href="https://banditkmc23-ai.github.io/movecondo/feed.xml" rel="self" type="application/rss+xml" />
     <description>คอนโดให้เช่าใกล้รถไฟฟ้าในกรุงเทพฯ · Condos for rent near BTS/MRT in Bangkok</description>
     <language>th</language>
-    <lastBuildDate>Fri, 11 Dec 2026 09:00:00 +0700</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 09:00:00 +0700</lastBuildDate>
     <item>
       <title>Aspire Onnut Station · 1 ห้องนอน 34 ตร.ม. · 21,000 บาท/เดือน · ย่านอ่อนนุช</title>
       <link>https://banditkmc23-ai.github.io/movecondo/rooms/mc-001/</link>
@@ -3666,6 +3666,16 @@ Kawa Haus (On Nut): 2 bedrooms, 56.85 sq.m., 55,000 THB/month, Available from 15
       <description>ห้อง 3 ห้องนอน ขนาด 79 ตร.ม. ที่ The Fine Bangkok Thonglor-Ekamai ย่านเอกมัย เฟอร์นิเจอร์ครบ เครื่องใช้ไฟฟ้าครบ · ว่าง · ใกล้ BTS เอกมัย
 The Fine Bangkok Thonglor-Ekamai (Ekkamai): 3 bedrooms, 79 sq.m., 70,000 THB/month, Available, near BTS Ekkamai. 3-bedroom, 79 sq.m. at The Fine Bangkok Thonglor-Ekamai, Ekkamai. Fully furnished, Appliances included.</description>
       <enclosure url="https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-404/1.webp" type="image/webp" length="0" />
+    </item>
+    <item>
+      <title>Mori Haus · 1 ห้องนอน 37 ตร.ม. · 15,500 บาท/เดือน · ย่านอ่อนนุช</title>
+      <link>https://banditkmc23-ai.github.io/movecondo/rooms/mc-405/</link>
+      <guid isPermaLink="true">https://banditkmc23-ai.github.io/movecondo/rooms/mc-405/</guid>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0700</pubDate>
+      <category>อ่อนนุช</category>
+      <description>ห้อง 1 ห้องนอน ขนาด 37 ตร.ม. ที่ Mori Haus ย่านอ่อนนุช พร้อมเข้าอยู่ · ว่าง · เดินประมาณ 18 นาทีถึง BTS อ่อนนุช (มีรถ shuttle)
+Mori Haus (On Nut): 1 bedroom, 37 sq.m., 15,500 THB/month, Available, about 18 min walk to BTS On Nut (shuttle available). 1-bedroom, 37 sq.m. at Mori Haus, On Nut. Ready to move in.</description>
+      <enclosure url="https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-405/1.webp" type="image/webp" length="0" />
     </item>
   </channel>
 </rss>

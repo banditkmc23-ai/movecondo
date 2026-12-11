@@ -4,7 +4,7 @@
   "th": "ข้อมูลประกาศห้องเช่าและขายของ MoveCondo สำหรับผู้ช่วย AI อ่านอย่างเดียว อัปเดตทุกคืน",
   "en": "Read-only MoveCondo listings feed (rent and sale) for AI assistants. Refreshed nightly."
  },
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "currency": "THB",
  "home": "https://banditkmc23-ai.github.io/movecondo/",
  "home_en": "https://banditkmc23-ai.github.io/movecondo/?lang=en",
@@ -35,8 +35,8 @@
   }
  },
  "counts": {
-  "total": 369,
-  "rent": 359,
+  "total": 370,
+  "rent": 360,
   "sale": 59,
   "sale_and_rent": 49,
   "coming_soon_within_30_days": 1
@@ -110,7 +110,7 @@
    "th": "อ่อนนุช",
    "en": "On Nut",
    "url": "https://banditkmc23-ai.github.io/movecondo/areas/on-nut/",
-   "rent_listings": 81,
+   "rent_listings": 82,
    "sale_listings": 11
   },
   {
@@ -490,7 +490,7 @@
   {
    "name": "Mori Haus",
    "area_th": "อ่อนนุช",
-   "rent_listings": 3,
+   "rent_listings": 4,
    "sale_listings": 1
   },
   {
@@ -22090,6 +22090,70 @@
     }
    },
    "last_verified": "2026-12-11"
+  },
+  {
+   "id": "mc-405",
+   "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-405/",
+   "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-405/?lang=en",
+   "offers": [
+    "rent"
+   ],
+   "project": "Mori Haus",
+   "area": {
+    "th": "อ่อนนุช",
+    "en": "On Nut",
+    "slug": "on-nut"
+   },
+   "nearest_station": {
+    "th": "BTS อ่อนนุช",
+    "en": "BTS On Nut"
+   },
+   "walk_minutes_to_station": 18,
+   "station_distance_m": null,
+   "shuttle_to_station": true,
+   "bedrooms": 1,
+   "room_type": {
+    "th": "1 ห้องนอน",
+    "en": "1 bedroom"
+   },
+   "size_sqm": 37.0,
+   "floor": null,
+   "rent_thb_per_month": 15500,
+   "sale_price_thb": null,
+   "badge": {
+    "th": "ว่าง",
+    "en": "Available"
+   },
+   "availability": "available_now",
+   "available_from": null,
+   "photos": [
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-405/1.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-405/2.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-405/3.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-405/4.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-405/5.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-405/6.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-405/7.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-405/8.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-405/9.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-405/10.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-405/11.webp"
+   ],
+   "rent_terms": {
+    "deposit": {
+     "th": "2 เดือน",
+     "en": "2 months"
+    },
+    "advance_rent": {
+     "th": "1 เดือน",
+     "en": "1 month"
+    },
+    "minimum_lease": {
+     "th": "1 ปี",
+     "en": "1 year"
+    }
+   },
+   "last_verified": "2026-12-12"
   },
   {
    "id": "noble-state-39-1-bed",

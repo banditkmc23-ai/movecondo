@@ -6,7 +6,7 @@
   },
   "home": "https://banditkmc23-ai.github.io/movecondo/",
   "home_en": "https://banditkmc23-ai.github.io/movecondo/?lang=en",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "currency": "THB",
   "contact": {
     "line": "https://line.me/R/ti/p/%40576yhgtz"
@@ -68,7 +68,7 @@
       "th": "อ่อนนุช",
       "en": "On Nut",
       "url": "https://banditkmc23-ai.github.io/movecondo/areas/on-nut/",
-      "rooms": 85
+      "rooms": 86
     },
     {
       "slug": "phrakhanong",
@@ -306,8 +306,8 @@
       "url": "https://banditkmc23-ai.github.io/movecondo/condo/mori-haus/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/mori-haus/?lang=en",
       "area_th": "อ่อนนุช",
-      "rooms": 4,
-      "price_min": 24000,
+      "rooms": 5,
+      "price_min": 15500,
       "price_max": 50000,
       "station_th": "BTS อ่อนนุช",
       "walk_min": 18
@@ -38838,6 +38838,111 @@
       ],
       "last_verified": "2026-12-11",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/the-fine-bangkok-thonglor-ekamai/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
+      "id": "MC-405",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-405/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-405/?lang=en",
+      "project": "Mori Haus",
+      "area": {
+        "th": "อ่อนนุช",
+        "en": "On Nut",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/on-nut/"
+      },
+      "type": {
+        "th": "1 ห้องนอน",
+        "en": "1 bedroom"
+      },
+      "bedrooms": 1,
+      "size_sqm": 37.0,
+      "floor": null,
+      "rent_thb_per_month": 15500,
+      "currency": "THB",
+      "deposit": {
+        "th": "2 เดือน",
+        "en": "2 months"
+      },
+      "advance_rent": {
+        "th": "1 เดือน",
+        "en": "1 month"
+      },
+      "minimum_lease": {
+        "th": "1 ปี",
+        "en": "1 year"
+      },
+      "availability": "available_now",
+      "available_from": null,
+      "status": {
+        "th": "ว่าง",
+        "en": "Available"
+      },
+      "move_in": {
+        "th": "พร้อมเข้าอยู่",
+        "en": "Ready to move in"
+      },
+      "nearest_station": {
+        "th": "BTS อ่อนนุช",
+        "en": "BTS On Nut",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-on-nut/"
+      },
+      "walk_minutes_to_station": 18,
+      "shuttle_to_station": true,
+      "building_location": {
+        "lat": 13.7152917,
+        "lng": 100.6029639,
+        "approximate": false,
+        "note": "Project building location, not a unit."
+      },
+      "summary": {
+        "th": "ห้อง 1 ห้องนอน ขนาด 37 ตร.ม. ที่ Mori Haus ย่านอ่อนนุช พร้อมเข้าอยู่",
+        "en": "1-bedroom, 37 sq.m. at Mori Haus, On Nut. Ready to move in."
+      },
+      "features": [
+        {
+          "group": {
+            "th": "ไฮไลต์ห้อง",
+            "en": "Room highlights"
+          },
+          "items": [
+            {
+              "th": "พร้อมเข้าอยู่",
+              "en": "Ready to move in"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "การเดินทางและสถานที่ใกล้",
+            "en": "Getting around & nearby"
+          },
+          "items": [
+            {
+              "th": "มีรถรับ–ส่ง",
+              "en": "Shuttle service"
+            }
+          ]
+        }
+      ],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-405/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-405/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-405/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-405/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-405/5.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-405/6.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-405/7.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-405/8.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-405/9.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-405/10.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-405/11.webp"
+      ],
+      "last_verified": "2026-12-12",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/mori-haus/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
         "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
