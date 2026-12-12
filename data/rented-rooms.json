@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T22:44:22+07:00",
+  "updated": "2026-12-13T01:22:39+07:00",
   "rooms": [
     {
       "id": "MC-007",
@@ -143,6 +143,13 @@
       "markedAt": "2026-11-29T01:29:28+07:00"
     },
     {
+      "id": "MC-375",
+      "slug": "mc-375",
+      "kind": "rented",
+      "restored": false,
+      "markedAt": "2026-12-13T01:22:39+07:00"
+    },
+    {
       "id": "MC-384",
       "slug": "mc-384",
       "kind": "rented",
@@ -162,6 +169,20 @@
       "kind": "rented",
       "restored": false,
       "markedAt": "2026-12-10T01:30:31+07:00"
+    },
+    {
+      "id": "MC-396",
+      "slug": "mc-396",
+      "kind": "rented",
+      "restored": false,
+      "markedAt": "2026-12-13T01:22:39+07:00"
+    },
+    {
+      "id": "MC-405",
+      "slug": "mc-405",
+      "kind": "rented",
+      "restored": false,
+      "markedAt": "2026-12-13T01:22:39+07:00"
     }
   ]
 }

@@ -350,12 +350,11 @@
    "areaSlug": "on-nut",
    "station": "BTS อ่อนนุช",
    "walk": 18,
-   "count": 5,
+   "count": 4,
    "soon": 0,
-   "priceMin": 15500,
+   "priceMin": 24000,
    "priceMax": 50000,
    "rooms": [
-    "MC-405",
     "MC-153",
     "MC-366",
     "MC-318",
@@ -477,13 +476,12 @@
    "areaSlug": "on-nut",
    "station": "BTS อ่อนนุช",
    "walk": 6,
-   "count": 10,
+   "count": 9,
    "soon": 0,
    "priceMin": 12000,
    "priceMax": 26000,
    "rooms": [
     "MC-205",
-    "MC-396",
     "MC-210",
     "MC-040",
     "MC-357",
@@ -2069,11 +2067,12 @@
    "areaSlug": "ekkamai",
    "station": "BTS ทองหล่อ",
    "walk": 14,
-   "count": 3,
+   "count": 4,
    "soon": 0,
-   "priceMin": 37000,
+   "priceMin": 35000,
    "priceMax": 45000,
    "rooms": [
+    "MC-407",
     "MC-269",
     "MC-294",
     "MC-237"
@@ -2223,14 +2222,15 @@
    "slug": "taka-haus",
    "area": "เอกมัย",
    "areaSlug": "ekkamai",
-   "station": null,
+   "station": "BTS เอกมัย",
    "walk": null,
-   "count": 1,
+   "count": 2,
    "soon": 0,
    "priceMin": 20000,
-   "priceMax": 20000,
+   "priceMax": 23000,
    "rooms": [
-    "MC-306"
+    "MC-306",
+    "MC-406"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/taka-haus/"
   },
@@ -2241,12 +2241,11 @@
    "areaSlug": "on-nut",
    "station": "BTS อ่อนนุช",
    "walk": 5,
-   "count": 2,
+   "count": 1,
    "soon": 0,
-   "priceMin": 13000,
+   "priceMin": 23000,
    "priceMax": 23000,
    "rooms": [
-    "MC-375",
     "MC-309"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-tree-onnut-station/"

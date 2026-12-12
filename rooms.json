@@ -6,7 +6,7 @@
   },
   "home": "https://banditkmc23-ai.github.io/movecondo/",
   "home_en": "https://banditkmc23-ai.github.io/movecondo/?lang=en",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "currency": "THB",
   "contact": {
     "line": "https://line.me/R/ti/p/%40576yhgtz"
@@ -54,7 +54,7 @@
       "th": "เอกมัย",
       "en": "Ekkamai",
       "url": "https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/",
-      "rooms": 39
+      "rooms": 41
     },
     {
       "slug": "huai-khwang",
@@ -68,7 +68,7 @@
       "th": "อ่อนนุช",
       "en": "On Nut",
       "url": "https://banditkmc23-ai.github.io/movecondo/areas/on-nut/",
-      "rooms": 86
+      "rooms": 83
     },
     {
       "slug": "phrakhanong",
@@ -306,8 +306,8 @@
       "url": "https://banditkmc23-ai.github.io/movecondo/condo/mori-haus/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/mori-haus/?lang=en",
       "area_th": "อ่อนนุช",
-      "rooms": 5,
-      "price_min": 15500,
+      "rooms": 4,
+      "price_min": 24000,
       "price_max": 50000,
       "station_th": "BTS อ่อนนุช",
       "walk_min": 18
@@ -383,7 +383,7 @@
       "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-base-sukhumvit-77/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/the-base-sukhumvit-77/?lang=en",
       "area_th": "อ่อนนุช",
-      "rooms": 10,
+      "rooms": 9,
       "price_min": 12000,
       "price_max": 26000,
       "station_th": "BTS อ่อนนุช",
@@ -1395,8 +1395,8 @@
       "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-alcove-thonglor-10/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/the-alcove-thonglor-10/?lang=en",
       "area_th": "เอกมัย",
-      "rooms": 3,
-      "price_min": 37000,
+      "rooms": 4,
+      "price_min": 35000,
       "price_max": 45000,
       "station_th": "BTS ทองหล่อ",
       "walk_min": 14
@@ -1494,10 +1494,10 @@
       "url": "https://banditkmc23-ai.github.io/movecondo/condo/taka-haus/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/taka-haus/?lang=en",
       "area_th": "เอกมัย",
-      "rooms": 1,
+      "rooms": 2,
       "price_min": 20000,
-      "price_max": 20000,
-      "station_th": null,
+      "price_max": 23000,
+      "station_th": "BTS เอกมัย",
       "walk_min": null
     },
     {
@@ -1505,8 +1505,8 @@
       "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-tree-onnut-station/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/the-tree-onnut-station/?lang=en",
       "area_th": "อ่อนนุช",
-      "rooms": 2,
-      "price_min": 13000,
+      "rooms": 1,
+      "price_min": 23000,
       "price_max": 23000,
       "station_th": "BTS อ่อนนุช",
       "walk_min": 5
@@ -35982,70 +35982,6 @@
       }
     },
     {
-      "id": "MC-375",
-      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-375/",
-      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-375/?lang=en",
-      "project": "The Tree Onnut Station",
-      "area": {
-        "th": "อ่อนนุช",
-        "en": "On Nut",
-        "url": "https://banditkmc23-ai.github.io/movecondo/areas/on-nut/"
-      },
-      "type": {
-        "th": "1 ห้องนอน",
-        "en": "1 bedroom"
-      },
-      "bedrooms": 1,
-      "size_sqm": 29,
-      "floor": {
-        "th": "ชั้น 4",
-        "en": "Floor 4"
-      },
-      "rent_thb_per_month": 13000,
-      "currency": "THB",
-      "deposit": null,
-      "advance_rent": null,
-      "minimum_lease": null,
-      "availability": "available_now",
-      "available_from": null,
-      "status": {
-        "th": "ว่าง",
-        "en": "Available"
-      },
-      "move_in": {
-        "th": "สอบถามวันเข้าอยู่",
-        "en": "Ask for move-in date"
-      },
-      "nearest_station": {
-        "th": "BTS อ่อนนุช",
-        "en": "BTS On Nut",
-        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-on-nut/"
-      },
-      "walk_minutes_to_station": 5,
-      "shuttle_to_station": false,
-      "building_location": null,
-      "summary": {
-        "th": "ห้อง 1 ห้องนอน ขนาด 29 ตร.ม. ที่ The Tree Onnut Station ย่านอ่อนนุช",
-        "en": "1-bedroom, 29 sq.m. at The Tree Onnut Station, On Nut."
-      },
-      "features": [],
-      "petsAllowed": false,
-      "images": [
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-375/1.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-375/2.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-375/3.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-375/4.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-375/5.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-375/6.webp"
-      ],
-      "last_verified": "2026-12-03",
-      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/the-tree-onnut-station/",
-      "contact": {
-        "line": "https://line.me/R/ti/p/%40576yhgtz",
-        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
-      }
-    },
-    {
       "id": "MC-376",
       "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-376/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-376/?lang=en",
@@ -37723,137 +37659,6 @@
       }
     },
     {
-      "id": "MC-396",
-      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-396/",
-      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-396/?lang=en",
-      "project": "The Base Sukhumvit 77",
-      "area": {
-        "th": "อ่อนนุช",
-        "en": "On Nut",
-        "url": "https://banditkmc23-ai.github.io/movecondo/areas/on-nut/"
-      },
-      "type": {
-        "th": "1 ห้องนอน",
-        "en": "1 bedroom"
-      },
-      "bedrooms": 1,
-      "size_sqm": 31.0,
-      "floor": {
-        "th": "ชั้น 18",
-        "en": "Floor 18"
-      },
-      "rent_thb_per_month": 12000,
-      "currency": "THB",
-      "deposit": {
-        "th": "2 เดือน",
-        "en": "2 months"
-      },
-      "advance_rent": {
-        "th": "1 เดือน",
-        "en": "1 month"
-      },
-      "minimum_lease": {
-        "th": "1 ปี",
-        "en": "1 year"
-      },
-      "availability": "available_now",
-      "available_from": null,
-      "status": {
-        "th": "ว่าง",
-        "en": "Available"
-      },
-      "move_in": {
-        "th": "พร้อมเข้าอยู่",
-        "en": "Ready to move in"
-      },
-      "nearest_station": {
-        "th": "BTS อ่อนนุช",
-        "en": "BTS On Nut",
-        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-on-nut/"
-      },
-      "walk_minutes_to_station": 6,
-      "shuttle_to_station": false,
-      "building_location": {
-        "lat": 13.710999,
-        "lng": 100.602507,
-        "approximate": false,
-        "note": "Project building location, not a unit."
-      },
-      "summary": {
-        "th": "ห้อง 1 ห้องนอน ขนาด 31 ตร.ม. ที่ The Base Sukhumvit 77 ย่านอ่อนนุช หันทิศตะวันออก เครื่องใช้ไฟฟ้าครบ เครื่องซักผ้า พร้อมเข้าอยู่",
-        "en": "1-bedroom, 31 sq.m. at The Base Sukhumvit 77, On Nut. East-facing, Appliances included, Washing machine. Ready to move in."
-      },
-      "features": [
-        {
-          "group": {
-            "th": "ไฮไลต์ห้อง",
-            "en": "Room highlights"
-          },
-          "items": [
-            {
-              "th": "หันทิศตะวันออก",
-              "en": "East-facing"
-            },
-            {
-              "th": "พร้อมเข้าอยู่",
-              "en": "Ready to move in"
-            }
-          ]
-        },
-        {
-          "group": {
-            "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า",
-            "en": "Furniture & appliances"
-          },
-          "items": [
-            {
-              "th": "เครื่องใช้ไฟฟ้าครบ",
-              "en": "Appliances included"
-            },
-            {
-              "th": "เครื่องซักผ้า",
-              "en": "Washing machine"
-            }
-          ]
-        },
-        {
-          "group": {
-            "th": "ส่วนกลางโครงการ",
-            "en": "Building facilities"
-          },
-          "items": [
-            {
-              "th": "สระว่ายน้ำ",
-              "en": "Swimming pool"
-            },
-            {
-              "th": "ฟิตเนส",
-              "en": "Fitness"
-            },
-            {
-              "th": "ที่จอดรถ",
-              "en": "Parking"
-            }
-          ]
-        }
-      ],
-      "petsAllowed": false,
-      "images": [
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-396/1.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-396/2.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-396/3.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-396/4.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-396/5.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-396/6.webp"
-      ],
-      "last_verified": "2026-12-08",
-      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/the-base-sukhumvit-77/",
-      "contact": {
-        "line": "https://line.me/R/ti/p/%40576yhgtz",
-        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
-      }
-    },
-    {
       "id": "MC-397",
       "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-397/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-397/?lang=en",
@@ -38844,23 +38649,115 @@
       }
     },
     {
-      "id": "MC-405",
-      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-405/",
-      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-405/?lang=en",
-      "project": "Mori Haus",
+      "id": "MC-406",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-406/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-406/?lang=en",
+      "project": "Taka Haus",
       "area": {
-        "th": "อ่อนนุช",
-        "en": "On Nut",
-        "url": "https://banditkmc23-ai.github.io/movecondo/areas/on-nut/"
+        "th": "เอกมัย",
+        "en": "Ekkamai",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/"
       },
       "type": {
         "th": "1 ห้องนอน",
         "en": "1 bedroom"
       },
       "bedrooms": 1,
-      "size_sqm": 37.0,
-      "floor": null,
-      "rent_thb_per_month": 15500,
+      "size_sqm": 34.75,
+      "floor": {
+        "th": "ชั้น 4",
+        "en": "Floor 4"
+      },
+      "rent_thb_per_month": 23000,
+      "currency": "THB",
+      "deposit": {
+        "th": "2 เดือน",
+        "en": "2 months"
+      },
+      "advance_rent": {
+        "th": "1 เดือน",
+        "en": "1 month"
+      },
+      "minimum_lease": {
+        "th": "1 ปี",
+        "en": "1 year"
+      },
+      "availability": "available_now",
+      "available_from": null,
+      "status": {
+        "th": "ว่าง",
+        "en": "Available"
+      },
+      "move_in": {
+        "th": "สอบถามวันเข้าอยู่",
+        "en": "Ask for move-in date"
+      },
+      "nearest_station": {
+        "th": "BTS เอกมัย",
+        "en": "BTS Ekkamai",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-ekkamai/"
+      },
+      "walk_minutes_to_station": null,
+      "shuttle_to_station": false,
+      "building_location": null,
+      "summary": {
+        "th": "ห้อง 1 ห้องนอน ขนาด 34.75 ตร.ม. ที่ Taka Haus ย่านเอกมัย",
+        "en": "1-bedroom, 34.75 sq.m. at Taka Haus, Ekkamai."
+      },
+      "features": [
+        {
+          "group": {
+            "th": "การเดินทางและสถานที่ใกล้",
+            "en": "Getting around & nearby"
+          },
+          "items": [
+            {
+              "th": "มีรถรับ–ส่ง",
+              "en": "Shuttle service"
+            }
+          ]
+        }
+      ],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-406/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-406/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-406/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-406/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-406/5.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-406/6.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-406/7.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-406/8.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-406/9.webp"
+      ],
+      "last_verified": "2026-12-13",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/taka-haus/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
+      "id": "MC-407",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-407/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-407/?lang=en",
+      "project": "The Alcove Thonglor 10",
+      "area": {
+        "th": "เอกมัย",
+        "en": "Ekkamai",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/"
+      },
+      "type": {
+        "th": "2 ห้องนอน",
+        "en": "2 bedrooms"
+      },
+      "bedrooms": 2,
+      "size_sqm": 70.0,
+      "floor": {
+        "th": "ชั้น 12",
+        "en": "Floor 12"
+      },
+      "rent_thb_per_month": 35000,
       "currency": "THB",
       "deposit": {
         "th": "2 เดือน",
@@ -38885,21 +38782,21 @@
         "en": "Ready to move in"
       },
       "nearest_station": {
-        "th": "BTS อ่อนนุช",
-        "en": "BTS On Nut",
-        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-on-nut/"
+        "th": "BTS ทองหล่อ",
+        "en": "BTS Thong Lo",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-thong-lo/"
       },
-      "walk_minutes_to_station": 18,
-      "shuttle_to_station": true,
+      "walk_minutes_to_station": 16,
+      "shuttle_to_station": false,
       "building_location": {
-        "lat": 13.7152917,
-        "lng": 100.6029639,
+        "lat": 13.7312446,
+        "lng": 100.5863832,
         "approximate": false,
         "note": "Project building location, not a unit."
       },
       "summary": {
-        "th": "ห้อง 1 ห้องนอน ขนาด 37 ตร.ม. ที่ Mori Haus ย่านอ่อนนุช พร้อมเข้าอยู่",
-        "en": "1-bedroom, 37 sq.m. at Mori Haus, On Nut. Ready to move in."
+        "th": "ห้อง 2 ห้องนอน ขนาด 70 ตร.ม. ที่ The Alcove Thonglor 10 ย่านเอกมัย พร้อมเข้าอยู่",
+        "en": "2-bedroom, 70 sq.m. at The Alcove Thonglor 10, Ekkamai. Ready to move in."
       },
       "features": [
         {
@@ -38916,33 +38813,26 @@
         },
         {
           "group": {
-            "th": "การเดินทางและสถานที่ใกล้",
-            "en": "Getting around & nearby"
+            "th": "ส่วนกลางโครงการ",
+            "en": "Building facilities"
           },
           "items": [
             {
-              "th": "มีรถรับ–ส่ง",
-              "en": "Shuttle service"
+              "th": "ที่จอดรถ",
+              "en": "Parking"
             }
           ]
         }
       ],
       "petsAllowed": false,
       "images": [
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-405/1.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-405/2.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-405/3.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-405/4.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-405/5.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-405/6.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-405/7.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-405/8.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-405/9.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-405/10.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-405/11.webp"
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-407/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-407/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-407/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-407/4.webp"
       ],
-      "last_verified": "2026-12-12",
-      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/mori-haus/",
+      "last_verified": "2026-12-13",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/the-alcove-thonglor-10/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
         "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
