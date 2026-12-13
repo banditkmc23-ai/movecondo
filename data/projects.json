@@ -564,13 +564,14 @@
    "area": "อ่อนนุช",
    "areaSlug": "on-nut",
    "station": "BTS อ่อนนุช",
-   "walk": 4,
-   "count": 2,
+   "walk": 2,
+   "count": 3,
    "soon": 0,
    "priceMin": 19000,
    "priceMax": 40000,
    "rooms": [
     "MC-050",
+    "MC-409",
     "MC-104"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/q-house-sukhumvit-79/"
@@ -2541,6 +2542,22 @@
     "MC-404"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-fine-bangkok-thonglor-ekamai/"
+  },
+  {
+   "name": "15 Sukhumvit Residences",
+   "slug": "15-sukhumvit-residences",
+   "area": "อโศก",
+   "areaSlug": "asoke",
+   "station": "BTS นานา",
+   "walk": 5,
+   "count": 1,
+   "soon": 0,
+   "priceMin": 32000,
+   "priceMax": 32000,
+   "rooms": [
+    "MC-408"
+   ],
+   "url": "https://banditkmc23-ai.github.io/movecondo/condo/15-sukhumvit-residences/"
   }
  ]
 }

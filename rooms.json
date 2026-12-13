@@ -6,7 +6,7 @@
   },
   "home": "https://banditkmc23-ai.github.io/movecondo/",
   "home_en": "https://banditkmc23-ai.github.io/movecondo/?lang=en",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "currency": "THB",
   "contact": {
     "line": "https://line.me/R/ti/p/%40576yhgtz"
@@ -26,7 +26,7 @@
       "th": "อโศก",
       "en": "Asok",
       "url": "https://banditkmc23-ai.github.io/movecondo/areas/asoke/",
-      "rooms": 16
+      "rooms": 17
     },
     {
       "slug": "bangna",
@@ -68,7 +68,7 @@
       "th": "อ่อนนุช",
       "en": "On Nut",
       "url": "https://banditkmc23-ai.github.io/movecondo/areas/on-nut/",
-      "rooms": 83
+      "rooms": 84
     },
     {
       "slug": "phrakhanong",
@@ -438,11 +438,11 @@
       "url": "https://banditkmc23-ai.github.io/movecondo/condo/q-house-sukhumvit-79/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/q-house-sukhumvit-79/?lang=en",
       "area_th": "อ่อนนุช",
-      "rooms": 2,
+      "rooms": 3,
       "price_min": 19000,
       "price_max": 40000,
       "station_th": "BTS อ่อนนุช",
-      "walk_min": 4
+      "walk_min": 2
     },
     {
       "name": "The Crest Sukhumvit 34",
@@ -1708,6 +1708,17 @@
       "price_max": 70000,
       "station_th": "BTS เอกมัย",
       "walk_min": null
+    },
+    {
+      "name": "15 Sukhumvit Residences",
+      "url": "https://banditkmc23-ai.github.io/movecondo/condo/15-sukhumvit-residences/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/15-sukhumvit-residences/?lang=en",
+      "area_th": "อโศก",
+      "rooms": 1,
+      "price_min": 32000,
+      "price_max": 32000,
+      "station_th": "BTS นานา",
+      "walk_min": 5
     }
   ],
   "rooms": [
@@ -2711,9 +2722,12 @@
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-012/2.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-012/3.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-012/4.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-012/5.webp"
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-012/5.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-012/6.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-012/7.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-012/8.webp"
       ],
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-14",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/nia-by-sansiri/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
@@ -38380,9 +38394,10 @@
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-402/4.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-402/5.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-402/6.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-402/7.webp"
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-402/7.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-402/8.webp"
       ],
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-14",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/the-base-park-east/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
@@ -38828,6 +38843,264 @@
       ],
       "last_verified": "2026-12-13",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/the-alcove-thonglor-10/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
+      "id": "MC-408",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-408/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-408/?lang=en",
+      "project": "15 Sukhumvit Residences",
+      "area": {
+        "th": "อโศก",
+        "en": "Asok",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/asoke/"
+      },
+      "type": {
+        "th": "1 ห้องนอน",
+        "en": "1 bedroom"
+      },
+      "bedrooms": 1,
+      "size_sqm": 54.0,
+      "floor": {
+        "th": "ชั้น 14",
+        "en": "Floor 14"
+      },
+      "rent_thb_per_month": 32000,
+      "currency": "THB",
+      "deposit": {
+        "th": "2 เดือน",
+        "en": "2 months"
+      },
+      "advance_rent": {
+        "th": "1 เดือน",
+        "en": "1 month"
+      },
+      "minimum_lease": {
+        "th": "1 ปี",
+        "en": "1 year"
+      },
+      "availability": "available_now",
+      "available_from": null,
+      "status": {
+        "th": "ว่าง",
+        "en": "Available"
+      },
+      "move_in": {
+        "th": "สอบถามวันเข้าอยู่",
+        "en": "Ask for move-in date"
+      },
+      "nearest_station": {
+        "th": "BTS นานา",
+        "en": "BTS Nana",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-nana/"
+      },
+      "walk_minutes_to_station": 5,
+      "shuttle_to_station": false,
+      "building_location": {
+        "lat": 13.7420665,
+        "lng": 100.5581593,
+        "approximate": false,
+        "note": "Project building location, not a unit."
+      },
+      "summary": {
+        "th": "ห้อง 1 ห้องนอน ขนาด 54 ตร.ม. ที่ 15 Sukhumvit Residences ย่านอโศก เฟอร์นิเจอร์ครบ อ่างอาบน้ำ",
+        "en": "1-bedroom, 54 sq.m. at 15 Sukhumvit Residences, Asok. Fully furnished, Bathtub."
+      },
+      "features": [
+        {
+          "group": {
+            "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า",
+            "en": "Furniture & appliances"
+          },
+          "items": [
+            {
+              "th": "เฟอร์นิเจอร์ครบ",
+              "en": "Fully furnished"
+            },
+            {
+              "th": "อ่างอาบน้ำ",
+              "en": "Bathtub"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "ส่วนกลางโครงการ",
+            "en": "Building facilities"
+          },
+          "items": [
+            {
+              "th": "สระว่ายน้ำ",
+              "en": "Swimming pool"
+            },
+            {
+              "th": "ฟิตเนส",
+              "en": "Fitness"
+            },
+            {
+              "th": "ที่จอดรถ",
+              "en": "Parking"
+            }
+          ]
+        }
+      ],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-408/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-408/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-408/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-408/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-408/5.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-408/6.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-408/7.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-408/8.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-408/9.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-408/10.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-408/11.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-408/12.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-408/13.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-408/14.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-408/15.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-408/16.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-408/17.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-408/18.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-408/19.webp"
+      ],
+      "last_verified": "2026-12-14",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/15-sukhumvit-residences/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
+      "id": "MC-409",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-409/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-409/?lang=en",
+      "project": "Q House Sukhumvit 79",
+      "area": {
+        "th": "อ่อนนุช",
+        "en": "On Nut",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/on-nut/"
+      },
+      "type": {
+        "th": "2 ห้องนอน",
+        "en": "2 bedrooms"
+      },
+      "bedrooms": 2,
+      "size_sqm": 45.0,
+      "floor": {
+        "th": "ชั้น 12",
+        "en": "Floor 12"
+      },
+      "rent_thb_per_month": 28000,
+      "currency": "THB",
+      "deposit": {
+        "th": "2 เดือน",
+        "en": "2 months"
+      },
+      "advance_rent": {
+        "th": "1 เดือน",
+        "en": "1 month"
+      },
+      "minimum_lease": {
+        "th": "1 ปี",
+        "en": "1 year"
+      },
+      "availability": "available_now",
+      "available_from": null,
+      "status": {
+        "th": "ว่าง",
+        "en": "Available"
+      },
+      "move_in": {
+        "th": "พร้อมเข้าอยู่",
+        "en": "Ready to move in"
+      },
+      "nearest_station": {
+        "th": "BTS อ่อนนุช",
+        "en": "BTS On Nut",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-on-nut/"
+      },
+      "walk_minutes_to_station": 2,
+      "shuttle_to_station": false,
+      "building_location": {
+        "lat": 13.707598,
+        "lng": 100.600754,
+        "approximate": false,
+        "note": "Project building location, not a unit."
+      },
+      "summary": {
+        "th": "ห้อง 2 ห้องนอน ขนาด 45 ตร.ม. ที่ Q House Sukhumvit 79 ย่านอ่อนนุช วิวสระว่ายน้ำ เฟอร์นิเจอร์ครบ เครื่องซักผ้า พร้อมเข้าอยู่",
+        "en": "2-bedroom, 45 sq.m. at Q House Sukhumvit 79, On Nut. Pool view, Fully furnished, Washing machine. Ready to move in."
+      },
+      "features": [
+        {
+          "group": {
+            "th": "ไฮไลต์ห้อง",
+            "en": "Room highlights"
+          },
+          "items": [
+            {
+              "th": "วิวสระว่ายน้ำ",
+              "en": "Pool view"
+            },
+            {
+              "th": "พร้อมเข้าอยู่",
+              "en": "Ready to move in"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า",
+            "en": "Furniture & appliances"
+          },
+          "items": [
+            {
+              "th": "เฟอร์นิเจอร์ครบ",
+              "en": "Fully furnished"
+            },
+            {
+              "th": "เครื่องซักผ้า",
+              "en": "Washing machine"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "ส่วนกลางโครงการ",
+            "en": "Building facilities"
+          },
+          "items": [
+            {
+              "th": "สระว่ายน้ำ",
+              "en": "Swimming pool"
+            },
+            {
+              "th": "ที่จอดรถ",
+              "en": "Parking"
+            }
+          ]
+        }
+      ],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-409/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-409/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-409/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-409/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-409/5.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-409/6.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-409/7.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-409/8.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-409/9.webp"
+      ],
+      "last_verified": "2026-12-14",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/q-house-sukhumvit-79/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
         "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"

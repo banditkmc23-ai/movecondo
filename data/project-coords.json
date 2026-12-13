@@ -1,6 +1,13 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "projects": {
+  "15 Sukhumvit Residences": {
+   "added": "2026-12-14",
+   "kind": "project",
+   "lat": 13.742066,
+   "lng": 100.558159,
+   "source": "OpenStreetMap: 15 Sukhumvit Residences, 28, ซอยสุขุมวิท 13, Asok, แขวงคลองเตยเหนือ, เขตวัฒนา (Nominatim way 340670160)"
+  },
   "28 Chidlom": {
    "added": "2026-11-28",
    "kind": "project",

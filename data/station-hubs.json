@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13",
+  "generated": "2026-12-14",
   "count": 22,
   "stations": [
     {
@@ -10,7 +10,7 @@
       "name_en": "On Nut BTS",
       "system": "BTS",
       "line_th": "สายสุขุมวิท",
-      "count": 70,
+      "count": 71,
       "soon": 1,
       "priceMin": 12000,
       "priceMax": 55000,
@@ -26,6 +26,7 @@
         "MC-344",
         "MC-006",
         "MC-110",
+        "MC-409",
         "MC-222",
         "MC-312",
         "MC-050",
@@ -456,6 +457,27 @@
       ]
     },
     {
+      "id": "bts-nana",
+      "slug": "bts-nana",
+      "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-nana/",
+      "name_th": "BTS นานา",
+      "name_en": "Nana BTS",
+      "system": "BTS",
+      "line_th": "สายสุขุมวิท",
+      "count": 5,
+      "soon": 0,
+      "priceMin": 25000,
+      "priceMax": 70000,
+      "walkMin": 1,
+      "rooms": [
+        "MC-077",
+        "MC-408",
+        "MC-295",
+        "MC-297",
+        "MC-178"
+      ]
+    },
+    {
       "id": "bts-asok",
       "slug": "bts-asok",
       "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-asok/",
@@ -495,26 +517,6 @@
         "MC-152",
         "MC-305",
         "MC-215"
-      ]
-    },
-    {
-      "id": "bts-nana",
-      "slug": "bts-nana",
-      "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-nana/",
-      "name_th": "BTS นานา",
-      "name_en": "Nana BTS",
-      "system": "BTS",
-      "line_th": "สายสุขุมวิท",
-      "count": 4,
-      "soon": 0,
-      "priceMin": 25000,
-      "priceMax": 70000,
-      "walkMin": 1,
-      "rooms": [
-        "MC-077",
-        "MC-295",
-        "MC-297",
-        "MC-178"
       ]
     },
     {
