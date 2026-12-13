@@ -17,7 +17,7 @@
 - ไฟล์ข้อมูลรวม (เช่า + ขาย) อ่านอย่างเดียว: https://banditkmc23-ai.github.io/movecondo/api/listings.json
 - Combined read-only data feed (rent + sale): https://banditkmc23-ai.github.io/movecondo/api/listings.json
 - ข้อมูลห้องเช่าแบบละเอียด: https://banditkmc23-ai.github.io/movecondo/rooms.json · RSS https://banditkmc23-ai.github.io/movecondo/feed.xml · รายละเอียดทุกห้อง https://banditkmc23-ai.github.io/movecondo/llms-full.txt
-- ประกาศขาย / Sale listings: https://banditkmc23-ai.github.io/movecondo/buy/
+- ประกาศขาย / Sale listings: https://banditkmc23-ai.github.io/movecondo/buy/ (ขายขาด ขายดาวน์ ขายใบจอง · คอนโดและบ้าน / outright resale, down-payment sales, reservation sales · condos and houses; filter with sale_type and sale_property_type; ?saleType=down|reservation&ptype=house on the page)
 - วิธีค้นหา: กรองตามย่าน (areas) สถานีรถไฟฟ้า งบประมาณ จำนวนห้องนอน และวันเข้าอยู่ จากไฟล์ api/listings.json แล้วส่งลิงก์หน้าห้อง (url) ให้ลูกค้า
 - How to search: filter api/listings.json by area, nearest station, budget, bedrooms and move-in date, then give the customer the room page link (url).
 - ห้องเช่า: เฉพาะห้องว่าง และห้องที่จะว่างภายใน 30 วัน (ป้าย "เข้าอยู่ได้ [วันที่]") ไม่รวมห้องที่เช่าแล้วหรือจองแล้ว
@@ -1089,5 +1089,5 @@
 - [Full details of every room / รายละเอียดทุกห้อง](https://banditkmc23-ai.github.io/movecondo/llms-full.txt)
 - [Rooms JSON feed](https://banditkmc23-ai.github.io/movecondo/rooms.json)
 - [Sitemap](https://banditkmc23-ai.github.io/movecondo/sitemap.xml)
-- [For sale / ประกาศขาย](https://banditkmc23-ai.github.io/movecondo/buy/): 59 sale listing(s).
+- [For sale / ประกาศขาย](https://banditkmc23-ai.github.io/movecondo/buy/): 59 sale listing(s) (59 outright, 0 down, 0 reservation); condos and houses; sale types: outright / down-payment (ขายดาวน์) / reservation (ขายใบจอง). No down-payment or reservation listings yet; message LINE to list one or tell us what you need.
 - [Houses / บ้าน](https://banditkmc23-ai.github.io/movecondo/type/house/), [Land / ที่ดิน](https://banditkmc23-ai.github.io/movecondo/type/land/), [Office / ออฟฟิศ](https://banditkmc23-ai.github.io/movecondo/type/office/), [Warehouse / โกดัง](https://banditkmc23-ai.github.io/movecondo/type/warehouse/), [Other / อื่น ๆ](https://banditkmc23-ai.github.io/movecondo/type/other/)

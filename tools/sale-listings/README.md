@@ -54,6 +54,9 @@ Sale listings are data-driven. Do not invent or publish example listings as real
 | `lat`, `lng` | number | พิกัดสำหรับ JSON-LD เท่านั้น ไม่ต้องใส่ถ้าไม่ชัวร์ |
 | `published` | boolean | ถ้าเป็น `false` จะไม่ถูกเผยแพร่ (สำหรับฉบับร่าง) |
 | `status` | string | ค่าเริ่มต้นถือว่าพร้อมเผยแพร่ ค่า `draft` / `sold` / `hidden` จะถูกข้าม |
+| `saleType` | string | `outright` (ขายขาด, ค่าเริ่มต้น) · `down` (ขายดาวน์: เข้ารับช่วงสัญญาและผ่อนดาวน์ต่อ ในโครงการที่ยังสร้างไม่เสร็จ) · `reservation` (ขายใบจอง: โอนสิทธิ์ใบจอง) ใช้ติดป้ายและตัวกรองใน `/buy/` MAX ไม่มีฟิลด์นี้ จึงต้องตั้งเองจากข้อมูลจริงของเจ้าของเท่านั้น |
+| `downPaid`, `downRemaining`, `contractPrice` | integer | บาท ใช้ได้เฉพาะ `saleType` = `down` / `reservation` และต้องเป็นตัวเลขจริง **ห้ามเดา** ถ้าไม่มี ให้เว้นไว้ ระบบจะไม่แสดง `salePrice` คือราคาที่ผู้ขายขอสำหรับสิทธิ์นี้ |
+| `expectedCompletion` | string | `YYYY-MM` หรือ `YYYY-MM-DD` คาดว่าสร้างเสร็จ/โอน ใช้ได้เฉพาะ down / reservation และต้องเป็นข้อมูลจริง |
 | `rentRoomSlug` | string | ใส่เฉพาะเมื่อประกาศขายนี้เป็นห้องเดียวกับประกาศเช่าที่มีอยู่แล้ว เช่น `"mc-001"` ดูหัวข้อด้านล่าง |
 | `saleWithTenant` | boolean | ตั้งเป็น `true` เฉพาะเมื่อขายพร้อมผู้เช่าจริง ระบบจะติดป้าย **ขายพร้อมผู้เช่า** (อังกฤษ: **Sold with tenant**) |
 | `leaseEndDate` | string | วันสิ้นสุดสัญญาเช่าปัจจุบัน `YYYY-MM-DD` ใส่ได้เมื่อ `saleWithTenant` เป็น true และมีวันที่จริง |

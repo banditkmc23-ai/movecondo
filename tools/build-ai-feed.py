@@ -79,6 +79,8 @@ for r in rooms["rooms"]:
     if not any(item["rent_terms"].values()): item["rent_terms"] = None
     out.append(item); rent_by_slug[slug] = item
 
+SALE_BADGE = {"outright": ({"th": "ขาย", "en": "For sale"}), "down": {"th": "ขายดาวน์", "en": "Down-payment sale"}, "reservation": {"th": "ขายใบจอง", "en": "Reservation sale"}}
+DOWN_KEYS = {"downPaid": "down_paid_thb", "downRemaining": "down_remaining_thb", "contractPrice": "contract_price_thb", "expectedCompletion": "expected_completion"}
 sale_count = 0
 for l in sale:
     sale_count += 1
@@ -92,7 +94,10 @@ for l in sale:
         "sale_url": sale_url, "sale_url_en": sale_url + "?lang=en",
         "sale_price_thb": l.get("salePrice"),
         "sale_property_type": l.get("propertyType"),
+        "sale_type": l.get("saleType") or "outright",
     }
+    for _k, _o in DOWN_KEYS.items():
+        if l.get(_k) not in (None, ""): sale_fields[_o] = l[_k]
     if linked:
         linked["offers"] = ["rent", "sale"]
         linked.update(sale_fields)
@@ -118,7 +123,8 @@ for l in sale:
         "sale_price_thb": l.get("salePrice"),
         "sale_url": sale_url, "sale_url_en": sale_url + "?lang=en",
         "sale_property_type": l.get("propertyType"),
-        "badge": {"th": "ขาย", "en": "For sale"},
+        "sale_type": l.get("saleType") or "outright",
+        "badge": SALE_BADGE.get(l.get("saleType") or "outright", SALE_BADGE["outright"]),
         "availability": "for_sale",
         "available_from": None,
         "photos": [BASE + p for p in l.get("photos", [])],
@@ -126,6 +132,8 @@ for l in sale:
         "description": {"th": l.get("descriptionTh"), "en": l.get("descriptionEn")},
         "last_verified": l.get("lastVerified"),
     }
+    for _k, _o in DOWN_KEYS.items():
+        if l.get(_k) not in (None, ""): item[_o] = l[_k]
     out.append(item)
 
 n_rent = sum(1 for x in out if "rent" in x["offers"])
@@ -159,10 +167,15 @@ feed = {
         "deposit": {"th": "2 เดือน", "en": "2 months"},
         "advance_rent": {"th": "1 เดือน", "en": "1 month"},
         "note": {"th": "เงื่อนไขมาตรฐาน เว้นแต่หน้าห้องระบุไว้ต่างจากนี้", "en": "Standard terms unless the room page says otherwise"}},
-    "counts": {"total": len(out), "rent": n_rent, "sale": n_sale, "sale_and_rent": n_dual, "coming_soon_within_30_days": n_soon},
+    "counts": {"total": len(out), "rent": n_rent, "sale": n_sale, "sale_and_rent": n_dual, "coming_soon_within_30_days": n_soon,
+               "sale_by_type": {t: sum(1 for x in out if x.get("sale_type") == t) for t in ("outright", "down", "reservation")},
+               "sale_houses": sum(1 for x in out if x.get("sale_property_type") == "house")},
     "fields": {
         "id": "Page slug (use url as the stable identifier). / slug ของหน้าห้อง",
         "offers": "rent, sale, or both / เช่า ขาย หรือทั้งสอง",
+        "sale_type": "outright (ขายขาด) | down (ขายดาวน์: take over the down-payment contract of a not-yet-completed project) | reservation (ขายใบจอง: take over a booking) / ประเภทการขาย",
+        "sale_property_type": "condo | house / ประเภททรัพย์",
+        "down_paid_thb, down_remaining_thb, contract_price_thb, expected_completion": "Only present on down/reservation sales when the data is real / มีเฉพาะรายการขายดาวน์-ใบจองที่มีข้อมูลจริง",
         "walk_minutes_to_station": "Walking minutes to nearest station as shown on the site / นาทีเดินถึงสถานี",
         "station_distance_m": "Distance to station in metres when known / ระยะถึงสถานี (เมตร)",
         "badge": "ว่าง / Available, or เข้าอยู่ได้ [date] / Available from [date]"},
@@ -185,7 +198,7 @@ section = f"""{MARK_A}
 - ไฟล์ข้อมูลรวม (เช่า + ขาย) อ่านอย่างเดียว: {BASE}api/listings.json
 - Combined read-only data feed (rent + sale): {BASE}api/listings.json
 - ข้อมูลห้องเช่าแบบละเอียด: {BASE}rooms.json · RSS {BASE}feed.xml · รายละเอียดทุกห้อง {BASE}llms-full.txt
-- ประกาศขาย / Sale listings: {BASE}buy/
+- ประกาศขาย / Sale listings: {BASE}buy/ (ขายขาด ขายดาวน์ ขายใบจอง · คอนโดและบ้าน / outright resale, down-payment sales, reservation sales · condos and houses; filter with sale_type and sale_property_type; ?saleType=down|reservation&ptype=house on the page)
 - วิธีค้นหา: กรองตามย่าน (areas) สถานีรถไฟฟ้า งบประมาณ จำนวนห้องนอน และวันเข้าอยู่ จากไฟล์ api/listings.json แล้วส่งลิงก์หน้าห้อง (url) ให้ลูกค้า
 - How to search: filter api/listings.json by area, nearest station, budget, bedrooms and move-in date, then give the customer the room page link (url).
 - ห้องเช่า: เฉพาะห้องว่าง และห้องที่จะว่างภายใน 30 วัน (ป้าย "เข้าอยู่ได้ [วันที่]") ไม่รวมห้องที่เช่าแล้วหรือจองแล้ว

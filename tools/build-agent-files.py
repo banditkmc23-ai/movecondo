@@ -298,7 +298,7 @@ short = head + f"""
 - [Full details of every room / รายละเอียดทุกห้อง]({BASE}llms-full.txt)
 - [Rooms JSON feed]({BASE}rooms.json)
 - [Sitemap]({BASE}sitemap.xml)
-- [For sale / ประกาศขาย]({BASE}buy/): {("currently no sale listings; condos for rent only." if not SALE else str(len(SALE)) + " sale listing(s).")}
+- [For sale / ประกาศขาย]({BASE}buy/): {("currently no sale listings; condos for rent only." if not SALE else str(len(SALE)) + " sale listing(s) (" + ", ".join(f"{sum(1 for x in SALE if (x.get('saleType') or 'outright') == t)} {t}" for t in ("outright", "down", "reservation")) + "); condos and houses; sale types: outright / down-payment (ขายดาวน์) / reservation (ขายใบจอง)." + ("" if any(x.get("saleType") in ("down", "reservation") for x in SALE) else " No down-payment or reservation listings yet; message LINE to list one or tell us what you need."))}
 - [Houses / บ้าน]({BASE}type/house/), [Land / ที่ดิน]({BASE}type/land/), [Office / ออฟฟิศ]({BASE}type/office/), [Warehouse / โกดัง]({BASE}type/warehouse/), [Other / อื่น ๆ]({BASE}type/other/)
 """
 def full_block(r):

@@ -1881,6 +1881,16 @@
     .badge-vacant.badge-sale { background: var(--primary); color: #fff; }
     .badge-vacant.badge-sale-rent { background: var(--primary); color: #fff; }
     .badge-vacant.badge-sale-tenant { background: var(--primary); color: #fff; }
+    .badge-vacant.badge-sale-down, .badge-vacant.badge-sale-reservation { background: var(--primary); color: #fff; }
+    .sale-filters { display: grid; gap: 10px; margin: 6px 0 18px; }
+    .sale-filter-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .sale-filter-label { font-size: 13px; font-weight: 600; color: var(--muted); min-width: 92px; }
+    .sale-filters .chip { cursor: pointer; font-family: inherit; }
+    .sale-filters .chip-n, .home-sale-types .chip-n { margin-left: 6px; font-size: 12px; opacity: .75; font-weight: 400; }
+    .sale-filters .chip.on .chip-n { opacity: .9; }
+    .sale-type-help { margin: 8px 0 12px; padding: 10px 12px; border-radius: var(--radius); background: var(--peach); color: var(--ink); font-size: 14px; }
+    .home-sale-types { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 14px; }
+    .home-sale-types .chip { text-decoration: none; }
     .card-slider .badge-vacant.badge-sale-rent + .badge-vacant,
     .gallery-stage .badge-vacant.badge-sale-rent + .badge-vacant,
     .cover .badge-vacant.badge-sale-rent + .badge-vacant,

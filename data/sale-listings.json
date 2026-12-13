@@ -32,7 +32,8 @@
           "buyerPercent": 50,
           "sellerPercent": 50
         }
-      }
+      },
+      "saleType": "outright"
     },
     {
       "slug": "address-sukhumvit-61-1-bed",
@@ -57,7 +58,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 56.5 ตร.ม. ชั้น 1 ที่ Address Sukhumvit 61 ย่านเอกมัย จุดเด่น: เฟอร์นิเจอร์ครบ",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 56.5 sq.m. on floor 1 at Address Sukhumvit 61 in Ekkamai. Fully furnished.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "aspire-sukhumvit-48-1-bed",
@@ -86,7 +88,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 32 ตร.ม. ชั้น 12A ที่ Aspire Sukhumvit 48 ย่านพระโขนง ใกล้ BTS พระโขนง 600 เมตร จุดเด่น: หันทิศตะวันออก",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 32 sq.m. on floor 12A at Aspire Sukhumvit 48 in Phra Khanong, 600 m from BTS Phra Khanong. East-facing.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "aspire-sukhumvit-48-1-bed-38-5-sqm",
@@ -116,7 +119,8 @@
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 38.5 ตร.ม. ชั้น 24 ที่ Aspire Sukhumvit 48 ย่านพระโขนง ใกล้ BTS พระโขนง 600 เมตร จุดเด่น: เครื่องใช้ไฟฟ้าครบ",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 38.5 sq.m. on floor 24 at Aspire Sukhumvit 48 in Phra Khanong, 600 m from BTS Phra Khanong. Appliances included.",
       "lastVerified": "2026-12-02",
-      "status": "hidden"
+      "status": "hidden",
+      "saleType": "outright"
     },
     {
       "slug": "aspire-sukhumvit-48-2-bed",
@@ -146,7 +150,8 @@
       ],
       "descriptionTh": "คอนโด 2 ห้องนอน 2 ห้องน้ำ ขนาด 53.95 ตร.ม. ชั้น 17 ที่ Aspire Sukhumvit 48 ย่านพระโขนง ใกล้ BTS พระโขนง จุดเด่น: ห้องมุม, หันทิศใต้",
       "descriptionEn": "A 2-bedroom, 2-bathroom condo of 53.95 sq.m. on floor 17 at Aspire Sukhumvit 48 in Phra Khanong, near BTS Phra Khanong. Corner unit, South-facing.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "beatniq-sukhumvit-32-1-bed-57-sqm",
@@ -173,7 +178,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 57 ตร.ม. ชั้น 7 ที่ Beatniq Sukhumvit 32 ย่านทองหล่อ ใกล้ BTS ทองหล่อ",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 57 sq.m. on floor 7 at Beatniq Sukhumvit 32 in Thonglor, near BTS Thong Lo.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "beatniq-sukhumvit-32-1-bed-43-42-sqm",
@@ -202,7 +208,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 43.42 ตร.ม. ชั้น 16 ที่ Beatniq Sukhumvit 32 ย่านทองหล่อ ใกล้ BTS ทองหล่อ จุดเด่น: หันทิศตะวันตก, เฟอร์นิเจอร์บิลต์อิน, เครื่องซักผ้า",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 43.42 sq.m. on floor 16 at Beatniq Sukhumvit 32 in Thonglor, near BTS Thong Lo. West-facing, Built-in furniture, Washing machine.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "beatniq-sukhumvit-32-1-bed-57-57-sqm",
@@ -231,7 +238,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 57.57 ตร.ม. ชั้น 20 ที่ Beatniq Sukhumvit 32 ย่านทองหล่อ ใกล้ BTS ทองหล่อ จุดเด่น: หันทิศใต้, เครื่องใช้ไฟฟ้าครบ, อ่างอาบน้ำ",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 57.57 sq.m. on floor 20 at Beatniq Sukhumvit 32 in Thonglor, near BTS Thong Lo. South-facing, Appliances included, Bathtub.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "blocs-77-1-bed",
@@ -260,7 +268,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 40.5 ตร.ม. ชั้น 27 ที่ Blocs 77 ย่านอ่อนนุช ใกล้ BTS อ่อนนุช",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 40.5 sq.m. on floor 27 at Blocs 77 in On Nut, near BTS On Nut.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "ceil-by-sansiri-1-bed",
@@ -285,7 +294,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน ขนาด 35.31 ตร.ม. ชั้น 6 ที่ Ceil By Sansiri ย่านเอกมัย ใกล้ BTS ทองหล่อ",
       "descriptionEn": "A 1-bedroom condo of 35.31 sq.m. on floor 6 at Ceil By Sansiri in Ekkamai, near BTS Thong Lo.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "chapter-thonglor-25-2-bed",
@@ -311,7 +321,8 @@
       ],
       "descriptionTh": "คอนโด 2 ห้องนอน 1 ห้องน้ำ ขนาด 48 ตร.ม. ชั้น 8 ที่ Chapter Thonglor 25 ย่านทองหล่อ ใกล้ BTS ทองหล่อ จุดเด่น: ห้องมุม, เฟอร์นิเจอร์ครบ, เครื่องใช้ไฟฟ้าครบ",
       "descriptionEn": "A 2-bedroom, 1-bathroom condo of 48 sq.m. on floor 8 at Chapter Thonglor 25 in Thonglor, near BTS Thong Lo. Corner unit, Fully furnished, Appliances included.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "chewathai-residence-asoke-1-bed",
@@ -337,7 +348,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน ขนาด 45 ตร.ม. ชั้น 21 ที่ Chewathai Residence Asoke ย่านพระราม 9 ใกล้ MRT พระราม 9 จุดเด่น: ห้องมุม, วิวสวน",
       "descriptionEn": "A 1-bedroom condo of 45 sq.m. on floor 21 at Chewathai Residence Asoke in Rama 9, near MRT Phra Ram 9. Corner unit, Garden view.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "h-sukhumvit-43-1-bed",
@@ -361,7 +373,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 45 ตร.ม. ชั้น 16 ที่ H Sukhumvit 43 ย่านพร้อมพงษ์ ใกล้ BTS พร้อมพงษ์ จุดเด่น: ห้องมุม",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 45 sq.m. on floor 16 at H Sukhumvit 43 in Phrom Phong, near BTS Phrom Phong. Corner unit.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "house-soi-soonvijai-2-bed",
@@ -385,7 +398,8 @@
       ],
       "descriptionTh": "บ้าน 2 ห้องนอน 3 ห้องน้ำ ขนาด 140 ตร.ม. ที่ House Soi Soonvijai ย่านพระราม 9",
       "descriptionEn": "A 2-bedroom, 3-bathroom house of 140 sq.m. at House Soi Soonvijai in Rama 9.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "ideo-s93-studio",
@@ -407,7 +421,8 @@
       ],
       "descriptionTh": "คอนโด สตูดิโอ ที่ Ideo S93 ย่านอ่อนนุช ใกล้ BTS บางจาก",
       "descriptionEn": "A Studio condo at Ideo S93 in On Nut, near BTS Bang Chak.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "ideo-sukhumvit-93-2-bed",
@@ -434,7 +449,8 @@
       ],
       "descriptionTh": "คอนโด 2 ห้องนอน 2 ห้องน้ำ ขนาด 52 ตร.ม. ชั้น 9 ที่ IDEO Sukhumvit 93 ย่านอ่อนนุช ใกล้ BTS บางจาก จุดเด่น: วิวสระว่ายน้ำ, เฟอร์นิเจอร์บิลต์อิน, อ่างอาบน้ำ, เครื่องซักผ้า",
       "descriptionEn": "A 2-bedroom, 2-bathroom condo of 52 sq.m. on floor 9 at IDEO Sukhumvit 93 in On Nut, near BTS Bang Chak. Pool view, Built-in furniture, Bathtub, Washing machine.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "kawa-haus-1-bed",
@@ -464,7 +480,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 37 ตร.ม. ชั้น 6 ที่ Kawa Haus ย่านอ่อนนุช ใกล้ BTS อ่อนนุช จุดเด่น: ห้องมุม, เฟอร์นิเจอร์ครบ",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 37 sq.m. on floor 6 at Kawa Haus in On Nut, near BTS On Nut. Corner unit, Fully furnished.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "le-luk-condominium-2-bed",
@@ -493,7 +510,8 @@
       ],
       "descriptionTh": "คอนโด 2 ห้องนอน 2 ห้องน้ำ ขนาด 78.16 ตร.ม. ชั้น 9 ที่ Le Luk Condominium ย่านพระโขนง ใกล้ BTS พระโขนง",
       "descriptionEn": "A 2-bedroom, 2-bathroom condo of 78.16 sq.m. on floor 9 at Le Luk Condominium in Phra Khanong, near BTS Phra Khanong.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "life-asoke-hype-1-bed",
@@ -520,7 +538,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 35.5 ตร.ม. ชั้น 16 ที่ Life Asoke Hype ย่านพระราม 9 ใกล้ MRT พระราม 9 จุดเด่น: วิวเมือง",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 35.5 sq.m. on floor 16 at Life Asoke Hype in Rama 9, near MRT Phra Ram 9. City view.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "life-sukhumvit-48-2-bed",
@@ -547,7 +566,8 @@
       ],
       "descriptionTh": "คอนโด 2 ห้องนอน 1 ห้องน้ำ ขนาด 49 ตร.ม. ชั้น 4 ที่ Life Sukhumvit 48 ย่านพระโขนง ใกล้ BTS พระโขนง",
       "descriptionEn": "A 2-bedroom, 1-bathroom condo of 49 sq.m. on floor 4 at Life Sukhumvit 48 in Phra Khanong, near BTS Phra Khanong.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "life-sukhumvit-62-1-bed",
@@ -574,7 +594,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 35 ตร.ม. ชั้น 23 ที่ Life Sukhumvit 62 ย่านอ่อนนุช ใกล้ BTS บางจาก จุดเด่น: หันทิศตะวันออก",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 35 sq.m. on floor 23 at Life Sukhumvit 62 in On Nut, near BTS Bang Chak. East-facing.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "mayfair-place-sukhumvit-50-2-bed",
@@ -601,7 +622,8 @@
       ],
       "descriptionTh": "คอนโด 2 ห้องนอน 1 ห้องน้ำ ขนาด 45 ตร.ม. ชั้น 17 ที่ Mayfair Place Sukhumvit 50 ย่านอ่อนนุช ใกล้ BTS อ่อนนุช จุดเด่น: ห้องมุม",
       "descriptionEn": "A 2-bedroom, 1-bathroom condo of 45 sq.m. on floor 17 at Mayfair Place Sukhumvit 50 in On Nut, near BTS On Nut. Corner unit.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "mori-haus-by-sansiri-1-bed",
@@ -628,7 +650,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 36.04 ตร.ม. ที่ Mori Haus ย่านอ่อนนุช ใกล้ BTS อ่อนนุช จุดเด่น: เฟอร์นิเจอร์ครบ",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 36.04 sq.m. at Mori Haus by Sansiri in On Nut, near BTS On Nut. Fully furnished.",
-      "lastVerified": "2026-12-11"
+      "lastVerified": "2026-12-11",
+      "saleType": "outright"
     },
     {
       "slug": "noble-around-ari-1-bed",
@@ -657,7 +680,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 35 ตร.ม. ชั้น 11 ที่ Noble Around Ari ย่านอารีย์ ใกล้ BTS อารีย์",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 35 sq.m. on floor 11 at Noble Around Ari in Ari, near BTS Ari.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "noble-be19-1-bed",
@@ -685,7 +709,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 50.96 ตร.ม. ชั้น 6 ที่ Noble BE19 ย่านอโศก ใกล้ BTS นานา จุดเด่น: ห้องมุม, อ่างอาบน้ำ, เครื่องซักผ้า, เฟอร์นิเจอร์ครบ",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 50.96 sq.m. on floor 6 at Noble BE19 in Asok, near BTS Nana. Corner unit, Bathtub, Washing machine, Fully furnished.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "noble-ploenchit-1-bed",
@@ -712,7 +737,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 48 ตร.ม. ชั้น 12 ที่ Noble Ploenchit ย่านชิดลม ใกล้ BTS เพลินจิต 10 เมตร จุดเด่น: วิวสระว่ายน้ำ",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 48 sq.m. on floor 12 at Noble Ploenchit in Chit Lom, 10 m from BTS Phloen Chit. Pool view.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "noble-remix-thonglor-2-bed",
@@ -739,7 +765,8 @@
       ],
       "descriptionTh": "คอนโด 2 ห้องนอน 2 ห้องน้ำ ขนาด 96.96 ตร.ม. ชั้น 24 ที่ Noble Remix Thonglor ย่านทองหล่อ ใกล้ BTS ทองหล่อ จุดเด่น: อ่างอาบน้ำ, เครื่องซักผ้า",
       "descriptionEn": "A 2-bedroom, 2-bathroom condo of 96.96 sq.m. on floor 24 at Noble Remix Thonglor in Thonglor, near BTS Thong Lo. Bathtub, Washing machine.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "noble-revo-silom-1-bed",
@@ -766,7 +793,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 33.72 ตร.ม. ชั้น 18 ที่ Noble Revo Silom ย่านสามย่าน-สีลม ใกล้ BTS สุรศักดิ์ จุดเด่น: หันทิศเหนือ",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 33.72 sq.m. on floor 18 at Noble Revo Silom in Sam Yan–Silom, near BTS Surasak. North-facing.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "nusasiri-ekkamai-1-bed",
@@ -795,7 +823,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 38 ตร.ม. ชั้น 21 ที่ Nusasiri Ekkamai ย่านเอกมัย ใกล้ BTS เอกมัย จุดเด่น: หันทิศเหนือ, เครื่องซักผ้า",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 38 sq.m. on floor 21 at Nusasiri Ekkamai in Ekkamai, near BTS Ekkamai. North-facing, Washing machine.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "oka-haus-1-bed",
@@ -822,7 +851,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 34.75 ตร.ม. ชั้น 21 ที่ Oka Haus ย่านทองหล่อ ใกล้ BTS ทองหล่อ จุดเด่น: หันทิศตะวันออก, เฟอร์นิเจอร์ครบ, อ่างอาบน้ำ, เครื่องซักผ้า",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 34.75 sq.m. on floor 21 at Oka Haus in Thonglor, near BTS Thong Lo. East-facing, Fully furnished, Bathtub, Washing machine.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "park-origin-24-phrom-phong-1-bed",
@@ -847,7 +877,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 28.45 ตร.ม. ชั้น 8 ที่ Park Origin 24 Phrom Phong ย่านพร้อมพงษ์ ใกล้ MRT ศูนย์การประชุมแห่งชาติสิริกิติ์",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 28.45 sq.m. on floor 8 at Park Origin 24 Phrom Phong in Phrom Phong, near MRT Queen Sirikit National Convention Centre.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "park-origin-24-phrom-phong-2-bed-55-33-sqm",
@@ -874,7 +905,8 @@
       ],
       "descriptionTh": "คอนโด 2 ห้องนอน 1 ห้องน้ำ ขนาด 55.33 ตร.ม. ชั้น 8 ที่ Park Origin 24 Phrom Phong ย่านพร้อมพงษ์ ใกล้ MRT ศูนย์การประชุมแห่งชาติสิริกิติ์ จุดเด่น: เฟอร์นิเจอร์ครบ",
       "descriptionEn": "A 2-bedroom, 1-bathroom condo of 55.33 sq.m. on floor 8 at Park Origin 24 Phrom Phong in Phrom Phong, near MRT Queen Sirikit National Convention Centre. Fully furnished.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "park-origin-24-phrom-phong-2-bed-55-sqm",
@@ -900,7 +932,8 @@
       ],
       "descriptionTh": "คอนโด 2 ห้องนอน 1 ห้องน้ำ ขนาด 55 ตร.ม. ชั้น 17 ที่ Park Origin 24 Phrom Phong ย่านพร้อมพงษ์ ใกล้ MRT ศูนย์การประชุมแห่งชาติสิริกิติ์",
       "descriptionEn": "A 2-bedroom, 1-bathroom condo of 55 sq.m. on floor 17 at Park Origin 24 Phrom Phong in Phrom Phong, near MRT Queen Sirikit National Convention Centre.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "park-origin-thonglor-2-bed",
@@ -925,7 +958,8 @@
       ],
       "descriptionTh": "คอนโด 2 ห้องนอน 2 ห้องน้ำ ขนาด 68 ตร.ม. ชั้น 51 ที่ Park Origin Thonglor ย่านทองหล่อ",
       "descriptionEn": "A 2-bedroom, 2-bathroom condo of 68 sq.m. on floor 51 at Park Origin Thonglor in Thonglor.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "rhythm-ekkamai-2-bed",
@@ -954,7 +988,8 @@
       ],
       "descriptionTh": "คอนโด 2 ห้องนอน 2 ห้องน้ำ ขนาด 80 ตร.ม. ชั้น 13 ที่ Rhythm Ekkamai ย่านเอกมัย ใกล้ BTS เอกมัย จุดเด่น: ห้องมุม",
       "descriptionEn": "A 2-bedroom, 2-bathroom condo of 80 sq.m. on floor 13 at Rhythm Ekkamai in Ekkamai, near BTS Ekkamai. Corner unit.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "siri-at-sukhumvit-1-bed",
@@ -981,7 +1016,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 51 ตร.ม. ชั้น 21 ที่ Siri At Sukhumvit ย่านทองหล่อ ใกล้ BTS ทองหล่อ",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 51 sq.m. on floor 21 at Siri At Sukhumvit in Thonglor, near BTS Thong Lo.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "taka-haus-1-bed",
@@ -1006,7 +1042,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 34.75 ตร.ม. ชั้น 5 ที่ Taka Haus ย่านเอกมัย จุดเด่น: วิวสระว่ายน้ำ, เครื่องใช้ไฟฟ้าครบ",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 34.75 sq.m. on floor 5 at Taka Haus in Ekkamai. Pool view, Appliances included.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "the-base-park-west-1-bed",
@@ -1035,7 +1072,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 29 ตร.ม. ชั้น 39 ที่ The Base Park West ย่านอ่อนนุช ใกล้ BTS อ่อนนุช",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 29 sq.m. on floor 39 at The Base Park West in On Nut, near BTS On Nut.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "the-base-sukhumvit-50-2-bed",
@@ -1062,7 +1100,8 @@
       ],
       "descriptionTh": "คอนโด 2 ห้องนอน 2 ห้องน้ำ ขนาด 46 ตร.ม. ชั้น 8 ที่ The Base Sukhumvit 50 ย่านอ่อนนุช ใกล้ BTS อ่อนนุช จุดเด่น: วิวสระว่ายน้ำ, หันทิศเหนือ, เครื่องซักผ้า",
       "descriptionEn": "A 2-bedroom, 2-bathroom condo of 46 sq.m. on floor 8 at The Base Sukhumvit 50 in On Nut, near BTS On Nut. Pool view, North-facing, Washing machine.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "the-crest-sukhumvit-34-2-bed",
@@ -1090,7 +1129,8 @@
       ],
       "descriptionTh": "คอนโด 2 ห้องนอน 2 ห้องน้ำ ขนาด 98 ตร.ม. ชั้น 12-13 ที่ The Crest Sukhumvit 34 ย่านทองหล่อ ใกล้ BTS ทองหล่อ 200 เมตร จุดเด่น: ห้องดูเพล็กซ์, เฟอร์นิเจอร์บิลต์อิน, เครื่องใช้ไฟฟ้าครบ",
       "descriptionEn": "A 2-bedroom, 2-bathroom condo of 98 sq.m. on floor 12-13 at The Crest Sukhumvit 34 in Thonglor, 200 m from BTS Thong Lo. Duplex unit, Built-in furniture, Appliances included.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "the-esse-sukhumvit-36-1-bed",
@@ -1116,7 +1156,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 38.5 ตร.ม. ชั้น 17 ที่ The Esse Sukhumvit 36 ย่านทองหล่อ ใกล้ BTS ทองหล่อ จุดเด่น: หันทิศตะวันตก",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 38.5 sq.m. on floor 17 at The Esse Sukhumvit 36 in Thonglor, near BTS Thong Lo. West-facing.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "the-excel-hideaway-sukhumvit-50-2-bed",
@@ -1141,7 +1182,8 @@
       ],
       "descriptionTh": "คอนโด 2 ห้องนอน 2 ห้องน้ำ ขนาด 48.71 ตร.ม. ชั้น 8 ที่ The Excel Hideaway Sukhumvit 50 ย่านอ่อนนุช ใกล้ BTS อ่อนนุช",
       "descriptionEn": "A 2-bedroom, 2-bathroom condo of 48.71 sq.m. on floor 8 at The Excel Hideaway Sukhumvit 50 in On Nut, near BTS On Nut.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "the-lofts-asoke-2-bed",
@@ -1165,7 +1207,8 @@
       ],
       "descriptionTh": "คอนโด 2 ห้องนอน 2 ห้องน้ำ ขนาด 86 ตร.ม. ที่ The Lofts Asoke ย่านอโศก จุดเด่น: วิวเมือง",
       "descriptionEn": "A 2-bedroom, 2-bathroom condo of 86 sq.m. at The Lofts Asoke in Asok. City view.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "the-lumpini-24-1-bed-29-sqm",
@@ -1188,7 +1231,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 29 ตร.ม. ชั้น 30 ที่ The Lumpini 24 ย่านพร้อมพงษ์ ใกล้ BTS พร้อมพงษ์",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 29 sq.m. on floor 30 at The Lumpini 24 in Phrom Phong, near BTS Phrom Phong.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "the-lumpini-24-1-bed-30-5-sqm",
@@ -1214,7 +1258,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน ขนาด 30.5 ตร.ม. ชั้น 24 ที่ The Lumpini 24 ย่านพร้อมพงษ์ ใกล้ BTS พร้อมพงษ์",
       "descriptionEn": "A 1-bedroom condo of 30.5 sq.m. on floor 24 at The Lumpini 24 in Phrom Phong, near BTS Phrom Phong.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "the-lumpini-24-1-bed-55-sqm",
@@ -1240,7 +1285,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน 2 ห้องน้ำ ขนาด 55 ตร.ม. ที่ The Lumpini 24 ย่านพร้อมพงษ์ ใกล้ MRT ศูนย์การประชุมแห่งชาติสิริกิติ์",
       "descriptionEn": "A 1-bedroom, 2-bathroom condo of 55 sq.m. at The Lumpini 24 in Phrom Phong, near MRT Queen Sirikit National Convention Centre.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "the-reserve-sukhumvit-61-1-bed",
@@ -1267,7 +1313,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 50 ตร.ม. ชั้น 3 ที่ The Reserve Sukhumvit 61 ย่านเอกมัย ใกล้ BTS ทองหล่อ จุดเด่น: อ่างอาบน้ำ, เครื่องซักผ้า",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 50 sq.m. on floor 3 at The Reserve Sukhumvit 61 in Ekkamai, near BTS Thong Lo. Bathtub, Washing machine.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "the-room-sukhumvit-62-1-bed",
@@ -1294,7 +1341,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 45 ตร.ม. ชั้น 9 ที่ The Room Sukhumvit 62 ย่านบางนา ใกล้ BTS ปุณณวิถี",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 45 sq.m. on floor 9 at The Room Sukhumvit 62 in Bang Na, near BTS Punnawithi.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "the-teak-sukhumvit-39-2-bed",
@@ -1321,7 +1369,8 @@
       ],
       "descriptionTh": "คอนโด 2 ห้องนอน 2 ห้องน้ำ ขนาด 56.6 ตร.ม. ชั้น 5 ที่ The Teak Sukhumvit 39 ย่านพร้อมพงษ์ ใกล้ BTS พร้อมพงษ์ จุดเด่น: วิวสวน, อ่างอาบน้ำ, เครื่องซักผ้า",
       "descriptionEn": "A 2-bedroom, 2-bathroom condo of 56.6 sq.m. on floor 5 at The Teak Sukhumvit 39 in Phrom Phong, near BTS Phrom Phong. Garden view, Bathtub, Washing machine.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "the-teak-sukhumvit-39-1-bed",
@@ -1351,7 +1400,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 29 ตร.ม. ชั้น 7 ที่ The Teak Sukhumvit 39 ย่านพร้อมพงษ์ ใกล้ BTS พร้อมพงษ์ จุดเด่น: ห้องมุม, เฟอร์นิเจอร์ครบ",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 29 sq.m. on floor 7 at The Teak Sukhumvit 39 in Phrom Phong, near BTS Phrom Phong. Corner unit, Fully furnished.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "the-tree-onnut-station-2-bed",
@@ -1380,7 +1430,8 @@
       ],
       "descriptionTh": "คอนโด 2 ห้องนอน 1 ห้องน้ำ ขนาด 39.58 ตร.ม. ชั้น 7 ที่ The Tree Onnut Station ย่านอ่อนนุช ใกล้ BTS อ่อนนุช จุดเด่น: วิวสระว่ายน้ำ",
       "descriptionEn": "A 2-bedroom, 1-bathroom condo of 39.58 sq.m. on floor 7 at The Tree Onnut Station in On Nut, near BTS On Nut. Pool view.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "the-xxxix-sukhumvit-39-1-bed",
@@ -1407,7 +1458,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 55 ตร.ม. ชั้น 19 ที่ The XXXIX Sukhumvit 39 ย่านพร้อมพงษ์ ใกล้ BTS พร้อมพงษ์ จุดเด่น: ห้องมุม, หันทิศเหนือ",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 55 sq.m. on floor 19 at The XXXIX Sukhumvit 39 in Phrom Phong, near BTS Phrom Phong. Corner unit, North-facing.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "wyne-by-sansiri-1-bed",
@@ -1436,7 +1488,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 30 ตร.ม. ชั้น 17 ที่ Wyne By Sansiri ย่านพระโขนง ใกล้ BTS พระโขนง 350 เมตร",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 30 sq.m. on floor 17 at Wyne By Sansiri in Phra Khanong, 350 m from BTS Phra Khanong.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "xt-ekkamai-1-bed",
@@ -1462,7 +1515,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 30 ตร.ม. ที่ XT Ekkamai ย่านเอกมัย ใกล้ BTS เอกมัย จุดเด่น: วิวเมือง, หันทิศใต้",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 30 sq.m. at XT Ekkamai in Ekkamai, near BTS Ekkamai. City view, South-facing.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "xt-ekkamai-2-bed",
@@ -1491,7 +1545,8 @@
       ],
       "descriptionTh": "คอนโด 2 ห้องนอน 2 ห้องน้ำ ขนาด 53.5 ตร.ม. ชั้น 8 ที่ XT Ekkamai ย่านเอกมัย ใกล้ BTS ทองหล่อ จุดเด่น: ห้องมุม, เฟอร์นิเจอร์ครบ, เครื่องซักผ้า",
       "descriptionEn": "A 2-bedroom, 2-bathroom condo of 53.5 sq.m. on floor 8 at XT Ekkamai in Ekkamai, near BTS Thong Lo. Corner unit, Fully furnished, Washing machine.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "xt-huaikhwang-1-bed",
@@ -1520,7 +1575,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 31 ตร.ม. ชั้น 33 ที่ XT Huaikhwang ย่านห้วยขวาง ใกล้ MRT ห้วยขวาง จุดเด่น: ห้องมุม, เครื่องใช้ไฟฟ้าครบ",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 31 sq.m. on floor 33 at XT Huaikhwang in Huai Khwang, near MRT Huai Khwang. Corner unit, Appliances included.",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-02",
+      "saleType": "outright"
     },
     {
       "slug": "aspire-sukhumvit-48-1-bed-38-33-sqm",
@@ -1549,7 +1605,8 @@
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 38.33 ตร.ม. ชั้น 21 ที่ Aspire Sukhumvit 48 ย่านพระโขนง ใกล้ BTS พระโขนง เฟอร์นิเจอร์ครบ",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 38.33 sq.m. on floor 21 at Aspire Sukhumvit 48 in Phra Khanong, near BTS Phra Khanong. Fully furnished.",
       "lastVerified": "2026-12-05",
-      "rentRoomSlug": "mc-383"
+      "rentRoomSlug": "mc-383",
+      "saleType": "outright"
     },
     {
       "slug": "aspire-sukhumvit-48-1-bed-38-33-sqm-b",
@@ -1579,7 +1636,8 @@
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 38.33 sq.m. on floor 21 at Aspire Sukhumvit 48 in Phra Khanong, near BTS Phra Khanong. Fully furnished.",
       "lastVerified": "2026-12-05",
       "rentRoomSlug": "mc-384",
-      "status": "hidden"
+      "status": "hidden",
+      "saleType": "outright"
     },
     {
       "slug": "aspire-sukhumvit-48-1-bed-38-33-sqm-floor-22",
@@ -1609,7 +1667,8 @@
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 38.33 sq.m. on floor 22 at Aspire Sukhumvit 48 in Phra Khanong, near BTS Phra Khanong. Fully furnished.",
       "lastVerified": "2026-12-05",
       "rentRoomSlug": "mc-385",
-      "status": "hidden"
+      "status": "hidden",
+      "saleType": "outright"
     },
     {
       "slug": "park-origin-24-phrom-phong-1-bed-29-62-sqm",
@@ -1635,7 +1694,8 @@
       ],
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 29.62 ตร.ม. ชั้น 33 ที่ Park Origin 24 Phrom Phong ย่านพร้อมพงษ์ ใกล้ BTS พร้อมพงษ์ หันทิศเหนือ วิว Emporium เฟอร์นิเจอร์ครบ",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 29.62 sq.m. on floor 33 at Park Origin 24 Phrom Phong in Phrom Phong, near BTS Phrom Phong. North-facing, with a view towards Emporium. Fully furnished.",
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-05",
+      "saleType": "outright"
     },
     {
       "slug": "rhythm-ekkamai-estate-2-bed",
@@ -1664,7 +1724,8 @@
       "descriptionTh": "คอนโด 2 ห้องนอน 2 ห้องน้ำ (ดูเพล็กซ์) ขนาด 110 ตร.ม. ชั้น 29 ที่ Rhythm Ekkamai Estate ย่านเอกมัย ใกล้ BTS เอกมัย ห้องมุม ห้องดูเพล็กซ์ วิวไม่มีตึกบัง วิวเมือง หันทิศเหนือ เฟอร์นิเจอร์ครบ",
       "descriptionEn": "A 2-bedroom, 2-bathroom duplex condo of 110 sq.m. on floor 29 at Rhythm Ekkamai Estate in Ekkamai, near BTS Ekkamai. Corner unit, unobstructed city view, north-facing, fully furnished.",
       "lastVerified": "2026-12-05",
-      "rentRoomSlug": "mc-388"
+      "rentRoomSlug": "mc-388",
+      "saleType": "outright"
     },
     {
       "slug": "rhythm-sukhumvit-42-1-bed",
@@ -1693,7 +1754,8 @@
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 48 ตร.ม. ชั้น 12 ที่ Rhythm Sukhumvit 42 ย่านเอกมัย ใกล้ BTS เอกมัย ห้องมุม",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 48 sq.m. on floor 12 at Rhythm Sukhumvit 42 in Ekkamai, near BTS Ekkamai. Corner unit.",
       "lastVerified": "2026-12-05",
-      "rentRoomSlug": "mc-389"
+      "rentRoomSlug": "mc-389",
+      "saleType": "outright"
     }
   ],
   "generated": null

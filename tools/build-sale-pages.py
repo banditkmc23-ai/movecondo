@@ -18,12 +18,25 @@ os.chdir(ROOT)
 
 BASE = "https://banditkmc23-ai.github.io/movecondo/"
 LINE_URL = "https://line.me/R/ti/p/%40576yhgtz"
-ASSET_V = "20261213n1"
+ASSET_V = "20261213n2"
 I18N_CSS_V = "20261112i1"
 CAROUSEL_V = "20261118r4"
 ADS_V = "20261118r4"
 STATS_V = "20261130s1"
 PROPERTY_TYPES = ("condo", "house", "land", "office", "warehouse", "other")
+SALE_TYPES = ("outright", "down", "reservation")
+SALE_TYPE_TH = {"outright": "ขายขาด", "down": "ขายดาวน์", "reservation": "ขายใบจอง"}
+SALE_TYPE_EN = {"outright": "Resale (outright)", "down": "Down-payment sale", "reservation": "Reservation sale"}
+SALE_TYPE_BADGE_EN = {"down": "Down-payment sale", "reservation": "Reservation sale"}
+SALE_TYPE_HELP_TH = {
+    "down": "ผู้ซื้อเข้ารับช่วงสัญญาจองซื้อและผ่อนดาวน์ต่อจากเจ้าของเดิม สำหรับโครงการที่ยังสร้างไม่เสร็จ",
+    "reservation": "ผู้ซื้อรับโอนสิทธิ์ใบจองซื้อ ก่อนทำสัญญาจะซื้อจะขายกับโครงการ",
+}
+SALE_TYPE_HELP_EN = {
+    "down": "The buyer takes over the purchase contract and keeps paying the instalments of the original buyer, for a project not yet completed.",
+    "reservation": "The buyer takes over the reservation (booking) right, before the sale-and-purchase contract is signed with the developer.",
+}
+DOWN_FIELDS = ("downPaid", "downRemaining", "contractPrice", "expectedCompletion")
 TYPE_TH = {"condo": "คอนโด", "house": "บ้าน", "land": "ที่ดิน", "office": "ออฟฟิศ", "warehouse": "โกดัง", "other": "อื่น ๆ"}
 TYPE_EN = {"condo": "Condo", "house": "House", "land": "Land", "office": "Office", "warehouse": "Warehouse", "other": "Other"}
 TYPE_SCHEMA = {
@@ -173,6 +186,9 @@ def is_dual(l):
 def sale_badge_html(l):
     if l.get("saleWithTenant"):
         return '<span class="badge-vacant badge-sale-tenant"><span class="t-th">ขายพร้อมผู้เช่า</span><span class="t-en">Sold with tenant</span></span>'
+    if l.get("saleType") in ("down", "reservation"):
+        st = l["saleType"]
+        return f'<span class="badge-vacant badge-sale badge-sale-{st}"><span class="t-th">{SALE_TYPE_TH[st]}</span><span class="t-en">{SALE_TYPE_BADGE_EN[st]}</span></span>'
     if is_dual(l):
         return dual_badge_html()
     return '<span class="badge-vacant badge-sale">ขาย</span>'
@@ -420,9 +436,33 @@ def load_listings():
                 errors.append(f"{loc}.bedrooms must be an integer (0 = studio)"); beds = None
         else:
             beds = None
+        stype = l.get("saleType") or "outright"
+        if stype not in SALE_TYPES:
+            errors.append(f"{loc}.saleType must be one of {SALE_TYPES} (got {stype!r})"); stype = "outright"
+        down_vals = {}
+        for dk in DOWN_FIELDS:
+            dv = l.get(dk)
+            if dv in (None, ""):
+                continue
+            if stype == "outright":
+                errors.append(f"{loc}.{dk} is only for saleType down/reservation"); continue
+            if dk == "expectedCompletion":
+                if not re.fullmatch(r"\d{4}-\d{2}(-\d{2})?", str(dv)):
+                    errors.append(f"{loc}.expectedCompletion must be YYYY-MM or YYYY-MM-DD")
+                else:
+                    down_vals[dk] = str(dv)
+            else:
+                try:
+                    iv = int(dv)
+                    if iv < 0:
+                        raise ValueError
+                    down_vals[dk] = iv
+                except (TypeError, ValueError):
+                    errors.append(f"{loc}.{dk} must be a non-negative integer (THB)")
         row = {
             "slug": slug,
             "propertyType": ptype,
+            "saleType": stype,
             "project": str(l["project"]).strip() if l.get("project") else "",
             "area": str(l.get("area") or "").strip(),
             "areaSlug": str(l.get("areaSlug") or "").strip() or None,
@@ -452,6 +492,7 @@ def load_listings():
         for field in ("project", "area", "descriptionTh", "descriptionEn", "floor", "station"):
             if row.get(field):
                 errors.extend(f"{loc}.{field}: forbidden {pat} in {ctx!r}" for pat, ctx in ((e[1], e[2]) for e in scan_forbidden(row[field], field)))
+        row.update(down_vals)
         row["rentRoomSlug"] = None
         row["rentPrice"] = None
         rs = l.get("rentRoomSlug")
@@ -490,7 +531,7 @@ def load_listings():
     return out
 
 def public_fields(l):
-    keys = ("slug", "propertyType", "project", "area", "areaSlug", "station", "stationDistanceM", "bedrooms", "size", "salePrice", "floor", "rentRoomSlug", "rentPrice", "photos", "saleWithTenant", "leaseEndDate", "currentRentPerMonth")
+    keys = ("slug", "propertyType", "saleType", "downPaid", "downRemaining", "contractPrice", "expectedCompletion", "project", "area", "areaSlug", "station", "stationDistanceM", "bedrooms", "size", "salePrice", "floor", "rentRoomSlug", "rentPrice", "photos", "saleWithTenant", "leaseEndDate", "currentRentPerMonth")
     out = {k: l[k] for k in keys if l.get(k) not in (None, "", False, [])}
     return out
 
@@ -663,8 +704,11 @@ def card_html(l, rel):
         size_label(l["size"], "en"),
         dist_label(l["stationDistanceM"], l.get("stationEn") or l["station"], "en"),
     ] if x)
-    hay = " ".join(str(x) for x in [l["project"], l["area"], l.get("areaEn"), l["station"], l.get("stationEn"), l["propertyType"], l["floor"], l["size"], l["bedrooms"]] if x)
-    return f'''  <article class="card" data-sale-card data-search="{esc(hay)}" data-type="{esc(l["propertyType"])}">
+    hay = " ".join(str(x) for x in [l["project"], l["area"], l.get("areaEn"), l["station"], l.get("stationEn"), l["propertyType"], l["floor"], l["size"], l["bedrooms"], SALE_TYPE_TH[l["saleType"]], SALE_TYPE_EN[l["saleType"]], TYPE_TH[l["propertyType"]]] if x)
+    if l["propertyType"] != "condo":
+        meta_th = TYPE_TH[l["propertyType"]] + " · " + meta_th
+        meta_en = TYPE_EN[l["propertyType"]] + " · " + meta_en
+    return f'''  <article class="card" data-sale-card data-search="{esc(hay)}" data-type="{esc(l["propertyType"])}" data-sale-type="{esc(l["saleType"])}">
 <div class="card-slider" data-card-slider>
   <a class="card-track" draggable="false" href="{href}" aria-label="ดูประกาศขาย {esc(l["project"])}">{slides}</a>
   {sale_badge_html(l)}
@@ -681,30 +725,79 @@ def card_html(l, rel):
 def filter_script():
     return '''    <script>
     (function(){
-      var q = (new URLSearchParams(location.search).get("q")||"").trim().toLowerCase();
+      var params = new URLSearchParams(location.search);
+      var q = (params.get("q")||"").trim().toLowerCase();
       var cards = document.querySelectorAll("[data-sale-card]");
       if(!cards.length) return;
-      var shown = 0;
-      cards.forEach(function(c){
-        var hay = (c.getAttribute("data-search")||"").toLowerCase();
-        var on = !q || hay.indexOf(q) !== -1;
-        c.hidden = !on;
-        if(on) shown++;
-      });
+      var st = params.get("saleType") || "all";
+      var pt = params.get("ptype") || "all";
       var empty = document.querySelector("[data-sale-none]");
-      var grid = document.querySelector("[data-sale-grid]");
+      var grid = document.querySelector("[data-sale-grid] .grid");
       var count = document.querySelector("[data-sale-count]");
-      if(grid) grid.hidden = shown === 0;
-      if(empty) empty.hidden = shown !== 0;
-      if(count && q){
-        count.innerHTML = shown
-          ? '<span class="t-th">พบ '+shown+' ประกาศขาย</span><span class="t-en">'+shown+' sale listing'+(shown===1?"":"s")+'</span>'
-          : '<span class="t-th">ไม่พบประกาศขายสำหรับ «'+count.getAttribute("data-q")+'»</span><span class="t-en">No sale listings match “'+count.getAttribute("data-q")+'”</span>';
+      var chips = document.querySelectorAll("[data-sale-filters] [data-sale-filter]");
+      var msgs = {
+        down: ["ยังไม่มีรายการขายดาวน์","No down-payment sales listed yet","หากคุณมีสิทธิ์ผ่อนดาวน์ที่อยากขายต่อ หรืออยากได้ห้องขายดาวน์ ทัก LINE เพื่อฝากขายหรือแจ้งความต้องการได้เลย","If you have a down-payment position to sell, or want to buy one, message us on LINE to list it or tell us what you need."],
+        reservation: ["ยังไม่มีรายการขายใบจอง","No reservation sales listed yet","หากคุณมีใบจองที่อยากขายต่อ หรืออยากได้ใบจอง ทัก LINE เพื่อฝากขายหรือแจ้งความต้องการได้เลย","If you have a reservation to resell, or want to buy one, message us on LINE to list it or tell us what you need."],
+        other: ["ไม่พบประกาศที่ตรงกับตัวกรอง","No listings match these filters","ลองเปลี่ยนตัวกรอง หรือทัก LINE เพื่อแจ้งความต้องการ เราจะช่วยหาให้","Try other filters, or message us on LINE with what you need and we will look for it."]
+      };
+      function apply(){
+        var shown = 0;
+        cards.forEach(function(c){
+          var hay = (c.getAttribute("data-search")||"").toLowerCase();
+          var on = (!q || hay.indexOf(q) !== -1)
+            && (st === "all" || c.getAttribute("data-sale-type") === st)
+            && (pt === "all" || c.getAttribute("data-type") === pt);
+          c.hidden = !on;
+          if(on) shown++;
+        });
+        if(grid) grid.hidden = shown === 0;
+        if(empty){
+          empty.hidden = shown !== 0;
+          if(shown === 0){
+            var m = (!q && (st === "down" || st === "reservation") && pt === "all") ? msgs[st] : msgs.other;
+            var h = empty.querySelector("[data-none-h]"), l = empty.querySelector("[data-none-lead]");
+            if(q){
+              if(h) h.innerHTML = '<span class="t-th">ไม่พบประกาศขายที่ตรงกับคำค้นหา</span><span class="t-en">No sale listings match your search</span>';
+              if(l) l.hidden = true;
+            } else {
+              if(h) h.innerHTML = '<span class="t-th">'+m[0]+'</span><span class="t-en">'+m[1]+'</span>';
+              if(l){ l.hidden = false; l.innerHTML = '<span class="t-th">'+m[2]+'</span><span class="t-en">'+m[3]+'</span>'; }
+            }
+          }
+        }
+        if(count){
+          var filtered = q || st !== "all" || pt !== "all";
+          if(q){
+            count.innerHTML = shown
+              ? '<span class="t-th">พบ '+shown+' ประกาศขาย</span><span class="t-en">'+shown+' sale listing'+(shown===1?"":"s")+'</span>'
+              : '<span class="t-th">ไม่พบประกาศขายสำหรับ «'+count.getAttribute("data-q")+'»</span><span class="t-en">No sale listings match “'+count.getAttribute("data-q")+'”</span>';
+          } else if(filtered){
+            count.innerHTML = '<span class="t-th">'+shown+' ประกาศขาย</span><span class="t-en">'+shown+' sale listing'+(shown===1?"":"s")+'</span>';
+          }
+        }
+        chips.forEach(function(b){
+          var f = b.getAttribute("data-sale-filter"), v = b.getAttribute("data-value");
+          var on = (f === "saleType" ? st : pt) === v;
+          b.classList.toggle("on", on); b.setAttribute("aria-pressed", on ? "true" : "false");
+        });
       }
+      chips.forEach(function(b){
+        b.addEventListener("click", function(){
+          var f = b.getAttribute("data-sale-filter"), v = b.getAttribute("data-value");
+          if(f === "saleType") st = v; else pt = v;
+          var u = new URLSearchParams(location.search);
+          if(st === "all") u.delete("saleType"); else u.set("saleType", st);
+          if(pt === "all") u.delete("ptype"); else u.set("ptype", pt);
+          var qs = u.toString();
+          try { history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash); } catch(e){}
+          apply();
+        });
+      });
+      apply();
     })();
     </script>'''
 
-def listings_section(listings, rel, eyebrow_th, eyebrow_en, h2_th, h2_en, empty_html):
+def listings_section(listings, rel, eyebrow_th, eyebrow_en, h2_th, h2_en, empty_html, filters_html=""):
     if not listings:
         return empty_html
     cards = "\n".join(card_html(l, rel) for l in listings)
@@ -717,13 +810,15 @@ def listings_section(listings, rel, eyebrow_th, eyebrow_en, h2_th, h2_en, empty_
           <p data-sale-count data-q="">{n} <span class="t-th">ประกาศขาย</span><span class="t-en">sale listing{"s" if n != 1 else ""}</span></p>
         </div>
       </div>
+      {filters_html}
       <div class="grid">
 {cards}
       </div>
     </div>
     <div class="empty-listing" data-sale-none hidden>
       <div class="empty-listing-icon">{TYPE_ICONS["other"]}</div>
-      <h2><span class="t-th">ไม่พบประกาศขายที่ตรงกับคำค้นหา</span><span class="t-en">No sale listings match your search</span></h2>
+      <h2 data-none-h><span class="t-th">ไม่พบประกาศขายที่ตรงกับคำค้นหา</span><span class="t-en">No sale listings match your search</span></h2>
+      <p class="lead" data-none-lead hidden></p>
       <div class="empty-listing-actions">
         <a class="btn btn-lg btn-ghost" href="{rel}buy/"><span class="t-th">ดูประกาศขายทั้งหมด</span><span class="t-en">See all sale listings</span></a>
         <a class="btn btn-lg btn-line" href="{LINE_URL}" target="_blank" rel="noopener noreferrer">{LINE_SVG} <span class="t-th">ทัก LINE เพื่อลงประกาศ</span><span class="t-en">Message us on LINE to list a property</span></a>
@@ -731,18 +826,36 @@ def listings_section(listings, rel, eyebrow_th, eyebrow_en, h2_th, h2_en, empty_
     </div>
 {filter_script()}'''
 
+def filter_bar_html(listings):
+    def cnt(key, val):
+        return sum(1 for x in listings if x[key] == val)
+    def chip(f, v, th, en, n):
+        return (f'<button type="button" class="chip{" on" if v == "all" else ""}" data-sale-filter="{f}" data-value="{v}" aria-pressed="{"true" if v == "all" else "false"}">'
+                f'<span class="t-th">{th}</span><span class="t-en">{en}</span> <span class="chip-n">{n}</span></button>')
+    n = len(listings)
+    st = "".join([chip("saleType", "all", "ทั้งหมด", "All", n)] + [chip("saleType", k, SALE_TYPE_TH[k], {"outright": "Resale", "down": "Down-payment", "reservation": "Reservation"}[k], cnt("saleType", k)) for k in SALE_TYPES])
+    pt = "".join([chip("ptype", "all", "ทั้งหมด", "All", n)] + [chip("ptype", k, TYPE_TH[k], TYPE_EN[k], cnt("propertyType", k)) for k in ("condo", "house")])
+    return (
+        '<div class="sale-filters" data-sale-filters>'
+        '<div class="sale-filter-row" role="group" aria-label="ประเภทการขาย / Sale type">'
+        '<span class="sale-filter-label"><span class="t-th">ประเภทการขาย</span><span class="t-en">Sale type</span></span>' + st + '</div>'
+        '<div class="sale-filter-row" role="group" aria-label="ประเภททรัพย์ / Property type">'
+        '<span class="sale-filter-label"><span class="t-th">ประเภททรัพย์</span><span class="t-en">Property</span></span>' + pt + '</div>'
+        '</div>'
+    )
+
 def buy_index(listings):
     rel = "../"
     path = "buy/"
-    title = "ขายคอนโดมือสอง ใกล้ BTS / MRT กรุงเทพฯ | MoveCondo"
-    desc = "ขายคอนโดมือสองใกล้ BTS / MRT ในกรุงเทพฯ บ้าน ที่ดิน บอกค่าโอนชัดเจน ทักไลน์ได้เลย" if listings else "ตอนนี้ MoveCondo ยังไม่มีประกาศขายคอนโดมือสอง หากมีคอนโด บ้าน หรือที่ดินที่อยากลงขาย ทัก LINE ได้เลย"
-    crumbs = f"""    <nav class="crumbs" aria-label="เส้นทาง"><a href="{rel}"><span class="t-th">หน้าแรก</span><span class="t-en">Home</span></a> <span aria-hidden="true">/</span> <span><span class="t-th">ขายคอนโด</span><span class="t-en">Condos for sale</span></span></nav>"""
+    title = "ขายคอนโด บ้าน ขายดาวน์ ขายใบจอง ใกล้ BTS / MRT กรุงเทพฯ | MoveCondo"
+    desc = "ประกาศขายคอนโดและบ้านใกล้ BTS / MRT ในกรุงเทพฯ ทั้งขายขาด ขายดาวน์ และขายใบจอง ทักไลน์ได้เลย" if listings else "ตอนนี้ MoveCondo ยังไม่มีประกาศขายคอนโดมือสอง หากมีคอนโด บ้าน หรือที่ดินที่อยากลงขาย ทัก LINE ได้เลย"
+    crumbs = f"""    <nav class="crumbs" aria-label="เส้นทาง"><a href="{rel}"><span class="t-th">หน้าแรก</span><span class="t-en">Home</span></a> <span aria-hidden="true">/</span> <span><span class="t-th">ขายคอนโด / บ้าน</span><span class="t-en">Condos &amp; houses for sale</span></span></nav>"""
     intro = (
         '    <header class="page-intro">'
-        '<h1><span class="t-th">ขายคอนโด ใกล้ <span class="hero-transit">BTS / MRT</span></span><span class="t-en">Condos for sale near <span class="hero-transit">BTS / MRT</span></span><br>'
-        '<em class="hero-phrase"><span class="t-th">คอนโดมือสอง บ้าน ที่ดิน</span><span class="t-en">Resale condos, houses, land</span></em></h1>'
-        '<p class="lead"><span class="t-th">ประกาศขายคอนโดมือสองในกรุงเทพฯ บอกค่าโอนชัดเจน ทักไลน์ได้เลย</span>'
-        '<span class="t-en">Resale condo listings in Bangkok with clear transfer costs…</span></p>'
+        '<h1><span class="t-th">ขายคอนโดและบ้าน ใกล้ <span class="hero-transit">BTS / MRT</span></span><span class="t-en">Condos &amp; houses for sale near <span class="hero-transit">BTS / MRT</span></span><br>'
+        '<em class="hero-phrase"><span class="t-th">ขายขาด ขายดาวน์ ขายใบจอง</span><span class="t-en">Resale, down-payment and reservation sales</span></em></h1>'
+        '<p class="lead"><span class="t-th">ประกาศขายคอนโดและบ้านในกรุงเทพฯ ทั้งขายขาด ขายดาวน์ และขายใบจอง บอกค่าโอนชัดเจน ทักไลน์ได้เลย</span>'
+        '<span class="t-en">Condo and house listings in Bangkok: outright resale, down-payment sales and reservation sales, with clear transfer costs.</span></p>'
         '</header>\n'
     )
     cats = type_cats_nav(rel, intent="buy", current="condo")
@@ -753,12 +866,12 @@ def buy_index(listings):
         rel, icon="condo",
     )
     body = crumbs + "\n" + intro + "    " + cats + "\n" + listings_section(
-        listings, rel, "ประกาศขาย", "For sale", "ประกาศขาย", "For sale", empty
+        listings, rel, "ประกาศขาย", "For sale", "ประกาศขาย", "For sale", empty, filters_html=filter_bar_html(listings)
     )
     jsonld = {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
-        "name": "ขายคอนโดมือสอง ใกล้ BTS / MRT กรุงเทพฯ | MoveCondo",
+        "name": "ขายคอนโด บ้าน ขายดาวน์ ขายใบจอง ใกล้ BTS / MRT กรุงเทพฯ | MoveCondo",
         "url": BASE + path,
         "description": desc,
         "numberOfItems": len(listings),
@@ -852,6 +965,8 @@ def offer_ld(l):
         obj["floorLevel"] = str(l["floor"])
     if l.get("lat") and l.get("lng"):
         obj["geo"] = {"@type": "GeoCoordinates", "latitude": l["lat"], "longitude": l["lng"]}
+    if l.get("saleType") in ("down", "reservation"):
+        obj["additionalProperty"] = [{"@type": "PropertyValue", "name": "ประเภทการขาย", "value": SALE_TYPE_TH[l["saleType"]]}]
     if is_dual(l):
         rent_url = BASE + f"rooms/{l['rentRoomSlug']}/"
         obj["offers"] = [obj["offers"], {
@@ -885,7 +1000,12 @@ def detail_page(l):
     path = f"buy/{l['slug']}/"
     meta_th = " · ".join(x for x in [f"ย่าน{l['area']}" if l["area"] else None, beds_label(l["bedrooms"], "th"), size_label(l["size"], "th"), dist_label(l["stationDistanceM"], l["station"], "th")] if x)
     meta_en = " · ".join(x for x in [l.get("areaEn") or l["area"], beds_label(l["bedrooms"], "en"), size_label(l["size"], "en"), dist_label(l["stationDistanceM"], l.get("stationEn") or l["station"], "en")] if x)
-    if is_dual(l):
+    stype = l["saleType"]
+    if stype in ("down", "reservation"):
+        word = SALE_TYPE_TH[stype]
+        title = f"{l['project']} {word} {money(l['salePrice'])} | MoveCondo"
+        desc = " · ".join(x for x in [l["project"], word, money(l["salePrice"]), meta_th] if x)
+    elif is_dual(l):
         title = f"{l['project']} ขาย / เช่า {money(l['salePrice'])} · {int(l['rentPrice']):,} บาท/เดือน | MoveCondo"
         desc = " · ".join(x for x in [l["project"], "ขาย / เช่า", money(l["salePrice"]), f"{int(l['rentPrice']):,} บาท/เดือน", meta_th] if x)
     else:
@@ -903,6 +1023,19 @@ def detail_page(l):
     )
     facts = []
     facts.append(('<span class="t-th">ประเภท</span><span class="t-en">Type</span>', f'<span class="t-th">{TYPE_TH[l["propertyType"]]}</span><span class="t-en">{TYPE_EN[l["propertyType"]]}</span>'))
+    facts.append(('<span class="t-th">ประเภทการขาย</span><span class="t-en">Sale type</span>', f'<span class="t-th">{SALE_TYPE_TH[stype]}</span><span class="t-en">{SALE_TYPE_EN[stype]}</span>'))
+    for key, lth, len_ in (("contractPrice", "ราคาตามสัญญา", "Contract price"), ("downPaid", "ชำระดาวน์แล้ว", "Down payment paid"), ("downRemaining", "ดาวน์คงเหลือ", "Remaining down payment")):
+        if l.get(key) is not None:
+            facts.append((f'<span class="t-th">{lth}</span><span class="t-en">{len_}</span>', f'<span class="t-th">{money(l[key])}</span><span class="t-en">{money(l[key])}</span>'))
+    if l.get("expectedCompletion"):
+        ec = str(l["expectedCompletion"])
+        try:
+            d_ = datetime.strptime(ec[:7], "%Y-%m")
+            ec_th = f"{THAI_MONTHS[d_.month-1]} {d_.year + 543}"
+            ec_en = d_.strftime("%b %Y")
+        except ValueError:
+            ec_th = ec_en = ec
+        facts.append(('<span class="t-th">คาดว่าสร้างเสร็จ / โอน</span><span class="t-en">Expected completion</span>', f'<span class="t-th">{ec_th}</span><span class="t-en">{ec_en}</span>'))
     if beds_label(l["bedrooms"], "th"):
         facts.append(('<span class="t-th">แบบห้อง</span><span class="t-en">Layout</span>', f'<span class="t-th">{beds_label(l["bedrooms"], "th")}</span><span class="t-en">{beds_label(l["bedrooms"], "en")}</span>'))
     if size_label(l["size"], "th"):
@@ -925,6 +1058,7 @@ def detail_page(l):
     if l.get("saleWithTenant") and l.get("leaseEndDate"):
         facts.append(('<span class="t-th">สัญญาเช่าถึง</span><span class="t-en">Lease ends</span>', esc(l["leaseEndDate"])))
     facts_html = "".join(f"<div><span>{a}</span><b>{b}</b></div>" for a, b in facts)
+    sale_help = (f'<p class="sale-type-help"><span class="t-th">{SALE_TYPE_HELP_TH[stype]}</span><span class="t-en">{SALE_TYPE_HELP_EN[stype]}</span></p>' if stype in SALE_TYPE_HELP_TH else "")
     updated_th = thai_date(l["lastVerified"])
     updated_en = en_date(l["lastVerified"])
     updated = f'<p class="room-facts-updated"><span class="t-th">ข้อมูลล่าสุด {updated_th}</span><span class="t-en">Last verified {updated_en}</span></p>' if updated_th else ""
@@ -953,6 +1087,7 @@ def detail_page(l):
         <section class="detail-more" id="details">
           <h2 class="detail-heading"><span class="t-th">รายละเอียด</span><span class="t-en">Detail</span></h2>
           <p class="detail-summary"><span class="t-th">{esc(l["descriptionTh"])}</span><span class="t-en">{esc(l["descriptionEn"])}</span></p>
+          {sale_help}
           <div class="room-facts">{facts_html}</div>
           {updated}
           {transfer_costs_html(l)}

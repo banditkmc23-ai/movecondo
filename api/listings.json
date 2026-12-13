@@ -39,11 +39,20 @@
   "rent": 359,
   "sale": 59,
   "sale_and_rent": 49,
-  "coming_soon_within_30_days": 1
+  "coming_soon_within_30_days": 1,
+  "sale_by_type": {
+   "outright": 59,
+   "down": 0,
+   "reservation": 0
+  },
+  "sale_houses": 1
  },
  "fields": {
   "id": "Page slug (use url as the stable identifier). / slug ของหน้าห้อง",
   "offers": "rent, sale, or both / เช่า ขาย หรือทั้งสอง",
+  "sale_type": "outright (ขายขาด) | down (ขายดาวน์: take over the down-payment contract of a not-yet-completed project) | reservation (ขายใบจอง: take over a booking) / ประเภทการขาย",
+  "sale_property_type": "condo | house / ประเภททรัพย์",
+  "down_paid_thb, down_remaining_thb, contract_price_thb, expected_completion": "Only present on down/reservation sales when the data is real / มีเฉพาะรายการขายดาวน์-ใบจองที่มีข้อมูลจริง",
   "walk_minutes_to_station": "Walking minutes to nearest station as shown on the site / นาทีเดินถึงสถานี",
   "station_distance_m": "Distance to station in metres when known / ระยะถึงสถานี (เมตร)",
   "badge": "ว่าง / Available, or เข้าอยู่ได้ [date] / Available from [date]"
@@ -2365,7 +2374,8 @@
    "last_verified": "2026-11-13",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/chapter-thonglor-25-2-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/chapter-thonglor-25-2-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-030",
@@ -3737,7 +3747,8 @@
    "last_verified": "2026-11-13",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/the-crest-sukhumvit-34-2-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/the-crest-sukhumvit-34-2-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-054",
@@ -3784,7 +3795,8 @@
    "last_verified": "2026-11-13",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/house-soi-soonvijai-2-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/house-soi-soonvijai-2-bed/?lang=en",
-   "sale_property_type": "house"
+   "sale_property_type": "house",
+   "sale_type": "outright"
   },
   {
    "id": "mc-055",
@@ -3912,7 +3924,8 @@
    "last_verified": "2026-11-13",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/life-asoke-hype-1-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/life-asoke-hype-1-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-057",
@@ -3974,7 +3987,8 @@
    "last_verified": "2026-11-13",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/the-lumpini-24-1-bed-29-sqm/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/the-lumpini-24-1-bed-29-sqm/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-058",
@@ -4160,7 +4174,8 @@
    "last_verified": "2026-11-13",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/chewathai-residence-asoke-1-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/chewathai-residence-asoke-1-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-061",
@@ -5008,7 +5023,8 @@
    "last_verified": "2026-11-13",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/xt-ekkamai-1-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/xt-ekkamai-1-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-075",
@@ -5255,7 +5271,8 @@
    "last_verified": "2026-11-13",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/ceil-by-sansiri-1-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/ceil-by-sansiri-1-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-079",
@@ -5731,7 +5748,8 @@
    "last_verified": "2026-11-13",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/the-lofts-asoke-2-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/the-lofts-asoke-2-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-088",
@@ -5920,7 +5938,8 @@
    "last_verified": "2026-11-13",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/park-origin-24-phrom-phong-2-bed-55-sqm/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/park-origin-24-phrom-phong-2-bed-55-sqm/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-091",
@@ -6342,7 +6361,8 @@
    "last_verified": "2026-11-13",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/the-esse-sukhumvit-36-1-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/the-esse-sukhumvit-36-1-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-098",
@@ -6591,7 +6611,8 @@
    "last_verified": "2026-11-13",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/the-base-sukhumvit-50-2-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/the-base-sukhumvit-50-2-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-102",
@@ -6960,7 +6981,8 @@
    "last_verified": "2026-11-13",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/noble-revo-silom-1-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/noble-revo-silom-1-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-108",
@@ -7025,7 +7047,8 @@
    "last_verified": "2026-11-13",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/noble-ploenchit-1-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/noble-ploenchit-1-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-109",
@@ -7510,7 +7533,8 @@
    "last_verified": "2026-11-13",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/the-reserve-sukhumvit-61-1-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/the-reserve-sukhumvit-61-1-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-117",
@@ -8052,7 +8076,8 @@
    "last_verified": "2026-11-13",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/the-lumpini-24-1-bed-30-5-sqm/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/the-lumpini-24-1-bed-30-5-sqm/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-126",
@@ -8235,7 +8260,8 @@
    "last_verified": "2026-11-13",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/beatniq-sukhumvit-32-1-bed-57-sqm/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/beatniq-sukhumvit-32-1-bed-57-sqm/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-129",
@@ -8301,7 +8327,8 @@
    "last_verified": "2026-11-13",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/life-sukhumvit-62-1-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/life-sukhumvit-62-1-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-130",
@@ -8426,7 +8453,8 @@
    "last_verified": "2026-11-13",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/address-sukhumvit-61-1-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/address-sukhumvit-61-1-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-132",
@@ -8550,7 +8578,8 @@
    "last_verified": "2026-11-13",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/the-lumpini-24-1-bed-55-sqm/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/the-lumpini-24-1-bed-55-sqm/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-134",
@@ -8740,7 +8769,8 @@
    "last_verified": "2026-11-13",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/siri-at-sukhumvit-1-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/siri-at-sukhumvit-1-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-137",
@@ -10274,7 +10304,8 @@
    "last_verified": "2026-11-13",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/noble-remix-thonglor-2-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/noble-remix-thonglor-2-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-166",
@@ -11500,7 +11531,8 @@
    "last_verified": "2026-11-13",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/ideo-s93-studio/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/ideo-s93-studio/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-189",
@@ -11720,7 +11752,8 @@
    "last_verified": "2026-11-13",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/the-teak-sukhumvit-39-2-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/the-teak-sukhumvit-39-2-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-193",
@@ -11884,7 +11917,8 @@
    "last_verified": "2026-11-13",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/the-xxxix-sukhumvit-39-1-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/the-xxxix-sukhumvit-39-1-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-196",
@@ -12279,7 +12313,8 @@
    "last_verified": "2026-11-13",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/mayfair-place-sukhumvit-50-2-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/mayfair-place-sukhumvit-50-2-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-204",
@@ -12444,7 +12479,8 @@
    "last_verified": "2026-11-13",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/the-room-sukhumvit-62-1-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/the-room-sukhumvit-62-1-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-208",
@@ -12510,7 +12546,8 @@
    "last_verified": "2026-11-13",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/ideo-sukhumvit-93-2-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/ideo-sukhumvit-93-2-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-209",
@@ -12784,7 +12821,8 @@
    "last_verified": "2026-11-13",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/life-sukhumvit-48-2-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/life-sukhumvit-48-2-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-215",
@@ -13888,7 +13926,8 @@
    "last_verified": "2026-11-13",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/park-origin-thonglor-2-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/park-origin-thonglor-2-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-235",
@@ -15283,7 +15322,8 @@
    "last_verified": "2026-11-19",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/h-sukhumvit-43-1-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/h-sukhumvit-43-1-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-276",
@@ -15590,7 +15630,8 @@
    "last_verified": "2026-11-19",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/le-luk-condominium-2-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/le-luk-condominium-2-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-282",
@@ -15851,7 +15892,8 @@
    "last_verified": "2026-11-19",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/blocs-77-1-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/blocs-77-1-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-287",
@@ -15966,7 +16008,8 @@
    "last_verified": "2026-11-20",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/rhythm-ekkamai-2-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/rhythm-ekkamai-2-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-290",
@@ -16622,7 +16665,8 @@
    "last_verified": "2026-11-21",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/xt-ekkamai-2-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/xt-ekkamai-2-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-302",
@@ -16681,7 +16725,8 @@
    "last_verified": "2026-11-21",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/beatniq-sukhumvit-32-1-bed-43-42-sqm/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/beatniq-sukhumvit-32-1-bed-43-42-sqm/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-303",
@@ -16889,7 +16934,8 @@
    "last_verified": "2026-11-25",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/taka-haus-1-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/taka-haus-1-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-307",
@@ -17013,7 +17059,8 @@
    "last_verified": "2026-11-22",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/beatniq-sukhumvit-32-1-bed-57-57-sqm/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/beatniq-sukhumvit-32-1-bed-57-57-sqm/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-309",
@@ -17076,7 +17123,8 @@
    "last_verified": "2026-11-22",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/the-tree-onnut-station-2-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/the-tree-onnut-station-2-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-310",
@@ -17338,7 +17386,8 @@
    "last_verified": "2026-11-23",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/xt-huaikhwang-1-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/xt-huaikhwang-1-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-314",
@@ -18351,7 +18400,8 @@
    "last_verified": "2026-11-25",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/nusasiri-ekkamai-1-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/nusasiri-ekkamai-1-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-334",
@@ -18547,7 +18597,8 @@
    "last_verified": "2026-11-25",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/oka-haus-1-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/oka-haus-1-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-337",
@@ -18870,7 +18921,8 @@
    "last_verified": "2026-12-03",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/aspire-sukhumvit-48-1-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/aspire-sukhumvit-48-1-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-343",
@@ -19930,7 +19982,8 @@
    "last_verified": "2026-11-28",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/wyne-by-sansiri-1-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/wyne-by-sansiri-1-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-367",
@@ -20103,7 +20156,8 @@
    "last_verified": "2026-12-03",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/noble-around-ari-1-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/noble-around-ari-1-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-370",
@@ -20328,7 +20382,8 @@
    "last_verified": "2026-12-01",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/the-base-park-west-1-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/the-base-park-west-1-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-374",
@@ -20850,7 +20905,8 @@
    "last_verified": "2026-12-07",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/aspire-sukhumvit-48-1-bed-38-33-sqm/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/aspire-sukhumvit-48-1-bed-38-33-sqm/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-386",
@@ -21070,7 +21126,8 @@
    "last_verified": "2026-12-03",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/rhythm-ekkamai-estate-2-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/rhythm-ekkamai-estate-2-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-389",
@@ -21145,7 +21202,8 @@
    "last_verified": "2026-12-04",
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/rhythm-sukhumvit-42-1-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/rhythm-sukhumvit-42-1-bed/?lang=en",
-   "sale_property_type": "condo"
+   "sale_property_type": "condo",
+   "sale_type": "outright"
   },
   {
    "id": "mc-390",
@@ -22140,6 +22198,7 @@
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/noble-state-39-1-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/noble-state-39-1-bed/?lang=en",
    "sale_property_type": "condo",
+   "sale_type": "outright",
    "badge": {
     "th": "ขาย",
     "en": "For sale"
@@ -22197,6 +22256,7 @@
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/aspire-sukhumvit-48-2-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/aspire-sukhumvit-48-2-bed/?lang=en",
    "sale_property_type": "condo",
+   "sale_type": "outright",
    "badge": {
     "th": "ขาย",
     "en": "For sale"
@@ -22257,6 +22317,7 @@
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/kawa-haus-1-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/kawa-haus-1-bed/?lang=en",
    "sale_property_type": "condo",
+   "sale_type": "outright",
    "badge": {
     "th": "ขาย",
     "en": "For sale"
@@ -22314,6 +22375,7 @@
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/mori-haus-by-sansiri-1-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/mori-haus-by-sansiri-1-bed/?lang=en",
    "sale_property_type": "condo",
+   "sale_type": "outright",
    "badge": {
     "th": "ขาย",
     "en": "For sale"
@@ -22372,6 +22434,7 @@
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/noble-be19-1-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/noble-be19-1-bed/?lang=en",
    "sale_property_type": "condo",
+   "sale_type": "outright",
    "badge": {
     "th": "ขาย",
     "en": "For sale"
@@ -22430,6 +22493,7 @@
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/park-origin-24-phrom-phong-1-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/park-origin-24-phrom-phong-1-bed/?lang=en",
    "sale_property_type": "condo",
+   "sale_type": "outright",
    "badge": {
     "th": "ขาย",
     "en": "For sale"
@@ -22485,6 +22549,7 @@
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/park-origin-24-phrom-phong-2-bed-55-33-sqm/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/park-origin-24-phrom-phong-2-bed-55-33-sqm/?lang=en",
    "sale_property_type": "condo",
+   "sale_type": "outright",
    "badge": {
     "th": "ขาย",
     "en": "For sale"
@@ -22542,6 +22607,7 @@
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/the-excel-hideaway-sukhumvit-50-2-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/the-excel-hideaway-sukhumvit-50-2-bed/?lang=en",
    "sale_property_type": "condo",
+   "sale_type": "outright",
    "badge": {
     "th": "ขาย",
     "en": "For sale"
@@ -22597,6 +22663,7 @@
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/the-teak-sukhumvit-39-1-bed/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/the-teak-sukhumvit-39-1-bed/?lang=en",
    "sale_property_type": "condo",
+   "sale_type": "outright",
    "badge": {
     "th": "ขาย",
     "en": "For sale"
@@ -22657,6 +22724,7 @@
    "sale_url": "https://banditkmc23-ai.github.io/movecondo/buy/park-origin-24-phrom-phong-1-bed-29-62-sqm/",
    "sale_url_en": "https://banditkmc23-ai.github.io/movecondo/buy/park-origin-24-phrom-phong-1-bed-29-62-sqm/?lang=en",
    "sale_property_type": "condo",
+   "sale_type": "outright",
    "badge": {
     "th": "ขาย",
     "en": "For sale"
