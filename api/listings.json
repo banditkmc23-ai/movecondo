@@ -1458,7 +1458,7 @@
     "th": "ชั้น 15",
     "en": "Floor 15"
    },
-   "rent_thb_per_month": 25000,
+   "rent_thb_per_month": 24500,
    "sale_price_thb": null,
    "badge": {
     "th": "ว่าง",
@@ -1471,12 +1471,7 @@
     "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-012/2.webp",
     "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-012/3.webp",
     "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-012/4.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-012/5.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-012/6.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-012/7.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-012/8.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-012/9.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-012/10.webp"
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-012/5.webp"
    ],
    "rent_terms": {
     "deposit": {
@@ -1492,7 +1487,7 @@
      "en": "1 year"
     }
    },
-   "last_verified": "2026-11-07"
+   "last_verified": "2026-12-13"
   },
   {
    "id": "mc-013",

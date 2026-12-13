@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T01:22:39+07:00",
+  "generated": "2026-12-13T15:09:33+07:00",
   "rooms": [
     {
       "id": "MC-001",
@@ -361,7 +361,7 @@
       "coordApprox": false,
       "coordNote": null,
       "mapMode": "condo",
-      "price": 25000,
+      "price": 24500,
       "deposit": "2 months",
       "size": 48,
       "type": "2 ห้องนอน",
@@ -372,7 +372,7 @@
       "statusLabel": "ว่าง",
       "available": "now",
       "pets": false,
-      "lastVerified": "2026-11-07",
+      "lastVerified": "2026-12-13",
       "amenities": [
         "ห้องมุม",
         "เฟอร์นิเจอร์ครบ",
@@ -382,18 +382,13 @@
         "Co-working space",
         "สวนบนดาดฟ้า"
       ],
-      "description": "ให้เช่า Nia By Sansiri สุขุมวิท 71 | 2 Bed 1 Bath 48 ตร.ม. ห้องมุม | 25,000 /เดือน ใกล้ BTS อ่อนนุช\n\nรายละเอียดห้อง\n• 2 ห้องนอน 1 ห้องน้ำ\n• ขนาด 48 ตร.ม.\n• เตียงขนาด 5 ฟุตทั้ง 2 ห้อง\n\nFully Furnished เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้าครบ พร้อมย้ายเข้าอยู่ได้ทันที\n\nสิ่งอำนวยความสะดวกภายในโครงการ\n• สระว่ายน้ำ ฟิตเนส\n• Co-working Space\n• Rooftop Garden\n\nสถานที่ใกล้เคียง\n• BTS อ่อนนุช • BTS พระโขนง • Habito Mall\n• Bangkok Prep International School\n• ทางด่วนฉลองรัช\n\nค่าเช่า 25,000 บาท/เดือน\n• สัญญาขั้นต่ำ 1 ปี\n• ประกัน 2 เดือน + ล่วงหน้า 1 เดือน",
+      "description": "ให้เช่า Nia By Sansiri สุขุมวิท 71 | 2 Bed 1 Bath 48 ตร.ม. ห้องมุม | 24,500 /เดือน ใกล้ BTS อ่อนนุช\n\nรายละเอียดห้อง\n• 2 ห้องนอน 1 ห้องน้ำ\n• ขนาด 48 ตร.ม.\n• เตียงขนาด 5 ฟุตทั้ง 2 ห้อง\n\nFully Furnished เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้าครบ พร้อมย้ายเข้าอยู่ได้ทันที\n\nสิ่งอำนวยความสะดวกภายในโครงการ\n• สระว่ายน้ำ ฟิตเนส\n• Co-working Space\n• Rooftop Garden\n\nสถานที่ใกล้เคียง\n• BTS อ่อนนุช • BTS พระโขนง • Habito Mall\n• Bangkok Prep International School\n• ทางด่วนฉลองรัช\n\nค่าเช่า 24,500 บาท/เดือน\n• สัญญาขั้นต่ำ 1 ปี\n• ประกัน 2 เดือน + ล่วงหน้า 1 เดือน",
       "photos": [
         "images/rooms/mc-012/1.webp",
         "images/rooms/mc-012/2.webp",
         "images/rooms/mc-012/3.webp",
         "images/rooms/mc-012/4.webp",
-        "images/rooms/mc-012/5.webp",
-        "images/rooms/mc-012/6.webp",
-        "images/rooms/mc-012/7.webp",
-        "images/rooms/mc-012/8.webp",
-        "images/rooms/mc-012/9.webp",
-        "images/rooms/mc-012/10.webp"
+        "images/rooms/mc-012/5.webp"
       ],
       "unverified": [],
       "floor": "15",

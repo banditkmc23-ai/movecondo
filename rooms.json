@@ -2586,7 +2586,7 @@
         "th": "ชั้น 15",
         "en": "Floor 15"
       },
-      "rent_thb_per_month": 25000,
+      "rent_thb_per_month": 24500,
       "currency": "THB",
       "deposit": {
         "th": "2 เดือน",
@@ -2711,14 +2711,9 @@
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-012/2.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-012/3.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-012/4.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-012/5.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-012/6.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-012/7.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-012/8.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-012/9.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-012/10.webp"
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-012/5.webp"
       ],
-      "last_verified": "2026-11-07",
+      "last_verified": "2026-12-13",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/nia-by-sansiri/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
