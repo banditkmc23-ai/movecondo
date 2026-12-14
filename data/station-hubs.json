@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "count": 22,
   "stations": [
     {
@@ -10,8 +10,8 @@
       "name_en": "On Nut BTS",
       "system": "BTS",
       "line_th": "สายสุขุมวิท",
-      "count": 71,
-      "soon": 1,
+      "count": 70,
+      "soon": 0,
       "priceMin": 12000,
       "priceMax": 55000,
       "walkMin": 2,
@@ -78,7 +78,6 @@
         "MC-366",
         "MC-261",
         "MC-318",
-        "MC-026",
         "MC-403",
         "MC-219",
         "MC-027",
@@ -226,7 +225,7 @@
       "name_en": "Phra Khanong BTS",
       "system": "BTS",
       "line_th": "สายสุขุมวิท",
-      "count": 34,
+      "count": 33,
       "soon": 0,
       "priceMin": 12000,
       "priceMax": 50000,
@@ -251,7 +250,6 @@
         "MC-093",
         "MC-048",
         "MC-018",
-        "MC-168",
         "MC-170",
         "MC-177",
         "MC-400",

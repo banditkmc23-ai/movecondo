@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T01:31:36+07:00",
+  "generated": "2026-12-15T01:25:29+07:00",
   "rooms": [
     {
       "id": "MC-001",
@@ -887,50 +887,6 @@
         "images/rooms/mc-025/2.webp",
         "images/rooms/mc-025/3.webp",
         "images/rooms/mc-025/4.webp"
-      ],
-      "unverified": []
-    },
-    {
-      "id": "MC-026",
-      "slug": "mc-026",
-      "project": "Mori Haus",
-      "area": "อ่อนนุช",
-      "areaSlug": "on-nut",
-      "station": "BTS อ่อนนุช",
-      "walk": 18,
-      "walkSource": "estimate: straight-line from OSM building to station x1.3 / 80 m per min",
-      "lat": 13.7152917,
-      "lng": 100.6029639,
-      "coordApprox": false,
-      "coordSource": "existing MoveCondo listing (OpenStreetMap)",
-      "price": 50000,
-      "deposit": "2 months",
-      "size": 65.0,
-      "sizeLabel": "65 ตร.ม.",
-      "type": "2 ห้องนอน",
-      "beds": "2 ห้องนอน",
-      "floor": "6",
-      "floorRange": "6",
-      "floorBand": null,
-      "status": "AVAILABLE",
-      "statusLabel": "ว่าง",
-      "available": null,
-      "pets": false,
-      "lastVerified": "2026-11-13",
-      "posted": "2026-09-09",
-      "amenities": [
-        "พร้อมเข้าอยู่",
-        "สระว่ายน้ำ",
-        "ฟิตเนส"
-      ],
-      "description": "ห้อง 2 ห้องนอน ขนาด 65 ตร.ม. ที่ Mori Haus ย่านอ่อนนุช พร้อมเข้าอยู่",
-      "descriptionEn": "2-bedroom, 65 sq.m. at Mori Haus, On Nut. Ready to move in.",
-      "photos": [
-        "images/rooms/mc-026/1.webp",
-        "images/rooms/mc-026/2.webp",
-        "images/rooms/mc-026/3.webp",
-        "images/rooms/mc-026/4.webp",
-        "images/rooms/mc-026/5.webp"
       ],
       "unverified": []
     },
@@ -7012,52 +6968,6 @@
         "images/rooms/mc-167/3.webp",
         "images/rooms/mc-167/4.webp",
         "images/rooms/mc-167/5.webp"
-      ],
-      "unverified": []
-    },
-    {
-      "id": "MC-168",
-      "slug": "mc-168",
-      "project": "Aspire Sukhumvit 48",
-      "area": "พระโขนง",
-      "areaSlug": "phrakhanong",
-      "station": "BTS พระโขนง",
-      "walk": 7,
-      "walkSource": "source stationDist",
-      "lat": 13.710354,
-      "lng": 100.594084,
-      "coordApprox": false,
-      "coordSource": "OpenStreetMap: Aspire Sukhumvit 48, Phra Khanong Subdistrict, Khlong Toei District, Bangkok, Th",
-      "price": 12500,
-      "deposit": "2 months",
-      "size": 27.14,
-      "sizeLabel": "27.14 ตร.ม.",
-      "type": "1 ห้องนอน",
-      "beds": "1 ห้องนอน",
-      "floor": "26",
-      "floorRange": "26",
-      "floorBand": null,
-      "status": "AVAILABLE",
-      "statusLabel": "ว่าง",
-      "available": null,
-      "pets": false,
-      "lastVerified": "2026-11-13",
-      "posted": "2026-11-04",
-      "amenities": [
-        "สระว่ายน้ำ",
-        "ฟิตเนส",
-        "ซาวน่า",
-        "ที่จอดรถ"
-      ],
-      "description": "ห้อง 1 ห้องนอน ขนาด 27.14 ตร.ม. ที่ Aspire Sukhumvit 48 ย่านพระโขนง",
-      "descriptionEn": "1-bedroom, 27.14 sq.m. at Aspire Sukhumvit 48, Phra Khanong.",
-      "photos": [
-        "images/rooms/mc-168/1.webp",
-        "images/rooms/mc-168/2.webp",
-        "images/rooms/mc-168/3.webp",
-        "images/rooms/mc-168/4.webp",
-        "images/rooms/mc-168/5.webp",
-        "images/rooms/mc-168/6.webp"
       ],
       "unverified": []
     },
@@ -16810,11 +16720,11 @@
       "floor": "5",
       "floorRange": "5",
       "floorBand": null,
-      "status": "OCCUPIED",
-      "statusLabel": "กำลังจะว่าง · ว่าง 15 ธ.ค.",
-      "available": "2026-12-15",
+      "status": "AVAILABLE",
+      "statusLabel": "ว่าง",
+      "available": null,
       "pets": false,
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-15",
       "posted": "2026-12-11",
       "amenities": [
         "ห้องมุม",
@@ -16822,8 +16732,8 @@
         "อ่างอาบน้ำ",
         "เครื่องซักผ้า"
       ],
-      "description": "ห้อง 2 ห้องนอน ขนาด 56.85 ตร.ม. ที่ Kawa Haus ย่านอ่อนนุช ห้องมุม อ่างอาบน้ำ เครื่องซักผ้า ว่างตั้งแต่ 15 ธ.ค. 2569",
-      "descriptionEn": "2-bedroom, 56.85 sq.m. at Kawa Haus, On Nut. Corner unit, Bathtub, Washing machine. Available from 15 Dec 2026.",
+      "description": "ห้อง 2 ห้องนอน ขนาด 56.85 ตร.ม. ที่ Kawa Haus ย่านอ่อนนุช ห้องมุม อ่างอาบน้ำ เครื่องซักผ้า",
+      "descriptionEn": "2-bedroom, 56.85 sq.m. at Kawa Haus, On Nut. Corner unit, Bathtub, Washing machine.",
       "photos": [
         "images/rooms/mc-403/1.webp",
         "images/rooms/mc-403/2.webp",

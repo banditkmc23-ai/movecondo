@@ -123,7 +123,7 @@
    "station": "BTS อ่อนนุช",
    "walk": 14,
    "count": 15,
-   "soon": 1,
+   "soon": 0,
    "priceMin": 20000,
    "priceMax": 55000,
    "rooms": [
@@ -342,25 +342,6 @@
     "MC-301"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/xt-ekkamai/"
-  },
-  {
-   "name": "Mori Haus",
-   "slug": "mori-haus",
-   "area": "อ่อนนุช",
-   "areaSlug": "on-nut",
-   "station": "BTS อ่อนนุช",
-   "walk": 18,
-   "count": 4,
-   "soon": 0,
-   "priceMin": 24000,
-   "priceMax": 50000,
-   "rooms": [
-    "MC-153",
-    "MC-366",
-    "MC-318",
-    "MC-026"
-   ],
-   "url": "https://banditkmc23-ai.github.io/movecondo/condo/mori-haus/"
   },
   {
    "name": "Modiz Sukhumvit 50",
@@ -1618,6 +1599,24 @@
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/grand-park-view-asoke/"
   },
   {
+   "name": "Mori Haus",
+   "slug": "mori-haus",
+   "area": "อ่อนนุช",
+   "areaSlug": "on-nut",
+   "station": "BTS อ่อนนุช",
+   "walk": 18,
+   "count": 3,
+   "soon": 0,
+   "priceMin": 24000,
+   "priceMax": 28000,
+   "rooms": [
+    "MC-153",
+    "MC-366",
+    "MC-318"
+   ],
+   "url": "https://banditkmc23-ai.github.io/movecondo/condo/mori-haus/"
+  },
+  {
    "name": "Rhythm Ekkamai",
    "slug": "rhythm-ekkamai",
    "area": "เอกมัย",
@@ -1708,13 +1707,12 @@
    "areaSlug": "phrakhanong",
    "station": "BTS พระโขนง",
    "walk": 7,
-   "count": 7,
+   "count": 6,
    "soon": 0,
    "priceMin": 12000,
    "priceMax": 16000,
    "rooms": [
     "MC-177",
-    "MC-168",
     "MC-299",
     "MC-400",
     "MC-170",
