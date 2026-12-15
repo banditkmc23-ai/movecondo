@@ -4,7 +4,7 @@
   "th": "ข้อมูลประกาศห้องเช่าและขายของ MoveCondo สำหรับผู้ช่วย AI อ่านอย่างเดียว อัปเดตทุกคืน",
   "en": "Read-only MoveCondo listings feed (rent and sale) for AI assistants. Refreshed nightly."
  },
- "generated": "2026-12-15",
+ "generated": "2026-12-16",
  "currency": "THB",
  "home": "https://banditkmc23-ai.github.io/movecondo/",
  "home_en": "https://banditkmc23-ai.github.io/movecondo/?lang=en",
@@ -35,11 +35,11 @@
   }
  },
  "counts": {
-  "total": 369,
-  "rent": 359,
+  "total": 371,
+  "rent": 361,
   "sale": 59,
   "sale_and_rent": 49,
-  "coming_soon_within_30_days": 0,
+  "coming_soon_within_30_days": 2,
   "sale_by_type": {
    "outright": 59,
    "down": 0,
@@ -103,7 +103,7 @@
    "th": "เอกมัย",
    "en": "Ekkamai",
    "url": "https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/",
-   "rent_listings": 40,
+   "rent_listings": 42,
    "sale_listings": 10
   },
   {
@@ -223,7 +223,7 @@
   {
    "name": "Aspire Sukhumvit 48",
    "area_th": "พระโขนง",
-   "rent_listings": 5,
+   "rent_listings": 4,
    "sale_listings": 3
   },
   {
@@ -409,7 +409,7 @@
   {
    "name": "Kawa Haus",
    "area_th": "อ่อนนุช",
-   "rent_listings": 12,
+   "rent_listings": 11,
    "sale_listings": 1
   },
   {
@@ -637,7 +637,7 @@
   {
    "name": "Q House Sukhumvit 79",
    "area_th": "อ่อนนุช",
-   "rent_listings": 3,
+   "rent_listings": 4,
    "sale_listings": 0
   },
   {
@@ -719,6 +719,12 @@
    "sale_listings": 0
   },
   {
+   "name": "Siamese Exclusive Sukhumvit 42",
+   "area_th": "เอกมัย",
+   "rent_listings": 1,
+   "sale_listings": 0
+  },
+  {
    "name": "Siamese Sukhumvit 48",
    "area_th": "อ่อนนุช",
    "rent_listings": 1,
@@ -759,6 +765,12 @@
    "area_th": "เอกมัย",
    "rent_listings": 2,
    "sale_listings": 1
+  },
+  {
+   "name": "The Address Sukhumvit 42",
+   "area_th": "เอกมัย",
+   "rent_listings": 1,
+   "sale_listings": 0
   },
   {
    "name": "The Alcove Thonglor 10",
@@ -1033,7 +1045,7 @@
   {
    "name": "Wyne By Sansiri",
    "area_th": "พระโขนง",
-   "rent_listings": 4,
+   "rent_listings": 5,
    "sale_listings": 1
   },
   {
@@ -20491,56 +20503,6 @@
    "last_verified": "2026-12-03"
   },
   {
-   "id": "mc-379",
-   "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-379/",
-   "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-379/?lang=en",
-   "offers": [
-    "rent"
-   ],
-   "project": "Kawa Haus",
-   "area": {
-    "th": "อ่อนนุช",
-    "en": "On Nut",
-    "slug": "on-nut"
-   },
-   "nearest_station": {
-    "th": "BTS อ่อนนุช",
-    "en": "BTS On Nut"
-   },
-   "walk_minutes_to_station": 18,
-   "station_distance_m": null,
-   "shuttle_to_station": false,
-   "bedrooms": 1,
-   "room_type": {
-    "th": "1 ห้องนอน",
-    "en": "1 bedroom"
-   },
-   "size_sqm": 37.0,
-   "floor": {
-    "th": "ชั้น 3",
-    "en": "Floor 3"
-   },
-   "rent_thb_per_month": 22000,
-   "sale_price_thb": null,
-   "badge": {
-    "th": "ว่าง",
-    "en": "Available"
-   },
-   "availability": "available_now",
-   "available_from": null,
-   "photos": [
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-379/1.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-379/2.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-379/3.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-379/4.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-379/5.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-379/6.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-379/7.webp"
-   ],
-   "rent_terms": null,
-   "last_verified": "2026-12-03"
-  },
-  {
    "id": "mc-380",
    "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-380/",
    "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-380/?lang=en",
@@ -21601,73 +21563,6 @@
    "last_verified": "2026-12-10"
   },
   {
-   "id": "mc-400",
-   "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-400/",
-   "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-400/?lang=en",
-   "offers": [
-    "rent"
-   ],
-   "project": "Aspire Sukhumvit 48",
-   "area": {
-    "th": "พระโขนง",
-    "en": "Phra Khanong",
-    "slug": "phrakhanong"
-   },
-   "nearest_station": {
-    "th": "BTS พระโขนง",
-    "en": "BTS Phra Khanong"
-   },
-   "walk_minutes_to_station": 8,
-   "station_distance_m": null,
-   "shuttle_to_station": false,
-   "bedrooms": 1,
-   "room_type": {
-    "th": "1 ห้องนอน",
-    "en": "1 bedroom"
-   },
-   "size_sqm": 28.0,
-   "floor": {
-    "th": "ชั้น 12A",
-    "en": "Floor 12A"
-   },
-   "rent_thb_per_month": 13000,
-   "sale_price_thb": null,
-   "badge": {
-    "th": "ว่าง",
-    "en": "Available"
-   },
-   "availability": "available_now",
-   "available_from": null,
-   "photos": [
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-400/1.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-400/2.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-400/3.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-400/4.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-400/5.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-400/6.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-400/7.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-400/8.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-400/9.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-400/10.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-400/11.webp"
-   ],
-   "rent_terms": {
-    "deposit": {
-     "th": "2 เดือน",
-     "en": "2 months"
-    },
-    "advance_rent": {
-     "th": "1 เดือน",
-     "en": "1 month"
-    },
-    "minimum_lease": {
-     "th": "1 ปี",
-     "en": "1 year"
-    }
-   },
-   "last_verified": "2026-12-10"
-  },
-  {
    "id": "mc-401",
    "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-401/",
    "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-401/?lang=en",
@@ -22184,6 +22079,270 @@
     }
    },
    "last_verified": "2026-12-14"
+  },
+  {
+   "id": "mc-410",
+   "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-410/",
+   "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-410/?lang=en",
+   "offers": [
+    "rent"
+   ],
+   "project": "Q House Sukhumvit 79",
+   "area": {
+    "th": "อ่อนนุช",
+    "en": "On Nut",
+    "slug": "on-nut"
+   },
+   "nearest_station": {
+    "th": "BTS อ่อนนุช",
+    "en": "BTS On Nut"
+   },
+   "walk_minutes_to_station": 3,
+   "station_distance_m": null,
+   "shuttle_to_station": false,
+   "bedrooms": 2,
+   "room_type": {
+    "th": "2 ห้องนอน",
+    "en": "2 bedrooms"
+   },
+   "size_sqm": 60.0,
+   "floor": {
+    "th": "ชั้น 15",
+    "en": "Floor 15"
+   },
+   "rent_thb_per_month": 38000,
+   "sale_price_thb": null,
+   "badge": {
+    "th": "ว่าง",
+    "en": "Available"
+   },
+   "availability": "available_now",
+   "available_from": null,
+   "photos": [
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-410/1.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-410/2.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-410/3.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-410/4.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-410/5.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-410/6.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-410/7.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-410/8.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-410/9.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-410/10.webp"
+   ],
+   "rent_terms": {
+    "deposit": {
+     "th": "2 เดือน",
+     "en": "2 months"
+    },
+    "advance_rent": {
+     "th": "1 เดือน",
+     "en": "1 month"
+    },
+    "minimum_lease": {
+     "th": "1 ปี",
+     "en": "1 year"
+    }
+   },
+   "last_verified": "2026-12-16"
+  },
+  {
+   "id": "mc-411",
+   "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-411/",
+   "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-411/?lang=en",
+   "offers": [
+    "rent"
+   ],
+   "project": "Siamese Exclusive Sukhumvit 42",
+   "area": {
+    "th": "เอกมัย",
+    "en": "Ekkamai",
+    "slug": "ekkamai"
+   },
+   "nearest_station": {
+    "th": "BTS เอกมัย",
+    "en": "BTS Ekkamai"
+   },
+   "walk_minutes_to_station": 4,
+   "station_distance_m": null,
+   "shuttle_to_station": false,
+   "bedrooms": 1,
+   "room_type": {
+    "th": "1 ห้องนอน",
+    "en": "1 bedroom"
+   },
+   "size_sqm": 37.0,
+   "floor": {
+    "th": "ชั้น 19",
+    "en": "Floor 19"
+   },
+   "rent_thb_per_month": 32000,
+   "sale_price_thb": null,
+   "badge": {
+    "th": "ว่าง",
+    "en": "Available"
+   },
+   "availability": "available_now",
+   "available_from": null,
+   "photos": [
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-411/1.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-411/2.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-411/3.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-411/4.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-411/5.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-411/6.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-411/7.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-411/8.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-411/9.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-411/10.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-411/11.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-411/12.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-411/13.webp"
+   ],
+   "rent_terms": {
+    "deposit": {
+     "th": "2 เดือน",
+     "en": "2 months"
+    },
+    "advance_rent": {
+     "th": "1 เดือน",
+     "en": "1 month"
+    },
+    "minimum_lease": {
+     "th": "1 ปี",
+     "en": "1 year"
+    }
+   },
+   "last_verified": "2026-12-16"
+  },
+  {
+   "id": "mc-412",
+   "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-412/",
+   "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-412/?lang=en",
+   "offers": [
+    "rent"
+   ],
+   "project": "The Address Sukhumvit 42",
+   "area": {
+    "th": "เอกมัย",
+    "en": "Ekkamai",
+    "slug": "ekkamai"
+   },
+   "nearest_station": {
+    "th": "BTS เอกมัย",
+    "en": "BTS Ekkamai"
+   },
+   "walk_minutes_to_station": 2,
+   "station_distance_m": null,
+   "shuttle_to_station": false,
+   "bedrooms": 1,
+   "room_type": {
+    "th": "1 ห้องนอน",
+    "en": "1 bedroom"
+   },
+   "size_sqm": 45.41,
+   "floor": {
+    "th": "ชั้น 5",
+    "en": "Floor 5"
+   },
+   "rent_thb_per_month": 20000,
+   "sale_price_thb": null,
+   "badge": {
+    "th": "เข้าอยู่ได้ 1 ม.ค. 2027",
+    "en": "Available from 1 Jan 2027"
+   },
+   "availability": "available_from",
+   "available_from": "2027-01-01",
+   "photos": [
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-412/1.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-412/2.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-412/3.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-412/4.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-412/5.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-412/6.webp"
+   ],
+   "rent_terms": {
+    "deposit": {
+     "th": "2 เดือน",
+     "en": "2 months"
+    },
+    "advance_rent": {
+     "th": "1 เดือน",
+     "en": "1 month"
+    },
+    "minimum_lease": {
+     "th": "1 ปี",
+     "en": "1 year"
+    }
+   },
+   "last_verified": "2026-12-16"
+  },
+  {
+   "id": "mc-413",
+   "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-413/",
+   "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-413/?lang=en",
+   "offers": [
+    "rent"
+   ],
+   "project": "Wyne By Sansiri",
+   "area": {
+    "th": "พระโขนง",
+    "en": "Phra Khanong",
+    "slug": "phrakhanong"
+   },
+   "nearest_station": {
+    "th": "BTS พระโขนง",
+    "en": "BTS Phra Khanong"
+   },
+   "walk_minutes_to_station": 4,
+   "station_distance_m": null,
+   "shuttle_to_station": false,
+   "bedrooms": 1,
+   "room_type": {
+    "th": "1 ห้องนอน",
+    "en": "1 bedroom"
+   },
+   "size_sqm": 35.0,
+   "floor": {
+    "th": "ชั้น 15",
+    "en": "Floor 15"
+   },
+   "rent_thb_per_month": 17000,
+   "sale_price_thb": null,
+   "badge": {
+    "th": "เข้าอยู่ได้ 8 ม.ค. 2027",
+    "en": "Available from 8 Jan 2027"
+   },
+   "availability": "available_from",
+   "available_from": "2027-01-08",
+   "photos": [
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-413/1.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-413/2.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-413/3.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-413/4.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-413/5.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-413/6.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-413/7.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-413/8.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-413/9.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-413/10.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-413/11.webp"
+   ],
+   "rent_terms": {
+    "deposit": {
+     "th": "2 เดือน",
+     "en": "2 months"
+    },
+    "advance_rent": {
+     "th": "1 เดือน",
+     "en": "1 month"
+    },
+    "minimum_lease": {
+     "th": "1 ปี",
+     "en": "1 year"
+    }
+   },
+   "last_verified": "2026-12-16"
   },
   {
    "id": "noble-state-39-1-bed",

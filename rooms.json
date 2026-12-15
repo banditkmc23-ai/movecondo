@@ -6,7 +6,7 @@
   },
   "home": "https://banditkmc23-ai.github.io/movecondo/",
   "home_en": "https://banditkmc23-ai.github.io/movecondo/?lang=en",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "currency": "THB",
   "contact": {
     "line": "https://line.me/R/ti/p/%40576yhgtz"
@@ -54,7 +54,7 @@
       "th": "เอกมัย",
       "en": "Ekkamai",
       "url": "https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/",
-      "rooms": 41
+      "rooms": 43
     },
     {
       "slug": "huai-khwang",
@@ -68,7 +68,7 @@
       "th": "อ่อนนุช",
       "en": "On Nut",
       "url": "https://banditkmc23-ai.github.io/movecondo/areas/on-nut/",
-      "rooms": 83
+      "rooms": 84
     },
     {
       "slug": "phrakhanong",
@@ -284,7 +284,7 @@
       "url": "https://banditkmc23-ai.github.io/movecondo/condo/wyne-by-sansiri/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/wyne-by-sansiri/?lang=en",
       "area_th": "พระโขนง",
-      "rooms": 4,
+      "rooms": 5,
       "price_min": 16000,
       "price_max": 20000,
       "station_th": "BTS พระโขนง",
@@ -427,7 +427,7 @@
       "url": "https://banditkmc23-ai.github.io/movecondo/condo/q-house-sukhumvit-79/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/q-house-sukhumvit-79/?lang=en",
       "area_th": "อ่อนนุช",
-      "rooms": 3,
+      "rooms": 4,
       "price_min": 19000,
       "price_max": 40000,
       "station_th": "BTS อ่อนนุช",
@@ -1164,7 +1164,7 @@
       "url": "https://banditkmc23-ai.github.io/movecondo/condo/aspire-sukhumvit-48/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/aspire-sukhumvit-48/?lang=en",
       "area_th": "พระโขนง",
-      "rooms": 6,
+      "rooms": 5,
       "price_min": 12000,
       "price_max": 16000,
       "station_th": "BTS พระโขนง",
@@ -1719,6 +1719,28 @@
       "price_max": 32000,
       "station_th": "BTS นานา",
       "walk_min": 5
+    },
+    {
+      "name": "Siamese Exclusive Sukhumvit 42",
+      "url": "https://banditkmc23-ai.github.io/movecondo/condo/siamese-exclusive-sukhumvit-42/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/siamese-exclusive-sukhumvit-42/?lang=en",
+      "area_th": "เอกมัย",
+      "rooms": 1,
+      "price_min": 32000,
+      "price_max": 32000,
+      "station_th": "BTS เอกมัย",
+      "walk_min": 4
+    },
+    {
+      "name": "The Address Sukhumvit 42",
+      "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-address-sukhumvit-42/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/the-address-sukhumvit-42/?lang=en",
+      "area_th": "เอกมัย",
+      "rooms": 1,
+      "price_min": 20000,
+      "price_max": 20000,
+      "station_th": "BTS เอกมัย",
+      "walk_min": 2
     }
   ],
   "rooms": [
@@ -36021,11 +36043,11 @@
       "deposit": null,
       "advance_rent": null,
       "minimum_lease": null,
-      "availability": "available_now",
+      "availability": "reserved",
       "available_from": null,
       "status": {
-        "th": "ว่าง",
-        "en": "Available"
+        "th": "จองแล้ว",
+        "en": "Reserved"
       },
       "move_in": {
         "th": "สอบถามวันเข้าอยู่",
@@ -36045,8 +36067,8 @@
         "note": "Project building location, not a unit."
       },
       "summary": {
-        "th": "ห้อง 1 ห้องนอน ขนาด 37 ตร.ม. ที่ Kawa Haus ย่านอ่อนนุช",
-        "en": "1-bedroom, 37 sq.m. at Kawa Haus, On Nut."
+        "th": "ห้อง 1 ห้องนอน ขนาด 37 ตร.ม. ที่ Kawa Haus ย่านอ่อนนุช จองแล้ว",
+        "en": "1-bedroom, 37 sq.m. at Kawa Haus, On Nut. Reserved."
       },
       "features": [],
       "petsAllowed": false,
@@ -36059,7 +36081,7 @@
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-379/6.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-379/7.webp"
       ],
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-16",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/kawa-haus/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
@@ -37834,118 +37856,6 @@
       }
     },
     {
-      "id": "MC-400",
-      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-400/",
-      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-400/?lang=en",
-      "project": "Aspire Sukhumvit 48",
-      "area": {
-        "th": "พระโขนง",
-        "en": "Phra Khanong",
-        "url": "https://banditkmc23-ai.github.io/movecondo/areas/phrakhanong/"
-      },
-      "type": {
-        "th": "1 ห้องนอน",
-        "en": "1 bedroom"
-      },
-      "bedrooms": 1,
-      "size_sqm": 28.0,
-      "floor": {
-        "th": "ชั้น 12A",
-        "en": "Floor 12A"
-      },
-      "rent_thb_per_month": 13000,
-      "currency": "THB",
-      "deposit": {
-        "th": "2 เดือน",
-        "en": "2 months"
-      },
-      "advance_rent": {
-        "th": "1 เดือน",
-        "en": "1 month"
-      },
-      "minimum_lease": {
-        "th": "1 ปี",
-        "en": "1 year"
-      },
-      "availability": "available_now",
-      "available_from": null,
-      "status": {
-        "th": "ว่าง",
-        "en": "Available"
-      },
-      "move_in": {
-        "th": "พร้อมเข้าอยู่",
-        "en": "Ready to move in"
-      },
-      "nearest_station": {
-        "th": "BTS พระโขนง",
-        "en": "BTS Phra Khanong",
-        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-phra-khanong/"
-      },
-      "walk_minutes_to_station": 8,
-      "shuttle_to_station": false,
-      "building_location": {
-        "lat": 13.710354,
-        "lng": 100.594084,
-        "approximate": false,
-        "note": "Project building location, not a unit."
-      },
-      "summary": {
-        "th": "ห้อง 1 ห้องนอน ขนาด 28 ตร.ม. ที่ Aspire Sukhumvit 48 ย่านพระโขนง เฟอร์นิเจอร์ครบ เครื่องซักผ้า พร้อมเข้าอยู่",
-        "en": "1-bedroom, 28 sq.m. at Aspire Sukhumvit 48, Phra Khanong. Fully furnished, Washing machine. Ready to move in."
-      },
-      "features": [
-        {
-          "group": {
-            "th": "ไฮไลต์ห้อง",
-            "en": "Room highlights"
-          },
-          "items": [
-            {
-              "th": "พร้อมเข้าอยู่",
-              "en": "Ready to move in"
-            }
-          ]
-        },
-        {
-          "group": {
-            "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า",
-            "en": "Furniture & appliances"
-          },
-          "items": [
-            {
-              "th": "เฟอร์นิเจอร์ครบ",
-              "en": "Fully furnished"
-            },
-            {
-              "th": "เครื่องซักผ้า",
-              "en": "Washing machine"
-            }
-          ]
-        }
-      ],
-      "petsAllowed": false,
-      "images": [
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-400/1.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-400/2.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-400/3.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-400/4.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-400/5.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-400/6.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-400/7.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-400/8.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-400/9.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-400/10.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-400/11.webp"
-      ],
-      "last_verified": "2026-12-10",
-      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/aspire-sukhumvit-48/",
-      "contact": {
-        "line": "https://line.me/R/ti/p/%40576yhgtz",
-        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
-      }
-    },
-    {
       "id": "MC-401",
       "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-401/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-401/?lang=en",
@@ -38880,6 +38790,436 @@
       ],
       "last_verified": "2026-12-14",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/q-house-sukhumvit-79/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
+      "id": "MC-410",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-410/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-410/?lang=en",
+      "project": "Q House Sukhumvit 79",
+      "area": {
+        "th": "อ่อนนุช",
+        "en": "On Nut",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/on-nut/"
+      },
+      "type": {
+        "th": "2 ห้องนอน",
+        "en": "2 bedrooms"
+      },
+      "bedrooms": 2,
+      "size_sqm": 60.0,
+      "floor": {
+        "th": "ชั้น 15",
+        "en": "Floor 15"
+      },
+      "rent_thb_per_month": 38000,
+      "currency": "THB",
+      "deposit": {
+        "th": "2 เดือน",
+        "en": "2 months"
+      },
+      "advance_rent": {
+        "th": "1 เดือน",
+        "en": "1 month"
+      },
+      "minimum_lease": {
+        "th": "1 ปี",
+        "en": "1 year"
+      },
+      "availability": "available_now",
+      "available_from": null,
+      "status": {
+        "th": "ว่าง",
+        "en": "Available"
+      },
+      "move_in": {
+        "th": "สอบถามวันเข้าอยู่",
+        "en": "Ask for move-in date"
+      },
+      "nearest_station": {
+        "th": "BTS อ่อนนุช",
+        "en": "BTS On Nut",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-on-nut/"
+      },
+      "walk_minutes_to_station": 3,
+      "shuttle_to_station": false,
+      "building_location": {
+        "lat": 13.707598,
+        "lng": 100.600754,
+        "approximate": false,
+        "note": "Project building location, not a unit."
+      },
+      "summary": {
+        "th": "ห้อง 2 ห้องนอน ขนาด 60 ตร.ม. ที่ Q House Sukhumvit 79 ย่านอ่อนนุช ห้องมุม เครื่องซักผ้า",
+        "en": "2-bedroom, 60 sq.m. at Q House Sukhumvit 79, On Nut. Corner unit, Washing machine."
+      },
+      "features": [
+        {
+          "group": {
+            "th": "ไฮไลต์ห้อง",
+            "en": "Room highlights"
+          },
+          "items": [
+            {
+              "th": "ห้องมุม",
+              "en": "Corner unit"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า",
+            "en": "Furniture & appliances"
+          },
+          "items": [
+            {
+              "th": "เครื่องซักผ้า",
+              "en": "Washing machine"
+            }
+          ]
+        }
+      ],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-410/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-410/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-410/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-410/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-410/5.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-410/6.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-410/7.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-410/8.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-410/9.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-410/10.webp"
+      ],
+      "last_verified": "2026-12-16",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/q-house-sukhumvit-79/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
+      "id": "MC-411",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-411/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-411/?lang=en",
+      "project": "Siamese Exclusive Sukhumvit 42",
+      "area": {
+        "th": "เอกมัย",
+        "en": "Ekkamai",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/"
+      },
+      "type": {
+        "th": "1 ห้องนอน",
+        "en": "1 bedroom"
+      },
+      "bedrooms": 1,
+      "size_sqm": 37.0,
+      "floor": {
+        "th": "ชั้น 19",
+        "en": "Floor 19"
+      },
+      "rent_thb_per_month": 32000,
+      "currency": "THB",
+      "deposit": {
+        "th": "2 เดือน",
+        "en": "2 months"
+      },
+      "advance_rent": {
+        "th": "1 เดือน",
+        "en": "1 month"
+      },
+      "minimum_lease": {
+        "th": "1 ปี",
+        "en": "1 year"
+      },
+      "availability": "available_now",
+      "available_from": null,
+      "status": {
+        "th": "ว่าง",
+        "en": "Available"
+      },
+      "move_in": {
+        "th": "พร้อมเข้าอยู่",
+        "en": "Ready to move in"
+      },
+      "nearest_station": {
+        "th": "BTS เอกมัย",
+        "en": "BTS Ekkamai",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-ekkamai/"
+      },
+      "walk_minutes_to_station": 4,
+      "shuttle_to_station": false,
+      "building_location": null,
+      "summary": {
+        "th": "ห้อง 1 ห้องนอน ขนาด 37 ตร.ม. ที่ Siamese Exclusive Sukhumvit 42 ย่านเอกมัย เฟอร์นิเจอร์ครบ พร้อมเข้าอยู่",
+        "en": "1-bedroom, 37 sq.m. at Siamese Exclusive Sukhumvit 42, Ekkamai. Fully furnished. Ready to move in."
+      },
+      "features": [
+        {
+          "group": {
+            "th": "ไฮไลต์ห้อง",
+            "en": "Room highlights"
+          },
+          "items": [
+            {
+              "th": "พร้อมเข้าอยู่",
+              "en": "Ready to move in"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า",
+            "en": "Furniture & appliances"
+          },
+          "items": [
+            {
+              "th": "เฟอร์นิเจอร์ครบ",
+              "en": "Fully furnished"
+            }
+          ]
+        }
+      ],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-411/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-411/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-411/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-411/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-411/5.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-411/6.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-411/7.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-411/8.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-411/9.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-411/10.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-411/11.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-411/12.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-411/13.webp"
+      ],
+      "last_verified": "2026-12-16",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/siamese-exclusive-sukhumvit-42/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
+      "id": "MC-412",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-412/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-412/?lang=en",
+      "project": "The Address Sukhumvit 42",
+      "area": {
+        "th": "เอกมัย",
+        "en": "Ekkamai",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/"
+      },
+      "type": {
+        "th": "1 ห้องนอน",
+        "en": "1 bedroom"
+      },
+      "bedrooms": 1,
+      "size_sqm": 45.41,
+      "floor": {
+        "th": "ชั้น 5",
+        "en": "Floor 5"
+      },
+      "rent_thb_per_month": 20000,
+      "currency": "THB",
+      "deposit": {
+        "th": "2 เดือน",
+        "en": "2 months"
+      },
+      "advance_rent": {
+        "th": "1 เดือน",
+        "en": "1 month"
+      },
+      "minimum_lease": {
+        "th": "1 ปี",
+        "en": "1 year"
+      },
+      "availability": "available_from",
+      "available_from": "2027-01-01",
+      "status": {
+        "th": "เข้าอยู่ได้ 1 ม.ค. 2027",
+        "en": "Available from 1 Jan 2027"
+      },
+      "move_in": {
+        "th": "ว่าง 1 ม.ค. 2570",
+        "en": "Available 1 Jan 2027"
+      },
+      "nearest_station": {
+        "th": "BTS เอกมัย",
+        "en": "BTS Ekkamai",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-ekkamai/"
+      },
+      "walk_minutes_to_station": 2,
+      "shuttle_to_station": false,
+      "building_location": null,
+      "summary": {
+        "th": "ห้อง 1 ห้องนอน ขนาด 45.41 ตร.ม. ที่ The Address Sukhumvit 42 ย่านเอกมัย วิวสวน เฟอร์นิเจอร์ครบ เครื่องซักผ้า ว่างตั้งแต่ 1 ม.ค. 2570",
+        "en": "1-bedroom, 45.41 sq.m. at The Address Sukhumvit 42, Ekkamai. Garden view, Fully furnished, Washing machine. Available from 1 Jan 2027."
+      },
+      "features": [
+        {
+          "group": {
+            "th": "ไฮไลต์ห้อง",
+            "en": "Room highlights"
+          },
+          "items": [
+            {
+              "th": "วิวสวน",
+              "en": "Garden view"
+            },
+            {
+              "th": "พร้อมเข้าอยู่",
+              "en": "Ready to move in"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า",
+            "en": "Furniture & appliances"
+          },
+          "items": [
+            {
+              "th": "เฟอร์นิเจอร์ครบ",
+              "en": "Fully furnished"
+            },
+            {
+              "th": "เครื่องซักผ้า",
+              "en": "Washing machine"
+            }
+          ]
+        }
+      ],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-412/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-412/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-412/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-412/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-412/5.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-412/6.webp"
+      ],
+      "last_verified": "2026-12-16",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/the-address-sukhumvit-42/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
+      "id": "MC-413",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-413/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-413/?lang=en",
+      "project": "Wyne By Sansiri",
+      "area": {
+        "th": "พระโขนง",
+        "en": "Phra Khanong",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/phrakhanong/"
+      },
+      "type": {
+        "th": "1 ห้องนอน",
+        "en": "1 bedroom"
+      },
+      "bedrooms": 1,
+      "size_sqm": 35.0,
+      "floor": {
+        "th": "ชั้น 15",
+        "en": "Floor 15"
+      },
+      "rent_thb_per_month": 17000,
+      "currency": "THB",
+      "deposit": {
+        "th": "2 เดือน",
+        "en": "2 months"
+      },
+      "advance_rent": {
+        "th": "1 เดือน",
+        "en": "1 month"
+      },
+      "minimum_lease": {
+        "th": "1 ปี",
+        "en": "1 year"
+      },
+      "availability": "available_from",
+      "available_from": "2027-01-08",
+      "status": {
+        "th": "เข้าอยู่ได้ 8 ม.ค. 2027",
+        "en": "Available from 8 Jan 2027"
+      },
+      "move_in": {
+        "th": "ว่าง 8 ม.ค. 2570",
+        "en": "Available 8 Jan 2027"
+      },
+      "nearest_station": {
+        "th": "BTS พระโขนง",
+        "en": "BTS Phra Khanong",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-phra-khanong/"
+      },
+      "walk_minutes_to_station": 4,
+      "shuttle_to_station": false,
+      "building_location": {
+        "lat": 13.712683,
+        "lng": 100.593842,
+        "approximate": false,
+        "note": "Project building location, not a unit."
+      },
+      "summary": {
+        "th": "ห้อง 1 ห้องนอน ขนาด 35 ตร.ม. ที่ Wyne By Sansiri ย่านพระโขนง หันทิศใต้ เฟอร์นิเจอร์ครบ เครื่องซักผ้า ว่างตั้งแต่ 8 ม.ค. 2570",
+        "en": "1-bedroom, 35 sq.m. at Wyne By Sansiri, Phra Khanong. South-facing, Fully furnished, Washing machine. Available from 8 Jan 2027."
+      },
+      "features": [
+        {
+          "group": {
+            "th": "ไฮไลต์ห้อง",
+            "en": "Room highlights"
+          },
+          "items": [
+            {
+              "th": "หันทิศใต้",
+              "en": "South-facing"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า",
+            "en": "Furniture & appliances"
+          },
+          "items": [
+            {
+              "th": "เฟอร์นิเจอร์ครบ",
+              "en": "Fully furnished"
+            },
+            {
+              "th": "เครื่องซักผ้า",
+              "en": "Washing machine"
+            }
+          ]
+        }
+      ],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-413/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-413/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-413/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-413/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-413/5.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-413/6.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-413/7.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-413/8.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-413/9.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-413/10.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-413/11.webp"
+      ],
+      "last_verified": "2026-12-16",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/wyne-by-sansiri/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
         "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"

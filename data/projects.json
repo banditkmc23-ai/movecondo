@@ -309,15 +309,16 @@
    "areaSlug": "phrakhanong",
    "station": "BTS พระโขนง",
    "walk": 4,
-   "count": 4,
-   "soon": 0,
+   "count": 5,
+   "soon": 1,
    "priceMin": 16000,
    "priceMax": 20000,
    "rooms": [
     "MC-362",
     "MC-093",
     "MC-022",
-    "MC-266"
+    "MC-266",
+    "MC-413"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/wyne-by-sansiri/"
   },
@@ -546,13 +547,14 @@
    "areaSlug": "on-nut",
    "station": "BTS อ่อนนุช",
    "walk": 2,
-   "count": 3,
+   "count": 4,
    "soon": 0,
    "priceMin": 19000,
    "priceMax": 40000,
    "rooms": [
     "MC-050",
     "MC-409",
+    "MC-410",
     "MC-104"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/q-house-sukhumvit-79/"
@@ -1707,14 +1709,13 @@
    "areaSlug": "phrakhanong",
    "station": "BTS พระโขนง",
    "walk": 7,
-   "count": 6,
+   "count": 5,
    "soon": 0,
    "priceMin": 12000,
    "priceMax": 16000,
    "rooms": [
     "MC-177",
     "MC-299",
-    "MC-400",
     "MC-170",
     "MC-383",
     "MC-342"
@@ -2556,6 +2557,38 @@
     "MC-408"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/15-sukhumvit-residences/"
+  },
+  {
+   "name": "Siamese Exclusive Sukhumvit 42",
+   "slug": "siamese-exclusive-sukhumvit-42",
+   "area": "เอกมัย",
+   "areaSlug": "ekkamai",
+   "station": "BTS เอกมัย",
+   "walk": 4,
+   "count": 1,
+   "soon": 0,
+   "priceMin": 32000,
+   "priceMax": 32000,
+   "rooms": [
+    "MC-411"
+   ],
+   "url": "https://banditkmc23-ai.github.io/movecondo/condo/siamese-exclusive-sukhumvit-42/"
+  },
+  {
+   "name": "The Address Sukhumvit 42",
+   "slug": "the-address-sukhumvit-42",
+   "area": "เอกมัย",
+   "areaSlug": "ekkamai",
+   "station": "BTS เอกมัย",
+   "walk": 2,
+   "count": 1,
+   "soon": 1,
+   "priceMin": 20000,
+   "priceMax": 20000,
+   "rooms": [
+    "MC-412"
+   ],
+   "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-address-sukhumvit-42/"
   }
  ]
 }
