@@ -8,12 +8,13 @@
    "areaSlug": "on-nut",
    "station": "BTS อ่อนนุช",
    "walk": 2,
-   "count": 6,
+   "count": 7,
    "soon": 0,
    "priceMin": 17000,
    "priceMax": 29000,
    "rooms": [
     "MC-075",
+    "MC-414",
     "MC-089",
     "MC-222",
     "MC-001",
@@ -458,8 +459,8 @@
    "areaSlug": "on-nut",
    "station": "BTS อ่อนนุช",
    "walk": 6,
-   "count": 9,
-   "soon": 0,
+   "count": 10,
+   "soon": 1,
    "priceMin": 12000,
    "priceMax": 26000,
    "rooms": [
@@ -471,7 +472,8 @@
     "MC-169",
     "MC-267",
     "MC-070",
-    "MC-181"
+    "MC-181",
+    "MC-417"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-base-sukhumvit-77/"
   },
@@ -547,11 +549,12 @@
    "areaSlug": "on-nut",
    "station": "BTS อ่อนนุช",
    "walk": 2,
-   "count": 4,
+   "count": 5,
    "soon": 0,
-   "priceMin": 19000,
+   "priceMin": 17500,
    "priceMax": 40000,
    "rooms": [
+    "MC-416",
     "MC-050",
     "MC-409",
     "MC-410",
@@ -687,12 +690,11 @@
    "areaSlug": "on-nut",
    "station": "BTS อ่อนนุช",
    "walk": 15,
-   "count": 3,
+   "count": 2,
    "soon": 0,
-   "priceMin": 15500,
+   "priceMin": 16000,
    "priceMax": 16000,
    "rooms": [
-    "MC-402",
     "MC-062",
     "MC-341"
    ],
@@ -1931,12 +1933,13 @@
    "area": "อ่อนนุช",
    "areaSlug": "on-nut",
    "station": "BTS บางจาก",
-   "walk": 4,
-   "count": 2,
+   "walk": 1,
+   "count": 3,
    "soon": 0,
-   "priceMin": 25000,
+   "priceMin": 15000,
    "priceMax": 35000,
    "rooms": [
+    "MC-415",
     "MC-208",
     "MC-209"
    ],
