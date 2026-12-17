@@ -214,13 +214,14 @@
    "areaSlug": "on-nut",
    "station": "BTS อ่อนนุช",
    "walk": 10,
-   "count": 4,
+   "count": 5,
    "soon": 0,
    "priceMin": 13000,
    "priceMax": 16000,
    "rooms": [
     "MC-043",
     "MC-017",
+    "MC-425",
     "MC-323",
     "MC-373"
    ],
@@ -368,13 +369,14 @@
    "area": "พระราม 9",
    "areaSlug": "rama-9",
    "station": "MRT พระราม 9",
-   "walk": 4,
-   "count": 3,
+   "walk": 2,
+   "count": 4,
    "soon": 0,
    "priceMin": 19000,
    "priceMax": 52000,
    "rooms": [
     "MC-304",
+    "MC-423",
     "MC-167",
     "MC-030"
    ],
@@ -428,10 +430,10 @@
    "walk": 15,
    "count": 2,
    "soon": 0,
-   "priceMin": 20000,
+   "priceMin": 17000,
    "priceMax": 48000,
    "rooms": [
-    "MC-045",
+    "MC-426",
     "MC-038"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/hasu-haus/"
@@ -459,7 +461,7 @@
    "areaSlug": "on-nut",
    "station": "BTS อ่อนนุช",
    "walk": 6,
-   "count": 10,
+   "count": 9,
    "soon": 1,
    "priceMin": 12000,
    "priceMax": 26000,
@@ -468,7 +470,6 @@
     "MC-210",
     "MC-040",
     "MC-357",
-    "MC-359",
     "MC-169",
     "MC-267",
     "MC-070",
@@ -949,8 +950,8 @@
    "areaSlug": "thonglor",
    "station": "BTS ทองหล่อ",
    "walk": null,
-   "count": 5,
-   "soon": 0,
+   "count": 6,
+   "soon": 1,
    "priceMin": 30000,
    "priceMax": 75000,
    "rooms": [
@@ -958,7 +959,8 @@
     "MC-084",
     "MC-095",
     "MC-086",
-    "MC-234"
+    "MC-234",
+    "MC-422"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/park-origin-thonglor/"
   },
@@ -1799,12 +1801,13 @@
    "areaSlug": "thonglor",
    "station": "BTS ทองหล่อ",
    "walk": 2,
-   "count": 3,
+   "count": 4,
    "soon": 0,
    "priceMin": 28000,
    "priceMax": 65000,
    "rooms": [
     "MC-260",
+    "MC-424",
     "MC-361",
     "MC-179"
    ],
@@ -2002,13 +2005,14 @@
    "areaSlug": "phrom-phong",
    "station": "MRT ศูนย์การประชุมแห่งชาติสิริกิติ์",
    "walk": 11,
-   "count": 2,
+   "count": 3,
    "soon": 0,
    "priceMin": 22000,
-   "priceMax": 24000,
+   "priceMax": 32000,
    "rooms": [
     "MC-282",
-    "MC-218"
+    "MC-218",
+    "MC-421"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/park-origin-phrom-phong/"
   },
@@ -2578,6 +2582,38 @@
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/siamese-exclusive-sukhumvit-42/"
   },
   {
+   "name": "Keyne by Sansiri",
+   "slug": "keyne-by-sansiri",
+   "area": "ทองหล่อ",
+   "areaSlug": "thonglor",
+   "station": "BTS ทองหล่อ",
+   "walk": null,
+   "count": 1,
+   "soon": 0,
+   "priceMin": 25000,
+   "priceMax": 25000,
+   "rooms": [
+    "MC-418"
+   ],
+   "url": "https://banditkmc23-ai.github.io/movecondo/condo/keyne-by-sansiri/"
+  },
+  {
+   "name": "IDEO Sukhumvit Rama 4",
+   "slug": "ideo-sukhumvit-rama-4",
+   "area": "พระโขนง",
+   "areaSlug": "phrakhanong",
+   "station": "BTS พระโขนง",
+   "walk": null,
+   "count": 1,
+   "soon": 0,
+   "priceMin": 26000,
+   "priceMax": 26000,
+   "rooms": [
+    "MC-419"
+   ],
+   "url": "https://banditkmc23-ai.github.io/movecondo/condo/ideo-sukhumvit-rama-4/"
+  },
+  {
    "name": "The Address Sukhumvit 42",
    "slug": "the-address-sukhumvit-42",
    "area": "เอกมัย",
@@ -2592,6 +2628,22 @@
     "MC-412"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-address-sukhumvit-42/"
+  },
+  {
+   "name": "Artemis Sukhumvit 77",
+   "slug": "artemis-sukhumvit-77",
+   "area": "อ่อนนุช",
+   "areaSlug": "on-nut",
+   "station": "BTS อ่อนนุช",
+   "walk": 9,
+   "count": 1,
+   "soon": 1,
+   "priceMin": 15000,
+   "priceMax": 15000,
+   "rooms": [
+    "MC-420"
+   ],
+   "url": "https://banditkmc23-ai.github.io/movecondo/condo/artemis-sukhumvit-77/"
   }
  ]
 }

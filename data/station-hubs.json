@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "count": 22,
   "stations": [
     {
@@ -10,8 +10,8 @@
       "name_en": "On Nut BTS",
       "system": "BTS",
       "line_th": "สายสุขุมวิท",
-      "count": 73,
-      "soon": 1,
+      "count": 74,
+      "soon": 2,
       "priceMin": 12000,
       "priceMax": 55000,
       "walkMin": 2,
@@ -40,10 +40,10 @@
         "MC-159",
         "MC-210",
         "MC-357",
-        "MC-359",
         "MC-417",
         "MC-267",
         "MC-070",
+        "MC-420",
         "MC-286",
         "MC-397",
         "MC-291",
@@ -54,6 +54,7 @@
         "MC-181",
         "MC-203",
         "MC-043",
+        "MC-425",
         "MC-323",
         "MC-373",
         "MC-012",
@@ -63,7 +64,7 @@
         "MC-039",
         "MC-062",
         "MC-341",
-        "MC-045",
+        "MC-426",
         "MC-038",
         "MC-101",
         "MC-073",
@@ -99,8 +100,8 @@
       "name_en": "Thong Lo BTS",
       "system": "BTS",
       "line_th": "สายสุขุมวิท",
-      "count": 60,
-      "soon": 0,
+      "count": 63,
+      "soon": 1,
       "priceMin": 17500,
       "priceMax": 120000,
       "walkMin": 1,
@@ -124,6 +125,7 @@
         "MC-044",
         "MC-380",
         "MC-260",
+        "MC-424",
         "MC-292",
         "MC-329",
         "MC-302",
@@ -155,6 +157,7 @@
         "MC-114",
         "MC-031",
         "MC-034",
+        "MC-418",
         "MC-072",
         "MC-317",
         "MC-367",
@@ -163,6 +166,7 @@
         "MC-391",
         "MC-084",
         "MC-076",
+        "MC-422",
         "MC-287",
         "MC-047"
       ]
@@ -175,7 +179,7 @@
       "name_en": "Phrom Phong BTS",
       "system": "BTS",
       "line_th": "สายสุขุมวิท",
-      "count": 37,
+      "count": 38,
       "soon": 0,
       "priceMin": 18000,
       "priceMax": 70000,
@@ -216,6 +220,7 @@
         "MC-192",
         "MC-005",
         "MC-057",
+        "MC-421",
         "MC-224",
         "MC-386"
       ]
@@ -228,7 +233,7 @@
       "name_en": "Phra Khanong BTS",
       "system": "BTS",
       "line_th": "สายสุขุมวิท",
-      "count": 33,
+      "count": 34,
       "soon": 1,
       "priceMin": 12000,
       "priceMax": 50000,
@@ -266,7 +271,8 @@
         "MC-299",
         "MC-343",
         "MC-185",
-        "MC-401"
+        "MC-401",
+        "MC-419"
       ]
     },
     {
@@ -322,12 +328,13 @@
       "name_en": "Phra Ram 9 MRT",
       "system": "MRT",
       "line_th": "สายสีน้ำเงิน",
-      "count": 24,
+      "count": 25,
       "soon": 0,
       "priceMin": 14000,
       "priceMax": 56000,
-      "walkMin": 3,
+      "walkMin": 2,
       "rooms": [
+        "MC-423",
         "MC-189",
         "MC-229",
         "MC-363",
