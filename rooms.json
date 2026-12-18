@@ -6,7 +6,7 @@
   },
   "home": "https://banditkmc23-ai.github.io/movecondo/",
   "home_en": "https://banditkmc23-ai.github.io/movecondo/?lang=en",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "currency": "THB",
   "contact": {
     "line": "https://line.me/R/ti/p/%40576yhgtz"
@@ -54,7 +54,7 @@
       "th": "เอกมัย",
       "en": "Ekkamai",
       "url": "https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/",
-      "rooms": 43
+      "rooms": 42
     },
     {
       "slug": "huai-khwang",
@@ -68,14 +68,14 @@
       "th": "อ่อนนุช",
       "en": "On Nut",
       "url": "https://banditkmc23-ai.github.io/movecondo/areas/on-nut/",
-      "rooms": 88
+      "rooms": 89
     },
     {
       "slug": "phrakhanong",
       "th": "พระโขนง",
       "en": "Phra Khanong",
       "url": "https://banditkmc23-ai.github.io/movecondo/areas/phrakhanong/",
-      "rooms": 35
+      "rooms": 36
     },
     {
       "slug": "phrom-phong",
@@ -110,7 +110,7 @@
       "th": "ทองหล่อ",
       "en": "Thonglor",
       "url": "https://banditkmc23-ai.github.io/movecondo/areas/thonglor/",
-      "rooms": 75
+      "rooms": 76
     }
   ],
   "projects": [
@@ -146,17 +146,6 @@
       "price_max": 30000,
       "station_th": "BTS อ่อนนุช",
       "walk_min": 5
-    },
-    {
-      "name": "Ceil By Sansiri",
-      "url": "https://banditkmc23-ai.github.io/movecondo/condo/ceil-by-sansiri/",
-      "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/ceil-by-sansiri/?lang=en",
-      "area_th": "เอกมัย",
-      "rooms": 4,
-      "price_min": 23000,
-      "price_max": 32000,
-      "station_th": "BTS ทองหล่อ",
-      "walk_min": 20
     },
     {
       "name": "Chapter Thonglor 25",
@@ -229,7 +218,7 @@
       "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-base-park-west/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/the-base-park-west/?lang=en",
       "area_th": "อ่อนนุช",
-      "rooms": 5,
+      "rooms": 6,
       "price_min": 13000,
       "price_max": 16000,
       "station_th": "BTS อ่อนนุช",
@@ -240,7 +229,7 @@
       "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-line-sukhumvit-71/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/the-line-sukhumvit-71/?lang=en",
       "area_th": "พระโขนง",
-      "rooms": 3,
+      "rooms": 4,
       "price_min": 19000,
       "price_max": 35000,
       "station_th": "BTS พระโขนง",
@@ -603,7 +592,7 @@
       "url": "https://banditkmc23-ai.github.io/movecondo/condo/noble-form-thonglor/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/noble-form-thonglor/?lang=en",
       "area_th": "ทองหล่อ",
-      "rooms": 6,
+      "rooms": 7,
       "price_min": 33000,
       "price_max": 70000,
       "station_th": "BTS ทองหล่อ",
@@ -641,6 +630,17 @@
       "price_max": 58000,
       "station_th": "BTS นานา",
       "walk_min": 1
+    },
+    {
+      "name": "Ceil By Sansiri",
+      "url": "https://banditkmc23-ai.github.io/movecondo/condo/ceil-by-sansiri/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/ceil-by-sansiri/?lang=en",
+      "area_th": "เอกมัย",
+      "rooms": 3,
+      "price_min": 23000,
+      "price_max": 32000,
+      "station_th": "BTS ทองหล่อ",
+      "walk_min": 20
     },
     {
       "name": "Life Rama 4 - Asoke",
@@ -2123,161 +2123,6 @@
       ],
       "last_verified": "2026-11-08",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/blocs-77/",
-      "contact": {
-        "line": "https://line.me/R/ti/p/%40576yhgtz",
-        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
-      }
-    },
-    {
-      "id": "MC-004",
-      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-004/",
-      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-004/?lang=en",
-      "project": "Ceil By Sansiri",
-      "area": {
-        "th": "เอกมัย",
-        "en": "Ekkamai",
-        "url": "https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/"
-      },
-      "type": {
-        "th": "1 ห้องนอน",
-        "en": "1 bedroom"
-      },
-      "bedrooms": 1,
-      "size_sqm": 46,
-      "floor": {
-        "th": "ชั้น 9",
-        "en": "Floor 9"
-      },
-      "rent_thb_per_month": 25000,
-      "currency": "THB",
-      "deposit": {
-        "th": "2 เดือน",
-        "en": "2 months"
-      },
-      "advance_rent": {
-        "th": "1 เดือน",
-        "en": "1 month"
-      },
-      "minimum_lease": {
-        "th": "1 ปี",
-        "en": "1 year"
-      },
-      "availability": "available_now",
-      "available_from": null,
-      "status": {
-        "th": "ว่าง",
-        "en": "Available"
-      },
-      "move_in": {
-        "th": "พร้อมเข้าอยู่",
-        "en": "Ready to move in"
-      },
-      "nearest_station": {
-        "th": "BTS เอกมัย",
-        "en": "BTS Ekkamai",
-        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-ekkamai/"
-      },
-      "walk_minutes_to_station": 16,
-      "shuttle_to_station": true,
-      "building_location": {
-        "lat": 13.7305566,
-        "lng": 100.5877946,
-        "approximate": false,
-        "note": "Project building location, not a unit."
-      },
-      "summary": {
-        "th": "ห้องมุมวิว 270 องศา เฟอร์นิเจอร์ครบ พร้อมเข้าอยู่ ที่ Ceil By Sansiri เอกมัยซอย 12 มีรถรับ-ส่งฟรีไป BTS เอกมัย",
-        "en": "Corner unit with a 270-degree view, fully furnished and ready to move in, at Ceil By Sansiri, Ekkamai Soi 12, with a free shuttle to BTS Ekkamai."
-      },
-      "features": [
-        {
-          "group": {
-            "th": "ไฮไลต์ห้อง",
-            "en": "Room highlights"
-          },
-          "items": [
-            {
-              "th": "ห้องมุม",
-              "en": "Corner unit"
-            },
-            {
-              "th": "วิว 270 องศา",
-              "en": "270-degree view"
-            },
-            {
-              "th": "มีห้องนั่งเล่น",
-              "en": "Living room"
-            }
-          ]
-        },
-        {
-          "group": {
-            "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า",
-            "en": "Furniture & appliances"
-          },
-          "items": [
-            {
-              "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้าครบ",
-              "en": "Fully furnished with appliances"
-            }
-          ]
-        },
-        {
-          "group": {
-            "th": "ส่วนกลางโครงการ",
-            "en": "Building facilities"
-          },
-          "items": [
-            {
-              "th": "สระว่ายน้ำ",
-              "en": "Swimming pool"
-            },
-            {
-              "th": "ฟิตเนส",
-              "en": "Fitness"
-            },
-            {
-              "th": "สวนหย่อม",
-              "en": "Garden"
-            },
-            {
-              "th": "ที่จอดรถ 1 คัน",
-              "en": "1 parking space"
-            }
-          ]
-        },
-        {
-          "group": {
-            "th": "การเดินทางและสถานที่ใกล้",
-            "en": "Getting around & nearby"
-          },
-          "items": [
-            {
-              "th": "รถรับ-ส่งฟรีไป BTS เอกมัย",
-              "en": "Free shuttle to BTS Ekkamai"
-            },
-            {
-              "th": "ใกล้ Donki Mall ทองหล่อ",
-              "en": "Near Donki Mall Thonglor"
-            }
-          ]
-        }
-      ],
-      "petsAllowed": false,
-      "images": [
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-004/1.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-004/2.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-004/3.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-004/4.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-004/5.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-004/6.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-004/7.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-004/8.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-004/9.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-004/10.webp"
-      ],
-      "last_verified": "2026-11-10",
-      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/ceil-by-sansiri/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
         "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
@@ -40507,6 +40352,402 @@
       ],
       "last_verified": "2026-12-18",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/hasu-haus/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
+      "id": "MC-427",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-427/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-427/?lang=en",
+      "project": "The Line Sukhumvit 71",
+      "area": {
+        "th": "พระโขนง",
+        "en": "Phra Khanong",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/phrakhanong/"
+      },
+      "type": {
+        "th": "1 ห้องนอน",
+        "en": "1 bedroom"
+      },
+      "bedrooms": 1,
+      "size_sqm": 45.0,
+      "floor": {
+        "th": "ชั้น 12",
+        "en": "Floor 12"
+      },
+      "rent_thb_per_month": 27000,
+      "currency": "THB",
+      "deposit": {
+        "th": "2 เดือน",
+        "en": "2 months"
+      },
+      "advance_rent": {
+        "th": "1 เดือน",
+        "en": "1 month"
+      },
+      "minimum_lease": {
+        "th": "1 ปี",
+        "en": "1 year"
+      },
+      "availability": "available_from",
+      "available_from": "2026-12-24",
+      "status": {
+        "th": "เข้าอยู่ได้ 24 ธ.ค.",
+        "en": "Available from 24 Dec"
+      },
+      "move_in": {
+        "th": "ว่าง 24 ธ.ค. 2569",
+        "en": "Available 24 Dec 2026"
+      },
+      "nearest_station": {
+        "th": "BTS พระโขนง",
+        "en": "BTS Phra Khanong",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-phra-khanong/"
+      },
+      "walk_minutes_to_station": 6,
+      "shuttle_to_station": false,
+      "building_location": {
+        "lat": 13.715418,
+        "lng": 100.5942085,
+        "approximate": false,
+        "note": "Project building location, not a unit."
+      },
+      "summary": {
+        "th": "ห้อง 1 ห้องนอน ขนาด 45 ตร.ม. ที่ The Line Sukhumvit 71 ย่านพระโขนง ห้องมุม วิวเมือง เฟอร์นิเจอร์ครบ เครื่องซักผ้า ว่างตั้งแต่ 24 ธ.ค. 2569",
+        "en": "1-bedroom, 45 sq.m. at The Line Sukhumvit 71, Phra Khanong. Corner unit, City view, Fully furnished, Washing machine. Available from 24 Dec 2026."
+      },
+      "features": [
+        {
+          "group": {
+            "th": "ไฮไลต์ห้อง",
+            "en": "Room highlights"
+          },
+          "items": [
+            {
+              "th": "ห้องมุม",
+              "en": "Corner unit"
+            },
+            {
+              "th": "วิวเมือง",
+              "en": "City view"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า",
+            "en": "Furniture & appliances"
+          },
+          "items": [
+            {
+              "th": "เฟอร์นิเจอร์ครบ",
+              "en": "Fully furnished"
+            },
+            {
+              "th": "เครื่องซักผ้า",
+              "en": "Washing machine"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "ส่วนกลางโครงการ",
+            "en": "Building facilities"
+          },
+          "items": [
+            {
+              "th": "สระว่ายน้ำ",
+              "en": "Swimming pool"
+            },
+            {
+              "th": "ฟิตเนส",
+              "en": "Fitness"
+            },
+            {
+              "th": "ซาวน่า",
+              "en": "Sauna"
+            }
+          ]
+        }
+      ],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-427/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-427/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-427/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-427/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-427/5.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-427/6.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-427/7.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-427/8.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-427/9.webp"
+      ],
+      "last_verified": "2026-12-19",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/the-line-sukhumvit-71/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
+      "id": "MC-428",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-428/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-428/?lang=en",
+      "project": "The Base Park West",
+      "area": {
+        "th": "อ่อนนุช",
+        "en": "On Nut",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/on-nut/"
+      },
+      "type": {
+        "th": "1 ห้องนอน",
+        "en": "1 bedroom"
+      },
+      "bedrooms": 1,
+      "size_sqm": 30.0,
+      "floor": {
+        "th": "ชั้น 28",
+        "en": "Floor 28"
+      },
+      "rent_thb_per_month": 15000,
+      "currency": "THB",
+      "deposit": {
+        "th": "2 เดือน",
+        "en": "2 months"
+      },
+      "advance_rent": {
+        "th": "1 เดือน",
+        "en": "1 month"
+      },
+      "minimum_lease": null,
+      "availability": "available_now",
+      "available_from": null,
+      "status": {
+        "th": "ว่าง",
+        "en": "Available"
+      },
+      "move_in": {
+        "th": "พร้อมเข้าอยู่",
+        "en": "Ready to move in"
+      },
+      "nearest_station": {
+        "th": "BTS อ่อนนุช",
+        "en": "BTS On Nut",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-on-nut/"
+      },
+      "walk_minutes_to_station": 13,
+      "shuttle_to_station": false,
+      "building_location": {
+        "lat": 13.7130176,
+        "lng": 100.6001123,
+        "approximate": false,
+        "note": "Project building location, not a unit."
+      },
+      "summary": {
+        "th": "ห้อง 1 ห้องนอน ขนาด 30 ตร.ม. ที่ The Base Park West ย่านอ่อนนุช เฟอร์นิเจอร์ครบ พร้อมเข้าอยู่",
+        "en": "1-bedroom, 30 sq.m. at The Base Park West, On Nut. Fully furnished. Ready to move in."
+      },
+      "features": [
+        {
+          "group": {
+            "th": "ไฮไลต์ห้อง",
+            "en": "Room highlights"
+          },
+          "items": [
+            {
+              "th": "พร้อมเข้าอยู่",
+              "en": "Ready to move in"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า",
+            "en": "Furniture & appliances"
+          },
+          "items": [
+            {
+              "th": "เฟอร์นิเจอร์ครบ",
+              "en": "Fully furnished"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "ส่วนกลางโครงการ",
+            "en": "Building facilities"
+          },
+          "items": [
+            {
+              "th": "สระว่ายน้ำ",
+              "en": "Swimming pool"
+            },
+            {
+              "th": "ฟิตเนส",
+              "en": "Fitness"
+            }
+          ]
+        }
+      ],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-428/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-428/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-428/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-428/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-428/5.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-428/6.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-428/7.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-428/8.webp"
+      ],
+      "last_verified": "2026-12-19",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/the-base-park-west/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
+      "id": "MC-429",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-429/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-429/?lang=en",
+      "project": "Noble Form Thonglor",
+      "area": {
+        "th": "ทองหล่อ",
+        "en": "Thonglor",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/thonglor/"
+      },
+      "type": {
+        "th": "1 ห้องนอน",
+        "en": "1 bedroom"
+      },
+      "bedrooms": 1,
+      "size_sqm": 53.0,
+      "floor": {
+        "th": "ชั้น 28",
+        "en": "Floor 28"
+      },
+      "rent_thb_per_month": 55000,
+      "currency": "THB",
+      "deposit": {
+        "th": "2 เดือน",
+        "en": "2 months"
+      },
+      "advance_rent": {
+        "th": "1 เดือน",
+        "en": "1 month"
+      },
+      "minimum_lease": null,
+      "availability": "available_now",
+      "available_from": null,
+      "status": {
+        "th": "ว่าง",
+        "en": "Available"
+      },
+      "move_in": {
+        "th": "พร้อมเข้าอยู่",
+        "en": "Ready to move in"
+      },
+      "nearest_station": {
+        "th": "BTS ทองหล่อ",
+        "en": "BTS Thong Lo",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-thong-lo/"
+      },
+      "walk_minutes_to_station": null,
+      "shuttle_to_station": false,
+      "building_location": null,
+      "summary": {
+        "th": "ห้อง 1 ห้องนอน ขนาด 53 ตร.ม. ที่ Noble Form Thonglor ย่านทองหล่อ หันทิศตะวันออก เฟอร์นิเจอร์ครบ พร้อมเข้าอยู่",
+        "en": "1-bedroom, 53 sq.m. at Noble Form Thonglor, Thonglor. East-facing, Fully furnished. Ready to move in."
+      },
+      "features": [
+        {
+          "group": {
+            "th": "ไฮไลต์ห้อง",
+            "en": "Room highlights"
+          },
+          "items": [
+            {
+              "th": "หันทิศตะวันออก",
+              "en": "East-facing"
+            },
+            {
+              "th": "พร้อมเข้าอยู่",
+              "en": "Ready to move in"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า",
+            "en": "Furniture & appliances"
+          },
+          "items": [
+            {
+              "th": "เฟอร์นิเจอร์ครบ",
+              "en": "Fully furnished"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "ส่วนกลางโครงการ",
+            "en": "Building facilities"
+          },
+          "items": [
+            {
+              "th": "สระว่ายน้ำ",
+              "en": "Swimming pool"
+            },
+            {
+              "th": "ฟิตเนส",
+              "en": "Fitness"
+            },
+            {
+              "th": "ที่จอดรถ",
+              "en": "Parking"
+            }
+          ]
+        }
+      ],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/5.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/6.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/7.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/8.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/9.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/10.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/11.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/12.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/13.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/14.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/15.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/16.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/17.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/18.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/19.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/20.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/21.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/22.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/23.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/24.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/25.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/26.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/27.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/28.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/29.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/30.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/31.webp"
+      ],
+      "last_verified": "2026-12-19",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/noble-form-thonglor/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
         "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
