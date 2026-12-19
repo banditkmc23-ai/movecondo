@@ -477,6 +477,13 @@
    "lng": 100.59047,
    "source": "OpenStreetMap: Rhythm Sukhumvit 44/1, Soi Sukhumvit 44/1, Phum Chit Community, Phra Khanong Sub"
   },
+  "Siamese 39": {
+   "added": "2026-12-19",
+   "kind": "project",
+   "lat": 13.73938,
+   "lng": 100.57379,
+   "source": "osm"
+  },
   "Siri At Sukhumvit": {
    "added": "2026-11-28",
    "kind": "project",

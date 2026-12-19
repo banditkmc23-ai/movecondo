@@ -10,7 +10,7 @@
       "name_en": "On Nut BTS",
       "system": "BTS",
       "line_th": "สายสุขุมวิท",
-      "count": 75,
+      "count": 76,
       "soon": 2,
       "priceMin": 12000,
       "priceMax": 55000,
@@ -67,6 +67,7 @@
         "MC-341",
         "MC-426",
         "MC-038",
+        "MC-431",
         "MC-101",
         "MC-073",
         "MC-327",
@@ -181,7 +182,7 @@
       "name_en": "Phrom Phong BTS",
       "system": "BTS",
       "line_th": "สายสุขุมวิท",
-      "count": 38,
+      "count": 39,
       "soon": 0,
       "priceMin": 18000,
       "priceMax": 70000,
@@ -223,6 +224,7 @@
         "MC-005",
         "MC-057",
         "MC-421",
+        "MC-430",
         "MC-224",
         "MC-386"
       ]

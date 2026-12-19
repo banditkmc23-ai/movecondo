@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T01:23:41+07:00",
+  "generated": "2026-12-19T18:50:48+07:00",
   "rooms": [
     {
       "id": "MC-001",
@@ -17776,6 +17776,106 @@
         "images/rooms/mc-429/31.webp"
       ],
       "unverified": []
+    },
+    {
+      "id": "MC-430",
+      "slug": "mc-430",
+      "project": "Siamese 39",
+      "area": "พร้อมพงษ์",
+      "areaSlug": "phrom-phong",
+      "station": "BTS พร้อมพงษ์",
+      "walk": null,
+      "walkSource": null,
+      "lat": 13.73938,
+      "lng": 100.57379,
+      "coordApprox": false,
+      "coordSource": "osm",
+      "price": 37000,
+      "deposit": "2 months",
+      "size": 67,
+      "sizeLabel": "67 ตร.ม.",
+      "type": "2 ห้องนอน",
+      "beds": "2 ห้องนอน",
+      "floor": "3",
+      "floorRange": "3",
+      "floorBand": null,
+      "status": "AVAILABLE",
+      "statusLabel": "ว่าง",
+      "available": null,
+      "pets": false,
+      "lastVerified": "2026-12-19",
+      "posted": "2026-12-19",
+      "amenities": [
+        "พร้อมเข้าอยู่",
+        "เครื่องใช้ไฟฟ้าครบ",
+        "อ่างอาบน้ำ",
+        "สระว่ายน้ำ",
+        "ฟิตเนส"
+      ],
+      "description": "ห้อง 2 ห้องนอน ขนาด 67 ตร.ม. ที่ Siamese 39 ย่านพร้อมพงษ์ เครื่องใช้ไฟฟ้าครบ อ่างอาบน้ำ พร้อมเข้าอยู่",
+      "descriptionEn": "2-bedroom, 67 sq.m. at Siamese 39, Phrom Phong. Appliances included, Bathtub. Ready to move in.",
+      "photos": [
+        "images/rooms/mc-430/1.webp",
+        "images/rooms/mc-430/2.webp",
+        "images/rooms/mc-430/3.webp",
+        "images/rooms/mc-430/4.webp",
+        "images/rooms/mc-430/5.webp",
+        "images/rooms/mc-430/6.webp",
+        "images/rooms/mc-430/7.webp",
+        "images/rooms/mc-430/8.webp"
+      ],
+      "unverified": []
+    },
+    {
+      "id": "MC-431",
+      "slug": "mc-431",
+      "project": "Hasu Haus",
+      "area": "อ่อนนุช",
+      "areaSlug": "on-nut",
+      "station": "BTS อ่อนนุช",
+      "walk": 15,
+      "walkSource": "estimate: straight-line from OSM building to station x1.3 / 80 m per min",
+      "lat": 13.714014,
+      "lng": 100.602101,
+      "coordApprox": false,
+      "coordSource": "existing MoveCondo listing (OpenStreetMap)",
+      "price": 52000,
+      "deposit": "2 months",
+      "size": 74,
+      "sizeLabel": "74 ตร.ม.",
+      "type": "2 ห้องนอน",
+      "beds": "2 ห้องนอน",
+      "floor": null,
+      "floorRange": null,
+      "floorBand": null,
+      "status": "AVAILABLE",
+      "statusLabel": "ว่าง",
+      "available": null,
+      "pets": false,
+      "lastVerified": "2026-12-19",
+      "posted": "2026-12-19",
+      "amenities": [
+        "ห้องมุม",
+        "พร้อมเข้าอยู่",
+        "อ่างอาบน้ำ",
+        "เครื่องซักผ้า",
+        "สระว่ายน้ำ",
+        "ฟิตเนส",
+        "ที่จอดรถ"
+      ],
+      "description": "ห้อง 2 ห้องนอน ขนาด 74 ตร.ม. ที่ Hasu Haus ย่านอ่อนนุช ห้องมุม อ่างอาบน้ำ เครื่องซักผ้า พร้อมเข้าอยู่",
+      "descriptionEn": "2-bedroom, 74 sq.m. at Hasu Haus, On Nut. Corner unit, Bathtub, Washing machine. Ready to move in.",
+      "photos": [
+        "images/rooms/mc-431/1.webp",
+        "images/rooms/mc-431/2.webp",
+        "images/rooms/mc-431/3.webp",
+        "images/rooms/mc-431/4.webp",
+        "images/rooms/mc-431/5.webp",
+        "images/rooms/mc-431/6.webp"
+      ],
+      "unverified": [
+        "floor (band only)"
+      ]
     }
   ]
 }

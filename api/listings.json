@@ -35,8 +35,8 @@
   }
  },
  "counts": {
-  "total": 383,
-  "rent": 373,
+  "total": 385,
+  "rent": 375,
   "sale": 59,
   "sale_and_rent": 49,
   "coming_soon_within_30_days": 6,
@@ -119,7 +119,7 @@
    "th": "อ่อนนุช",
    "en": "On Nut",
    "url": "https://banditkmc23-ai.github.io/movecondo/areas/on-nut/",
-   "rent_listings": 84,
+   "rent_listings": 85,
    "sale_listings": 11
   },
   {
@@ -135,7 +135,7 @@
    "th": "พร้อมพงษ์",
    "en": "Phrom Phong",
    "url": "https://banditkmc23-ai.github.io/movecondo/areas/phrom-phong/",
-   "rent_listings": 54,
+   "rent_listings": 55,
    "sale_listings": 12
   },
   {
@@ -349,7 +349,7 @@
   {
    "name": "Hasu Haus",
    "area_th": "อ่อนนุช",
-   "rent_listings": 2,
+   "rent_listings": 3,
    "sale_listings": 0
   },
   {
@@ -733,6 +733,12 @@
   {
    "name": "Sense Sukhumvit",
    "area_th": "บางนา",
+   "rent_listings": 1,
+   "sale_listings": 0
+  },
+  {
+   "name": "Siamese 39",
+   "area_th": "พร้อมพงษ์",
    "rent_listings": 1,
    "sale_listings": 0
   },
@@ -23153,6 +23159,123 @@
     "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/29.webp",
     "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/30.webp",
     "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/31.webp"
+   ],
+   "rent_terms": {
+    "deposit": {
+     "th": "2 เดือน",
+     "en": "2 months"
+    },
+    "advance_rent": {
+     "th": "1 เดือน",
+     "en": "1 month"
+    },
+    "minimum_lease": null
+   },
+   "last_verified": "2026-12-19"
+  },
+  {
+   "id": "mc-430",
+   "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-430/",
+   "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-430/?lang=en",
+   "offers": [
+    "rent"
+   ],
+   "project": "Siamese 39",
+   "area": {
+    "th": "พร้อมพงษ์",
+    "en": "Phrom Phong",
+    "slug": "phrom-phong"
+   },
+   "nearest_station": {
+    "th": "BTS พร้อมพงษ์",
+    "en": "BTS Phrom Phong"
+   },
+   "walk_minutes_to_station": null,
+   "station_distance_m": null,
+   "shuttle_to_station": false,
+   "bedrooms": 2,
+   "room_type": {
+    "th": "2 ห้องนอน",
+    "en": "2 bedrooms"
+   },
+   "size_sqm": 67,
+   "floor": {
+    "th": "ชั้น 3",
+    "en": "Floor 3"
+   },
+   "rent_thb_per_month": 37000,
+   "sale_price_thb": null,
+   "badge": {
+    "th": "ว่าง",
+    "en": "Available"
+   },
+   "availability": "available_now",
+   "available_from": null,
+   "photos": [
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-430/1.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-430/2.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-430/3.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-430/4.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-430/5.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-430/6.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-430/7.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-430/8.webp"
+   ],
+   "rent_terms": {
+    "deposit": {
+     "th": "2 เดือน",
+     "en": "2 months"
+    },
+    "advance_rent": {
+     "th": "1 เดือน",
+     "en": "1 month"
+    },
+    "minimum_lease": null
+   },
+   "last_verified": "2026-12-19"
+  },
+  {
+   "id": "mc-431",
+   "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-431/",
+   "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-431/?lang=en",
+   "offers": [
+    "rent"
+   ],
+   "project": "Hasu Haus",
+   "area": {
+    "th": "อ่อนนุช",
+    "en": "On Nut",
+    "slug": "on-nut"
+   },
+   "nearest_station": {
+    "th": "BTS อ่อนนุช",
+    "en": "BTS On Nut"
+   },
+   "walk_minutes_to_station": 15,
+   "station_distance_m": null,
+   "shuttle_to_station": false,
+   "bedrooms": 2,
+   "room_type": {
+    "th": "2 ห้องนอน",
+    "en": "2 bedrooms"
+   },
+   "size_sqm": 74,
+   "floor": null,
+   "rent_thb_per_month": 52000,
+   "sale_price_thb": null,
+   "badge": {
+    "th": "ว่าง",
+    "en": "Available"
+   },
+   "availability": "available_now",
+   "available_from": null,
+   "photos": [
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-431/1.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-431/2.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-431/3.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-431/4.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-431/5.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-431/6.webp"
    ],
    "rent_terms": {
     "deposit": {

@@ -68,7 +68,7 @@
       "th": "อ่อนนุช",
       "en": "On Nut",
       "url": "https://banditkmc23-ai.github.io/movecondo/areas/on-nut/",
-      "rooms": 89
+      "rooms": 90
     },
     {
       "slug": "phrakhanong",
@@ -82,7 +82,7 @@
       "th": "พร้อมพงษ์",
       "en": "Phrom Phong",
       "url": "https://banditkmc23-ai.github.io/movecondo/areas/phrom-phong/",
-      "rooms": 54
+      "rooms": 55
     },
     {
       "slug": "rama-4",
@@ -339,9 +339,9 @@
       "url": "https://banditkmc23-ai.github.io/movecondo/condo/hasu-haus/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/hasu-haus/?lang=en",
       "area_th": "อ่อนนุช",
-      "rooms": 2,
+      "rooms": 3,
       "price_min": 17000,
-      "price_max": 48000,
+      "price_max": 52000,
       "station_th": "BTS อ่อนนุช",
       "walk_min": 15
     },
@@ -1751,6 +1751,17 @@
       "price_min": 26000,
       "price_max": 26000,
       "station_th": "BTS พระโขนง",
+      "walk_min": null
+    },
+    {
+      "name": "Siamese 39",
+      "url": "https://banditkmc23-ai.github.io/movecondo/condo/siamese-39/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/siamese-39/?lang=en",
+      "area_th": "พร้อมพงษ์",
+      "rooms": 1,
+      "price_min": 37000,
+      "price_max": 37000,
+      "station_th": "BTS พร้อมพงษ์",
       "walk_min": null
     },
     {
@@ -40748,6 +40759,253 @@
       ],
       "last_verified": "2026-12-19",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/noble-form-thonglor/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
+      "id": "MC-430",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-430/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-430/?lang=en",
+      "project": "Siamese 39",
+      "area": {
+        "th": "พร้อมพงษ์",
+        "en": "Phrom Phong",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/phrom-phong/"
+      },
+      "type": {
+        "th": "2 ห้องนอน",
+        "en": "2 bedrooms"
+      },
+      "bedrooms": 2,
+      "size_sqm": 67,
+      "floor": {
+        "th": "ชั้น 3",
+        "en": "Floor 3"
+      },
+      "rent_thb_per_month": 37000,
+      "currency": "THB",
+      "deposit": {
+        "th": "2 เดือน",
+        "en": "2 months"
+      },
+      "advance_rent": {
+        "th": "1 เดือน",
+        "en": "1 month"
+      },
+      "minimum_lease": null,
+      "availability": "available_now",
+      "available_from": null,
+      "status": {
+        "th": "ว่าง",
+        "en": "Available"
+      },
+      "move_in": {
+        "th": "พร้อมเข้าอยู่",
+        "en": "Ready to move in"
+      },
+      "nearest_station": {
+        "th": "BTS พร้อมพงษ์",
+        "en": "BTS Phrom Phong",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-phrom-phong/"
+      },
+      "walk_minutes_to_station": null,
+      "shuttle_to_station": false,
+      "building_location": {
+        "lat": 13.73938,
+        "lng": 100.57379,
+        "approximate": false,
+        "note": "Project building location, not a unit."
+      },
+      "summary": {
+        "th": "ห้อง 2 ห้องนอน ขนาด 67 ตร.ม. ที่ Siamese 39 ย่านพร้อมพงษ์ เครื่องใช้ไฟฟ้าครบ อ่างอาบน้ำ พร้อมเข้าอยู่",
+        "en": "2-bedroom, 67 sq.m. at Siamese 39, Phrom Phong. Appliances included, Bathtub. Ready to move in."
+      },
+      "features": [
+        {
+          "group": {
+            "th": "ไฮไลต์ห้อง",
+            "en": "Room highlights"
+          },
+          "items": [
+            {
+              "th": "พร้อมเข้าอยู่",
+              "en": "Ready to move in"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า",
+            "en": "Furniture & appliances"
+          },
+          "items": [
+            {
+              "th": "เครื่องใช้ไฟฟ้าครบ",
+              "en": "Appliances included"
+            },
+            {
+              "th": "อ่างอาบน้ำ",
+              "en": "Bathtub"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "ส่วนกลางโครงการ",
+            "en": "Building facilities"
+          },
+          "items": [
+            {
+              "th": "สระว่ายน้ำ",
+              "en": "Swimming pool"
+            },
+            {
+              "th": "ฟิตเนส",
+              "en": "Fitness"
+            }
+          ]
+        }
+      ],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-430/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-430/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-430/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-430/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-430/5.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-430/6.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-430/7.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-430/8.webp"
+      ],
+      "last_verified": "2026-12-19",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/siamese-39/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
+      "id": "MC-431",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-431/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-431/?lang=en",
+      "project": "Hasu Haus",
+      "area": {
+        "th": "อ่อนนุช",
+        "en": "On Nut",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/on-nut/"
+      },
+      "type": {
+        "th": "2 ห้องนอน",
+        "en": "2 bedrooms"
+      },
+      "bedrooms": 2,
+      "size_sqm": 74,
+      "floor": null,
+      "rent_thb_per_month": 52000,
+      "currency": "THB",
+      "deposit": {
+        "th": "2 เดือน",
+        "en": "2 months"
+      },
+      "advance_rent": {
+        "th": "1 เดือน",
+        "en": "1 month"
+      },
+      "minimum_lease": null,
+      "availability": "available_now",
+      "available_from": null,
+      "status": {
+        "th": "ว่าง",
+        "en": "Available"
+      },
+      "move_in": {
+        "th": "พร้อมเข้าอยู่",
+        "en": "Ready to move in"
+      },
+      "nearest_station": {
+        "th": "BTS อ่อนนุช",
+        "en": "BTS On Nut",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-on-nut/"
+      },
+      "walk_minutes_to_station": 15,
+      "shuttle_to_station": false,
+      "building_location": {
+        "lat": 13.714014,
+        "lng": 100.602101,
+        "approximate": false,
+        "note": "Project building location, not a unit."
+      },
+      "summary": {
+        "th": "ห้อง 2 ห้องนอน ขนาด 74 ตร.ม. ที่ Hasu Haus ย่านอ่อนนุช ห้องมุม อ่างอาบน้ำ เครื่องซักผ้า พร้อมเข้าอยู่",
+        "en": "2-bedroom, 74 sq.m. at Hasu Haus, On Nut. Corner unit, Bathtub, Washing machine. Ready to move in."
+      },
+      "features": [
+        {
+          "group": {
+            "th": "ไฮไลต์ห้อง",
+            "en": "Room highlights"
+          },
+          "items": [
+            {
+              "th": "ห้องมุม",
+              "en": "Corner unit"
+            },
+            {
+              "th": "พร้อมเข้าอยู่",
+              "en": "Ready to move in"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า",
+            "en": "Furniture & appliances"
+          },
+          "items": [
+            {
+              "th": "อ่างอาบน้ำ",
+              "en": "Bathtub"
+            },
+            {
+              "th": "เครื่องซักผ้า",
+              "en": "Washing machine"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "ส่วนกลางโครงการ",
+            "en": "Building facilities"
+          },
+          "items": [
+            {
+              "th": "สระว่ายน้ำ",
+              "en": "Swimming pool"
+            },
+            {
+              "th": "ฟิตเนส",
+              "en": "Fitness"
+            },
+            {
+              "th": "ที่จอดรถ",
+              "en": "Parking"
+            }
+          ]
+        }
+      ],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-431/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-431/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-431/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-431/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-431/5.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-431/6.webp"
+      ],
+      "last_verified": "2026-12-19",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/hasu-haus/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
         "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"

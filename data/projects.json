@@ -411,13 +411,14 @@
    "areaSlug": "on-nut",
    "station": "BTS อ่อนนุช",
    "walk": 15,
-   "count": 2,
+   "count": 3,
    "soon": 0,
    "priceMin": 17000,
-   "priceMax": 48000,
+   "priceMax": 52000,
    "rooms": [
     "MC-426",
-    "MC-038"
+    "MC-038",
+    "MC-431"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/hasu-haus/"
   },
@@ -2614,6 +2615,22 @@
     "MC-419"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/ideo-sukhumvit-rama-4/"
+  },
+  {
+   "name": "Siamese 39",
+   "slug": "siamese-39",
+   "area": "พร้อมพงษ์",
+   "areaSlug": "phrom-phong",
+   "station": "BTS พร้อมพงษ์",
+   "walk": null,
+   "count": 1,
+   "soon": 0,
+   "priceMin": 37000,
+   "priceMax": 37000,
+   "rooms": [
+    "MC-430"
+   ],
+   "url": "https://banditkmc23-ai.github.io/movecondo/condo/siamese-39/"
   },
   {
    "name": "The Address Sukhumvit 42",
