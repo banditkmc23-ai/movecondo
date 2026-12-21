@@ -6,7 +6,7 @@
     <atom:link href="https://banditkmc23-ai.github.io/movecondo/feed.xml" rel="self" type="application/rss+xml" />
     <description>คอนโดให้เช่าใกล้รถไฟฟ้าในกรุงเทพฯ · Condos for rent near BTS/MRT in Bangkok</description>
     <language>th</language>
-    <lastBuildDate>Sat, 19 Dec 2026 09:00:00 +0700</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:00:00 +0700</lastBuildDate>
     <item>
       <title>Aspire Onnut Station · 1 ห้องนอน 34 ตร.ม. · 21,000 บาท/เดือน · ย่านอ่อนนุช</title>
       <link>https://banditkmc23-ai.github.io/movecondo/rooms/mc-001/</link>
@@ -3836,6 +3836,16 @@ Siamese 39 (Phrom Phong): 2 bedrooms, 67 sq.m., 37,000 THB/month, Available, nea
       <description>ห้อง 2 ห้องนอน ขนาด 74 ตร.ม. ที่ Hasu Haus ย่านอ่อนนุช ห้องมุม อ่างอาบน้ำ เครื่องซักผ้า พร้อมเข้าอยู่ · ว่าง · เดินประมาณ 15 นาทีถึง BTS อ่อนนุช
 Hasu Haus (On Nut): 2 bedrooms, 74 sq.m., 52,000 THB/month, Available, about 15 min walk to BTS On Nut. 2-bedroom, 74 sq.m. at Hasu Haus, On Nut. Corner unit, Bathtub, Washing machine. Ready to move in.</description>
       <enclosure url="https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-431/1.webp" type="image/webp" length="0" />
+    </item>
+    <item>
+      <title>The Fine Bangkok Thonglor-Ekamai · 1 ห้องนอน 35 ตร.ม. · 30,000 บาท/เดือน · ย่านเอกมัย</title>
+      <link>https://banditkmc23-ai.github.io/movecondo/rooms/mc-432/</link>
+      <guid isPermaLink="true">https://banditkmc23-ai.github.io/movecondo/rooms/mc-432/</guid>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0700</pubDate>
+      <category>เอกมัย</category>
+      <description>ห้อง 1 ห้องนอน ขนาด 35 ตร.ม. ที่ The Fine Bangkok Thonglor-Ekamai ย่านเอกมัย วิวไม่มีตึกบัง หันทิศตะวันออก เฟอร์นิเจอร์ครบ เครื่องใช้ไฟฟ้าครบ · ว่าง · ใกล้ BTS เอกมัย
+The Fine Bangkok Thonglor-Ekamai (Ekkamai): 1 bedroom, 35 sq.m., 30,000 THB/month, Available, near BTS Ekkamai. 1-bedroom, 35 sq.m. at The Fine Bangkok Thonglor-Ekamai, Ekkamai. Unblocked view, East-facing, Fully furnished, Appliances included.</description>
+      <enclosure url="https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-432/1.webp" type="image/webp" length="0" />
     </item>
   </channel>
 </rss>

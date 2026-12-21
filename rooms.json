@@ -6,7 +6,7 @@
   },
   "home": "https://banditkmc23-ai.github.io/movecondo/",
   "home_en": "https://banditkmc23-ai.github.io/movecondo/?lang=en",
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "currency": "THB",
   "contact": {
     "line": "https://line.me/R/ti/p/%40576yhgtz"
@@ -54,7 +54,7 @@
       "th": "เอกมัย",
       "en": "Ekkamai",
       "url": "https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/",
-      "rooms": 42
+      "rooms": 43
     },
     {
       "slug": "huai-khwang",
@@ -1703,8 +1703,8 @@
       "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-fine-bangkok-thonglor-ekamai/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/the-fine-bangkok-thonglor-ekamai/?lang=en",
       "area_th": "เอกมัย",
-      "rooms": 1,
-      "price_min": 70000,
+      "rooms": 2,
+      "price_min": 30000,
       "price_max": 70000,
       "station_th": "BTS เอกมัย",
       "walk_min": null
@@ -41006,6 +41006,156 @@
       ],
       "last_verified": "2026-12-19",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/hasu-haus/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
+      "id": "MC-432",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-432/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-432/?lang=en",
+      "project": "The Fine Bangkok Thonglor-Ekamai",
+      "area": {
+        "th": "เอกมัย",
+        "en": "Ekkamai",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/"
+      },
+      "type": {
+        "th": "1 ห้องนอน",
+        "en": "1 bedroom"
+      },
+      "bedrooms": 1,
+      "size_sqm": 35,
+      "floor": {
+        "th": "ชั้น 22",
+        "en": "Floor 22"
+      },
+      "rent_thb_per_month": 30000,
+      "currency": "THB",
+      "deposit": {
+        "th": "2 เดือน",
+        "en": "2 months"
+      },
+      "advance_rent": {
+        "th": "1 เดือน",
+        "en": "1 month"
+      },
+      "minimum_lease": null,
+      "availability": "available_now",
+      "available_from": null,
+      "status": {
+        "th": "ว่าง",
+        "en": "Available"
+      },
+      "move_in": {
+        "th": "สอบถามวันเข้าอยู่",
+        "en": "Ask for move-in date"
+      },
+      "nearest_station": {
+        "th": "BTS เอกมัย",
+        "en": "BTS Ekkamai",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-ekkamai/"
+      },
+      "walk_minutes_to_station": null,
+      "shuttle_to_station": false,
+      "building_location": null,
+      "summary": {
+        "th": "ห้อง 1 ห้องนอน ขนาด 35 ตร.ม. ที่ The Fine Bangkok Thonglor-Ekamai ย่านเอกมัย วิวไม่มีตึกบัง หันทิศตะวันออก เฟอร์นิเจอร์ครบ เครื่องใช้ไฟฟ้าครบ",
+        "en": "1-bedroom, 35 sq.m. at The Fine Bangkok Thonglor-Ekamai, Ekkamai. Unblocked view, East-facing, Fully furnished, Appliances included."
+      },
+      "features": [
+        {
+          "group": {
+            "th": "ไฮไลต์ห้อง",
+            "en": "Room highlights"
+          },
+          "items": [
+            {
+              "th": "วิวไม่มีตึกบัง",
+              "en": "Unblocked view"
+            },
+            {
+              "th": "หันทิศตะวันออก",
+              "en": "East-facing"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า",
+            "en": "Furniture & appliances"
+          },
+          "items": [
+            {
+              "th": "เฟอร์นิเจอร์ครบ",
+              "en": "Fully furnished"
+            },
+            {
+              "th": "เครื่องใช้ไฟฟ้าครบ",
+              "en": "Appliances included"
+            },
+            {
+              "th": "อ่างอาบน้ำ",
+              "en": "Bathtub"
+            },
+            {
+              "th": "เครื่องซักผ้า",
+              "en": "Washing machine"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "ส่วนกลางโครงการ",
+            "en": "Building facilities"
+          },
+          "items": [
+            {
+              "th": "สระว่ายน้ำ",
+              "en": "Swimming pool"
+            },
+            {
+              "th": "ฟิตเนส",
+              "en": "Fitness"
+            },
+            {
+              "th": "ที่จอดรถ",
+              "en": "Parking"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "การเดินทางและสถานที่ใกล้",
+            "en": "Getting around & nearby"
+          },
+          "items": [
+            {
+              "th": "มีรถรับ–ส่ง",
+              "en": "Shuttle service"
+            }
+          ]
+        }
+      ],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-432/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-432/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-432/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-432/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-432/5.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-432/6.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-432/7.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-432/8.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-432/9.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-432/10.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-432/11.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-432/12.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-432/13.webp"
+      ],
+      "last_verified": "2026-12-21",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/the-fine-bangkok-thonglor-ekamai/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
         "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"

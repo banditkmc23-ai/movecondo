@@ -4,7 +4,7 @@
   "th": "ข้อมูลประกาศห้องเช่าและขายของ MoveCondo สำหรับผู้ช่วย AI อ่านอย่างเดียว อัปเดตทุกคืน",
   "en": "Read-only MoveCondo listings feed (rent and sale) for AI assistants. Refreshed nightly."
  },
- "generated": "2026-12-19",
+ "generated": "2026-12-21",
  "currency": "THB",
  "home": "https://banditkmc23-ai.github.io/movecondo/",
  "home_en": "https://banditkmc23-ai.github.io/movecondo/?lang=en",
@@ -35,8 +35,8 @@
   }
  },
  "counts": {
-  "total": 385,
-  "rent": 375,
+  "total": 386,
+  "rent": 376,
   "sale": 59,
   "sale_and_rent": 49,
   "coming_soon_within_30_days": 6,
@@ -103,7 +103,7 @@
    "th": "เอกมัย",
    "en": "Ekkamai",
    "url": "https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/",
-   "rent_listings": 41,
+   "rent_listings": 42,
    "sale_listings": 10
   },
   {
@@ -871,7 +871,7 @@
   {
    "name": "The Fine Bangkok Thonglor-Ekamai",
    "area_th": "เอกมัย",
-   "rent_listings": 1,
+   "rent_listings": 2,
    "sale_listings": 0
   },
   {
@@ -23289,6 +23289,72 @@
     "minimum_lease": null
    },
    "last_verified": "2026-12-19"
+  },
+  {
+   "id": "mc-432",
+   "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-432/",
+   "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-432/?lang=en",
+   "offers": [
+    "rent"
+   ],
+   "project": "The Fine Bangkok Thonglor-Ekamai",
+   "area": {
+    "th": "เอกมัย",
+    "en": "Ekkamai",
+    "slug": "ekkamai"
+   },
+   "nearest_station": {
+    "th": "BTS เอกมัย",
+    "en": "BTS Ekkamai"
+   },
+   "walk_minutes_to_station": null,
+   "station_distance_m": null,
+   "shuttle_to_station": false,
+   "bedrooms": 1,
+   "room_type": {
+    "th": "1 ห้องนอน",
+    "en": "1 bedroom"
+   },
+   "size_sqm": 35,
+   "floor": {
+    "th": "ชั้น 22",
+    "en": "Floor 22"
+   },
+   "rent_thb_per_month": 30000,
+   "sale_price_thb": null,
+   "badge": {
+    "th": "ว่าง",
+    "en": "Available"
+   },
+   "availability": "available_now",
+   "available_from": null,
+   "photos": [
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-432/1.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-432/2.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-432/3.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-432/4.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-432/5.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-432/6.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-432/7.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-432/8.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-432/9.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-432/10.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-432/11.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-432/12.webp",
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-432/13.webp"
+   ],
+   "rent_terms": {
+    "deposit": {
+     "th": "2 เดือน",
+     "en": "2 months"
+    },
+    "advance_rent": {
+     "th": "1 เดือน",
+     "en": "1 month"
+    },
+    "minimum_lease": null
+   },
+   "last_verified": "2026-12-21"
   },
   {
    "id": "noble-state-39-1-bed",

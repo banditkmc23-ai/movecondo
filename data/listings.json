@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T18:50:48+07:00",
+  "generated": "2026-12-21T12:03:48+07:00",
   "rooms": [
     {
       "id": "MC-001",
@@ -17876,6 +17876,64 @@
       "unverified": [
         "floor (band only)"
       ]
+    },
+    {
+      "id": "MC-432",
+      "slug": "mc-432",
+      "project": "The Fine Bangkok Thonglor-Ekamai",
+      "area": "เอกมัย",
+      "areaSlug": "ekkamai",
+      "station": "BTS เอกมัย",
+      "walk": null,
+      "walkSource": null,
+      "lat": null,
+      "lng": null,
+      "coordApprox": false,
+      "coordSource": null,
+      "price": 30000,
+      "deposit": "2 months",
+      "size": 35,
+      "sizeLabel": "35 ตร.ม.",
+      "type": "1 ห้องนอน",
+      "beds": "1 ห้องนอน",
+      "floor": "22",
+      "floorRange": "22",
+      "floorBand": null,
+      "status": "AVAILABLE",
+      "statusLabel": "ว่าง",
+      "available": null,
+      "pets": false,
+      "lastVerified": "2026-12-21",
+      "posted": "2026-12-21",
+      "amenities": [
+        "วิวไม่มีตึกบัง",
+        "หันทิศตะวันออก",
+        "เฟอร์นิเจอร์ครบ",
+        "เครื่องใช้ไฟฟ้าครบ",
+        "อ่างอาบน้ำ",
+        "เครื่องซักผ้า",
+        "สระว่ายน้ำ",
+        "ฟิตเนส",
+        "ที่จอดรถ"
+      ],
+      "description": "ห้อง 1 ห้องนอน ขนาด 35 ตร.ม. ที่ The Fine Bangkok Thonglor-Ekamai ย่านเอกมัย วิวไม่มีตึกบัง หันทิศตะวันออก เฟอร์นิเจอร์ครบ เครื่องใช้ไฟฟ้าครบ",
+      "descriptionEn": "1-bedroom, 35 sq.m. at The Fine Bangkok Thonglor-Ekamai, Ekkamai. Unblocked view, East-facing, Fully furnished, Appliances included.",
+      "photos": [
+        "images/rooms/mc-432/1.webp",
+        "images/rooms/mc-432/2.webp",
+        "images/rooms/mc-432/3.webp",
+        "images/rooms/mc-432/4.webp",
+        "images/rooms/mc-432/5.webp",
+        "images/rooms/mc-432/6.webp",
+        "images/rooms/mc-432/7.webp",
+        "images/rooms/mc-432/8.webp",
+        "images/rooms/mc-432/9.webp",
+        "images/rooms/mc-432/10.webp",
+        "images/rooms/mc-432/11.webp",
+        "images/rooms/mc-432/12.webp",
+        "images/rooms/mc-432/13.webp"
+      ],
+      "unverified": []
     }
   ]
 }

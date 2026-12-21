@@ -2543,11 +2543,12 @@
    "areaSlug": "ekkamai",
    "station": "BTS เอกมัย",
    "walk": null,
-   "count": 1,
+   "count": 2,
    "soon": 0,
-   "priceMin": 70000,
+   "priceMin": 30000,
    "priceMax": 70000,
    "rooms": [
+    "MC-432",
     "MC-404"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-fine-bangkok-thonglor-ekamai/"
