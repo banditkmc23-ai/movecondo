@@ -1070,7 +1070,8 @@
       "descriptionTh": "คอนโด 1 ห้องนอน 1 ห้องน้ำ ขนาด 29 ตร.ม. ชั้น 39 ที่ The Base Park West ย่านอ่อนนุช ใกล้ BTS อ่อนนุช",
       "descriptionEn": "A 1-bedroom, 1-bathroom condo of 29 sq.m. on floor 39 at The Base Park West in On Nut, near BTS On Nut.",
       "lastVerified": "2026-12-02",
-      "saleType": "outright"
+      "saleType": "outright",
+      "status": "hidden"
     },
     {
       "slug": "the-base-sukhumvit-50-2-bed",

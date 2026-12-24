@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T01:23:41+07:00",
+  "updated": "2026-12-24T21:06:23+07:00",
   "rooms": [
     {
       "id": "MC-004",
@@ -122,11 +122,25 @@
       "markedAt": "2026-11-19T10:36:40+07:00"
     },
     {
+      "id": "MC-250",
+      "slug": "mc-250",
+      "kind": "rented",
+      "restored": false,
+      "markedAt": "2026-12-24T21:06:23+07:00"
+    },
+    {
       "id": "MC-259",
       "slug": "mc-259",
       "kind": "rented",
       "restored": false,
       "markedAt": "2026-11-28T11:54:33+07:00"
+    },
+    {
+      "id": "MC-267",
+      "slug": "mc-267",
+      "kind": "rented",
+      "restored": false,
+      "markedAt": "2026-12-24T21:06:23+07:00"
     },
     {
       "id": "MC-268",
@@ -171,11 +185,60 @@
       "markedAt": "2026-11-29T01:29:28+07:00"
     },
     {
+      "id": "MC-343",
+      "slug": "mc-343",
+      "kind": "rented",
+      "restored": false,
+      "markedAt": "2026-12-24T21:06:23+07:00"
+    },
+    {
+      "id": "MC-344",
+      "slug": "mc-344",
+      "kind": "rented",
+      "restored": false,
+      "markedAt": "2026-12-24T21:06:23+07:00"
+    },
+    {
+      "id": "MC-345",
+      "slug": "mc-345",
+      "kind": "rented",
+      "restored": false,
+      "markedAt": "2026-12-24T21:06:23+07:00"
+    },
+    {
+      "id": "MC-346",
+      "slug": "mc-346",
+      "kind": "rented",
+      "restored": false,
+      "markedAt": "2026-12-24T21:06:23+07:00"
+    },
+    {
+      "id": "MC-347",
+      "slug": "mc-347",
+      "kind": "rented",
+      "restored": false,
+      "markedAt": "2026-12-24T21:06:23+07:00"
+    },
+    {
+      "id": "MC-348",
+      "slug": "mc-348",
+      "kind": "rented",
+      "restored": false,
+      "markedAt": "2026-12-24T21:06:23+07:00"
+    },
+    {
       "id": "MC-359",
       "slug": "mc-359",
       "kind": "rented",
       "restored": false,
       "markedAt": "2026-12-18T01:29:08+07:00"
+    },
+    {
+      "id": "MC-373",
+      "slug": "mc-373",
+      "kind": "rented",
+      "restored": false,
+      "markedAt": "2026-12-24T21:06:23+07:00"
     },
     {
       "id": "MC-375",
@@ -218,6 +281,13 @@
       "kind": "rented",
       "restored": false,
       "markedAt": "2026-12-16T01:29:58+07:00"
+    },
+    {
+      "id": "MC-401",
+      "slug": "mc-401",
+      "kind": "rented",
+      "restored": false,
+      "markedAt": "2026-12-24T21:06:23+07:00"
     },
     {
       "id": "MC-402",

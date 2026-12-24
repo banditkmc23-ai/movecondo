@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-24",
   "count": 22,
   "stations": [
     {
@@ -10,8 +10,8 @@
       "name_en": "On Nut BTS",
       "system": "BTS",
       "line_th": "สายสุขุมวิท",
-      "count": 76,
-      "soon": 2,
+      "count": 78,
+      "soon": 3,
       "priceMin": 12000,
       "priceMax": 55000,
       "walkMin": 2,
@@ -25,7 +25,6 @@
         "MC-376",
         "MC-089",
         "MC-001",
-        "MC-344",
         "MC-006",
         "MC-110",
         "MC-409",
@@ -41,7 +40,7 @@
         "MC-210",
         "MC-357",
         "MC-417",
-        "MC-267",
+        "MC-438",
         "MC-070",
         "MC-420",
         "MC-286",
@@ -54,10 +53,12 @@
         "MC-181",
         "MC-203",
         "MC-043",
+        "MC-435",
         "MC-425",
         "MC-428",
+        "MC-436",
         "MC-323",
-        "MC-373",
+        "MC-444",
         "MC-012",
         "MC-339",
         "MC-009",
@@ -68,6 +69,7 @@
         "MC-426",
         "MC-038",
         "MC-431",
+        "MC-437",
         "MC-101",
         "MC-073",
         "MC-327",
@@ -133,8 +135,8 @@
         "MC-302",
         "MC-236",
         "MC-235",
+        "MC-441",
         "MC-164",
-        "MC-347",
         "MC-324",
         "MC-294",
         "MC-116",
@@ -153,7 +155,6 @@
         "MC-013",
         "MC-078",
         "MC-118",
-        "MC-250",
         "MC-334",
         "MC-301",
         "MC-114",
@@ -167,6 +168,7 @@
         "MC-350",
         "MC-391",
         "MC-084",
+        "MC-433",
         "MC-076",
         "MC-429",
         "MC-422",
@@ -237,7 +239,7 @@
       "name_en": "Phra Khanong BTS",
       "system": "BTS",
       "line_th": "สายสุขุมวิท",
-      "count": 35,
+      "count": 34,
       "soon": 2,
       "priceMin": 12000,
       "priceMax": 50000,
@@ -272,11 +274,10 @@
         "MC-032",
         "MC-035",
         "MC-214",
+        "MC-443",
         "MC-197",
         "MC-299",
-        "MC-343",
         "MC-185",
-        "MC-401",
         "MC-419"
       ]
     },
@@ -288,7 +289,7 @@
       "name_en": "Ekkamai BTS",
       "system": "BTS",
       "line_th": "สายสุขุมวิท",
-      "count": 29,
+      "count": 30,
       "soon": 1,
       "priceMin": 16500,
       "priceMax": 129000,
@@ -316,6 +317,7 @@
         "MC-406",
         "MC-025",
         "MC-117",
+        "MC-439",
         "MC-231",
         "MC-432",
         "MC-066",
@@ -377,7 +379,7 @@
       "count": 14,
       "soon": 0,
       "priceMin": 14000,
-      "priceMax": 50000,
+      "priceMax": 42500,
       "walkMin": 4,
       "rooms": [
         "MC-390",
@@ -392,8 +394,8 @@
         "MC-183",
         "MC-227",
         "MC-225",
-        "MC-207",
-        "MC-348"
+        "MC-440",
+        "MC-207"
       ]
     },
     {
@@ -473,6 +475,50 @@
       ]
     },
     {
+      "id": "bts-asok",
+      "slug": "bts-asok",
+      "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-asok/",
+      "name_th": "BTS อโศก",
+      "name_en": "Asok BTS",
+      "system": "BTS",
+      "line_th": "สายสุขุมวิท",
+      "count": 6,
+      "soon": 0,
+      "priceMin": 25000,
+      "priceMax": 50000,
+      "walkMin": 7,
+      "rooms": [
+        "MC-067",
+        "MC-358",
+        "MC-296",
+        "MC-196",
+        "MC-120",
+        "MC-442"
+      ]
+    },
+    {
+      "id": "mrt-sukhumvit",
+      "slug": "mrt-sukhumvit",
+      "url": "https://banditkmc23-ai.github.io/movecondo/stations/mrt-sukhumvit/",
+      "name_th": "MRT สุขุมวิท",
+      "name_en": "Sukhumvit MRT",
+      "system": "MRT",
+      "line_th": "สายสีน้ำเงิน",
+      "count": 6,
+      "soon": 0,
+      "priceMin": 15000,
+      "priceMax": 39000,
+      "walkMin": 1,
+      "rooms": [
+        "MC-434",
+        "MC-151",
+        "MC-264",
+        "MC-152",
+        "MC-305",
+        "MC-215"
+      ]
+    },
+    {
       "id": "bts-nana",
       "slug": "bts-nana",
       "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-nana/",
@@ -491,48 +537,6 @@
         "MC-295",
         "MC-297",
         "MC-178"
-      ]
-    },
-    {
-      "id": "bts-asok",
-      "slug": "bts-asok",
-      "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-asok/",
-      "name_th": "BTS อโศก",
-      "name_en": "Asok BTS",
-      "system": "BTS",
-      "line_th": "สายสุขุมวิท",
-      "count": 5,
-      "soon": 0,
-      "priceMin": 25000,
-      "priceMax": 38000,
-      "walkMin": 7,
-      "rooms": [
-        "MC-067",
-        "MC-358",
-        "MC-296",
-        "MC-196",
-        "MC-120"
-      ]
-    },
-    {
-      "id": "mrt-sukhumvit",
-      "slug": "mrt-sukhumvit",
-      "url": "https://banditkmc23-ai.github.io/movecondo/stations/mrt-sukhumvit/",
-      "name_th": "MRT สุขุมวิท",
-      "name_en": "Sukhumvit MRT",
-      "system": "MRT",
-      "line_th": "สายสีน้ำเงิน",
-      "count": 5,
-      "soon": 0,
-      "priceMin": 15000,
-      "priceMax": 39000,
-      "walkMin": 5,
-      "rooms": [
-        "MC-151",
-        "MC-264",
-        "MC-152",
-        "MC-305",
-        "MC-215"
       ]
     },
     {
