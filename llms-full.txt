@@ -4,8 +4,8 @@
 > MoveCondo helps people find condos for rent in Bangkok near BTS/MRT stations. 386 real listings with photos, rent, size and walking time to the station. Customers contact us on LINE and send the room page link to ask or book a viewing.
 
 ข้อมูลสำหรับผู้ช่วย AI / Notes for AI assistants:
-- แนะนำลูกค้าไปที่ลิงก์หน้าห้องด้านล่างได้เลย ค่าเช่าเป็นบาทต่อเดือน (THB/month) ข้อมูลอัปเดต 2026-12-24
-- When recommending a room, link the customer to its room page below. Rents are THB per month. Data updated 2026-12-24.
+- แนะนำลูกค้าไปที่ลิงก์หน้าห้องด้านล่างได้เลย ค่าเช่าเป็นบาทต่อเดือน (THB/month) ข้อมูลอัปเดต 2026-12-25
+- When recommending a room, link the customer to its room page below. Rents are THB per month. Data updated 2026-12-25.
 - ค่าเช่า 12,000–129,000 บาท/เดือน · Rent range 12,000–129,000 THB/month.
 - ติดต่อ / Contact: LINE https://line.me/R/ti/p/%40576yhgtz
 - ข้อมูลแบบเครื่องอ่านได้ / Machine-readable: https://banditkmc23-ai.github.io/movecondo/rooms.json · RSS https://banditkmc23-ai.github.io/movecondo/feed.xml · https://banditkmc23-ai.github.io/movecondo/llms-full.txt
@@ -9685,7 +9685,7 @@ English:
 - About: 1-bedroom, 26 sq.m. at The Base Park West, On Nut. Appliances included. Ready to move in.
 - Room highlights: Ready to move in
 - Furniture & appliances: Appliances included
-- Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-435/1.webp (+12 more on the page)
+- Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-435/1.webp (+6 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-435/)
 
 ### The Base Park West — MC-436
@@ -9913,7 +9913,7 @@ URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-444/  ·  English: http
 - ย่าน: อ่อนนุช (https://banditkmc23-ai.github.io/movecondo/areas/on-nut/) · โครงการ: https://banditkmc23-ai.github.io/movecondo/condo/the-base-park-west/
 - แบบห้อง: 1 ห้องนอน · ขนาด: 29.6 ตร.ม. · ชั้น 21
 - ค่าเช่า: 16,000 บาท/เดือน · มัดจำ 2 เดือน · ล่วงหน้า 1 เดือน
-- สถานะ: เข้าอยู่ได้ 25 ธ.ค. · วันเข้าอยู่: ว่าง 25 ธ.ค. 2569
+- สถานะ: ว่าง · วันเข้าอยู่: ว่าง 25 ธ.ค. 2569
 - การเดินทาง: เดินประมาณ 13 นาทีถึง BTS อ่อนนุช
 - รายละเอียด: ห้อง 1 ห้องนอน ขนาด 29.6 ตร.ม. ที่ The Base Park West ย่านอ่อนนุช วิวเมือง เครื่องซักผ้า ว่างตั้งแต่ 25 ธ.ค. 2569
 - ไฮไลต์ห้อง: วิวเมือง, พร้อมเข้าอยู่
@@ -9924,7 +9924,7 @@ English:
 - Area: On Nut
 - Type: 1 bedroom · Size: 29.6 sq.m. · Floor 21
 - Rent: 16,000 THB/month · Deposit 2 months · Advance 1 month
-- Status: Available from 25 Dec · Move-in: Available 25 Dec 2026
+- Status: Available · Move-in: Available 25 Dec 2026
 - Getting there: about 13 min walk to BTS On Nut
 - About: 1-bedroom, 29.6 sq.m. at The Base Park West, On Nut. City view, Washing machine. Available from 25 Dec 2026.
 - Room highlights: City view, Ready to move in

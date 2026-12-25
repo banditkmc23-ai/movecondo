@@ -4,7 +4,7 @@
   "th": "ข้อมูลประกาศห้องเช่าและขายของ MoveCondo สำหรับผู้ช่วย AI อ่านอย่างเดียว อัปเดตทุกคืน",
   "en": "Read-only MoveCondo listings feed (rent and sale) for AI assistants. Refreshed nightly."
  },
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "currency": "THB",
  "home": "https://banditkmc23-ai.github.io/movecondo/",
  "home_en": "https://banditkmc23-ai.github.io/movecondo/?lang=en",
@@ -39,7 +39,7 @@
   "rent": 375,
   "sale": 58,
   "sale_and_rent": 48,
-  "coming_soon_within_30_days": 7,
+  "coming_soon_within_30_days": 6,
   "sale_by_type": {
    "outright": 58,
    "down": 0,
@@ -22718,13 +22718,7 @@
     "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-435/4.webp",
     "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-435/5.webp",
     "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-435/6.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-435/7.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-435/8.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-435/9.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-435/10.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-435/11.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-435/12.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-435/13.webp"
+    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-435/7.webp"
    ],
    "rent_terms": {
     "deposit": {
@@ -23304,11 +23298,11 @@
    "rent_thb_per_month": 16000,
    "sale_price_thb": null,
    "badge": {
-    "th": "เข้าอยู่ได้ 25 ธ.ค.",
-    "en": "Available from 25 Dec"
+    "th": "ว่าง",
+    "en": "Available"
    },
-   "availability": "available_from",
-   "available_from": "2026-12-25",
+   "availability": "available_now",
+   "available_from": null,
    "photos": [
     "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-444/1.webp",
     "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-444/2.webp",

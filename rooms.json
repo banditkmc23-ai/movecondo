@@ -6,7 +6,7 @@
   },
   "home": "https://banditkmc23-ai.github.io/movecondo/",
   "home_en": "https://banditkmc23-ai.github.io/movecondo/?lang=en",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "currency": "THB",
   "contact": {
     "line": "https://line.me/R/ti/p/%40576yhgtz"
@@ -40410,13 +40410,7 @@
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-435/4.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-435/5.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-435/6.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-435/7.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-435/8.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-435/9.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-435/10.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-435/11.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-435/12.webp",
-        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-435/13.webp"
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-435/7.webp"
       ],
       "last_verified": "2026-12-24",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/the-base-park-west/",
@@ -41485,11 +41479,11 @@
         "en": "1 month"
       },
       "minimum_lease": null,
-      "availability": "available_from",
-      "available_from": "2026-12-25",
+      "availability": "available_now",
+      "available_from": null,
       "status": {
-        "th": "เข้าอยู่ได้ 25 ธ.ค.",
-        "en": "Available from 25 Dec"
+        "th": "ว่าง",
+        "en": "Available"
       },
       "move_in": {
         "th": "ว่าง 25 ธ.ค. 2569",
