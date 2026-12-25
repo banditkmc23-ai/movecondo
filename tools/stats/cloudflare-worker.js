@@ -8,9 +8,13 @@
  * logged here — assets/stats.js already counts them — so nothing is counted twice.
  * Nothing personal is stored: no IP, no full user-agent, no cookies.
  *
- * Secrets (set with `wrangler secret put`, never in the repo):
- *   SUPABASE_URL               https://cypxbfueevkaytqqeynd.supabase.co
- *   SUPABASE_SERVICE_ROLE_KEY  Supabase dashboard → Project Settings → API keys (secret / service_role)
+ * NOT UPDATED for D1 yet. People stats now go to the movecondo-stats Worker.
+ * This edge counter still contains the old paused Supabase insert path and must
+ * be rewritten to D1 before it is deployed.
+ *
+ * Former secrets (do not use; Supabase project is paused):
+ *   SUPABASE_URL               paused project
+ *   SUPABASE_SERVICE_ROLE_KEY  paused project
  * Optional var:
  *   ORIGIN  where the site really lives, e.g. https://banditkmc23-ai.github.io
  *           (leave empty if Cloudflare already proxies the custom domain to GitHub Pages)

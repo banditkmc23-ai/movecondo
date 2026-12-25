@@ -1,0 +1,29 @@
+# MoveCondo stats + partner backend (Cloudflare Worker + D1).
+# Deploy steps: see README.md in this folder.
+name = "movecondo-stats"
+main = "src/index.js"
+compatibility_date = "2026-12-25"
+workers_dev = true
+
+[observability]
+enabled = true
+
+  [observability.logs]
+  enabled = true
+  head_sampling_rate = 1
+
+  [observability.traces]
+  enabled = true
+  head_sampling_rate = 0.05
+
+# Dedicated D1 database. Do not reuse max-agent-db.
+# After `npx wrangler d1 create movecondo-stats-db`, paste the returned database_id below.
+[[d1_databases]]
+binding = "DB"
+database_name = "movecondo-stats-db"
+database_id = "00000000-0000-4000-8000-000000000001"
+
+[vars]
+ALLOWED_ORIGINS = "https://banditkmc23-ai.github.io"
+
+# Secret (never commit): npx wrangler secret put ADMIN_PASSWORD

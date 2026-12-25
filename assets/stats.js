@@ -10,8 +10,8 @@
     if (n.webdriver) return;
     if (/bot|crawl|spider|slurp|headless|lighthouse|pagespeed|preview|fetch|python|curl|wget|httpclient|facebookexternalhit|embedly|GPT|Claude|Perplexity|Bytespider|Amazonbot|Applebot/i.test(n.userAgent || "")) return;
     if (ls && ls.getItem("mc-nostats") === "1") return; // owner's own browser (set from the dashboard)
-    var API = "https://cypxbfueevkaytqqeynd.supabase.co/rest/v1/";
-    var KEY = "sb_publishable_hBlz3-ebT0TbATbvcLkPVg_3zGI02yS";
+    var API = String(window.MC_BACKEND || "").replace(/\/$/, "");
+    if (!API) return;
     var now = function () { return Date.now(); };
     var rid = function (len) {
       var a = new Uint8Array(len); (w.crypto || w.msCrypto).getRandomValues(a);
@@ -37,8 +37,8 @@
     var mobile = /Mobi|Android|iPhone|iPod/i.test(n.userAgent) || (w.matchMedia && w.matchMedia("(max-width: 760px)").matches);
     function post(table, row) {
       try {
-        fetch(API + table, { method: "POST", keepalive: true, mode: "cors", credentials: "omit",
-          headers: { "apikey": KEY, "Content-Type": "application/json", "Prefer": "return=minimal" }, body: JSON.stringify(row) }).catch(function () {});
+        fetch(API + "/" + table, { method: "POST", keepalive: true, mode: "cors", credentials: "omit",
+          headers: { "Content-Type": "application/json" }, body: JSON.stringify(row) }).catch(function () {});
       } catch (e) {}
     }
     var pv = null, curPath = "", last = "";

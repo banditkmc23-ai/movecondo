@@ -1,10 +1,10 @@
-/* Partner registration form → Supabase public.partner_applications (insert-only for visitors).
+/* Partner registration form → Worker POST /partner_applications (insert-only for visitors).
  * Anti-spam: hidden honeypot field, minimum fill time, one submission per minute per browser,
  * and a database rate limit (3 per email/phone per hour). Nothing here is written to public files. */
 (function () {
   "use strict";
   var form = document.getElementById("partnerForm"); if (!form) return;
-  var SB = "https://cypxbfueevkaytqqeynd.supabase.co", KEY = "sb_publishable_hBlz3-ebT0TbATbvcLkPVg_3zGI02yS";
+  var API = String(window.MC_BACKEND || "").replace(/\/$/, "");
   var EN = document.documentElement.classList.contains("mc-en");
   var t0 = Date.now(), err = document.getElementById("pfErr"), done = document.getElementById("pfDone");
   var M = {
@@ -91,8 +91,9 @@
     var last = 0; try { last = +localStorage.getItem("mc-partner-sent") || 0; } catch (x) {}
     if (Date.now() - last < 60e3) { err.textContent = msg("fast"); return; }
     var btn = form.querySelector(".pf-submit"), label = btn.innerHTML; btn.disabled = true; btn.textContent = msg("sending");
-    fetch(SB + "/rest/v1/partner_applications", { method: "POST", credentials: "omit",
-      headers: { apikey: KEY, "Content-Type": "application/json", Prefer: "return=minimal" }, body: JSON.stringify(d) })
+    if (!API) { err.textContent = msg("fail"); btn.disabled = false; btn.innerHTML = label; return; }
+    fetch(API + "/partner_applications", { method: "POST", credentials: "omit",
+      headers: { "Content-Type": "application/json" }, body: JSON.stringify(d) })
       .then(function (r) {
         if (r.ok) { try { localStorage.setItem("mc-partner-sent", String(Date.now())); } catch (x) {} showDone(); return; }
         return r.json().catch(function () { return {}; }).then(function (j) { err.textContent = /rate limited/.test(j && j.message || "") ? msg("rate") : msg("fail"); });

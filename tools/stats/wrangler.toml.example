@@ -7,7 +7,8 @@ compatibility_date = "2026-11-01"
 routes = [{ pattern = "movecondo.example/*", zone_name = "movecondo.example" }]
 
 [vars]
-SUPABASE_URL = "https://cypxbfueevkaytqqeynd.supabase.co"
 # ORIGIN = "https://banditkmc23-ai.github.io"   # only if Cloudflare is not already proxying to GitHub Pages
 
-# Secret (never commit): npx wrangler secret put SUPABASE_SERVICE_ROLE_KEY
+# This example is for the undeployed edge bot counter, which still needs a D1 rewrite.
+# People stats / partner / admin now use tools/stats/movecondo-stats-worker/.
+
