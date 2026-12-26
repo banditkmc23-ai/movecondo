@@ -21,7 +21,7 @@ enabled = true
 [[d1_databases]]
 binding = "DB"
 database_name = "movecondo-stats-db"
-database_id = "00000000-0000-4000-8000-000000000001"
+database_id = "990103cc-3180-46f0-a9d0-30b1e39d5687"
 
 [vars]
 ALLOWED_ORIGINS = "https://banditkmc23-ai.github.io"
