@@ -1,2 +1,6 @@
 .DS_Store
 *.log
+tools/stats/movecondo-stats-worker/node_modules/
+tools/stats/movecondo-stats-worker/.wrangler/
+tools/stats/movecondo-stats-worker/.dev.vars
+
