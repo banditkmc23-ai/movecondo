@@ -104,14 +104,13 @@
    "areaSlug": "on-nut",
    "station": "BTS อ่อนนุช",
    "walk": 14,
-   "count": 15,
+   "count": 14,
    "soon": 0,
    "priceMin": 20000,
    "priceMax": 55000,
    "rooms": [
     "MC-327",
     "MC-381",
-    "MC-028",
     "MC-036",
     "MC-037",
     "MC-379",
@@ -188,42 +187,18 @@
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/oka-haus/"
   },
   {
-   "name": "The Base Park West",
-   "slug": "the-base-park-west",
-   "area": "อ่อนนุช",
-   "areaSlug": "on-nut",
-   "station": "BTS อ่อนนุช",
-   "walk": 10,
-   "count": 8,
-   "soon": 1,
-   "priceMin": 13000,
-   "priceMax": 16000,
-   "rooms": [
-    "MC-043",
-    "MC-435",
-    "MC-017",
-    "MC-425",
-    "MC-428",
-    "MC-436",
-    "MC-323",
-    "MC-444"
-   ],
-   "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-base-park-west/"
-  },
-  {
    "name": "The Line Sukhumvit 71",
    "slug": "the-line-sukhumvit-71",
    "area": "พระโขนง",
    "areaSlug": "phrakhanong",
    "station": "BTS พระโขนง",
    "walk": 4,
-   "count": 4,
+   "count": 3,
    "soon": 0,
    "priceMin": 19000,
    "priceMax": 35000,
    "rooms": [
     "MC-112",
-    "MC-427",
     "MC-184",
     "MC-018"
    ],
@@ -372,7 +347,7 @@
    "areaSlug": "phrakhanong",
    "station": "BTS พระโขนง",
    "walk": 5,
-   "count": 8,
+   "count": 9,
    "soon": 1,
    "priceMin": 16000,
    "priceMax": 35000,
@@ -382,9 +357,10 @@
     "MC-051",
     "MC-174",
     "MC-214",
+    "MC-443",
     "MC-048",
     "MC-197",
-    "MC-443"
+    "MC-446"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/life-sukhumvit-48/"
   },
@@ -462,6 +438,27 @@
     "MC-417"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-base-sukhumvit-77/"
+  },
+  {
+   "name": "The Base Park West",
+   "slug": "the-base-park-west",
+   "area": "อ่อนนุช",
+   "areaSlug": "on-nut",
+   "station": "BTS อ่อนนุช",
+   "walk": 13,
+   "count": 6,
+   "soon": 0,
+   "priceMin": 13000,
+   "priceMax": 16000,
+   "rooms": [
+    "MC-043",
+    "MC-435",
+    "MC-425",
+    "MC-428",
+    "MC-323",
+    "MC-444"
+   ],
+   "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-base-park-west/"
   },
   {
    "name": "Le Cote",
@@ -2649,6 +2646,38 @@
     "MC-442"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/wind-sukhumvit-23/"
+  },
+  {
+   "name": "The ACE Ekamai",
+   "slug": "the-ace-ekamai",
+   "area": "เอกมัย",
+   "areaSlug": "ekkamai",
+   "station": "BTS เอกมัย",
+   "walk": null,
+   "count": 1,
+   "soon": 0,
+   "priceMin": 16000,
+   "priceMax": 16000,
+   "rooms": [
+    "MC-445"
+   ],
+   "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-ace-ekamai/"
+  },
+  {
+   "name": "Valles Haus",
+   "slug": "valles-haus",
+   "area": "อ่อนนุช",
+   "areaSlug": "on-nut",
+   "station": "BTS อ่อนนุช",
+   "walk": null,
+   "count": 1,
+   "soon": 0,
+   "priceMin": 100000,
+   "priceMax": 100000,
+   "rooms": [
+    "MC-447"
+   ],
+   "url": "https://banditkmc23-ai.github.io/movecondo/condo/valles-haus/"
   },
   {
    "name": "The Address Sukhumvit 42",

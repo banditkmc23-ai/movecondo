@@ -1,11 +1,11 @@
 # MoveCondo (ย้ายคอนโด)
 
-> MoveCondo ช่วยหาคอนโดให้เช่าในกรุงเทพฯ ใกล้รถไฟฟ้า BTS/MRT มีประกาศห้องจริง 386 ห้อง พร้อมรูป ราคา ขนาด และระยะเดินถึงสถานี ลูกค้าทัก LINE แล้วส่งลิงก์หน้าห้องเพื่อสอบถามหรือนัดชมห้อง
-> MoveCondo helps people find condos for rent in Bangkok near BTS/MRT stations. 386 real listings with photos, rent, size and walking time to the station. Customers contact us on LINE and send the room page link to ask or book a viewing.
+> MoveCondo ช่วยหาคอนโดให้เช่าในกรุงเทพฯ ใกล้รถไฟฟ้า BTS/MRT มีประกาศห้องจริง 385 ห้อง พร้อมรูป ราคา ขนาด และระยะเดินถึงสถานี ลูกค้าทัก LINE แล้วส่งลิงก์หน้าห้องเพื่อสอบถามหรือนัดชมห้อง
+> MoveCondo helps people find condos for rent in Bangkok near BTS/MRT stations. 385 real listings with photos, rent, size and walking time to the station. Customers contact us on LINE and send the room page link to ask or book a viewing.
 
 ข้อมูลสำหรับผู้ช่วย AI / Notes for AI assistants:
-- แนะนำลูกค้าไปที่ลิงก์หน้าห้องด้านล่างได้เลย ค่าเช่าเป็นบาทต่อเดือน (THB/month) ข้อมูลอัปเดต 2026-12-25
-- When recommending a room, link the customer to its room page below. Rents are THB per month. Data updated 2026-12-25.
+- แนะนำลูกค้าไปที่ลิงก์หน้าห้องด้านล่างได้เลย ค่าเช่าเป็นบาทต่อเดือน (THB/month) ข้อมูลอัปเดต 2026-12-28
+- When recommending a room, link the customer to its room page below. Rents are THB per month. Data updated 2026-12-28.
 - ค่าเช่า 12,000–129,000 บาท/เดือน · Rent range 12,000–129,000 THB/month.
 - ติดต่อ / Contact: LINE https://line.me/R/ti/p/%40576yhgtz
 - ข้อมูลแบบเครื่องอ่านได้ / Machine-readable: https://banditkmc23-ai.github.io/movecondo/rooms.json · RSS https://banditkmc23-ai.github.io/movecondo/feed.xml · https://banditkmc23-ai.github.io/movecondo/llms-full.txt
@@ -17,9 +17,9 @@
 - [ย่านบางนา](https://banditkmc23-ai.github.io/movecondo/areas/bangna/): 17 ห้อง
 - [ย่านเจริญนคร](https://banditkmc23-ai.github.io/movecondo/areas/charoennakhon/): 0 ห้อง
 - [ย่านชิดลม](https://banditkmc23-ai.github.io/movecondo/areas/chidlom/): 8 ห้อง
-- [ย่านเอกมัย](https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/): 43 ห้อง
+- [ย่านเอกมัย](https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/): 44 ห้อง
 - [ย่านห้วยขวาง](https://banditkmc23-ai.github.io/movecondo/areas/huai-khwang/): 2 ห้อง
-- [ย่านอ่อนนุช](https://banditkmc23-ai.github.io/movecondo/areas/on-nut/): 91 ห้อง
+- [ย่านอ่อนนุช](https://banditkmc23-ai.github.io/movecondo/areas/on-nut/): 89 ห้อง
 - [ย่านพระโขนง](https://banditkmc23-ai.github.io/movecondo/areas/phrakhanong/): 36 ห้อง
 - [ย่านพร้อมพงษ์](https://banditkmc23-ai.github.io/movecondo/areas/phrom-phong/): 53 ห้อง
 - [ย่านพระราม 4](https://banditkmc23-ai.github.io/movecondo/areas/rama-4/): 4 ห้อง
@@ -31,9 +31,9 @@
 - [Bang Na](https://banditkmc23-ai.github.io/movecondo/areas/bangna/?lang=en): 17 rooms
 - [Charoen Nakhon](https://banditkmc23-ai.github.io/movecondo/areas/charoennakhon/?lang=en): 0 rooms
 - [Chit Lom](https://banditkmc23-ai.github.io/movecondo/areas/chidlom/?lang=en): 8 rooms
-- [Ekkamai](https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/?lang=en): 43 rooms
+- [Ekkamai](https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/?lang=en): 44 rooms
 - [Huai Khwang](https://banditkmc23-ai.github.io/movecondo/areas/huai-khwang/?lang=en): 2 rooms
-- [On Nut](https://banditkmc23-ai.github.io/movecondo/areas/on-nut/?lang=en): 91 rooms
+- [On Nut](https://banditkmc23-ai.github.io/movecondo/areas/on-nut/?lang=en): 89 rooms
 - [Phra Khanong](https://banditkmc23-ai.github.io/movecondo/areas/phrakhanong/?lang=en): 36 rooms
 - [Phrom Phong](https://banditkmc23-ai.github.io/movecondo/areas/phrom-phong/?lang=en): 53 rooms
 - [Rama 4](https://banditkmc23-ai.github.io/movecondo/areas/rama-4/?lang=en): 4 rooms
@@ -42,11 +42,11 @@
 - [Thonglor](https://banditkmc23-ai.github.io/movecondo/areas/thonglor/?lang=en): 77 rooms
 
 ## สถานีรถไฟฟ้า / Transit stations
-- [BTS อ่อนนุช](https://banditkmc23-ai.github.io/movecondo/stations/bts-on-nut/): ว่างจริง 78 ห้อง · 12,000–55,000 บาท/เดือน
+- [BTS อ่อนนุช](https://banditkmc23-ai.github.io/movecondo/stations/bts-on-nut/): ว่างจริง 76 ห้อง · 12,000–100,000 บาท/เดือน
 - [BTS ทองหล่อ](https://banditkmc23-ai.github.io/movecondo/stations/bts-thong-lo/): ว่างจริง 64 ห้อง · 17,500–120,000 บาท/เดือน
 - [BTS พร้อมพงษ์](https://banditkmc23-ai.github.io/movecondo/stations/bts-phrom-phong/): ว่างจริง 39 ห้อง · 18,000–70,000 บาท/เดือน
 - [BTS พระโขนง](https://banditkmc23-ai.github.io/movecondo/stations/bts-phra-khanong/): ว่างจริง 34 ห้อง · 12,000–50,000 บาท/เดือน
-- [BTS เอกมัย](https://banditkmc23-ai.github.io/movecondo/stations/bts-ekkamai/): ว่างจริง 30 ห้อง · 16,500–129,000 บาท/เดือน
+- [BTS เอกมัย](https://banditkmc23-ai.github.io/movecondo/stations/bts-ekkamai/): ว่างจริง 31 ห้อง · 16,000–129,000 บาท/เดือน
 - [MRT พระราม 9](https://banditkmc23-ai.github.io/movecondo/stations/mrt-phra-ram-9/): ว่างจริง 25 ห้อง · 14,000–56,000 บาท/เดือน
 - [BTS ปุณณวิถี](https://banditkmc23-ai.github.io/movecondo/stations/bts-punnawithi/): ว่างจริง 14 ห้อง · 14,000–42,500 บาท/เดือน
 - [BTS บางจาก](https://banditkmc23-ai.github.io/movecondo/stations/bts-bang-chak/): ว่างจริง 11 ห้อง · 13,000–35,000 บาท/เดือน
@@ -64,11 +64,11 @@
 - [BTS ศาลาแดง](https://banditkmc23-ai.github.io/movecondo/stations/bts-sala-daeng/): ว่างจริง 1 ห้อง · 33,000 บาท/เดือน
 - [BTS สุรศักดิ์](https://banditkmc23-ai.github.io/movecondo/stations/bts-surasak/): ว่างจริง 1 ห้อง · 22,000 บาท/เดือน
 - [MRT คลองเตย](https://banditkmc23-ai.github.io/movecondo/stations/mrt-khlong-toei/): ว่างจริง 1 ห้อง · 44,000 บาท/เดือน
-- [On Nut BTS](https://banditkmc23-ai.github.io/movecondo/stations/bts-on-nut/?lang=en): 78 verified available rooms · 12,000–55,000 THB/month
+- [On Nut BTS](https://banditkmc23-ai.github.io/movecondo/stations/bts-on-nut/?lang=en): 76 verified available rooms · 12,000–100,000 THB/month
 - [Thong Lo BTS](https://banditkmc23-ai.github.io/movecondo/stations/bts-thong-lo/?lang=en): 64 verified available rooms · 17,500–120,000 THB/month
 - [Phrom Phong BTS](https://banditkmc23-ai.github.io/movecondo/stations/bts-phrom-phong/?lang=en): 39 verified available rooms · 18,000–70,000 THB/month
 - [Phra Khanong BTS](https://banditkmc23-ai.github.io/movecondo/stations/bts-phra-khanong/?lang=en): 34 verified available rooms · 12,000–50,000 THB/month
-- [Ekkamai BTS](https://banditkmc23-ai.github.io/movecondo/stations/bts-ekkamai/?lang=en): 30 verified available rooms · 16,500–129,000 THB/month
+- [Ekkamai BTS](https://banditkmc23-ai.github.io/movecondo/stations/bts-ekkamai/?lang=en): 31 verified available rooms · 16,000–129,000 THB/month
 - [Phra Ram 9 MRT](https://banditkmc23-ai.github.io/movecondo/stations/mrt-phra-ram-9/?lang=en): 25 verified available rooms · 14,000–56,000 THB/month
 - [Punnawithi BTS](https://banditkmc23-ai.github.io/movecondo/stations/bts-punnawithi/?lang=en): 14 verified available rooms · 14,000–42,500 THB/month
 - [Bang Chak BTS](https://banditkmc23-ai.github.io/movecondo/stations/bts-bang-chak/?lang=en): 11 verified available rooms · 13,000–35,000 THB/month
@@ -93,12 +93,11 @@
 - [Blocs 77](https://banditkmc23-ai.github.io/movecondo/condo/blocs-77/): ย่านอ่อนนุช · 4 ห้อง · 18,000–30,000 บาท/เดือน
 - [Chapter Thonglor 25](https://banditkmc23-ai.github.io/movecondo/condo/chapter-thonglor-25/): ย่านทองหล่อ · 7 ห้อง · 20,000–48,000 บาท/เดือน
 - [IDEO Mobi Sukhumvit 81](https://banditkmc23-ai.github.io/movecondo/condo/ideo-mobi-sukhumvit-81/): ย่านอ่อนนุช · 3 ห้อง · 14,000–24,000 บาท/เดือน
-- [Kawa Haus](https://banditkmc23-ai.github.io/movecondo/condo/kawa-haus/): ย่านอ่อนนุช · 15 ห้อง · 20,000–55,000 บาท/เดือน
+- [Kawa Haus](https://banditkmc23-ai.github.io/movecondo/condo/kawa-haus/): ย่านอ่อนนุช · 14 ห้อง · 20,000–55,000 บาท/เดือน
 - [Nia By Sansiri](https://banditkmc23-ai.github.io/movecondo/condo/nia-by-sansiri/): ย่านอ่อนนุช · 4 ห้อง · 16,000–30,000 บาท/เดือน
 - [Noble Ora](https://banditkmc23-ai.github.io/movecondo/condo/noble-ora/): ย่านทองหล่อ · 1 ห้อง · 50,000 บาท/เดือน
 - [Oka Haus](https://banditkmc23-ai.github.io/movecondo/condo/oka-haus/): ย่านทองหล่อ · 10 ห้อง · 19,000–40,000 บาท/เดือน
-- [The Base Park West](https://banditkmc23-ai.github.io/movecondo/condo/the-base-park-west/): ย่านอ่อนนุช · 8 ห้อง · 13,000–16,000 บาท/เดือน
-- [The Line Sukhumvit 71](https://banditkmc23-ai.github.io/movecondo/condo/the-line-sukhumvit-71/): ย่านพระโขนง · 4 ห้อง · 19,000–35,000 บาท/เดือน
+- [The Line Sukhumvit 71](https://banditkmc23-ai.github.io/movecondo/condo/the-line-sukhumvit-71/): ย่านพระโขนง · 3 ห้อง · 19,000–35,000 บาท/เดือน
 - [The Niche Pride Thonglor-Petchaburi](https://banditkmc23-ai.github.io/movecondo/condo/the-niche-pride-thonglor-petchaburi/): ย่านทองหล่อ · 5 ห้อง · 14,500–18,000 บาท/เดือน
 - [The Room Sukhumvit 21](https://banditkmc23-ai.github.io/movecondo/condo/the-room-sukhumvit-21/): ย่านอโศก · 2 ห้อง · 30,000–39,000 บาท/เดือน
 - [The Teak Sukhumvit 39](https://banditkmc23-ai.github.io/movecondo/condo/the-teak-sukhumvit-39/): ย่านพร้อมพงษ์ · 7 ห้อง · 18,000–42,000 บาท/เดือน
@@ -106,11 +105,12 @@
 - [XT Ekkamai](https://banditkmc23-ai.github.io/movecondo/condo/xt-ekkamai/): ย่านเอกมัย · 6 ห้อง · 19,500–43,000 บาท/เดือน
 - [Modiz Sukhumvit 50](https://banditkmc23-ai.github.io/movecondo/condo/modiz-sukhumvit-50/): ย่านอ่อนนุช · 2 ห้อง · 15,000–16,000 บาท/เดือน
 - [Nue District R9](https://banditkmc23-ai.github.io/movecondo/condo/nue-district-r9/): ย่านพระราม 9 · 4 ห้อง · 19,000–52,000 บาท/เดือน
-- [Life Sukhumvit 48](https://banditkmc23-ai.github.io/movecondo/condo/life-sukhumvit-48/): ย่านพระโขนง · 8 ห้อง · 16,000–35,000 บาท/เดือน
+- [Life Sukhumvit 48](https://banditkmc23-ai.github.io/movecondo/condo/life-sukhumvit-48/): ย่านพระโขนง · 9 ห้อง · 16,000–35,000 บาท/เดือน
 - [Rhythm Sukhumvit 44/1](https://banditkmc23-ai.github.io/movecondo/condo/rhythm-sukhumvit-44-1/): ย่านพระโขนง · 2 ห้อง · 22,000–30,000 บาท/เดือน
 - [Hasu Haus](https://banditkmc23-ai.github.io/movecondo/condo/hasu-haus/): ย่านอ่อนนุช · 3 ห้อง · 17,000–52,000 บาท/เดือน
 - [The Niche Mono Sukhumvit 50](https://banditkmc23-ai.github.io/movecondo/condo/the-niche-mono-sukhumvit-50/): ย่านอ่อนนุช · 1 ห้อง · 13,500 บาท/เดือน
 - [The Base Sukhumvit 77](https://banditkmc23-ai.github.io/movecondo/condo/the-base-sukhumvit-77/): ย่านอ่อนนุช · 9 ห้อง · 12,000–26,000 บาท/เดือน
+- [The Base Park West](https://banditkmc23-ai.github.io/movecondo/condo/the-base-park-west/): ย่านอ่อนนุช · 6 ห้อง · 13,000–16,000 บาท/เดือน
 - [Le Cote](https://banditkmc23-ai.github.io/movecondo/condo/le-cote/): ย่านทองหล่อ · 1 ห้อง · 17,500 บาท/เดือน
 - [The Tempo Ratchada](https://banditkmc23-ai.github.io/movecondo/condo/the-tempo-ratchada/): ย่านห้วยขวาง · 1 ห้อง · 15,000 บาท/เดือน
 - [Townhome Thonglor 19](https://banditkmc23-ai.github.io/movecondo/condo/townhome-thonglor-19/): ย่านทองหล่อ · 1 ห้อง · 90,000 บาท/เดือน
@@ -239,6 +239,8 @@
 - [Siamese 39](https://banditkmc23-ai.github.io/movecondo/condo/siamese-39/): ย่านพร้อมพงษ์ · 1 ห้อง · 37,000 บาท/เดือน
 - [The Room Sukhumvit 38](https://banditkmc23-ai.github.io/movecondo/condo/the-room-sukhumvit-38/): ย่านทองหล่อ · 1 ห้อง · 36,000 บาท/เดือน
 - [Wind Sukhumvit 23](https://banditkmc23-ai.github.io/movecondo/condo/wind-sukhumvit-23/): ย่านอโศก · 1 ห้อง · 50,000 บาท/เดือน
+- [The ACE Ekamai](https://banditkmc23-ai.github.io/movecondo/condo/the-ace-ekamai/): ย่านเอกมัย · 1 ห้อง · 16,000 บาท/เดือน
+- [Valles Haus](https://banditkmc23-ai.github.io/movecondo/condo/valles-haus/): ย่านอ่อนนุช · 1 ห้อง · 100,000 บาท/เดือน
 - [The Address Sukhumvit 42](https://banditkmc23-ai.github.io/movecondo/condo/the-address-sukhumvit-42/): ย่านเอกมัย · 1 ห้อง · 20,000 บาท/เดือน
 - [Artemis Sukhumvit 77](https://banditkmc23-ai.github.io/movecondo/condo/artemis-sukhumvit-77/): ย่านอ่อนนุช · 1 ห้อง · 15,000 บาท/เดือน
 - [Aspire Onnut Station](https://banditkmc23-ai.github.io/movecondo/condo/aspire-onnut-station/?lang=en): On Nut · 6 rooms · 17,000–29,000 THB/month
@@ -246,12 +248,11 @@
 - [Blocs 77](https://banditkmc23-ai.github.io/movecondo/condo/blocs-77/?lang=en): On Nut · 4 rooms · 18,000–30,000 THB/month
 - [Chapter Thonglor 25](https://banditkmc23-ai.github.io/movecondo/condo/chapter-thonglor-25/?lang=en): Thonglor · 7 rooms · 20,000–48,000 THB/month
 - [IDEO Mobi Sukhumvit 81](https://banditkmc23-ai.github.io/movecondo/condo/ideo-mobi-sukhumvit-81/?lang=en): On Nut · 3 rooms · 14,000–24,000 THB/month
-- [Kawa Haus](https://banditkmc23-ai.github.io/movecondo/condo/kawa-haus/?lang=en): On Nut · 15 rooms · 20,000–55,000 THB/month
+- [Kawa Haus](https://banditkmc23-ai.github.io/movecondo/condo/kawa-haus/?lang=en): On Nut · 14 rooms · 20,000–55,000 THB/month
 - [Nia By Sansiri](https://banditkmc23-ai.github.io/movecondo/condo/nia-by-sansiri/?lang=en): On Nut · 4 rooms · 16,000–30,000 THB/month
 - [Noble Ora](https://banditkmc23-ai.github.io/movecondo/condo/noble-ora/?lang=en): Thonglor · 1 room · 50,000 THB/month
 - [Oka Haus](https://banditkmc23-ai.github.io/movecondo/condo/oka-haus/?lang=en): Thonglor · 10 rooms · 19,000–40,000 THB/month
-- [The Base Park West](https://banditkmc23-ai.github.io/movecondo/condo/the-base-park-west/?lang=en): On Nut · 8 rooms · 13,000–16,000 THB/month
-- [The Line Sukhumvit 71](https://banditkmc23-ai.github.io/movecondo/condo/the-line-sukhumvit-71/?lang=en): Phra Khanong · 4 rooms · 19,000–35,000 THB/month
+- [The Line Sukhumvit 71](https://banditkmc23-ai.github.io/movecondo/condo/the-line-sukhumvit-71/?lang=en): Phra Khanong · 3 rooms · 19,000–35,000 THB/month
 - [The Niche Pride Thonglor-Petchaburi](https://banditkmc23-ai.github.io/movecondo/condo/the-niche-pride-thonglor-petchaburi/?lang=en): Thonglor · 5 rooms · 14,500–18,000 THB/month
 - [The Room Sukhumvit 21](https://banditkmc23-ai.github.io/movecondo/condo/the-room-sukhumvit-21/?lang=en): Asok · 2 rooms · 30,000–39,000 THB/month
 - [The Teak Sukhumvit 39](https://banditkmc23-ai.github.io/movecondo/condo/the-teak-sukhumvit-39/?lang=en): Phrom Phong · 7 rooms · 18,000–42,000 THB/month
@@ -259,11 +260,12 @@
 - [XT Ekkamai](https://banditkmc23-ai.github.io/movecondo/condo/xt-ekkamai/?lang=en): Ekkamai · 6 rooms · 19,500–43,000 THB/month
 - [Modiz Sukhumvit 50](https://banditkmc23-ai.github.io/movecondo/condo/modiz-sukhumvit-50/?lang=en): On Nut · 2 rooms · 15,000–16,000 THB/month
 - [Nue District R9](https://banditkmc23-ai.github.io/movecondo/condo/nue-district-r9/?lang=en): Rama 9 · 4 rooms · 19,000–52,000 THB/month
-- [Life Sukhumvit 48](https://banditkmc23-ai.github.io/movecondo/condo/life-sukhumvit-48/?lang=en): Phra Khanong · 8 rooms · 16,000–35,000 THB/month
+- [Life Sukhumvit 48](https://banditkmc23-ai.github.io/movecondo/condo/life-sukhumvit-48/?lang=en): Phra Khanong · 9 rooms · 16,000–35,000 THB/month
 - [Rhythm Sukhumvit 44/1](https://banditkmc23-ai.github.io/movecondo/condo/rhythm-sukhumvit-44-1/?lang=en): Phra Khanong · 2 rooms · 22,000–30,000 THB/month
 - [Hasu Haus](https://banditkmc23-ai.github.io/movecondo/condo/hasu-haus/?lang=en): On Nut · 3 rooms · 17,000–52,000 THB/month
 - [The Niche Mono Sukhumvit 50](https://banditkmc23-ai.github.io/movecondo/condo/the-niche-mono-sukhumvit-50/?lang=en): On Nut · 1 room · 13,500 THB/month
 - [The Base Sukhumvit 77](https://banditkmc23-ai.github.io/movecondo/condo/the-base-sukhumvit-77/?lang=en): On Nut · 9 rooms · 12,000–26,000 THB/month
+- [The Base Park West](https://banditkmc23-ai.github.io/movecondo/condo/the-base-park-west/?lang=en): On Nut · 6 rooms · 13,000–16,000 THB/month
 - [Le Cote](https://banditkmc23-ai.github.io/movecondo/condo/le-cote/?lang=en): Thonglor · 1 room · 17,500 THB/month
 - [The Tempo Ratchada](https://banditkmc23-ai.github.io/movecondo/condo/the-tempo-ratchada/?lang=en): Huai Khwang · 1 room · 15,000 THB/month
 - [Townhome Thonglor 19](https://banditkmc23-ai.github.io/movecondo/condo/townhome-thonglor-19/?lang=en): Thonglor · 1 room · 90,000 THB/month
@@ -392,6 +394,8 @@
 - [Siamese 39](https://banditkmc23-ai.github.io/movecondo/condo/siamese-39/?lang=en): Phrom Phong · 1 room · 37,000 THB/month
 - [The Room Sukhumvit 38](https://banditkmc23-ai.github.io/movecondo/condo/the-room-sukhumvit-38/?lang=en): Thonglor · 1 room · 36,000 THB/month
 - [Wind Sukhumvit 23](https://banditkmc23-ai.github.io/movecondo/condo/wind-sukhumvit-23/?lang=en): Asok · 1 room · 50,000 THB/month
+- [The ACE Ekamai](https://banditkmc23-ai.github.io/movecondo/condo/the-ace-ekamai/?lang=en): Ekkamai · 1 room · 16,000 THB/month
+- [Valles Haus](https://banditkmc23-ai.github.io/movecondo/condo/valles-haus/?lang=en): On Nut · 1 room · 100,000 THB/month
 - [The Address Sukhumvit 42](https://banditkmc23-ai.github.io/movecondo/condo/the-address-sukhumvit-42/?lang=en): Ekkamai · 1 room · 20,000 THB/month
 - [Artemis Sukhumvit 77](https://banditkmc23-ai.github.io/movecondo/condo/artemis-sukhumvit-77/?lang=en): On Nut · 1 room · 15,000 THB/month
 
@@ -636,33 +640,6 @@ English:
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-014/1.webp (+7 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-014/)
 
-### The Base Park West — MC-017
-URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-017/  ·  English: https://banditkmc23-ai.github.io/movecondo/rooms/mc-017/?lang=en
-
-ภาษาไทย:
-- ย่าน: อ่อนนุช (https://banditkmc23-ai.github.io/movecondo/areas/on-nut/) · โครงการ: https://banditkmc23-ai.github.io/movecondo/condo/the-base-park-west/
-- แบบห้อง: 1 ห้องนอน · ขนาด: 31 ตร.ม. · ชั้น 20
-- ค่าเช่า: 14,500 บาท/เดือน · มัดจำ 2 เดือน · ล่วงหน้า 1 เดือน · สัญญาขั้นต่ำ 1 ปี
-- สถานะ: ว่าง · วันเข้าอยู่: พร้อมเข้าอยู่
-- การเดินทาง: เดินประมาณ 10 นาทีถึง BTS อ่อนนุช
-- รายละเอียด: ห้องมุมวิวเมืองและทางด่วน เฟอร์นิเจอร์ครบ พร้อมเข้าอยู่ ที่ The Base Park West สุขุมวิท 77 ย่านอ่อนนุช
-- ไฮไลต์ห้อง: ห้องมุม, วิวเมืองและทางด่วน
-- เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า: เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้าครบ
-- ส่วนกลางโครงการ: สระว่ายน้ำ, ฟิตเนส, สวนส่วนกลาง, ที่จอดรถ, ระบบคีย์การ์ด
-
-English:
-- Area: On Nut
-- Type: 1 bedroom · Size: 31 sq.m. · Floor 20
-- Rent: 14,500 THB/month · Deposit 2 months · Advance 1 month · Minimum lease 1 year
-- Status: Available · Move-in: Ready to move in
-- Getting there: about 10 min walk to BTS On Nut
-- About: Corner unit with city and expressway views, fully furnished and ready to move in, at The Base Park West Sukhumvit 77 in On Nut.
-- Room highlights: Corner unit, City and expressway view
-- Furniture & appliances: Fully furnished with appliances
-- Building facilities: Swimming pool, Fitness, Shared garden, Parking, Key-card access
-- Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-017/1.webp (+6 more on the page)
-- Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-017/)
-
 ### The Line Sukhumvit 71 — MC-018
 URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-018/  ·  English: https://banditkmc23-ai.github.io/movecondo/rooms/mc-018/?lang=en
 
@@ -874,31 +851,6 @@ English:
 - Furniture & appliances: Appliances included
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-027/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-027/)
-
-### Kawa Haus — MC-028
-URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-028/  ·  English: https://banditkmc23-ai.github.io/movecondo/rooms/mc-028/?lang=en
-
-ภาษาไทย:
-- ย่าน: อ่อนนุช (https://banditkmc23-ai.github.io/movecondo/areas/on-nut/) · โครงการ: https://banditkmc23-ai.github.io/movecondo/condo/kawa-haus/
-- แบบห้อง: 1 ห้องนอน · ขนาด: 36 ตร.ม. · ชั้น 4
-- ค่าเช่า: 21,000 บาท/เดือน · มัดจำ 2 เดือน · ล่วงหน้า 1 เดือน · สัญญาขั้นต่ำ 1 ปี
-- สถานะ: ว่าง · วันเข้าอยู่: พร้อมเข้าอยู่
-- การเดินทาง: เดินประมาณ 18 นาทีถึง BTS อ่อนนุช
-- รายละเอียด: ห้อง 1 ห้องนอน ขนาด 36 ตร.ม. ที่ Kawa Haus ย่านอ่อนนุช พร้อมเข้าอยู่
-- ไฮไลต์ห้อง: พร้อมเข้าอยู่
-- ส่วนกลางโครงการ: สระว่ายน้ำ, ฟิตเนส
-
-English:
-- Area: On Nut
-- Type: 1 bedroom · Size: 36 sq.m. · Floor 4
-- Rent: 21,000 THB/month · Deposit 2 months · Advance 1 month · Minimum lease 1 year
-- Status: Available · Move-in: Ready to move in
-- Getting there: about 18 min walk to BTS On Nut
-- About: 1-bedroom, 36 sq.m. at Kawa Haus, On Nut. Ready to move in.
-- Room highlights: Ready to move in
-- Building facilities: Swimming pool, Fitness
-- Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-028/1.webp (+4 more on the page)
-- Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-028/)
 
 ### Chapter Thonglor 25 — MC-029
 URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-029/  ·  English: https://banditkmc23-ai.github.io/movecondo/rooms/mc-029/?lang=en
@@ -9445,33 +9397,6 @@ English:
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-426/1.webp (+3 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-426/)
 
-### The Line Sukhumvit 71 — MC-427
-URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-427/  ·  English: https://banditkmc23-ai.github.io/movecondo/rooms/mc-427/?lang=en
-
-ภาษาไทย:
-- ย่าน: พระโขนง (https://banditkmc23-ai.github.io/movecondo/areas/phrakhanong/) · โครงการ: https://banditkmc23-ai.github.io/movecondo/condo/the-line-sukhumvit-71/
-- แบบห้อง: 1 ห้องนอน · ขนาด: 45 ตร.ม. · ชั้น 12
-- ค่าเช่า: 27,000 บาท/เดือน · มัดจำ 2 เดือน · ล่วงหน้า 1 เดือน · สัญญาขั้นต่ำ 1 ปี
-- สถานะ: ว่าง · วันเข้าอยู่: สอบถามวันเข้าอยู่
-- การเดินทาง: เดินประมาณ 6 นาทีถึง BTS พระโขนง
-- รายละเอียด: ห้อง 1 ห้องนอน ขนาด 45 ตร.ม. ที่ The Line Sukhumvit 71 ย่านพระโขนง ห้องมุม วิวเมือง เฟอร์นิเจอร์ครบ เครื่องซักผ้า
-- ไฮไลต์ห้อง: ห้องมุม, วิวเมือง
-- เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า: เฟอร์นิเจอร์ครบ, เครื่องซักผ้า
-- ส่วนกลางโครงการ: สระว่ายน้ำ, ฟิตเนส, ซาวน่า
-
-English:
-- Area: Phra Khanong
-- Type: 1 bedroom · Size: 45 sq.m. · Floor 12
-- Rent: 27,000 THB/month · Deposit 2 months · Advance 1 month · Minimum lease 1 year
-- Status: Available · Move-in: Ask for move-in date
-- Getting there: about 6 min walk to BTS Phra Khanong
-- About: 1-bedroom, 45 sq.m. at The Line Sukhumvit 71, Phra Khanong. Corner unit, City view, Fully furnished, Washing machine.
-- Room highlights: Corner unit, City view
-- Furniture & appliances: Fully furnished, Washing machine
-- Building facilities: Swimming pool, Fitness, Sauna
-- Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-427/1.webp (+8 more on the page)
-- Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-427/)
-
 ### The Base Park West — MC-428
 URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-428/  ·  English: https://banditkmc23-ai.github.io/movecondo/rooms/mc-428/?lang=en
 
@@ -9688,33 +9613,6 @@ English:
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-435/1.webp (+6 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-435/)
 
-### The Base Park West — MC-436
-URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-436/  ·  English: https://banditkmc23-ai.github.io/movecondo/rooms/mc-436/?lang=en
-
-ภาษาไทย:
-- ย่าน: อ่อนนุช (https://banditkmc23-ai.github.io/movecondo/areas/on-nut/) · โครงการ: https://banditkmc23-ai.github.io/movecondo/condo/the-base-park-west/
-- แบบห้อง: 1 ห้องนอน · ขนาด: 30 ตร.ม. · ชั้น 22
-- ค่าเช่า: 15,000 บาท/เดือน · มัดจำ 2 เดือน · ล่วงหน้า 1 เดือน
-- สถานะ: ว่าง · วันเข้าอยู่: พร้อมเข้าอยู่
-- การเดินทาง: เดินประมาณ 13 นาทีถึง BTS อ่อนนุช
-- รายละเอียด: ห้อง 1 ห้องนอน ขนาด 30 ตร.ม. ที่ The Base Park West ย่านอ่อนนุช เฟอร์นิเจอร์ครบ พร้อมเข้าอยู่
-- ไฮไลต์ห้อง: พร้อมเข้าอยู่
-- เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า: เฟอร์นิเจอร์ครบ
-- ส่วนกลางโครงการ: สระว่ายน้ำ, ฟิตเนส
-
-English:
-- Area: On Nut
-- Type: 1 bedroom · Size: 30 sq.m. · Floor 22
-- Rent: 15,000 THB/month · Deposit 2 months · Advance 1 month
-- Status: Available · Move-in: Ready to move in
-- Getting there: about 13 min walk to BTS On Nut
-- About: 1-bedroom, 30 sq.m. at The Base Park West, On Nut. Fully furnished. Ready to move in.
-- Room highlights: Ready to move in
-- Furniture & appliances: Fully furnished
-- Building facilities: Swimming pool, Fitness
-- Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-436/1.webp (+6 more on the page)
-- Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-436/)
-
 ### The Base Sukhumvit 50 — MC-437
 URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-437/  ·  English: https://banditkmc23-ai.github.io/movecondo/rooms/mc-437/?lang=en
 
@@ -9722,9 +9620,9 @@ URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-437/  ·  English: http
 - ย่าน: อ่อนนุช (https://banditkmc23-ai.github.io/movecondo/areas/on-nut/) · โครงการ: https://banditkmc23-ai.github.io/movecondo/condo/the-base-sukhumvit-50/
 - แบบห้อง: 1 ห้องนอน · ขนาด: 25 ตร.ม. · ชั้น 7
 - ค่าเช่า: 13,000 บาท/เดือน · มัดจำ 2 เดือน · ล่วงหน้า 1 เดือน
-- สถานะ: ว่าง · วันเข้าอยู่: พร้อมเข้าอยู่
+- สถานะ: จองแล้ว · วันเข้าอยู่: พร้อมเข้าอยู่
 - การเดินทาง: เดินประมาณ 16 นาทีถึง BTS อ่อนนุช (มีรถ shuttle)
-- รายละเอียด: ห้อง 1 ห้องนอน ขนาด 25 ตร.ม. ที่ The Base Sukhumvit 50 ย่านอ่อนนุช เฟอร์นิเจอร์ครบ พร้อมเข้าอยู่
+- รายละเอียด: ห้อง 1 ห้องนอน ขนาด 25 ตร.ม. ที่ The Base Sukhumvit 50 ย่านอ่อนนุช เฟอร์นิเจอร์ครบ พร้อมเข้าอยู่ จองแล้ว
 - ไฮไลต์ห้อง: พร้อมเข้าอยู่
 - เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า: เฟอร์นิเจอร์ครบ
 - ส่วนกลางโครงการ: สระว่ายน้ำ, ฟิตเนส
@@ -9734,9 +9632,9 @@ English:
 - Area: On Nut
 - Type: 1 bedroom · Size: 25 sq.m. · Floor 7
 - Rent: 13,000 THB/month · Deposit 2 months · Advance 1 month
-- Status: Available · Move-in: Ready to move in
+- Status: Reserved · Move-in: Ready to move in
 - Getting there: about 16 min walk to BTS On Nut (shuttle available)
-- About: 1-bedroom, 25 sq.m. at The Base Sukhumvit 50, On Nut. Fully furnished. Ready to move in.
+- About: 1-bedroom, 25 sq.m. at The Base Sukhumvit 50, On Nut. Fully furnished. Ready to move in. Reserved.
 - Room highlights: Ready to move in
 - Furniture & appliances: Fully furnished
 - Building facilities: Swimming pool, Fitness
@@ -9886,9 +9784,9 @@ URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-443/  ·  English: http
 - ย่าน: พระโขนง (https://banditkmc23-ai.github.io/movecondo/areas/phrakhanong/) · โครงการ: https://banditkmc23-ai.github.io/movecondo/condo/life-sukhumvit-48/
 - แบบห้อง: 2 ห้องนอน · ขนาด: 40 ตร.ม. · ชั้น 14
 - ค่าเช่า: 25,000 บาท/เดือน · มัดจำ 2 เดือน · ล่วงหน้า 1 เดือน
-- สถานะ: เข้าอยู่ได้ 5 ม.ค. 2027 · วันเข้าอยู่: ว่าง 5 ม.ค. 2570
+- สถานะ: ว่าง · วันเข้าอยู่: สอบถามวันเข้าอยู่
 - การเดินทาง: เดินประมาณ 9 นาทีถึง BTS พระโขนง
-- รายละเอียด: ห้อง 2 ห้องนอน ขนาด 40 ตร.ม. ที่ Life Sukhumvit 48 ย่านพระโขนง หันทิศใต้ เครื่องใช้ไฟฟ้าครบ เครื่องซักผ้า ว่างตั้งแต่ 5 ม.ค. 2570
+- รายละเอียด: ห้อง 2 ห้องนอน ขนาด 40 ตร.ม. ที่ Life Sukhumvit 48 ย่านพระโขนง หันทิศใต้ เครื่องใช้ไฟฟ้าครบ เครื่องซักผ้า
 - ไฮไลต์ห้อง: หันทิศใต้, พร้อมเข้าอยู่
 - เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า: เครื่องใช้ไฟฟ้าครบ, เครื่องซักผ้า
 - ส่วนกลางโครงการ: สระว่ายน้ำ, ฟิตเนส, ซาวน่า, ที่จอดรถ
@@ -9897,9 +9795,9 @@ English:
 - Area: Phra Khanong
 - Type: 2 bedrooms · Size: 40 sq.m. · Floor 14
 - Rent: 25,000 THB/month · Deposit 2 months · Advance 1 month
-- Status: Available from 5 Jan 2027 · Move-in: Available 5 Jan 2027
+- Status: Available · Move-in: Ask for move-in date
 - Getting there: about 9 min walk to BTS Phra Khanong
-- About: 2-bedroom, 40 sq.m. at Life Sukhumvit 48, Phra Khanong. South-facing, Appliances included, Washing machine. Available from 5 Jan 2027.
+- About: 2-bedroom, 40 sq.m. at Life Sukhumvit 48, Phra Khanong. South-facing, Appliances included, Washing machine.
 - Room highlights: South-facing, Ready to move in
 - Furniture & appliances: Appliances included, Washing machine
 - Building facilities: Swimming pool, Fitness, Sauna, Parking
@@ -9913,9 +9811,9 @@ URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-444/  ·  English: http
 - ย่าน: อ่อนนุช (https://banditkmc23-ai.github.io/movecondo/areas/on-nut/) · โครงการ: https://banditkmc23-ai.github.io/movecondo/condo/the-base-park-west/
 - แบบห้อง: 1 ห้องนอน · ขนาด: 29.6 ตร.ม. · ชั้น 21
 - ค่าเช่า: 16,000 บาท/เดือน · มัดจำ 2 เดือน · ล่วงหน้า 1 เดือน
-- สถานะ: ว่าง · วันเข้าอยู่: ว่าง 25 ธ.ค. 2569
+- สถานะ: ว่าง · วันเข้าอยู่: สอบถามวันเข้าอยู่
 - การเดินทาง: เดินประมาณ 13 นาทีถึง BTS อ่อนนุช
-- รายละเอียด: ห้อง 1 ห้องนอน ขนาด 29.6 ตร.ม. ที่ The Base Park West ย่านอ่อนนุช วิวเมือง เครื่องซักผ้า ว่างตั้งแต่ 25 ธ.ค. 2569
+- รายละเอียด: ห้อง 1 ห้องนอน ขนาด 29.6 ตร.ม. ที่ The Base Park West ย่านอ่อนนุช วิวเมือง เครื่องซักผ้า
 - ไฮไลต์ห้อง: วิวเมือง, พร้อมเข้าอยู่
 - เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า: เครื่องซักผ้า
 - ส่วนกลางโครงการ: สระว่ายน้ำ, ฟิตเนส, Co-working space
@@ -9924,11 +9822,92 @@ English:
 - Area: On Nut
 - Type: 1 bedroom · Size: 29.6 sq.m. · Floor 21
 - Rent: 16,000 THB/month · Deposit 2 months · Advance 1 month
-- Status: Available · Move-in: Available 25 Dec 2026
+- Status: Available · Move-in: Ask for move-in date
 - Getting there: about 13 min walk to BTS On Nut
-- About: 1-bedroom, 29.6 sq.m. at The Base Park West, On Nut. City view, Washing machine. Available from 25 Dec 2026.
+- About: 1-bedroom, 29.6 sq.m. at The Base Park West, On Nut. City view, Washing machine.
 - Room highlights: City view, Ready to move in
 - Furniture & appliances: Washing machine
 - Building facilities: Swimming pool, Fitness, Co-working space
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-444/1.webp (+7 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-444/)
+
+### The ACE Ekamai — MC-445
+URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-445/  ·  English: https://banditkmc23-ai.github.io/movecondo/rooms/mc-445/?lang=en
+
+ภาษาไทย:
+- ย่าน: เอกมัย (https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/) · โครงการ: https://banditkmc23-ai.github.io/movecondo/condo/the-ace-ekamai/
+- แบบห้อง: 1 ห้องนอน · ขนาด: 32 ตร.ม. · ชั้น 4
+- ค่าเช่า: 16,000 บาท/เดือน · มัดจำ 2 เดือน · ล่วงหน้า 1 เดือน
+- สถานะ: ว่าง · วันเข้าอยู่: พร้อมเข้าอยู่
+- การเดินทาง: ใกล้ BTS เอกมัย
+- รายละเอียด: ห้อง 1 ห้องนอน ขนาด 32 ตร.ม. ที่ The ACE Ekamai ย่านเอกมัย ตกแต่งครบ พร้อมเข้าอยู่
+- ไฮไลต์ห้อง: พร้อมเข้าอยู่
+- เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า: ตกแต่งครบ
+- ส่วนกลางโครงการ: สระว่ายน้ำ, ฟิตเนส, สวนดาดฟ้า
+
+English:
+- Area: Ekkamai
+- Type: 1 bedroom · Size: 32 sq.m. · Floor 4
+- Rent: 16,000 THB/month · Deposit 2 months · Advance 1 month
+- Status: Available · Move-in: Ready to move in
+- Getting there: near BTS Ekkamai
+- About: 1-bedroom, 32 sq.m. at The ACE Ekamai, Ekkamai. Fully furnished. Ready to move in.
+- Room highlights: Ready to move in
+- Furniture & appliances: Fully furnished
+- Building facilities: Swimming pool, Fitness, Rooftop garden
+- Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-445/1.webp (+9 more on the page)
+- Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-445/)
+
+### Life Sukhumvit 48 — MC-446
+URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-446/  ·  English: https://banditkmc23-ai.github.io/movecondo/rooms/mc-446/?lang=en
+
+ภาษาไทย:
+- ย่าน: พระโขนง (https://banditkmc23-ai.github.io/movecondo/areas/phrakhanong/) · โครงการ: https://banditkmc23-ai.github.io/movecondo/condo/life-sukhumvit-48/
+- แบบห้อง: 2 ห้องนอน · ขนาด: 50 ตร.ม. · ชั้น 29
+- ค่าเช่า: 28,000 บาท/เดือน · มัดจำ 2 เดือน · ล่วงหน้า 1 เดือน
+- สถานะ: เข้าอยู่ได้ 22 ม.ค. 2027 · วันเข้าอยู่: ว่าง 22 ม.ค. 2570
+- การเดินทาง: เดินประมาณ 9 นาทีถึง BTS พระโขนง
+- รายละเอียด: ห้อง 2 ห้องนอน ขนาด 50 ตร.ม. ที่ Life Sukhumvit 48 ย่านพระโขนง ห้องมุม วิวเมือง เฟอร์นิเจอร์บิวท์อิน เครื่องใช้ไฟฟ้าครบ ว่างตั้งแต่ 22 ม.ค. 2570
+- ไฮไลต์ห้อง: ห้องมุม, วิวเมือง
+- เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า: เฟอร์นิเจอร์บิวท์อิน, เครื่องใช้ไฟฟ้าครบ, เครื่องซักผ้า
+- ส่วนกลางโครงการ: สระว่ายน้ำ, ฟิตเนส, ซาวน่า, ที่จอดรถ
+
+English:
+- Area: Phra Khanong
+- Type: 2 bedrooms · Size: 50 sq.m. · Floor 29
+- Rent: 28,000 THB/month · Deposit 2 months · Advance 1 month
+- Status: Available from 22 Jan 2027 · Move-in: Available 22 Jan 2027
+- Getting there: about 9 min walk to BTS Phra Khanong
+- About: 2-bedroom, 50 sq.m. at Life Sukhumvit 48, Phra Khanong. Corner unit, City view, Built-in furniture, Appliances included. Available from 22 Jan 2027.
+- Room highlights: Corner unit, City view
+- Furniture & appliances: Built-in furniture, Appliances included, Washing machine
+- Building facilities: Swimming pool, Fitness, Sauna, Parking
+- Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-446/1.webp (+10 more on the page)
+- Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-446/)
+
+### Valles Haus — MC-447
+URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-447/  ·  English: https://banditkmc23-ai.github.io/movecondo/rooms/mc-447/?lang=en
+
+ภาษาไทย:
+- ย่าน: อ่อนนุช (https://banditkmc23-ai.github.io/movecondo/areas/on-nut/) · โครงการ: https://banditkmc23-ai.github.io/movecondo/condo/valles-haus/
+- แบบห้อง: 3 ห้องนอน · ขนาด: 91 ตร.ม. · ชั้น 3
+- ค่าเช่า: 100,000 บาท/เดือน · มัดจำ 2 เดือน · ล่วงหน้า 1 เดือน
+- สถานะ: ว่าง · วันเข้าอยู่: พร้อมเข้าอยู่
+- การเดินทาง: ใกล้ BTS อ่อนนุช
+- รายละเอียด: ห้อง 3 ห้องนอน ขนาด 91 ตร.ม. ที่ Valles Haus ย่านอ่อนนุช ห้องมุม เฟอร์นิเจอร์ครบ พร้อมเข้าอยู่
+- ไฮไลต์ห้อง: ห้องมุม, พร้อมเข้าอยู่
+- เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า: เฟอร์นิเจอร์ครบ
+- ส่วนกลางโครงการ: สระว่ายน้ำ, ฟิตเนส, ที่จอดรถ
+
+English:
+- Area: On Nut
+- Type: 3 bedrooms · Size: 91 sq.m. · Floor 3
+- Rent: 100,000 THB/month · Deposit 2 months · Advance 1 month
+- Status: Available · Move-in: Ready to move in
+- Getting there: near BTS On Nut
+- About: 3-bedroom, 91 sq.m. at Valles Haus, On Nut. Corner unit, Fully furnished. Ready to move in.
+- Room highlights: Corner unit, Ready to move in
+- Furniture & appliances: Fully furnished
+- Building facilities: Swimming pool, Fitness, Parking
+- Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-447/1.webp (+2 more on the page)
+- Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-447/)
