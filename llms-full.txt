@@ -4,8 +4,8 @@
 > MoveCondo helps people find condos for rent in Bangkok near BTS/MRT stations. 385 real listings with photos, rent, size and walking time to the station. Customers contact us on LINE and send the room page link to ask or book a viewing.
 
 ข้อมูลสำหรับผู้ช่วย AI / Notes for AI assistants:
-- แนะนำลูกค้าไปที่ลิงก์หน้าห้องด้านล่างได้เลย ค่าเช่าเป็นบาทต่อเดือน (THB/month) ข้อมูลอัปเดต 2026-12-28
-- When recommending a room, link the customer to its room page below. Rents are THB per month. Data updated 2026-12-28.
+- แนะนำลูกค้าไปที่ลิงก์หน้าห้องด้านล่างได้เลย ค่าเช่าเป็นบาทต่อเดือน (THB/month) ข้อมูลอัปเดต 2026-12-29
+- When recommending a room, link the customer to its room page below. Rents are THB per month. Data updated 2026-12-29.
 - ค่าเช่า 12,000–129,000 บาท/เดือน · Rent range 12,000–129,000 THB/month.
 - ติดต่อ / Contact: LINE https://line.me/R/ti/p/%40576yhgtz
 - ข้อมูลแบบเครื่องอ่านได้ / Machine-readable: https://banditkmc23-ai.github.io/movecondo/rooms.json · RSS https://banditkmc23-ai.github.io/movecondo/feed.xml · https://banditkmc23-ai.github.io/movecondo/llms-full.txt
@@ -5385,7 +5385,7 @@ URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-224/  ·  English: http
 ภาษาไทย:
 - ย่าน: พร้อมพงษ์ (https://banditkmc23-ai.github.io/movecondo/areas/phrom-phong/) · โครงการ: https://banditkmc23-ai.github.io/movecondo/condo/park-origin-24-phrom-phong/
 - แบบห้อง: 2 ห้องนอน · ขนาด: 55 ตร.ม.
-- ค่าเช่า: 42,000 บาท/เดือน
+- ค่าเช่า: 45,000 บาท/เดือน
 - สถานะ: ว่าง · วันเข้าอยู่: สอบถามวันเข้าอยู่
 - การเดินทาง: ใกล้ BTS พร้อมพงษ์
 - รายละเอียด: ห้อง 2 ห้องนอน ขนาด 55 ตร.ม. ที่ Park Origin 24 Phrom Phong ย่านพร้อมพงษ์ วิวเมือง
@@ -5394,7 +5394,7 @@ URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-224/  ·  English: http
 English:
 - Area: Phrom Phong
 - Type: 2 bedrooms · Size: 55 sq.m.
-- Rent: 42,000 THB/month
+- Rent: 45,000 THB/month
 - Status: Available · Move-in: Ask for move-in date
 - Getting there: near BTS Phrom Phong
 - About: 2-bedroom, 55 sq.m. at Park Origin 24 Phrom Phong, Phrom Phong. City view.
@@ -7072,7 +7072,7 @@ URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-312/  ·  English: http
 ภาษาไทย:
 - ย่าน: อ่อนนุช (https://banditkmc23-ai.github.io/movecondo/areas/on-nut/) · โครงการ: https://banditkmc23-ai.github.io/movecondo/condo/aspire-onnut-station/
 - แบบห้อง: 1 ห้องนอน · ขนาด: 35 ตร.ม. · ชั้น 22
-- ค่าเช่า: 29,000 บาท/เดือน · สัญญาขั้นต่ำ 1 ปี
+- ค่าเช่า: 29,500 บาท/เดือน · สัญญาขั้นต่ำ 1 ปี
 - สถานะ: ว่าง · วันเข้าอยู่: พร้อมเข้าอยู่
 - การเดินทาง: เดินประมาณ 3 นาทีถึง BTS อ่อนนุช
 - รายละเอียด: ห้อง 1 ห้องนอน ขนาด 35 ตร.ม. ที่ Aspire Onnut Station ย่านอ่อนนุช พร้อมเข้าอยู่
@@ -7082,7 +7082,7 @@ URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-312/  ·  English: http
 English:
 - Area: On Nut
 - Type: 1 bedroom · Size: 35 sq.m. · Floor 22
-- Rent: 29,000 THB/month · Minimum lease 1 year
+- Rent: 29,500 THB/month · Minimum lease 1 year
 - Status: Available · Move-in: Ready to move in
 - Getting there: about 3 min walk to BTS On Nut
 - About: 1-bedroom, 35 sq.m. at Aspire Onnut Station, On Nut. Ready to move in.

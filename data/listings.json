@@ -9110,7 +9110,7 @@
       "lng": 100.565654,
       "coordApprox": false,
       "coordSource": "OpenStreetMap: Park Origin Phrom Phong, Khlong Tan Subdistrict, Khlong Toei District, Bangkok, ",
-      "price": 42000,
+      "price": 45000,
       "deposit": null,
       "size": 55.0,
       "sizeLabel": "55 ตร.ม.",
@@ -9123,7 +9123,7 @@
       "statusLabel": "ว่าง",
       "available": null,
       "pets": false,
-      "lastVerified": "2026-11-13",
+      "lastVerified": "2026-12-29",
       "posted": "2026-11-09",
       "amenities": [
         "วิวเมือง"
@@ -12341,7 +12341,7 @@
       "lng": 100.5991837,
       "coordApprox": false,
       "coordSource": "existing MoveCondo listing (OpenStreetMap)",
-      "price": 29000,
+      "price": 29500,
       "deposit": null,
       "size": 35,
       "sizeLabel": "35 ตร.ม.",
@@ -12354,7 +12354,7 @@
       "statusLabel": "ว่าง",
       "available": null,
       "pets": false,
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-12-29",
       "posted": "2026-11-22",
       "amenities": [
         "พร้อมเข้าอยู่",
