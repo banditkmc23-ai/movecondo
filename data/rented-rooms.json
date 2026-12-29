@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T01:27:44+07:00",
+  "updated": "2026-12-29T19:36:05+07:00",
   "rooms": [
     {
       "id": "MC-004",
@@ -139,8 +139,9 @@
       "id": "MC-250",
       "slug": "mc-250",
       "kind": "rented",
-      "restored": false,
-      "markedAt": "2026-12-24T21:06:23+07:00"
+      "restored": true,
+      "markedAt": "2026-12-24T21:06:23+07:00",
+      "restoredAt": "2026-12-29T19:36:05+07:00"
     },
     {
       "id": "MC-259",
@@ -153,8 +154,9 @@
       "id": "MC-267",
       "slug": "mc-267",
       "kind": "rented",
-      "restored": false,
-      "markedAt": "2026-12-24T21:06:23+07:00"
+      "restored": true,
+      "markedAt": "2026-12-24T21:06:23+07:00",
+      "restoredAt": "2026-12-29T19:36:05+07:00"
     },
     {
       "id": "MC-268",
@@ -202,43 +204,49 @@
       "id": "MC-343",
       "slug": "mc-343",
       "kind": "rented",
-      "restored": false,
-      "markedAt": "2026-12-24T21:06:23+07:00"
+      "restored": true,
+      "markedAt": "2026-12-24T21:06:23+07:00",
+      "restoredAt": "2026-12-29T19:36:05+07:00"
     },
     {
       "id": "MC-344",
       "slug": "mc-344",
       "kind": "rented",
-      "restored": false,
-      "markedAt": "2026-12-24T21:06:23+07:00"
+      "restored": true,
+      "markedAt": "2026-12-24T21:06:23+07:00",
+      "restoredAt": "2026-12-29T19:36:05+07:00"
     },
     {
       "id": "MC-345",
       "slug": "mc-345",
       "kind": "rented",
-      "restored": false,
-      "markedAt": "2026-12-24T21:06:23+07:00"
+      "restored": true,
+      "markedAt": "2026-12-24T21:06:23+07:00",
+      "restoredAt": "2026-12-29T19:36:05+07:00"
     },
     {
       "id": "MC-346",
       "slug": "mc-346",
       "kind": "rented",
-      "restored": false,
-      "markedAt": "2026-12-24T21:06:23+07:00"
+      "restored": true,
+      "markedAt": "2026-12-24T21:06:23+07:00",
+      "restoredAt": "2026-12-29T19:36:05+07:00"
     },
     {
       "id": "MC-347",
       "slug": "mc-347",
       "kind": "rented",
-      "restored": false,
-      "markedAt": "2026-12-24T21:06:23+07:00"
+      "restored": true,
+      "markedAt": "2026-12-24T21:06:23+07:00",
+      "restoredAt": "2026-12-29T19:36:05+07:00"
     },
     {
       "id": "MC-348",
       "slug": "mc-348",
       "kind": "rented",
-      "restored": false,
-      "markedAt": "2026-12-24T21:06:23+07:00"
+      "restored": true,
+      "markedAt": "2026-12-24T21:06:23+07:00",
+      "restoredAt": "2026-12-29T19:36:05+07:00"
     },
     {
       "id": "MC-359",
@@ -321,8 +329,9 @@
       "id": "MC-427",
       "slug": "mc-427",
       "kind": "rented",
-      "restored": false,
-      "markedAt": "2026-12-28T01:27:44+07:00"
+      "restored": true,
+      "markedAt": "2026-12-28T01:27:44+07:00",
+      "restoredAt": "2026-12-29T19:36:05+07:00"
     },
     {
       "id": "MC-436",

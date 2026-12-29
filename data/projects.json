@@ -8,7 +8,7 @@
    "areaSlug": "on-nut",
    "station": "BTS อ่อนนุช",
    "walk": 2,
-   "count": 6,
+   "count": 7,
    "soon": 0,
    "priceMin": 17000,
    "priceMax": 29000,
@@ -18,6 +18,7 @@
     "MC-089",
     "MC-222",
     "MC-001",
+    "MC-344",
     "MC-312"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/aspire-onnut-station/"
@@ -193,12 +194,13 @@
    "areaSlug": "phrakhanong",
    "station": "BTS พระโขนง",
    "walk": 4,
-   "count": 3,
+   "count": 4,
    "soon": 0,
    "priceMin": 19000,
    "priceMax": 35000,
    "rooms": [
     "MC-112",
+    "MC-427",
     "MC-184",
     "MC-018"
    ],
@@ -290,11 +292,12 @@
    "areaSlug": "ekkamai",
    "station": "BTS เอกมัย",
    "walk": null,
-   "count": 6,
+   "count": 7,
    "soon": 0,
-   "priceMin": 19500,
+   "priceMin": 18000,
    "priceMax": 43000,
    "rooms": [
+    "MC-250",
     "MC-365",
     "MC-074",
     "MC-334",
@@ -422,7 +425,7 @@
    "areaSlug": "on-nut",
    "station": "BTS อ่อนนุช",
    "walk": 6,
-   "count": 9,
+   "count": 10,
    "soon": 1,
    "priceMin": 12000,
    "priceMax": 26000,
@@ -433,6 +436,7 @@
     "MC-357",
     "MC-169",
     "MC-438",
+    "MC-267",
     "MC-070",
     "MC-181",
     "MC-417"
@@ -2026,14 +2030,15 @@
    "areaSlug": "bangna",
    "station": "BTS ปุณณวิถี",
    "walk": 4,
-   "count": 3,
+   "count": 4,
    "soon": 0,
    "priceMin": 14000,
-   "priceMax": 17000,
+   "priceMax": 50000,
    "rooms": [
     "MC-225",
     "MC-440",
-    "MC-390"
+    "MC-390",
+    "MC-348"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-line-sukhumvit-101/"
   },
@@ -2128,19 +2133,21 @@
    "areaSlug": "phrom-phong",
    "station": "MRT เพชรบุรี",
    "walk": null,
-   "count": 8,
+   "count": 10,
    "soon": 0,
    "priceMin": 26000,
-   "priceMax": 58000,
+   "priceMax": 60000,
    "rooms": [
     "MC-274",
     "MC-273",
     "MC-272",
     "MC-284",
+    "MC-346",
     "MC-355",
     "MC-271",
     "MC-303",
-    "MC-283"
+    "MC-283",
+    "MC-345"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/supalai-oriental-sukhumvit-39/"
   },
@@ -2300,11 +2307,12 @@
    "areaSlug": "phrakhanong",
    "station": "BTS พระโขนง",
    "walk": 8,
-   "count": 1,
+   "count": 2,
    "soon": 0,
-   "priceMin": 20000,
+   "priceMin": 14000,
    "priceMax": 20000,
    "rooms": [
+    "MC-343",
     "MC-315"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/aspire-sukhumvit-rama-4/"
@@ -2420,6 +2428,22 @@
     "MC-339"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-excel-hideaway-sukhumvit-50/"
+  },
+  {
+   "name": "VTARA 36",
+   "slug": "vtara-36",
+   "area": "ทองหล่อ",
+   "areaSlug": "thonglor",
+   "station": "BTS ทองหล่อ",
+   "walk": 11,
+   "count": 1,
+   "soon": 0,
+   "priceMin": 28000,
+   "priceMax": 28000,
+   "rooms": [
+    "MC-347"
+   ],
+   "url": "https://banditkmc23-ai.github.io/movecondo/condo/vtara-36/"
   },
   {
    "name": "Hive Sukhumvit 65",
