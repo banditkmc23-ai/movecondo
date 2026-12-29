@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T19:36:05+07:00",
+  "updated": "2026-12-30T01:29:55+07:00",
   "rooms": [
     {
       "id": "MC-004",
@@ -64,6 +64,13 @@
       "kind": "rented",
       "restored": false,
       "markedAt": "2026-12-28T01:27:44+07:00"
+    },
+    {
+      "id": "MC-019",
+      "slug": "mc-019",
+      "kind": "rented",
+      "restored": false,
+      "markedAt": "2026-12-30T01:29:55+07:00"
     },
     {
       "id": "MC-024",

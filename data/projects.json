@@ -207,26 +207,6 @@
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-line-sukhumvit-71/"
   },
   {
-   "name": "The Niche Pride Thonglor-Petchaburi",
-   "slug": "the-niche-pride-thonglor-petchaburi",
-   "area": "ทองหล่อ",
-   "areaSlug": "thonglor",
-   "station": "MRT เพชรบุรี",
-   "walk": 28,
-   "count": 5,
-   "soon": 0,
-   "priceMin": 14500,
-   "priceMax": 18000,
-   "rooms": [
-    "MC-377",
-    "MC-316",
-    "MC-019",
-    "MC-092",
-    "MC-055"
-   ],
-   "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-niche-pride-thonglor-petchaburi/"
-  },
-  {
    "name": "The Room Sukhumvit 21",
    "slug": "the-room-sukhumvit-21",
    "area": "อโศก",
@@ -581,6 +561,25 @@
     "MC-054"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/house-soi-soonvijai/"
+  },
+  {
+   "name": "The Niche Pride Thonglor-Petchaburi",
+   "slug": "the-niche-pride-thonglor-petchaburi",
+   "area": "ทองหล่อ",
+   "areaSlug": "thonglor",
+   "station": "MRT เพชรบุรี",
+   "walk": 28,
+   "count": 4,
+   "soon": 0,
+   "priceMin": 14500,
+   "priceMax": 18000,
+   "rooms": [
+    "MC-377",
+    "MC-316",
+    "MC-092",
+    "MC-055"
+   ],
+   "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-niche-pride-thonglor-petchaburi/"
   },
   {
    "name": "Life Asoke Hype",
@@ -1315,12 +1314,13 @@
    "areaSlug": "phrom-phong",
    "station": "BTS พร้อมพงษ์",
    "walk": 6,
-   "count": 10,
+   "count": 11,
    "soon": 0,
    "priceMin": 27000,
    "priceMax": 65000,
    "rooms": [
     "MC-394",
+    "MC-448",
     "MC-223",
     "MC-187",
     "MC-180",
@@ -2694,11 +2694,12 @@
    "areaSlug": "on-nut",
    "station": "BTS อ่อนนุช",
    "walk": null,
-   "count": 1,
+   "count": 2,
    "soon": 0,
-   "priceMin": 100000,
+   "priceMin": 30000,
    "priceMax": 100000,
    "rooms": [
+    "MC-449",
     "MC-447"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/valles-haus/"

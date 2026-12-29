@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "count": 22,
   "stations": [
     {
@@ -10,7 +10,7 @@
       "name_en": "On Nut BTS",
       "system": "BTS",
       "line_th": "สายสุขุมวิท",
-      "count": 78,
+      "count": 79,
       "soon": 2,
       "priceMin": 12000,
       "priceMax": 100000,
@@ -92,6 +92,7 @@
         "MC-052",
         "MC-058",
         "MC-023",
+        "MC-449",
         "MC-204",
         "MC-447"
       ]
@@ -186,7 +187,7 @@
       "name_en": "Phrom Phong BTS",
       "system": "BTS",
       "line_th": "สายสุขุมวิท",
-      "count": 39,
+      "count": 40,
       "soon": 0,
       "priceMin": 18000,
       "priceMax": 70000,
@@ -227,6 +228,7 @@
         "MC-192",
         "MC-005",
         "MC-057",
+        "MC-448",
         "MC-421",
         "MC-430",
         "MC-224",
@@ -432,31 +434,6 @@
       ]
     },
     {
-      "id": "mrt-phetchaburi",
-      "slug": "mrt-phetchaburi",
-      "url": "https://banditkmc23-ai.github.io/movecondo/stations/mrt-phetchaburi/",
-      "name_th": "MRT เพชรบุรี",
-      "name_en": "Phetchaburi MRT",
-      "system": "MRT",
-      "line_th": "สายสีน้ำเงิน",
-      "count": 9,
-      "soon": 0,
-      "priceMin": 14500,
-      "priceMax": 34000,
-      "walkMin": 2,
-      "rooms": [
-        "MC-399",
-        "MC-320",
-        "MC-290",
-        "MC-020",
-        "MC-377",
-        "MC-316",
-        "MC-019",
-        "MC-055",
-        "MC-355"
-      ]
-    },
-    {
       "id": "mrt-queen-sirikit",
       "slug": "mrt-queen-sirikit",
       "url": "https://banditkmc23-ai.github.io/movecondo/stations/mrt-queen-sirikit/",
@@ -478,6 +455,30 @@
         "MC-133",
         "MC-090",
         "MC-096"
+      ]
+    },
+    {
+      "id": "mrt-phetchaburi",
+      "slug": "mrt-phetchaburi",
+      "url": "https://banditkmc23-ai.github.io/movecondo/stations/mrt-phetchaburi/",
+      "name_th": "MRT เพชรบุรี",
+      "name_en": "Phetchaburi MRT",
+      "system": "MRT",
+      "line_th": "สายสีน้ำเงิน",
+      "count": 8,
+      "soon": 0,
+      "priceMin": 14500,
+      "priceMax": 34000,
+      "walkMin": 2,
+      "rooms": [
+        "MC-399",
+        "MC-320",
+        "MC-290",
+        "MC-020",
+        "MC-377",
+        "MC-316",
+        "MC-055",
+        "MC-355"
       ]
     },
     {
