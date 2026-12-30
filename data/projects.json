@@ -1808,7 +1808,7 @@
    "areaSlug": "thonglor",
    "station": "BTS ทองหล่อ",
    "walk": 2,
-   "count": 4,
+   "count": 5,
    "soon": 0,
    "priceMin": 28000,
    "priceMax": 65000,
@@ -1816,6 +1816,7 @@
     "MC-260",
     "MC-424",
     "MC-361",
+    "MC-451",
     "MC-179"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/ideo-q36-thonglor/"
@@ -2694,15 +2695,32 @@
    "areaSlug": "on-nut",
    "station": "BTS อ่อนนุช",
    "walk": null,
-   "count": 2,
+   "count": 3,
    "soon": 0,
    "priceMin": 30000,
    "priceMax": 100000,
    "rooms": [
     "MC-449",
+    "MC-452",
     "MC-447"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/valles-haus/"
+  },
+  {
+   "name": "Ramada Plaza by Wyndham Bangkok Sukhumvit 48",
+   "slug": "ramada-plaza-by-wyndham-bangkok-sukhumvit-48",
+   "area": "อ่อนนุช",
+   "areaSlug": "on-nut",
+   "station": "BTS อ่อนนุช",
+   "walk": null,
+   "count": 1,
+   "soon": 0,
+   "priceMin": 20000,
+   "priceMax": 20000,
+   "rooms": [
+    "MC-453"
+   ],
+   "url": "https://banditkmc23-ai.github.io/movecondo/condo/ramada-plaza-by-wyndham-bangkok-sukhumvit-48/"
   },
   {
    "name": "The Address Sukhumvit 42",
@@ -2719,6 +2737,22 @@
     "MC-412"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-address-sukhumvit-42/"
+  },
+  {
+   "name": "MODE Sukhumvit 61",
+   "slug": "mode-sukhumvit-61",
+   "area": "เอกมัย",
+   "areaSlug": "ekkamai",
+   "station": "BTS เอกมัย",
+   "walk": null,
+   "count": 1,
+   "soon": 1,
+   "priceMin": 45000,
+   "priceMax": 45000,
+   "rooms": [
+    "MC-450"
+   ],
+   "url": "https://banditkmc23-ai.github.io/movecondo/condo/mode-sukhumvit-61/"
   },
   {
    "name": "Artemis Sukhumvit 77",

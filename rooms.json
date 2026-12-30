@@ -6,7 +6,7 @@
   },
   "home": "https://banditkmc23-ai.github.io/movecondo/",
   "home_en": "https://banditkmc23-ai.github.io/movecondo/?lang=en",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "currency": "THB",
   "contact": {
     "line": "https://line.me/R/ti/p/%40576yhgtz"
@@ -54,7 +54,7 @@
       "th": "เอกมัย",
       "en": "Ekkamai",
       "url": "https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/",
-      "rooms": 45
+      "rooms": 46
     },
     {
       "slug": "huai-khwang",
@@ -68,7 +68,7 @@
       "th": "อ่อนนุช",
       "en": "On Nut",
       "url": "https://banditkmc23-ai.github.io/movecondo/areas/on-nut/",
-      "rooms": 92
+      "rooms": 94
     },
     {
       "slug": "phrakhanong",
@@ -110,7 +110,7 @@
       "th": "ทองหล่อ",
       "en": "Thonglor",
       "url": "https://banditkmc23-ai.github.io/movecondo/areas/thonglor/",
-      "rooms": 77
+      "rooms": 78
     }
   ],
   "projects": [
@@ -1219,7 +1219,7 @@
       "url": "https://banditkmc23-ai.github.io/movecondo/condo/ideo-q36-thonglor/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/ideo-q36-thonglor/?lang=en",
       "area_th": "ทองหล่อ",
-      "rooms": 4,
+      "rooms": 5,
       "price_min": 28000,
       "price_max": 65000,
       "station_th": "BTS ทองหล่อ",
@@ -1802,9 +1802,20 @@
       "url": "https://banditkmc23-ai.github.io/movecondo/condo/valles-haus/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/valles-haus/?lang=en",
       "area_th": "อ่อนนุช",
-      "rooms": 2,
+      "rooms": 3,
       "price_min": 30000,
       "price_max": 100000,
+      "station_th": "BTS อ่อนนุช",
+      "walk_min": null
+    },
+    {
+      "name": "Ramada Plaza by Wyndham Bangkok Sukhumvit 48",
+      "url": "https://banditkmc23-ai.github.io/movecondo/condo/ramada-plaza-by-wyndham-bangkok-sukhumvit-48/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/ramada-plaza-by-wyndham-bangkok-sukhumvit-48/?lang=en",
+      "area_th": "อ่อนนุช",
+      "rooms": 1,
+      "price_min": 20000,
+      "price_max": 20000,
       "station_th": "BTS อ่อนนุช",
       "walk_min": null
     },
@@ -1818,6 +1829,17 @@
       "price_max": 20000,
       "station_th": "BTS เอกมัย",
       "walk_min": 2
+    },
+    {
+      "name": "MODE Sukhumvit 61",
+      "url": "https://banditkmc23-ai.github.io/movecondo/condo/mode-sukhumvit-61/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/mode-sukhumvit-61/?lang=en",
+      "area_th": "เอกมัย",
+      "rooms": 1,
+      "price_min": 45000,
+      "price_max": 45000,
+      "station_th": "BTS เอกมัย",
+      "walk_min": null
     },
     {
       "name": "Artemis Sukhumvit 77",
@@ -42590,6 +42612,383 @@
       ],
       "last_verified": "2026-12-30",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/valles-haus/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
+      "id": "MC-450",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-450/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-450/?lang=en",
+      "project": "MODE Sukhumvit 61",
+      "area": {
+        "th": "เอกมัย",
+        "en": "Ekkamai",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/"
+      },
+      "type": {
+        "th": "1 ห้องนอน",
+        "en": "1 bedroom"
+      },
+      "bedrooms": 1,
+      "size_sqm": 63.0,
+      "floor": {
+        "th": "ชั้น 2",
+        "en": "Floor 2"
+      },
+      "rent_thb_per_month": 45000,
+      "currency": "THB",
+      "deposit": {
+        "th": "2 เดือน",
+        "en": "2 months"
+      },
+      "advance_rent": {
+        "th": "1 เดือน",
+        "en": "1 month"
+      },
+      "minimum_lease": null,
+      "availability": "available_from",
+      "available_from": "2027-01-10",
+      "status": {
+        "th": "เข้าอยู่ได้ 10 ม.ค. 2027",
+        "en": "Available from 10 Jan 2027"
+      },
+      "move_in": {
+        "th": "ว่าง 10 ม.ค. 2570",
+        "en": "Available 10 Jan 2027"
+      },
+      "nearest_station": {
+        "th": "BTS เอกมัย",
+        "en": "BTS Ekkamai",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-ekkamai/"
+      },
+      "walk_minutes_to_station": null,
+      "shuttle_to_station": false,
+      "building_location": null,
+      "summary": {
+        "th": "ห้อง 1 ห้องนอน ขนาด 63 ตร.ม. ที่ MODE Sukhumvit 61 ย่านเอกมัย เฟอร์นิเจอร์ครบ ว่างตั้งแต่ 10 ม.ค. 2570",
+        "en": "1-bedroom, 63 sq.m. at MODE Sukhumvit 61, Ekkamai. Fully furnished. Available from 10 Jan 2027."
+      },
+      "features": [
+        {
+          "group": {
+            "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า",
+            "en": "Furniture & appliances"
+          },
+          "items": [
+            {
+              "th": "เฟอร์นิเจอร์ครบ",
+              "en": "Fully furnished"
+            }
+          ]
+        }
+      ],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-450/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-450/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-450/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-450/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-450/5.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-450/6.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-450/7.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-450/8.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-450/9.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-450/10.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-450/11.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-450/12.webp"
+      ],
+      "last_verified": "2026-12-31",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/mode-sukhumvit-61/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
+      "id": "MC-451",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-451/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-451/?lang=en",
+      "project": "Ideo Q36 Thonglor",
+      "area": {
+        "th": "ทองหล่อ",
+        "en": "Thonglor",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/thonglor/"
+      },
+      "type": {
+        "th": "2 ห้องนอน",
+        "en": "2 bedrooms"
+      },
+      "bedrooms": 2,
+      "size_sqm": 63.0,
+      "floor": {
+        "th": "ชั้น 31",
+        "en": "Floor 31"
+      },
+      "rent_thb_per_month": 62000,
+      "currency": "THB",
+      "deposit": {
+        "th": "2 เดือน",
+        "en": "2 months"
+      },
+      "advance_rent": {
+        "th": "1 เดือน",
+        "en": "1 month"
+      },
+      "minimum_lease": null,
+      "availability": "available_now",
+      "available_from": null,
+      "status": {
+        "th": "ว่าง",
+        "en": "Available"
+      },
+      "move_in": {
+        "th": "พร้อมเข้าอยู่",
+        "en": "Ready to move in"
+      },
+      "nearest_station": {
+        "th": "BTS ทองหล่อ",
+        "en": "BTS Thong Lo",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-thong-lo/"
+      },
+      "walk_minutes_to_station": null,
+      "shuttle_to_station": false,
+      "building_location": null,
+      "summary": {
+        "th": "ห้อง 2 ห้องนอน ขนาด 63 ตร.ม. ที่ Ideo Q36 Thonglor ย่านทองหล่อ เฟอร์นิเจอร์ครบ พร้อมเข้าอยู่",
+        "en": "2-bedroom, 63 sq.m. at Ideo Q36 Thonglor, Thonglor. Fully furnished. Ready to move in."
+      },
+      "features": [
+        {
+          "group": {
+            "th": "ไฮไลต์ห้อง",
+            "en": "Room highlights"
+          },
+          "items": [
+            {
+              "th": "พร้อมเข้าอยู่",
+              "en": "Ready to move in"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า",
+            "en": "Furniture & appliances"
+          },
+          "items": [
+            {
+              "th": "เฟอร์นิเจอร์ครบ",
+              "en": "Fully furnished"
+            }
+          ]
+        }
+      ],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-451/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-451/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-451/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-451/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-451/5.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-451/6.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-451/7.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-451/8.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-451/9.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-451/10.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-451/11.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-451/12.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-451/13.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-451/14.webp"
+      ],
+      "last_verified": "2026-12-31",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/ideo-q36-thonglor/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
+      "id": "MC-452",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-452/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-452/?lang=en",
+      "project": "Valles Haus",
+      "area": {
+        "th": "อ่อนนุช",
+        "en": "On Nut",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/on-nut/"
+      },
+      "type": {
+        "th": "2 ห้องนอน",
+        "en": "2 bedrooms"
+      },
+      "bedrooms": 2,
+      "size_sqm": 62.8,
+      "floor": {
+        "th": "ชั้น 4",
+        "en": "Floor 4"
+      },
+      "rent_thb_per_month": 66000,
+      "currency": "THB",
+      "deposit": {
+        "th": "2 เดือน",
+        "en": "2 months"
+      },
+      "advance_rent": {
+        "th": "1 เดือน",
+        "en": "1 month"
+      },
+      "minimum_lease": null,
+      "availability": "available_now",
+      "available_from": null,
+      "status": {
+        "th": "ว่าง",
+        "en": "Available"
+      },
+      "move_in": {
+        "th": "พร้อมเข้าอยู่",
+        "en": "Ready to move in"
+      },
+      "nearest_station": {
+        "th": "BTS อ่อนนุช",
+        "en": "BTS On Nut",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-on-nut/"
+      },
+      "walk_minutes_to_station": null,
+      "shuttle_to_station": false,
+      "building_location": null,
+      "summary": {
+        "th": "ห้อง 2 ห้องนอน ขนาด 62.8 ตร.ม. ที่ Valles Haus ย่านอ่อนนุช พร้อมเข้าอยู่",
+        "en": "2-bedroom, 62.8 sq.m. at Valles Haus, On Nut. Ready to move in."
+      },
+      "features": [
+        {
+          "group": {
+            "th": "ไฮไลต์ห้อง",
+            "en": "Room highlights"
+          },
+          "items": [
+            {
+              "th": "พร้อมเข้าอยู่",
+              "en": "Ready to move in"
+            }
+          ]
+        }
+      ],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-452/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-452/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-452/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-452/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-452/5.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-452/6.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-452/7.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-452/8.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-452/9.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-452/10.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-452/11.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-452/12.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-452/13.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-452/14.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-452/15.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-452/16.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-452/17.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-452/18.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-452/19.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-452/20.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-452/21.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-452/22.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-452/23.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-452/24.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-452/25.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-452/26.webp"
+      ],
+      "last_verified": "2026-12-31",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/valles-haus/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
+      "id": "MC-453",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-453/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-453/?lang=en",
+      "project": "Ramada Plaza by Wyndham Bangkok Sukhumvit 48",
+      "area": {
+        "th": "อ่อนนุช",
+        "en": "On Nut",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/on-nut/"
+      },
+      "type": {
+        "th": "1 ห้องนอน (ดูเพล็กซ์)",
+        "en": "1-bedroom duplex"
+      },
+      "bedrooms": 1,
+      "size_sqm": null,
+      "floor": {
+        "th": "ชั้น 15",
+        "en": "Floor 15"
+      },
+      "rent_thb_per_month": 20000,
+      "currency": "THB",
+      "deposit": {
+        "th": "2 เดือน",
+        "en": "2 months"
+      },
+      "advance_rent": {
+        "th": "1 เดือน",
+        "en": "1 month"
+      },
+      "minimum_lease": null,
+      "availability": "available_now",
+      "available_from": null,
+      "status": {
+        "th": "ว่าง",
+        "en": "Available"
+      },
+      "move_in": {
+        "th": "พร้อมเข้าอยู่",
+        "en": "Ready to move in"
+      },
+      "nearest_station": {
+        "th": "BTS อ่อนนุช",
+        "en": "BTS On Nut",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-on-nut/"
+      },
+      "walk_minutes_to_station": null,
+      "shuttle_to_station": false,
+      "building_location": null,
+      "summary": {
+        "th": "ห้อง 1 ห้องนอน (ดูเพล็กซ์) ที่ Ramada Plaza by Wyndham Bangkok Sukhumvit 48 ย่านอ่อนนุช พร้อมเข้าอยู่",
+        "en": "1-bedroom duplex at Ramada Plaza by Wyndham Bangkok Sukhumvit 48, On Nut. Ready to move in."
+      },
+      "features": [
+        {
+          "group": {
+            "th": "ไฮไลต์ห้อง",
+            "en": "Room highlights"
+          },
+          "items": [
+            {
+              "th": "พร้อมเข้าอยู่",
+              "en": "Ready to move in"
+            }
+          ]
+        }
+      ],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-453/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-453/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-453/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-453/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-453/5.webp"
+      ],
+      "last_verified": "2026-12-31",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/ramada-plaza-by-wyndham-bangkok-sukhumvit-48/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
         "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
