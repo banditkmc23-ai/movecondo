@@ -792,9 +792,9 @@
 
   // Mobile hero headline (<1024px). Edit this one object to change the text.
   var MOBILE_HERO_HEADLINE = {
-    th1: 'หาคอนโดที่ใช่ ใกล้รถไฟฟ้า',
+    th1: 'คอนโดที่ใช่ ในราคาที่ชอบ',
     th2: 'ห้องว่างพร้อมเข้าอยู่ ทักไลน์ได้ทันที',
-    en1: 'Find the right condo near BTS/MRT',
+    en1: 'The right condo, at a price you love',
     en2: 'Available now · chat on LINE instantly'
   };
 
