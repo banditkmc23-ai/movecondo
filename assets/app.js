@@ -3379,7 +3379,7 @@ document.addEventListener("keydown", (e)=>{
 (function(){
   if (document.querySelector('script[src*="desktop-g.js"]')) return;
   var s = document.createElement("script");
-  s.src = (typeof SITE_BASE !== "undefined" ? SITE_BASE : "/") + "assets/desktop-g.js?v=20261231g1";
+  s.src = (typeof SITE_BASE !== "undefined" ? SITE_BASE : "/") + "assets/desktop-g.js?v=20261231m1";
   s.defer = true;
   document.head.appendChild(s);
 })();
