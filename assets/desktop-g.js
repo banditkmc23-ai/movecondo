@@ -344,9 +344,10 @@
     var chips = STATION_ORDER.map(function(st){
       var n = counts[st.key] || 0;
       return '<button type="button" class="dg-stchip' + (stationFilter === st.key ? ' on' : '') + '" data-dg-station="' + st.key + '" data-slug="' + st.slug + '">' +
-        '<i></i><span class="t-th">' + st.th + '</span><span class="t-en">' + st.en + '</span> <b>' + n + '</b></button>';
+        '<i></i><span class="t-th">' + st.th + '</span><span class="t-en">' + st.en + '</span> <b>' + n + '</b>' +
+        (st.slug === 'mrt-phra-ram-9' ? '<small class="dg-rail-mrt">MRT</small>' : '') + '</button>';
     }).join('');
-    return '<div class="dg-stline" id="dgStationBar"><span class="dg-stlbl"><span class="t-th">แนว BTS</span><span class="t-en">BTS line</span></span>' + chips + '</div>';
+    return '<div class="dg-stline dg-rail" id="dgStationBar" role="group" aria-label="BTS / MRT"><span class="dg-stlbl"><span class="t-th">แนว BTS</span><span class="t-en">BTS line</span></span>' + chips + '<span class="dg-rail-train" aria-hidden="true"><svg viewBox="0 0 54 31" focusable="false"><g class="dg-rail-wheel"><circle cx="11.5" cy="31" r="3" fill="#3A3633"/><circle cx="10.85" cy="30.4" r=".85" fill="#D8D3CE"/></g><g class="dg-rail-wheel"><circle cx="43" cy="31" r="3" fill="#3A3633"/><circle cx="42.35" cy="30.4" r=".85" fill="#D8D3CE"/></g><path d="M12 12h27.5c3.5 0 5.5 1.6 7 4.5l2.2 4.5c2.3 4.7.7 7-3.2 7H12c-3.2 0-5-2-5-5.2v-5.6C7 14 8.8 12 12 12z" fill="#6FAF3C"/><path d="M12.5 16h8v4h-8zm11 0h8v4h-8zm11 0h7.2l2 4H34.5z" fill="#fff"/></svg></span>' + '</div>';
   }
   var feedRooms = [], feedRendered = 0, FEED_BATCH = 8, _suppressMO = false;
   function releaseTrackImages(track){
@@ -437,6 +438,8 @@
     document.querySelectorAll('.dg-stchip').forEach(function(b){
       b.classList.toggle('on', b.getAttribute('data-dg-station') === stationFilter);
     });
+    var railBar = document.getElementById('dgStationBar');
+    if (railBar && railBar.__dgRailSelect) railBar.__dgRailSelect();
     var hint = document.querySelector('.dg-feed .dg-hint b');
     if (hint) {
       var total = availableRooms().length;
@@ -444,6 +447,159 @@
     }
     syncButtons();
   }
+
+  var stationRailCleanup = null;
+  function initStationRail(bar){
+    if (stationRailCleanup) stationRailCleanup();
+    var chips = Array.prototype.slice.call(bar.querySelectorAll('.dg-stchip'));
+    var train = bar.querySelector('.dg-rail-train');
+    if (!chips.length || !train) return;
+    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+    var current = chips.findIndex(function(c){ return c.classList.contains('on'); });
+    var userScroll = false, scrollTimer = 0, moveTimer = 0;
+    var visible = true, lastCenter = null;
+
+    function center(c){
+      return c.getBoundingClientRect().left - bar.getBoundingClientRect().left + bar.scrollLeft + c.getBoundingClientRect().width / 2;
+    }
+    function instant(){
+      return reduced.matches || !visible || document.hidden;
+    }
+    function stop(){
+      clearTimeout(moveTimer);
+      train.classList.remove('is-moving');
+      train.classList.add('is-instant');
+    }
+    function paint(animate){
+      var c = chips[current < 0 ? 0 : current];
+      if (!bar.isConnected || !c.getBoundingClientRect().width) return;
+      var x = center(c);
+      chips.forEach(function(ch, i){
+        ch.classList.toggle('dg-rail-active', i === current);
+        ch.setAttribute('aria-pressed', ch.classList.contains('on') ? 'true' : 'false');
+      });
+      clearTimeout(moveTimer);
+      train.classList.remove('is-moving');
+      if (!animate || instant() || lastCenter === null) {
+        train.classList.add('is-instant');
+      } else {
+        train.classList.remove('is-instant');
+        void train.offsetWidth;
+        train.classList.toggle('is-reverse', x < lastCenter);
+        train.classList.add('is-moving');
+        moveTimer = setTimeout(function(){ train.classList.remove('is-moving'); }, 720);
+      }
+      train.style.transform = 'translate3d(' + (x - 27) + 'px,0,0)';
+      train.setAttribute('data-station', c.getAttribute('data-slug'));
+      lastCenter = x;
+    }
+    function ensureVisible(centerIt){
+      var c = chips[current < 0 ? 0 : current];
+      var x = center(c);
+      var left = bar.scrollLeft, right = left + bar.clientWidth;
+      var half = Math.max(27, c.getBoundingClientRect().width / 2);
+      if (!centerIt && x - half >= left && x + half <= right) return;
+      var max = Math.max(0, bar.scrollWidth - bar.clientWidth);
+      var target = Math.max(0, Math.min(max, x - bar.clientWidth / 2));
+      if (Math.abs(target - left) < 1) return;
+      userScroll = false;
+      clearTimeout(scrollTimer);
+      bar.scrollTo({ left: target, behavior: instant() ? 'auto' : 'smooth' });
+    }
+    var selectingBySwipe = false;
+    function selected(){
+      clearTimeout(scrollTimer);
+      userScroll = false;
+      var idx = chips.findIndex(function(c){ return c.classList.contains('on'); });
+      current = idx;
+      paint(true);
+      ensureVisible(!selectingBySwipe);
+    }
+    function onUser(){ userScroll = true; }
+    function onPointer(e){
+      // A tap must not be treated as a swipe; only subsequent scrolling is.
+      userScroll = true;
+    }
+    function onScroll(){
+      if (!userScroll) return;
+      clearTimeout(scrollTimer);
+      scrollTimer = setTimeout(function(){
+        if (!userScroll || !bar.isConnected) return;
+        userScroll = false;
+        var max = Math.max(0, bar.scrollWidth - bar.clientWidth);
+        var idx = 0;
+        if (bar.scrollLeft <= 1) idx = 0;
+        else if (max > 1 && bar.scrollLeft >= max - 1) idx = chips.length - 1;
+        else {
+          var mid = bar.scrollLeft + bar.clientWidth / 2, best = Infinity;
+          chips.forEach(function(c, i){
+            var d = Math.abs(center(c) - mid);
+            if (d < best) { best = d; idx = i; }
+          });
+        }
+        if (idx !== current) {
+          selectingBySwipe = true;
+          try { applyStationFilter(chips[idx].getAttribute('data-dg-station')); }
+          finally { selectingBySwipe = false; }
+        }
+      }, 140);
+    }
+    bar.__dgRailSelect = selected;
+    bar.addEventListener('touchstart', onUser, { passive:true });
+    bar.addEventListener('pointerdown', onPointer, { passive:true });
+    bar.addEventListener('wheel', onUser, { passive:true });
+    bar.addEventListener('keydown', onUser);
+    bar.addEventListener('scroll', onScroll, { passive:true });
+
+    function halt(){
+      clearTimeout(scrollTimer);
+      userScroll = false;
+      stop();
+      paint(false);
+    }
+    var io = null, ro = null;
+    if ('IntersectionObserver' in window) {
+      io = new IntersectionObserver(function(entries){
+        var now = entries[0].isIntersecting;
+        if (visible && !now) { visible = false; halt(); }
+        else visible = now;
+      });
+      io.observe(bar);
+    }
+    function onVisibility(){ if (document.hidden) halt(); }
+    document.addEventListener('visibilitychange', onVisibility);
+    function onReduced(){ if (reduced.matches) halt(); }
+    if (reduced.addEventListener) reduced.addEventListener('change', onReduced);
+
+    function remeasure(){
+      if (!bar.isConnected) { if (stationRailCleanup === cleanup) cleanup(); return; }
+      var c = chips[current < 0 ? 0 : current];
+      if (!c.getBoundingClientRect().width) return;
+      var x = center(c);
+      if (lastCenter === null || Math.abs(x - lastCenter) > .5) paint(false);
+    }
+    if ('ResizeObserver' in window) {
+      ro = new ResizeObserver(remeasure);
+      ro.observe(bar);
+      chips.forEach(function(c){ ro.observe(c); });
+    } else window.addEventListener('resize', remeasure);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function(){
+      if (bar.isConnected) remeasure();
+    });
+
+    function cleanup(){
+      clearTimeout(scrollTimer); clearTimeout(moveTimer);
+      if (io) io.disconnect();
+      if (ro) ro.disconnect();
+      else window.removeEventListener('resize', remeasure);
+      document.removeEventListener('visibilitychange', onVisibility);
+      if (reduced.removeEventListener) reduced.removeEventListener('change', onReduced);
+      stationRailCleanup = null;
+    }
+    stationRailCleanup = cleanup;
+    paint(false);
+  }
+
   function ensureStationBar(){
     if (isDesktop) return;
     var feed = document.querySelector('#view-home .dg-feed');
@@ -452,7 +608,9 @@
     if (!wrap) return;
     var box = document.createElement('div');
     box.innerHTML = stationBarHTML();
-    wrap.parentNode.insertBefore(box.firstChild, wrap);
+    var bar = box.firstChild;
+    wrap.parentNode.insertBefore(bar, wrap);
+    initStationRail(bar);
   }
 
   function enhanceHome(){
