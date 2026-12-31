@@ -790,6 +790,14 @@
     }, {passive:true});
   }
 
+  // Mobile hero headline (<1024px). Edit this one object to change the text.
+  var MOBILE_HERO_HEADLINE = {
+    th1: 'หาคอนโดที่ใช่ ใกล้รถไฟฟ้า',
+    th2: 'ห้องว่างพร้อมเข้าอยู่ ทักไลน์ได้ทันที',
+    en1: 'Find the right condo near BTS/MRT',
+    en2: 'Available now · chat on LINE instantly'
+  };
+
   function enhanceHeroSliders(){
     var feed = document.querySelector('#view-home .dg-feed');
     if (feed && !feed.querySelector('.dghs') && !feed.hasAttribute('data-hero-init')) {
@@ -808,9 +816,46 @@
         title.className = 'dghs-title';
         title.innerHTML = (buy ? heroLang('ขายคอนโดและบ้าน ใกล้ BTS / MRT','Condos & houses for sale near BTS / MRT') : heroLang('คอนโดให้เช่า ใกล้ BTS / MRT','Condos for rent near BTS / MRT')) +
           '<em>' + (buy ? heroLang('ขายขาด ขายดาวน์ ขายใบจอง','Resale, down-payment and reservation sales') : heroLang('ห้องว่างจริง พร้อมเข้าอยู่','Verified available, ready to move in')) + '</em>';
+        if (!isDesktop && !buy) {
+          var mh = MOBILE_HERO_HEADLINE;
+          title.innerHTML = heroLang(mh.th1, mh.en1) + '<em>' + heroLang(mh.th2, mh.en2) + '</em>';
+        }
         content.appendChild(title);
         if (top) content.appendChild(top);
         if (!isDesktop) {
+          var qform = content.querySelector('.dg-qsearch');
+          var needsBtn = content.querySelector('.dg-need-btn');
+          if (qform && needsBtn) {
+            var qi = qform.querySelector('input');
+            var oldSubmit = qform.querySelector('button[type="submit"]');
+            var leftIcon = qform.querySelector(':scope > svg');
+            var searchBtn = document.createElement('button');
+            searchBtn.type = 'submit';
+            searchBtn.className = 'dg-search-go';
+            searchBtn.setAttribute('aria-label', 'ค้นหา / Search');
+            searchBtn.title = 'ค้นหา / Search';
+            if (leftIcon) {
+              qform.insertBefore(searchBtn, leftIcon);
+              searchBtn.appendChild(leftIcon);
+            } else {
+              qform.insertBefore(searchBtn, qform.firstChild);
+            }
+            var filterBtn = document.createElement('button');
+            filterBtn.type = 'button';
+            filterBtn.className = 'dg-search-filter';
+            filterBtn.setAttribute('data-dg-open-needs', '');
+            filterBtn.setAttribute('aria-haspopup', 'dialog');
+            filterBtn.setAttribute('aria-controls', 'dgNeedsSheet');
+            filterBtn.setAttribute('aria-label', document.documentElement.classList.contains('mc-en') ? 'Tell us what you need' : 'บอกความต้องการ');
+            filterBtn.title = 'บอกความต้องการ / Tell us what you need';
+            filterBtn.setAttribute('data-tip', document.documentElement.classList.contains('mc-en') ? 'Tell us what you need' : 'บอกความต้องการ');
+            var icon = needsBtn.querySelector('svg');
+            if (icon) filterBtn.appendChild(icon.cloneNode(true));
+            if (oldSubmit) oldSubmit.replaceWith(filterBtn);
+            else qform.appendChild(filterBtn);
+            needsBtn.remove();
+            if (qi) qi.setAttribute('enterkeyhint', 'search');
+          }
           var tabs = document.querySelector('#view-home .hero .intent-tabs');
           if (tabs && !content.querySelector('.dg-intent')) {
             var clone = tabs.cloneNode(true);
