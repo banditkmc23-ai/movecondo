@@ -819,11 +819,16 @@ function cardHTML(l, score, breakdown){
   const statusBadge = verifiedBadgeHTML(l);
   const badgeTag = dual ? dualBadgeHTML() + statusBadge : statusBadge;
   let media;
+  const isMobCard = typeof window !== "undefined" && window.matchMedia && window.matchMedia("(max-width: 1023px)").matches;
+  const cardSrc = (file) => {
+    const u = photoUrl(l.id, file);
+    return isMobCard && /\.webp(\?|$)/i.test(u) && !/-th\.webp/i.test(u) ? u.replace(/\.webp(\?|$)/i, "-th.webp$1") : u;
+  };
   if(files.length>1){
     const figs = files.map((p,i)=>{
-      const src = photoUrl(l.id, p.file);
-      const lazy = i===0 ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"';
-      return `<figure class="card-slide"><img src="${src}" alt="${alt} ภาพที่ ${i+1}" width="800" height="450" ${lazy} draggable="false"></figure>`;
+      const src = cardSrc(p.file);
+      const imgAttr = i===0 ? `src="${src}"` : `data-src="${src}"`;
+      return `<figure class="card-slide"><img ${imgAttr} alt="${alt} ภาพที่ ${i+1}" width="800" height="450" loading="lazy" decoding="async" draggable="false"></figure>`;
     }).join("");
     const dots = files.map((_,i)=>`<button type="button" class="card-dot${i===0?" on":""}" aria-label="ภาพที่ ${i+1}" aria-current="${i===0?"true":"false"}"></button>`).join("");
     media = `<div class="card-slider" data-card-slider data-listing="${l.id}">
@@ -834,7 +839,7 @@ function cardHTML(l, score, breakdown){
       <div class="card-dots">${dots}</div>
     </div>`;
   } else {
-    const src = files[0] ? photoUrl(l.id, files[0].file) : coverSrc(l.id);
+    const src = files[0] ? cardSrc(files[0].file) : coverSrc(l.id);
     media = `<div class="cover">
       ${src?`<a href="${href}"><img class="cover-photo" src="${src}" alt="${alt}" width="800" height="450" loading="lazy" decoding="async"></a>`:""}
       ${score!=null?`<span class="score-pill"><span>เข้ากัน</span>${score}%</span>`:""}
@@ -1948,7 +1953,7 @@ function areaTilesHTML(){
   const areas = Object.keys(counts).filter(a => AREA_SLUGS[a]).sort((a,b)=> counts[b]-counts[a] || a.localeCompare(b, "th"));
   const tiles = areas.map(a => {
     const l = LISTINGS.find(x => x.area===a && (PHOTOS[x.id]||[]).length);
-    const img = l ? `<img src="${photoUrl(l.id, PHOTOS[l.id][0].file)}" alt="" width="400" height="300" loading="lazy" decoding="async">` : "";
+    const _au = l ? photoUrl(l.id, PHOTOS[l.id][0].file) : ""; const _asrc = (_au && window.matchMedia && window.matchMedia("(max-width: 1023px)").matches && /\.webp(\?|$)/i.test(_au) && !/-th\.webp/i.test(_au)) ? _au.replace(/\.webp(\?|$)/i, "-th.webp$1") : _au; const img = _asrc ? `<img src="${_asrc}" alt="" width="400" height="300" loading="lazy" decoding="async">` : "";
     return `<a class="area-tile" href="${areaHref(a)}" data-cat-all="area">${img}<span class="area-tile-txt"><b>${a}</b><small>${counts[a]} ห้อง</small></span></a>`;
   }).join("");
   return `<section class="cat-row cat-areas" id="row-areas" data-cat-row="areas" aria-labelledby="row-areas-h">
@@ -3374,6 +3379,22 @@ document.addEventListener("keydown", (e)=>{
 
 
 
+
+// Lazy-hydrate secondary card-slider photos on interaction (prevents iOS WebKit bitmap RAM spikes)
+(function(){
+  function hydrate(t){
+    var sl = t && t.closest ? t.closest("[data-card-slider]") : null;
+    if (!sl || sl.__mcHydrated) return;
+    sl.__mcHydrated = true;
+    sl.querySelectorAll("img[data-src]").forEach(function(im){
+      im.src = im.getAttribute("data-src");
+      im.removeAttribute("data-src");
+    });
+  }
+  document.addEventListener("pointerdown", function(e){ hydrate(e.target); }, { passive: true });
+  document.addEventListener("touchstart", function(e){ hydrate(e.target); }, { passive: true });
+  document.addEventListener("mouseenter", function(e){ hydrate(e.target); }, { passive: true, capture: true });
+})();
 
 // Editorial Style G loader (desktop and mobile)
 (function(){

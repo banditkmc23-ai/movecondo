@@ -36,6 +36,10 @@
   function findRoom(id){ return getListings().find(function(x){ return x.id === id; }) || null; }
   function rHref(id){ return BASE + 'rooms/' + String(id).toLowerCase() + '/'; }
   function rImg(id, file){ return BASE + 'images/rooms/' + String(id).toLowerCase() + '/' + (file || '1.webp'); }
+  function thumbUrl(u){
+    if (isDesktop || !u) return u;
+    return (/images\/rooms\/[^/]+\/[^/]+\.webp$/i.test(u) && !/-th\.webp$/i.test(u)) ? u.replace(/\.webp$/i, '-th.webp') : u;
+  }
   function fmtPrice(n){ return Number(n || 0).toLocaleString('th-TH'); }
 
   function load(t){
@@ -190,9 +194,13 @@
   }
 
   function feedSlideHTML(l, idx, total){
-    return '<article class="dg-slide" data-dg-id="' + l.id + '">' +
+    var imgUrl = rImg(l.id);
+    var useDeferred = !isDesktop && idx >= 4;
+    var imgAttr = useDeferred ? ('data-src="' + imgUrl + '"') : ('src="' + imgUrl + '"');
+    var eagerCut = isDesktop ? 4 : 2;
+    return '<article class="dg-slide" data-dg-id="' + l.id + '" data-dg-idx="' + idx + '">' +
       '<a class="dg-ph" href="' + rHref(l.id) + '">' +
-        '<img src="' + rImg(l.id) + '" alt="' + l.project + '" loading="' + (idx < 4 ? 'eager' : 'lazy') + '">' +
+        '<img ' + imgAttr + ' alt="' + l.project + '" loading="' + (idx < eagerCut ? 'eager' : 'lazy') + '" decoding="async">' +
         '<span class="dg-dots">' + (idx + 1) + ' / ' + total + '</span>' +
       '</a>' +
       '<div class="dg-meta">' +
@@ -293,13 +301,13 @@
       '<p><span class="t-th">เคล็ดลับการเช่าและซื้อ พร้อมหมวดร้านอาหาร ห้าง ฟิตเนส และสปาใกล้แต่ละสถานี (เนื้อหาตัวอย่าง)</span><span class="t-en">Renting and buying tips, plus lifestyle categories near each station (example content).</span></p></div>' +
       '<a class="dg-more" href="' + BASE + 'guides/"><span class="t-th">ดูทั้งหมด</span><span class="t-en">All guides</span></a></div>' +
       '<div class="dg-guides">' + guides.map(function(g){
-        return '<a class="dg-guide" href="' + BASE + 'guides/"><img src="' + g.img + '" alt="" loading="lazy"><div class="g">' + ex +
+        return '<a class="dg-guide" href="' + BASE + 'guides/"><img src="' + thumbUrl(g.img) + '" alt="" loading="lazy" decoding="async"><div class="g">' + ex +
           '<div class="k"><span class="t-th">คู่มือใช้ชีวิตย่าน</span><span class="t-en">Neighbourhood guide</span></div>' +
           '<h3><span class="t-th">ใช้ชีวิตย่าน' + g.th + '</span><span class="t-en">Living in ' + g.en + '</span></h3>' +
           '<span><span class="t-th">ร้านอาหาร · ห้าง · ฟิตเนส · สปา</span><span class="t-en">Food · malls · fitness · spa</span></span></div></a>';
       }).join('') + '</div>' +
       '<div class="dg-arts">' + arts.map(function(a){
-        return '<a class="dg-art" href="' + BASE + 'guides/"><img src="' + a.img + '" alt="" loading="lazy"><div>' + ex +
+        return '<a class="dg-art" href="' + BASE + 'guides/"><img src="' + thumbUrl(a.img) + '" alt="" loading="lazy" decoding="async"><div>' + ex +
           '<div class="k"><span class="t-th">' + a.catTh + '</span><span class="t-en">' + a.catEn + '</span></div>' +
           '<h3><span class="t-th">' + a.th + '</span><span class="t-en">' + a.en + '</span></h3></div></a>';
       }).join('') + '</div>' +
@@ -340,6 +348,46 @@
     }).join('');
     return '<div class="dg-stline" id="dgStationBar"><span class="dg-stlbl"><span class="t-th">แนว BTS</span><span class="t-en">BTS line</span></span>' + chips + '</div>';
   }
+  var feedRooms = [], feedRendered = 0, FEED_BATCH = 12;
+  function updateFeedWindow(track){
+    if (!track || isDesktop) return;
+    var slides = track.querySelectorAll('.dg-slide');
+    if (!slides.length) return;
+    var step = (slides[0].offsetWidth || 330) + 12;
+    var cur = Math.max(0, Math.round(track.scrollLeft / step));
+    if (feedRendered < feedRooms.length && cur >= feedRendered - 4) {
+      var end = Math.min(feedRooms.length, feedRendered + FEED_BATCH);
+      var chunk = '';
+      for (var j = feedRendered; j < end; j++) chunk += feedSlideHTML(feedRooms[j], j, feedRooms.length);
+      feedRendered = end;
+      track.insertAdjacentHTML('beforeend', chunk);
+      syncButtons();
+      slides = track.querySelectorAll('.dg-slide');
+    }
+    for (var i = 0; i < slides.length; i++) {
+      var im = slides[i].querySelector('.dg-ph img');
+      if (!im) continue;
+      if (Math.abs(i - cur) <= 3) {
+        if (!im.getAttribute('src') && im.getAttribute('data-src')) im.setAttribute('src', im.getAttribute('data-src'));
+      } else {
+        var s = im.getAttribute('src');
+        if (s) {
+          if (!im.getAttribute('data-src')) im.setAttribute('data-src', s);
+          im.removeAttribute('src');
+        }
+      }
+    }
+  }
+  function bindFeedTrack(track){
+    if (!track || track.__dgWinBound) return;
+    track.__dgWinBound = true;
+    if (isDesktop) return;
+    var raf = 0;
+    track.addEventListener('scroll', function(){
+      if (raf) return;
+      raf = requestAnimationFrame(function(){ raf = 0; updateFeedWindow(track); });
+    }, { passive: true });
+  }
   function applyStationFilter(key){
     var track = document.getElementById('dgTrack');
     if (!track) return;
@@ -351,8 +399,13 @@
       rooms = availableRooms().filter(function(l){ return l.transit === stationFilter; });
       rooms.sort(function(a, b){ return String(b.lastVerified || '').localeCompare(String(a.lastVerified || '')); });
     }
-    track.innerHTML = rooms.map(function(l, i){ return feedSlideHTML(l, i, rooms.length); }).join('');
+    feedRooms = rooms;
+    var initCount = isDesktop ? rooms.length : Math.min(rooms.length, FEED_BATCH);
+    feedRendered = initCount;
+    track.innerHTML = rooms.slice(0, initCount).map(function(l, i){ return feedSlideHTML(l, i, rooms.length); }).join('');
     track.scrollLeft = 0;
+    bindFeedTrack(track);
+    updateFeedWindow(track);
     document.querySelectorAll('.dg-stchip').forEach(function(b){
       b.classList.toggle('on', b.getAttribute('data-dg-station') === stationFilter);
     });
@@ -414,6 +467,10 @@
         if (q) location.hash = '#/search?q=' + encodeURIComponent(q);
       });
       var tr = sec.querySelector('#dgTrack');
+      feedRooms = data.picked;
+      feedRendered = data.picked.length;
+      bindFeedTrack(tr);
+      updateFeedWindow(tr);
       sec.querySelector('.dg-arrow.prev').addEventListener('click', function(){ tr.scrollBy({ left: -430, behavior: 'smooth' }); });
       sec.querySelector('.dg-arrow.next').addEventListener('click', function(){ tr.scrollBy({ left: 430, behavior: 'smooth' }); });
     }
@@ -484,7 +541,7 @@
       var sec = document.createElement('section');
       sec.className = 'dg-nearby-guide';
       sec.innerHTML = '<h2><span class="t-th">ใช้ชีวิตแถวนี้</span><span class="t-en">Living nearby</span></h2>' +
-        '<a class="dg-art" href="' + BASE + 'guides/"><img src="' + BASE + 'images/rooms/mc-429/6.webp" alt=""><div>' +
+        '<a class="dg-art" href="' + BASE + 'guides/"><img src="' + thumbUrl(BASE + 'images/rooms/mc-429/6.webp') + '" alt="" loading="lazy" decoding="async"><div>' +
           '<span class="dg-exlbl"><span class="t-th">บทความตัวอย่าง</span><span class="t-en">Example article</span></span>' +
           '<div class="k"><span class="t-th">คู่มือใช้ชีวิตย่าน</span><span class="t-en">Neighbourhood guide</span></div>' +
           '<h3><span class="t-th">ใช้ชีวิตย่านทองหล่อ: ร้านอาหาร ห้าง ฟิตเนส และสปา</span><span class="t-en">Living in Thonglor: food, malls, fitness and spa</span></h3>' +
@@ -525,7 +582,7 @@
           var rm = '<button type="button" class="dg-rm" data-dg-remove="' + t + '" data-id="' + r.id + '"><span class="t-th">' + (t === 'saved' ? 'เอาออก' : 'เลิกถูกใจ') + '</span><span class="t-en">' + (t === 'saved' ? 'Remove' : 'Unlike') + '</span></button>';
           var sv = t === 'liked' ? '<button type="button" class="dg-sv-btn" data-dg-save="' + r.id + '" aria-pressed="false"><span class="lbl-off"><span class="t-th">บันทึก</span><span class="t-en">Save</span></span><span class="lbl-on"><span class="t-th">บันทึกแล้ว</span><span class="t-en">Saved</span></span></button>' : '';
           return '<article class="dg-si">' +
-            '<a class="dg-si-img" href="' + rHref(r.id) + '"><img src="' + rImg(r.id) + '" alt="' + r.project + '">' + badgeHTML(r) + '</a>' +
+            '<a class="dg-si-img" href="' + rHref(r.id) + '"><img src="' + thumbUrl(rImg(r.id)) + '" alt="' + r.project + '" loading="lazy" decoding="async">' + badgeHTML(r) + '</a>' +
             '<div class="dg-si-b">' +
               '<h3><a href="' + rHref(r.id) + '">' + r.project + '</a></h3>' +
               '<div class="dg-price">' + fmtPrice(r.price) + ' <small><span class="t-th">บาท/เดือน</span><span class="t-en">THB/month</span></small></div>' +
@@ -669,8 +726,8 @@
     var pauseBtn = bar.querySelector('.dghs-pause');
     var motion = window.matchMedia('(prefers-reduced-motion: reduce)');
     var desktop = window.matchMedia('(min-width: 1024px)');
-    var current = 0, request = 0, timer = null;
-    var hovered = false, focused = false, userPaused = false;
+    var current = 0, request = 0, timer = null, cleanupTimer = null;
+    var hovered = false, focused = false, userPaused = false, inView = true;
 
     function loadImage(i){
       var im = imgs[i];
@@ -683,8 +740,19 @@
     }
     function paused(){
       var modal = document.getElementById('dgNeedsSheet');
-      return hovered || focused || userPaused || motion.matches ||
+      return !inView || hovered || focused || userPaused || motion.matches ||
         document.hidden || (modal && !modal.hidden);
+    }
+    if (typeof IntersectionObserver !== 'undefined') {
+      var io = new IntersectionObserver(function(entries){
+        if (!hero.isConnected) { io.disconnect(); return; }
+        var vis = entries.some(function(e){ return e.isIntersecting; });
+        if (vis !== inView) {
+          inView = vis;
+          if (inView) schedule(); else { clearTimeout(timer); timer = null; }
+        }
+      }, { threshold: 0.05 });
+      io.observe(hero);
     }
     function schedule(){
       clearTimeout(timer);
@@ -738,6 +806,17 @@
             c.hidden = i !== n;
             if (i === n) c.removeAttribute('aria-hidden'); else c.setAttribute('aria-hidden','true');
           });
+          if (!isDesktop) {
+            clearTimeout(cleanupTimer);
+            cleanupTimer = setTimeout(function(){
+              imgs.forEach(function(im, idx){
+                if (idx !== current && im.getAttribute('src')) {
+                  im.classList.remove('is-leaving');
+                  im.removeAttribute('src');
+                }
+              });
+            }, 900);
+          }
           schedule();
         });
       }
