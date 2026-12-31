@@ -3375,10 +3375,8 @@ document.addEventListener("keydown", (e)=>{
 
 
 
-// Desktop Editorial Style G loader (PC >= 1024px only; mobile never loads this)
+// Editorial Style G loader (desktop and mobile)
 (function(){
-  var isSpecial = document.body && document.body.classList.contains("dg-page");
-  if (!isSpecial && (!window.matchMedia || !window.matchMedia("(min-width: 1024px)").matches)) return;
   if (document.querySelector('script[src*="desktop-g.js"]')) return;
   var s = document.createElement("script");
   s.src = (typeof SITE_BASE !== "undefined" ? SITE_BASE : "/") + "assets/desktop-g.js?v=20261231g1";

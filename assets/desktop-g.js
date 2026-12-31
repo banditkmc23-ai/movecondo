@@ -1,8 +1,6 @@
 /* MoveCondo — Desktop Editorial Style G (PC >= 1024px) + Saved/Guides support */
 (function(){
   var isDesktop = window.matchMedia && window.matchMedia('(min-width: 1024px)').matches;
-  var isSpecialPage = document.body && document.body.classList.contains('dg-page');
-  if (!isDesktop && !isSpecialPage) return;
 
   var BASE = (typeof SITE_BASE !== 'undefined') ? SITE_BASE : '/';
   var LINE = (typeof LINE_HREF !== 'undefined') ? LINE_HREF : 'https://line.me/R/ti/p/%40576yhgtz';
@@ -105,6 +103,37 @@
         c.hidden = list.length === 0;
       });
     });
+  }
+
+  function placeMobileMap(){
+    if (isDesktop) return;
+    var fab = document.querySelector('.mc-fab');
+    var hint = document.querySelector('.dg-hint');
+    if (fab && hint && !hint.querySelector('.dg-map-inline')) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'dg-map-inline';
+      b.innerHTML = fab.innerHTML;
+      b.addEventListener('click', function(){ fab.click(); });
+      hint.appendChild(b);
+    }
+    var results = document.querySelector('#view-home .search-toolbar, #view-home .results-head, #listings');
+    var searchHead = document.querySelector('#view-home.on .results-toolbar, #view-home.on .search-tools, #view-home.on .section-head') || document.querySelector('#view-home.on h2');
+    if (fab && location.hash.indexOf('#/search') === 0 && searchHead && !searchHead.querySelector('.dg-map-inline')) {
+      var b2 = document.createElement('button');
+      b2.type = 'button';
+      b2.className = 'dg-map-inline';
+      b2.innerHTML = fab.innerHTML;
+      b2.addEventListener('click', function(){ fab.click(); });
+      searchHead.appendChild(b2);
+    }
+    if (hint && !hint.querySelector('.dg-guides-link')) {
+      var g = document.createElement('a');
+      g.className = 'dg-guides-link';
+      g.href = BASE + 'guides/';
+      g.innerHTML = '<span class="t-th">บทความ</span><span class="t-en">Guides</span>';
+      hint.appendChild(g);
+    }
   }
 
   function enhanceHeader(){
@@ -369,6 +398,18 @@
       sv.innerHTML = '<span class="t-th">ดูห้องที่บันทึกไว้</span><span class="t-en">See saved rooms</span>';
       bc.appendChild(sv);
     }
+    if (!isDesktop) {
+      var host = document.querySelector('.detail-main') || document.querySelector('.detail');
+      if (host && !document.querySelector('.dg-room-acts-m')) {
+        var mbox = document.createElement('div');
+        mbox.className = 'dg-room-acts dg-room-acts-m';
+        mbox.innerHTML =
+          '<button type="button" class="dg-act like" data-dg-like="' + id + '" aria-pressed="false"><i>' + SVG.heart + '</i><span><span class="t-th">ถูกใจ</span><span class="t-en">Like</span></span></button>' +
+          '<button type="button" class="dg-act save" data-dg-save="' + id + '" aria-pressed="false"><i>' + SVG.book + '</i><span class="lbl-off"><span class="t-th">บันทึก</span><span class="t-en">Save</span></span><span class="lbl-on"><span class="t-th">บันทึกแล้ว</span><span class="t-en">Saved</span></span></button>' +
+          '<a class="dg-side-saved" href="' + BASE + 'saved/"><span class="t-th">ดูห้องที่บันทึกไว้</span><span class="t-en">See saved rooms</span></a>';
+        host.insertBefore(mbox, host.firstChild);
+      }
+    }
     var mainCol = document.querySelector('.detail-grid > div:first-child');
     if (mainCol && !mainCol.querySelector('.dg-nearby-guide')) {
       var sec = document.createElement('section');
@@ -573,7 +614,7 @@
     }
     function paused(){
       var modal = document.getElementById('dgNeedsSheet');
-      return hovered || focused || userPaused || motion.matches || !desktop.matches ||
+      return hovered || focused || userPaused || motion.matches ||
         document.hidden || (modal && !modal.hidden);
     }
     function schedule(){
@@ -663,10 +704,24 @@
     if (motion.addEventListener) motion.addEventListener('change',onMotion);
     paintPause();
     schedule();
+
+    var sx = 0, sy = 0, swiping = false;
+    hero.addEventListener('touchstart', function(e){
+      if (!e.touches || e.touches.length !== 1) return;
+      sx = e.touches[0].clientX; sy = e.touches[0].clientY; swiping = true;
+    }, {passive:true});
+    hero.addEventListener('touchend', function(e){
+      if (!swiping) return;
+      swiping = false;
+      var t = e.changedTouches && e.changedTouches[0];
+      if (!t) return;
+      var dx = t.clientX - sx, dy = t.clientY - sy;
+      if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy) * 1.2) return;
+      if (dx < 0) go(current + 1, 1); else go(current - 1, -1);
+    }, {passive:true});
   }
 
   function enhanceHeroSliders(){
-    if (!window.matchMedia || !window.matchMedia('(min-width: 1024px)').matches) return;
     var feed = document.querySelector('#view-home .dg-feed');
     if (feed && !feed.querySelector('.dghs') && !feed.hasAttribute('data-hero-init')) {
       feed.setAttribute('data-hero-init','1');
@@ -686,6 +741,15 @@
           '<em>' + (buy ? heroLang('ขายขาด ขายดาวน์ ขายใบจอง','Resale, down-payment and reservation sales') : heroLang('ห้องว่างจริง พร้อมเข้าอยู่','Verified available, ready to move in')) + '</em>';
         content.appendChild(title);
         if (top) content.appendChild(top);
+        if (!isDesktop) {
+          var tabs = document.querySelector('#view-home .hero .intent-tabs');
+          if (tabs && !content.querySelector('.dg-intent')) {
+            var clone = tabs.cloneNode(true);
+            clone.classList.add('dg-intent');
+            clone.removeAttribute('id');
+            content.appendChild(clone);
+          }
+        }
         hero.appendChild(content);
         feed.insertBefore(hero,feed.firstChild);
         buildHeroSlider(hero,slides);
@@ -730,6 +794,7 @@
     renderSavedPage();
     renderGuidesRooms();
     enhanceCards(document);
+    placeMobileMap();
     syncButtons();
   }
 
@@ -801,6 +866,7 @@
         timer = null;
         enhanceHome();
         enhanceCards(main);
+        placeMobileMap();
         syncButtons();
       }, 40);
     }).observe(main, { childList: true, subtree: true });
