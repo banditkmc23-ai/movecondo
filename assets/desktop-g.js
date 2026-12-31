@@ -1,0 +1,811 @@
+/* MoveCondo — Desktop Editorial Style G (PC >= 1024px) + Saved/Guides support */
+(function(){
+  var isDesktop = window.matchMedia && window.matchMedia('(min-width: 1024px)').matches;
+  var isSpecialPage = document.body && document.body.classList.contains('dg-page');
+  if (!isDesktop && !isSpecialPage) return;
+
+  var BASE = (typeof SITE_BASE !== 'undefined') ? SITE_BASE : '/';
+  var LINE = (typeof LINE_HREF !== 'undefined') ? LINE_HREF : 'https://line.me/R/ti/p/%40576yhgtz';
+  var EXCLUDED_IDS = { 'MC-080': 1, 'MC-372': 1 };
+  var KEY = { saved: 'mc_g_saved', liked: 'mc_g_liked' };
+
+  // Inject editorial Google Fonts on desktop only (mobile never loads this file)
+  if (!document.getElementById('dg-fonts')) {
+    var fl = document.createElement('link');
+    fl.id = 'dg-fonts';
+    fl.rel = 'stylesheet';
+    fl.href = 'https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&family=Trirong:wght@400;500;600&display=swap';
+    document.head.appendChild(fl);
+  }
+
+  var SVG = {
+    heart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>',
+    book: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6.5 3.5h11v17l-5.5-3.8-5.5 3.8z"/></svg>',
+    line: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 4C6.9 4 3 7.2 3 11.1c0 3.5 3.1 6.4 7.3 7 .3.1.7.2.8.5.1.3 0 .7 0 .9l-.1.8c0 .2-.2.9.8.5s5.2-3 7.1-5.2c1.3-1.4 1.9-2.9 1.9-4.5C21 7.2 17.1 4 12 4z"/></svg>',
+    sliders: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>',
+    share: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12v7h16v-7M12 15V3M7 8l5-5 5 5"/></svg>',
+    search: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>',
+    left: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>',
+    right: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>'
+  };
+
+  var AREA_EN = {
+    'ทองหล่อ':'Thonglor','เอกมัย':'Ekkamai','อ่อนนุช':'On Nut','พระโขนง':'Phra Khanong',
+    'พร้อมพงษ์':'Phrom Phong','อโศก':'Asoke','พระราม 9':'Rama 9','บางจาก':'Bang Chak','นานา':'Nana'
+  };
+
+  function getListings(){ return (typeof LISTINGS !== 'undefined' && Array.isArray(LISTINGS)) ? LISTINGS : []; }
+  function findRoom(id){ return getListings().find(function(x){ return x.id === id; }) || null; }
+  function rHref(id){ return BASE + 'rooms/' + String(id).toLowerCase() + '/'; }
+  function rImg(id, file){ return BASE + 'images/rooms/' + String(id).toLowerCase() + '/' + (file || '1.webp'); }
+  function fmtPrice(n){ return Number(n || 0).toLocaleString('th-TH'); }
+
+  function load(t){
+    try {
+      var v = JSON.parse(localStorage.getItem(KEY[t]) || '[]');
+      return Array.isArray(v) ? v.filter(function(id){ return !EXCLUDED_IDS[id]; }) : [];
+    } catch(e){ return []; }
+  }
+  function store(t, arr){ try { localStorage.setItem(KEY[t], JSON.stringify(arr)); } catch(e){} }
+  function toggle(t, id){
+    var a = load(t);
+    var i = a.indexOf(id);
+    if (i >= 0) a.splice(i, 1); else a.push(id);
+    store(t, a);
+    return i < 0;
+  }
+
+  var toastEl;
+  function toast(th, en){
+    if (!toastEl) { toastEl = document.createElement('div'); toastEl.className = 'dg-toast'; document.body.appendChild(toastEl); }
+    toastEl.innerHTML = '<span class="t-th">' + th + '</span><span class="t-en">' + en + '</span>';
+    toastEl.classList.add('show');
+    clearTimeout(toastEl._t);
+    toastEl._t = setTimeout(function(){ toastEl.classList.remove('show'); }, 1800);
+  }
+
+  function badgeHTML(l){
+    if (l.status === 'RESERVED') return '<span class="dg-badge reserved"><span class="t-th">จองแล้ว</span><span class="t-en">Reserved</span></span>';
+    if (typeof soonFrom === 'function' && soonFrom(l)) {
+      var d = (typeof thDateShort === 'function') ? thDateShort(soonFrom(l)) : soonFrom(l);
+      return '<span class="dg-badge soon"><span class="t-th">เข้าอยู่ได้ ' + d + '</span><span class="t-en">Available ' + soonFrom(l) + '</span></span>';
+    }
+    return '<span class="dg-badge"><span class="t-th">ว่าง</span><span class="t-en">Available</span></span>';
+  }
+
+  function checkedHTML(l){
+    if (l.status !== 'AVAILABLE' || !l.lastVerified) return '';
+    var d = (typeof thDateShort === 'function') ? thDateShort(l.lastVerified) : l.lastVerified;
+    return '<span class="dg-chk"><span class="t-th">ตรวจล่าสุด ' + d + '</span><span class="t-en">Checked ' + l.lastVerified + '</span></span>';
+  }
+
+  function subHTML(l){
+    var partsTh = [l.area, l.type || l.beds, l.sizeLabel || (l.size ? l.size + ' ตร.ม.' : '')].filter(Boolean);
+    if (l.floor) partsTh.push('ชั้น ' + l.floor);
+    if (l.walk && l.transit) partsTh.push('เดินประมาณ ' + l.walk + ' นาทีถึง ' + l.transit);
+    var areaEn = AREA_EN[l.area] || l.area || '';
+    var bedsEn = (l.type || l.beds || '').replace('ห้องนอน','BR').replace('สตูดิโอ','Studio');
+    var sizeEn = l.size ? (l.size + ' sq.m.') : '';
+    var partsEn = [areaEn, bedsEn, sizeEn].filter(Boolean);
+    if (l.floor) partsEn.push('Fl. ' + l.floor);
+    return '<span class="t-th">' + partsTh.join(' · ') + '</span><span class="t-en">' + partsEn.join(' · ') + '</span>';
+  }
+
+  function syncButtons(){
+    ['saved', 'liked'].forEach(function(t){
+      var attr = t === 'saved' ? 'data-dg-save' : 'data-dg-like';
+      var list = load(t);
+      document.querySelectorAll('[' + attr + ']').forEach(function(b){
+        var on = list.indexOf(b.getAttribute(attr)) >= 0;
+        b.classList.toggle('on', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      document.querySelectorAll('[data-dg-cnt="' + t + '"]').forEach(function(c){
+        c.textContent = list.length;
+        c.hidden = list.length === 0;
+      });
+    });
+  }
+
+  function enhanceHeader(){
+    var nav = document.querySelector('header.app nav.main');
+    if (nav && !nav.querySelector('[data-nav="saved"]')) {
+      var aSaved = document.createElement('a');
+      aSaved.href = BASE + 'saved/';
+      aSaved.setAttribute('data-nav', 'saved');
+      if (location.pathname.indexOf('/saved/') >= 0) aSaved.classList.add('on');
+      aSaved.innerHTML = '<span class="t-th">บันทึกไว้</span><span class="t-en">Saved</span>';
+      var aGuides = document.createElement('a');
+      aGuides.href = BASE + 'guides/';
+      aGuides.setAttribute('data-nav', 'guides');
+      if (location.pathname.indexOf('/guides/') >= 0) aGuides.classList.add('on');
+      aGuides.innerHTML = '<span class="t-th">บทความ</span><span class="t-en">Guides</span>';
+      var partner = nav.querySelector('[data-nav="partner"]');
+      nav.insertBefore(aSaved, partner || null);
+      nav.insertBefore(aGuides, partner || null);
+    }
+    var cta = document.querySelector('header.app .header-cta');
+    if (cta && !cta.querySelector('.dg-saved-btn')) {
+      var link = document.createElement('a');
+      link.className = 'dg-saved-btn' + (location.pathname.indexOf('/saved/') >= 0 ? ' on' : '');
+      link.href = BASE + 'saved/';
+      link.setAttribute('aria-label', 'ห้องที่บันทึกไว้');
+      link.innerHTML = SVG.book + '<span><span class="t-th">บันทึกไว้</span><span class="t-en">Saved</span></span><b class="dg-cnt" data-dg-cnt="saved" hidden></b>';
+      var lineBtn = cta.querySelector('.btn-line-text, .btn-line');
+      cta.insertBefore(link, lineBtn || null);
+    }
+  }
+
+  function pickFeedRooms(){
+    var avail = getListings().filter(function(l){
+      return l.status === 'AVAILABLE' && !EXCLUDED_IDS[l.id] && !(typeof soonFrom === 'function' && soonFrom(l));
+    });
+    avail.sort(function(a, b){ return String(b.lastVerified || '').localeCompare(String(a.lastVerified || '')); });
+    var picked = [];
+    var seen = {};
+    function pushId(id){
+      var r = avail.find(function(x){ return x.id === id; });
+      if (r && !seen[r.id]) { picked.push(r); seen[r.id] = 1; }
+    }
+    pushId('MC-429'); // Noble Form Thonglor featured first
+    // Ensure area diversity across Sukhumvit
+    var wantAreas = ['เอกมัย','อ่อนนุช','อโศก','พระโขนง','พร้อมพงษ์','ทองหล่อ','พระราม 9'];
+    wantAreas.forEach(function(ar){
+      var r = avail.find(function(x){ return x.area === ar && !seen[x.id]; });
+      if (r) { picked.push(r); seen[r.id] = 1; }
+    });
+    for (var i = 0; i < avail.length && picked.length < 12; i++) {
+      if (!seen[avail[i].id]) { picked.push(avail[i]); seen[avail[i].id] = 1; }
+    }
+    return { picked: picked, totalAvail: avail.length };
+  }
+
+  function feedSlideHTML(l, idx, total){
+    return '<article class="dg-slide" data-dg-id="' + l.id + '">' +
+      '<a class="dg-ph" href="' + rHref(l.id) + '">' +
+        '<img src="' + rImg(l.id) + '" alt="' + l.project + '" loading="' + (idx < 4 ? 'eager' : 'lazy') + '">' +
+        '<span class="dg-dots">' + (idx + 1) + ' / ' + total + '</span>' +
+      '</a>' +
+      '<div class="dg-meta">' +
+        '<div class="dg-row">' + badgeHTML(l) + checkedHTML(l) + '</div>' +
+        '<h2><a href="' + rHref(l.id) + '">' + l.project + '</a></h2>' +
+        '<div class="dg-price">' + fmtPrice(l.price) + ' <small><span class="t-th">บาท/เดือน</span><span class="t-en">THB/month</span></small></div>' +
+        '<div class="dg-sub">' + subHTML(l) + '</div>' +
+        '<div class="dg-acts">' +
+          '<button type="button" class="dg-act like" data-dg-like="' + l.id + '" aria-pressed="false"><i>' + SVG.heart + '</i><span><span class="t-th">ถูกใจ</span><span class="t-en">Like</span></span></button>' +
+          '<button type="button" class="dg-act save" data-dg-save="' + l.id + '" aria-pressed="false"><i>' + SVG.book + '</i><span class="lbl-off"><span class="t-th">บันทึก</span><span class="t-en">Save</span></span><span class="lbl-on"><span class="t-th">บันทึกแล้ว</span><span class="t-en">Saved</span></span></button>' +
+          '<a class="dg-act line" href="' + LINE + '" target="_blank" rel="noopener noreferrer"><i>' + SVG.line + '</i><span>LINE</span></a>' +
+          '<a class="dg-act det" href="' + rHref(l.id) + '"><span><span class="t-th">ดูห้องนี้</span><span class="t-en">View room</span></span></a>' +
+        '</div>' +
+      '</div>' +
+    '</article>';
+  }
+
+  function ensureNeedsModal(){
+    if (document.getElementById('dgNeedsSheet')) return;
+    var el = document.createElement('div');
+    el.id = 'dgNeedsSheet';
+    el.className = 'dg-sheet';
+    el.hidden = true;
+    el.innerHTML = '<div class="dg-sheet-bg" data-dg-close-needs></div>' +
+      '<div class="dg-sheet-box" role="dialog" aria-modal="true" aria-labelledby="dgNeedsTitle">' +
+        '<div class="dg-sheet-h"><h2 id="dgNeedsTitle"><span class="t-th">บอกความต้องการ</span><span class="t-en">Tell us what you need</span></h2><button type="button" class="dg-x" data-dg-close-needs aria-label="ปิด">×</button></div>' +
+        '<p><span class="t-th">เลือกงบ สถานี และจำนวนห้องนอน เพื่อคัดห้องว่างที่ตรงใจทันที</span><span class="t-en">Choose budget, station and bedrooms to shortlist available rooms right away.</span></p>' +
+        '<form class="dg-fields" id="dgNeedsForm">' +
+          '<div class="dg-fld"><label><span class="t-th">งบต่อเดือน</span><span class="t-en">Monthly budget</span></label><select name="budget">' +
+            '<option value="">ทุกช่วงราคา / Any</option>' +
+            '<option value="0-20000">ไม่เกิน 20,000 บาท</option>' +
+            '<option value="20000-40000">20,000 – 40,000 บาท</option>' +
+            '<option value="40000-60000" selected>40,000 – 60,000 บาท</option>' +
+            '<option value="60000-">มากกว่า 60,000 บาท</option>' +
+          '</select></div>' +
+          '<div class="dg-fld"><label><span class="t-th">สถานี</span><span class="t-en">Station</span></label><select name="st">' +
+            '<option value="">ทุกสถานี / Any</option>' +
+            '<option value="BTS ทองหล่อ" selected>BTS ทองหล่อ</option>' +
+            '<option value="BTS อ่อนนุช">BTS อ่อนนุช</option>' +
+            '<option value="BTS พระโขนง">BTS พระโขนง</option>' +
+            '<option value="BTS เอกมัย">BTS เอกมัย</option>' +
+            '<option value="BTS พร้อมพงษ์">BTS พร้อมพงษ์</option>' +
+            '<option value="BTS อโศก">BTS อโศก</option>' +
+            '<option value="MRT พระราม 9">MRT พระราม 9</option>' +
+          '</select></div>' +
+          '<div class="dg-fld"><label><span class="t-th">ห้องนอน</span><span class="t-en">Bedrooms</span></label><select name="type">' +
+            '<option value="">ทุกแบบ / Any</option>' +
+            '<option value="studio">สตูดิโอ / Studio</option>' +
+            '<option value="1" selected>1 ห้องนอน / 1 BR</option>' +
+            '<option value="2">2 ห้องนอน / 2 BR</option>' +
+            '<option value="3">3+ ห้องนอน / 3+ BR</option>' +
+          '</select></div>' +
+          '<div class="dg-fld"><label><span class="t-th">คำค้นหา (ถ้ามี)</span><span class="t-en">Keyword (optional)</span></label><input type="text" name="q" placeholder="เช่น Noble, Thonglor, เอกมัย"></div>' +
+          '<div class="dg-sheet-acts">' +
+            '<button class="dg-submit" type="submit"><span class="t-th">ดูห้องที่ตรงใจ</span><span class="t-en">Show matches</span></button>' +
+            '<a class="dg-match-link" href="' + BASE + '#/match" data-dg-close-needs><span class="t-th">หรือใช้แบบสอบถามจับคู่ละเอียด →</span><span class="t-en">Or open detailed match quiz →</span></a>' +
+          '</div>' +
+        '</form>' +
+      '</div>';
+    document.body.appendChild(el);
+    el.querySelector('#dgNeedsForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      var fd = new FormData(this);
+      var p = new URLSearchParams();
+      var q = String(fd.get('q') || '').trim();
+      if (q) p.set('q', q);
+      var st = String(fd.get('st') || '').trim();
+      if (st) p.set('st', st);
+      var tp = String(fd.get('type') || '').trim();
+      if (tp) p.set('type', tp);
+      var b = String(fd.get('budget') || '');
+      if (b) {
+        var parts = b.split('-');
+        if (parts[0] && Number(parts[0]) > 0) p.set('pmin', parts[0]);
+        if (parts[1]) p.set('pmax', parts[1]);
+      }
+      el.hidden = true;
+      location.href = BASE + '#/search?' + p.toString();
+    });
+  }
+
+  function blogTeaserHTML(){
+    var guides = [
+      { th:'ทองหล่อ', en:'Thonglor', img: BASE + 'images/rooms/mc-429/6.webp' },
+      { th:'เอกมัย', en:'Ekkamai', img: BASE + 'images/rooms/mc-155/1.webp' },
+      { th:'อ่อนนุช', en:'On Nut', img: BASE + 'images/rooms/mc-447/1.webp' },
+      { th:'พระโขนง', en:'Phra Khanong', img: BASE + 'images/rooms/mc-281/1.webp' }
+    ];
+    var arts = [
+      { catTh:'คู่มือเช่า', catEn:'Renting guide', th:'เช็กอะไรบ้างก่อนเซ็นสัญญาเช่าคอนโด', en:'What to check before signing a condo lease', img: BASE + 'images/rooms/mc-429/4.webp' },
+      { catTh:'คู่มือซื้อ', catEn:'Buying guide', th:'ซื้อขาด ขายดาวน์ ขายใบจอง ต่างกันอย่างไร', en:'Outright resale, down-payment & reservation sales explained', img: BASE + 'images/sale/noble-state-39-1-bed/1.webp' },
+      { catTh:'คู่มือย้ายเข้า', catEn:'Moving guide', th:'เตรียมตัวย้ายเข้าคอนโดในกรุงเทพฯ สำหรับชาวต่างชาติ', en:'Moving into a Bangkok condo: a checklist for newcomers', img: BASE + 'images/rooms/mc-155/1.webp' },
+      { catTh:'คู่มือเช่า', catEn:'Renting guide', th:'เงินประกัน ค่าเช่าล่วงหน้า และสัญญา 1 ปี หมายถึงอะไร', en:'Deposit, advance rent and a 1-year contract explained', img: BASE + 'images/rooms/mc-442/1.webp' }
+    ];
+    var ex = '<span class="dg-exlbl"><span class="t-th">บทความตัวอย่าง</span><span class="t-en">Example article</span></span>';
+    return '<section class="dg-blog" id="dg-blog"><div class="dg-wrap">' +
+      '<div class="dg-sec-h"><div><h2><span class="t-th">บทความและคู่มือใช้ชีวิต</span><span class="t-en">Guides &amp; neighbourhood life</span></h2>' +
+      '<p><span class="t-th">เคล็ดลับการเช่าและซื้อ พร้อมหมวดร้านอาหาร ห้าง ฟิตเนส และสปาใกล้แต่ละสถานี (เนื้อหาตัวอย่าง)</span><span class="t-en">Renting and buying tips, plus lifestyle categories near each station (example content).</span></p></div>' +
+      '<a class="dg-more" href="' + BASE + 'guides/"><span class="t-th">ดูทั้งหมด</span><span class="t-en">All guides</span></a></div>' +
+      '<div class="dg-guides">' + guides.map(function(g){
+        return '<a class="dg-guide" href="' + BASE + 'guides/"><img src="' + g.img + '" alt="" loading="lazy"><div class="g">' + ex +
+          '<div class="k"><span class="t-th">คู่มือใช้ชีวิตย่าน</span><span class="t-en">Neighbourhood guide</span></div>' +
+          '<h3><span class="t-th">ใช้ชีวิตย่าน' + g.th + '</span><span class="t-en">Living in ' + g.en + '</span></h3>' +
+          '<span><span class="t-th">ร้านอาหาร · ห้าง · ฟิตเนส · สปา</span><span class="t-en">Food · malls · fitness · spa</span></span></div></a>';
+      }).join('') + '</div>' +
+      '<div class="dg-arts">' + arts.map(function(a){
+        return '<a class="dg-art" href="' + BASE + 'guides/"><img src="' + a.img + '" alt="" loading="lazy"><div>' + ex +
+          '<div class="k"><span class="t-th">' + a.catTh + '</span><span class="t-en">' + a.catEn + '</span></div>' +
+          '<h3><span class="t-th">' + a.th + '</span><span class="t-en">' + a.en + '</span></h3></div></a>';
+      }).join('') + '</div>' +
+    '</div></section>';
+  }
+
+  function enhanceHome(){
+    var vh = document.getElementById('view-home');
+    if (!vh || !vh.classList.contains('on')) return;
+    var isSearch = location.hash.indexOf('#/search') === 0;
+    if (isSearch) {
+      var old = vh.querySelector('.dg-feed'); if (old) old.remove();
+      var oldB = vh.querySelector('.dg-blog'); if (oldB) oldB.remove();
+      return;
+    }
+    if (!vh.querySelector('.dg-feed')) {
+      var data = pickFeedRooms();
+      var sec = document.createElement('section');
+      sec.className = 'dg-feed';
+      sec.id = 'dg-feed';
+      sec.innerHTML =
+        '<div class="dg-intro dg-wrap"><span class="dg-kicker"><span class="t-th">คัดห้องตามแนว BTS สุขุมวิท</span><span class="t-en">The MoveCondo edit · rooms along BTS Sukhumvit</span></span></div>' +
+        '<div class="dg-top dg-wrap">' +
+          '<button type="button" class="dg-need-btn" data-dg-open-needs>' + SVG.sliders + '<span><span class="t-th">บอกความต้องการ</span><span class="t-en">Tell us what you need</span></span></button>' +
+          '<a class="dg-fpill" href="#/search?q=' + encodeURIComponent('ทองหล่อ') + '"><span class="t-th">ทองหล่อ</span><span class="t-en">Thonglor</span></a>' +
+          '<a class="dg-fpill" href="#/search?q=' + encodeURIComponent('อ่อนนุช') + '"><span class="t-th">อ่อนนุช</span><span class="t-en">On Nut</span></a>' +
+          '<a class="dg-fpill" href="#/search?q=' + encodeURIComponent('เอกมัย') + '"><span class="t-th">เอกมัย</span><span class="t-en">Ekkamai</span></a>' +
+          '<a class="dg-fpill" href="#/search?type=1"><span class="t-th">1 ห้องนอน</span><span class="t-en">1 bedroom</span></a>' +
+          '<a class="dg-fpill" href="#/search?type=2"><span class="t-th">2 ห้องนอน</span><span class="t-en">2 bedrooms</span></a>' +
+          '<a class="dg-fpill" href="' + BASE + 'buy/"><span class="t-th">คอนโดและบ้านขาย</span><span class="t-en">For sale</span></a>' +
+          '<form class="dg-qsearch" role="search">' + SVG.search + '<input type="search" name="q" placeholder="ค้นหาคอนโด ย่าน หรือ BTS..." aria-label="ค้นหาคอนโด"><button type="submit"><span class="t-th">ค้นหา</span><span class="t-en">Search</span></button></form>' +
+        '</div>' +
+        '<div class="dg-track-wrap">' +
+          '<button type="button" class="dg-arrow prev" aria-label="ก่อนหน้า">' + SVG.left + '</button>' +
+          '<div class="dg-track" id="dgTrack">' + data.picked.map(function(l, i){ return feedSlideHTML(l, i, data.picked.length); }).join('') + '</div>' +
+          '<button type="button" class="dg-arrow next" aria-label="ถัดไป">' + SVG.right + '</button>' +
+        '</div>' +
+        '<div class="dg-hint dg-wrap"><span><span class="t-th">← ปัดซ้ายขวาหรือกดลูกศรเพื่อดูห้องถัดไป →</span><span class="t-en">← Swipe or click arrows for the next room →</span></span><b><span class="t-th">' + data.picked.length + ' จาก ' + data.totalAvail + ' ห้องว่าง</span><span class="t-en">' + data.picked.length + ' of ' + data.totalAvail + ' available rooms</span></b></div>';
+      vh.insertBefore(sec, vh.firstChild);
+
+      sec.querySelector('.dg-qsearch').addEventListener('submit', function(e){
+        e.preventDefault();
+        var q = (this.querySelector('input').value || '').trim();
+        if (q) location.hash = '#/search?q=' + encodeURIComponent(q);
+      });
+      var tr = sec.querySelector('#dgTrack');
+      sec.querySelector('.dg-arrow.prev').addEventListener('click', function(){ tr.scrollBy({ left: -430, behavior: 'smooth' }); });
+      sec.querySelector('.dg-arrow.next').addEventListener('click', function(){ tr.scrollBy({ left: 430, behavior: 'smooth' }); });
+    }
+    enhanceHeroSliders();
+    if (!vh.querySelector('.dg-blog')) {
+      var wrap = document.createElement('div');
+      wrap.innerHTML = blogTeaserHTML();
+      var contact = vh.querySelector('.contact-cta, #contact');
+      vh.insertBefore(wrap.firstChild, contact || null);
+    }
+  }
+
+  function enhanceCards(root){
+    (root || document).querySelectorAll('article.card').forEach(function(card){
+      if (card.querySelector('.dg-mini')) return;
+      var sl = card.querySelector('[data-listing]');
+      var id = sl ? sl.getAttribute('data-listing') : null;
+      if (!id) {
+        var a = card.querySelector('a[href*="/rooms/mc-"]');
+        var m = a && /\/rooms\/(mc-\d+)/i.exec(a.getAttribute('href'));
+        if (m) id = m[1].toUpperCase();
+      }
+      if (!id || EXCLUDED_IDS[id]) return;
+      var host = card.querySelector('.card-slider') || card;
+      var mini = document.createElement('span');
+      mini.className = 'dg-mini';
+      mini.innerHTML =
+        '<button type="button" class="m like" data-dg-like="' + id + '" aria-pressed="false" aria-label="ถูกใจ">' + SVG.heart + '</button>' +
+        '<button type="button" class="m save" data-dg-save="' + id + '" aria-pressed="false" aria-label="บันทึก">' + SVG.book + '</button>';
+      host.appendChild(mini);
+    });
+  }
+
+  function enhanceRoomPage(){
+    var m = /\/rooms\/(mc-\d+)/i.exec(location.pathname);
+    if (!m) return;
+    var id = m[1].toUpperCase();
+    var bc = document.querySelector('.detail-side .book-card');
+    if (bc && !bc.querySelector('.dg-room-acts')) {
+      var box = document.createElement('div');
+      box.className = 'dg-room-acts';
+      box.innerHTML =
+        '<button type="button" class="dg-act like" data-dg-like="' + id + '" aria-pressed="false"><i>' + SVG.heart + '</i><span><span class="t-th">ถูกใจ</span><span class="t-en">Like</span></span></button>' +
+        '<button type="button" class="dg-act save" data-dg-save="' + id + '" aria-pressed="false"><i>' + SVG.book + '</i><span class="lbl-off"><span class="t-th">บันทึก</span><span class="t-en">Save</span></span><span class="lbl-on"><span class="t-th">บันทึกแล้ว</span><span class="t-en">Saved</span></span></button>';
+      var lineBtn = bc.querySelector('.btn-line');
+      bc.insertBefore(box, lineBtn || null);
+      var sv = document.createElement('a');
+      sv.className = 'dg-side-saved';
+      sv.href = BASE + 'saved/';
+      sv.innerHTML = '<span class="t-th">ดูห้องที่บันทึกไว้</span><span class="t-en">See saved rooms</span>';
+      bc.appendChild(sv);
+    }
+    var mainCol = document.querySelector('.detail-grid > div:first-child');
+    if (mainCol && !mainCol.querySelector('.dg-nearby-guide')) {
+      var sec = document.createElement('section');
+      sec.className = 'dg-nearby-guide';
+      sec.innerHTML = '<h2><span class="t-th">ใช้ชีวิตแถวนี้</span><span class="t-en">Living nearby</span></h2>' +
+        '<a class="dg-art" href="' + BASE + 'guides/"><img src="' + BASE + 'images/rooms/mc-429/6.webp" alt=""><div>' +
+          '<span class="dg-exlbl"><span class="t-th">บทความตัวอย่าง</span><span class="t-en">Example article</span></span>' +
+          '<div class="k"><span class="t-th">คู่มือใช้ชีวิตย่าน</span><span class="t-en">Neighbourhood guide</span></div>' +
+          '<h3><span class="t-th">ใช้ชีวิตย่านทองหล่อ: ร้านอาหาร ห้าง ฟิตเนส และสปา</span><span class="t-en">Living in Thonglor: food, malls, fitness and spa</span></h3>' +
+        '</div></a>';
+      mainCol.appendChild(sec);
+    }
+  }
+
+  // Saved page renderer
+  function currentSavedTab(){
+    var b = document.querySelector('.dg-stab.on');
+    return b ? b.dataset.tab : 'saved';
+  }
+  function shareText(tab){
+    var ids = load(tab).map(findRoom).filter(Boolean);
+    var lines = [tab === 'saved' ? 'ห้องที่บันทึกไว้จาก MoveCondo' : 'ห้องที่ถูกใจจาก MoveCondo'];
+    ids.forEach(function(r, i){
+      var url = new URL(rHref(r.id), location.origin).href;
+      lines.push((i + 1) + '. ' + r.project + ' · ' + fmtPrice(r.price) + ' บาท/เดือน · ' + r.area + ' · ' + (r.type || r.beds) + ' ' + url);
+    });
+    return lines.join('\n');
+  }
+  function renderSavedPage(){
+    var sl = document.getElementById('dgSavedList');
+    var ll = document.getElementById('dgLikedList');
+    if (!sl || !ll) return;
+    ['saved', 'liked'].forEach(function(t){
+      var box = t === 'saved' ? sl : ll;
+      var rooms = load(t).map(findRoom).filter(Boolean);
+      if (!rooms.length) {
+        box.innerHTML = '<div class="dg-empty"><p><span class="t-th">' +
+          (t === 'saved' ? 'ยังไม่มีห้องที่บันทึกไว้ กด “บันทึก” ที่ห้องระหว่างปัดดูได้เลย' : 'ยังไม่มีห้องที่ถูกใจ กด “ถูกใจ” ที่ห้องที่ชอบได้เลย') +
+          '</span><span class="t-en">' +
+          (t === 'saved' ? 'No saved rooms yet. Tap Save on a room while swiping.' : 'No liked rooms yet. Tap Like on a room you like.') +
+          '</span></p><a class="dg-submit" href="' + BASE + '"><span class="t-th">กลับไปปัดดูห้อง</span><span class="t-en">Start swiping</span></a></div>';
+      } else {
+        box.innerHTML = rooms.map(function(r){
+          var rm = '<button type="button" class="dg-rm" data-dg-remove="' + t + '" data-id="' + r.id + '"><span class="t-th">' + (t === 'saved' ? 'เอาออก' : 'เลิกถูกใจ') + '</span><span class="t-en">' + (t === 'saved' ? 'Remove' : 'Unlike') + '</span></button>';
+          var sv = t === 'liked' ? '<button type="button" class="dg-sv-btn" data-dg-save="' + r.id + '" aria-pressed="false"><span class="lbl-off"><span class="t-th">บันทึก</span><span class="t-en">Save</span></span><span class="lbl-on"><span class="t-th">บันทึกแล้ว</span><span class="t-en">Saved</span></span></button>' : '';
+          return '<article class="dg-si">' +
+            '<a class="dg-si-img" href="' + rHref(r.id) + '"><img src="' + rImg(r.id) + '" alt="' + r.project + '">' + badgeHTML(r) + '</a>' +
+            '<div class="dg-si-b">' +
+              '<h3><a href="' + rHref(r.id) + '">' + r.project + '</a></h3>' +
+              '<div class="dg-price">' + fmtPrice(r.price) + ' <small><span class="t-th">บาท/เดือน</span><span class="t-en">THB/month</span></small></div>' +
+              '<div class="dg-sub">' + subHTML(r) + '</div>' + checkedHTML(r) +
+              '<div class="dg-si-acts"><a class="dg-line-sm" href="' + LINE + '" target="_blank" rel="noopener noreferrer"><span class="t-th">ถามทาง LINE</span><span class="t-en">Ask on LINE</span></a>' + sv + rm + '</div>' +
+            '</div></article>';
+        }).join('');
+      }
+    });
+    var tab = currentSavedTab();
+    var sb = document.getElementById('dgShareBox');
+    if (sb) sb.hidden = load(tab).length === 0;
+    var aLine = document.getElementById('dgShareLine');
+    if (aLine) aLine.href = 'https://line.me/R/msg/text/?' + encodeURIComponent(shareText(tab));
+
+    var more = document.getElementById('dgKeepSwiping');
+    if (more && !more.children.length) {
+      var picks = pickFeedRooms().picked.slice(0, 4);
+      more.innerHTML = picks.map(function(l, i){ return feedSlideHTML(l, i, picks.length); }).join('');
+    }
+  }
+
+  // Guides page live Thonglor rooms renderer
+  function renderGuidesRooms(){
+    var box = document.getElementById('dgGuideRooms');
+    if (!box) return;
+    var rooms = getListings().filter(function(l){
+      return l.status === 'AVAILABLE' && l.area === 'ทองหล่อ' && !EXCLUDED_IDS[l.id] && !(typeof soonFrom === 'function' && soonFrom(l));
+    });
+    rooms.sort(function(a, b){ return String(b.lastVerified || '').localeCompare(String(a.lastVerified || '')); });
+    var cntEl = document.getElementById('dgThonglorCount');
+    if (cntEl) cntEl.textContent = rooms.length;
+    var top4 = rooms.slice(0, 4);
+    box.innerHTML = top4.map(function(l, i){ return feedSlideHTML(l, i, top4.length); }).join('');
+  }
+
+  // Hero photo slider — desktop only
+  var HERO_ROOMS = [
+    { id:'MC-429', file:'6.webp', pos:'60% 45%' },
+    { id:'MC-430', file:'1.webp', pos:'60% 50%' },
+    { id:'MC-066', file:'1.webp', pos:'50% 55%' },
+    { id:'MC-281', file:'2.webp', pos:'65% 50%' },
+    { id:'MC-286', file:'1.webp', pos:'55% 50%' },
+    { id:'MC-399', file:'1.webp', pos:'55% 55%' }
+  ];
+  var HERO_THONGLOR = [
+    { id:'MC-429', file:'6.webp', pos:'60% 45%' },
+    { id:'MC-433', file:'1.webp', pos:'55% 50%' },
+    { id:'MC-094', file:'1.webp', pos:'55% 50%' },
+    { id:'MC-429', file:'4.webp', pos:'60% 50%' }
+  ];
+  var HERO_SALE = [
+    { slug:'rhythm-ekkamai-2-bed', file:2, pos:'50% 50%' },
+    { slug:'le-luk-condominium-2-bed', file:2, pos:'60% 50%' },
+    { slug:'house-soi-soonvijai-2-bed', file:1, pos:'50% 50%' },
+    { slug:'blocs-77-1-bed', file:1, pos:'55% 50%' },
+    { slug:'noble-state-39-1-bed', file:1, pos:'50% 50%' }
+  ];
+
+  function heroEsc(v){
+    return String(v == null ? '' : v).replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+  function heroLang(th, en){
+    return '<span class="t-th">' + heroEsc(th) + '</span><span class="t-en">' + heroEsc(en) + '</span>';
+  }
+  function heroRentalSlides(list){
+    return list.map(function(p){
+      var l = findRoom(p.id);
+      if (!l || l.status !== 'AVAILABLE' || EXCLUDED_IDS[l.id]) return null;
+      if (typeof soonFrom === 'function' && soonFrom(l)) return null;
+      if (/^\d{4}-\d{2}-\d{2}$/.test(l.available || '') && typeof todayISO === 'function' && l.available > todayISO()) return null;
+      return { src:rImg(l.id,p.file), project:l.project, area:l.area, href:rHref(l.id), pos:p.pos };
+    }).filter(Boolean);
+  }
+  function heroSaleSlides(){
+    var sales = (typeof SALE_LISTINGS !== 'undefined' && Array.isArray(SALE_LISTINGS)) ? SALE_LISTINGS : [];
+    return HERO_SALE.map(function(p){
+      var s = sales.find(function(x){ return x.slug === p.slug; });
+      if (!s || !s.photos || !s.photos[p.file - 1]) return null;
+      if (s.rentRoomSlug && EXCLUDED_IDS[String(s.rentRoomSlug).toUpperCase()]) return null;
+      return { src:BASE + s.photos[p.file - 1], project:s.project, area:s.area, href:BASE + 'buy/' + s.slug + '/', pos:p.pos };
+    }).filter(Boolean);
+  }
+
+  function buildHeroSlider(hero, slides){
+    var media = document.createElement('div');
+    media.className = 'dghs-media';
+    media.setAttribute('aria-hidden','true');
+    slides.forEach(function(s,i){
+      var im = document.createElement('img');
+      im.alt = '';
+      im.decoding = 'async';
+      im.width = 1080; im.height = 810;
+      im.style.objectPosition = s.pos || '50% 50%';
+      if (i === 0) {
+        im.className = 'is-active';
+        im.loading = 'eager';
+        im.setAttribute('fetchpriority','high');
+        im.src = s.src;
+      } else {
+        im.loading = 'lazy';
+        im.setAttribute('data-src',s.src);
+      }
+      media.appendChild(im);
+    });
+    var fade = document.createElement('div');
+    fade.className = 'dghs-fade';
+    fade.setAttribute('aria-hidden','true');
+    hero.insertBefore(media, hero.firstChild);
+    hero.insertBefore(fade, media.nextSibling);
+    hero.setAttribute('role','region');
+    hero.setAttribute('aria-roledescription','carousel');
+    hero.setAttribute('aria-label','รูปภาพห้อง MoveCondo / MoveCondo photos');
+
+    var bar = document.createElement('div');
+    bar.className = 'dghs-bar';
+    var captions = slides.map(function(s,i){
+      var enLabel = heroEsc(s.project) + ' · ';
+      return '<a class="dghs-caption" href="' + heroEsc(s.href) + '" data-hero-caption="' + i + '"' + (i ? ' hidden aria-hidden="true"' : '') + '>' +
+        '<span>' + enLabel + heroLang(s.area, AREA_EN[s.area] || s.area) + '</span>' + SVG.right + '</a>';
+    }).join('');
+    var dots = slides.map(function(s,i){
+      return '<button type="button" class="dghs-dot' + (i === 0 ? ' is-active' : '') + '" data-hero-dot="' + i + '" aria-label="รูปที่ ' + (i+1) + ' / Photo ' + (i+1) + '" aria-current="' + (i === 0 ? 'true' : 'false') + '"><span></span></button>';
+    }).join('');
+    bar.innerHTML = '<div class="dghs-captions">' + captions + '</div>' +
+      (slides.length > 1 ?
+      '<div class="dghs-controls">' +
+        '<button type="button" class="dghs-btn dghs-prev" aria-label="รูปก่อนหน้า / Previous photo">' + SVG.left + '</button>' +
+        '<div class="dghs-dots">' + dots + '</div>' +
+        '<button type="button" class="dghs-btn dghs-next" aria-label="รูปถัดไป / Next photo">' + SVG.right + '</button>' +
+        '<button type="button" class="dghs-btn dghs-pause" aria-label="หยุดเลื่อนอัตโนมัติ / Pause slideshow" aria-pressed="false"></button>' +
+      '</div>' : '');
+    hero.appendChild(bar);
+    if (slides.length < 2) return;
+
+    var imgs = Array.prototype.slice.call(media.querySelectorAll('img'));
+    var dotEls = bar.querySelectorAll('.dghs-dot');
+    var capEls = bar.querySelectorAll('.dghs-caption');
+    var pauseBtn = bar.querySelector('.dghs-pause');
+    var motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    var desktop = window.matchMedia('(min-width: 1024px)');
+    var current = 0, request = 0, timer = null;
+    var hovered = false, focused = false, userPaused = false;
+
+    function loadImage(i){
+      var im = imgs[i];
+      if (!im.getAttribute('src')) im.src = im.getAttribute('data-src');
+      if (im.complete) return Promise.resolve(im.naturalWidth > 0);
+      return new Promise(function(resolve){
+        im.addEventListener('load',function(){ resolve(true); },{once:true});
+        im.addEventListener('error',function(){ resolve(false); },{once:true});
+      });
+    }
+    function paused(){
+      var modal = document.getElementById('dgNeedsSheet');
+      return hovered || focused || userPaused || motion.matches || !desktop.matches ||
+        document.hidden || (modal && !modal.hidden);
+    }
+    function schedule(){
+      clearTimeout(timer);
+      timer = null;
+      if (!hero.isConnected) return;
+      if (motion.matches || userPaused) return;
+      timer = setTimeout(function(){
+        if (!hero.isConnected) return;
+        if (!paused()) go(current + 1, 1);
+        else schedule();
+      },5000);
+    }
+    function paintPause(){
+      var stopped = userPaused || motion.matches;
+      pauseBtn.hidden = motion.matches;
+      pauseBtn.setAttribute('aria-pressed', userPaused ? 'true' : 'false');
+      pauseBtn.setAttribute('aria-label', stopped ? 'เล่นสไลด์อัตโนมัติ / Play slideshow' : 'หยุดเลื่อนอัตโนมัติ / Pause slideshow');
+      pauseBtn.innerHTML = stopped ?
+        '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg>' :
+        '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h3.5v14H7zm6.5 0H17v14h-3.5z"/></svg>';
+    }
+    function go(index, direction){
+      var next = (index + slides.length) % slides.length;
+      var token = ++request;
+      schedule();
+      if (next === current) return;
+      var attempts = 0;
+      function attempt(n){
+        loadImage(n).then(function(ok){
+          if (token !== request || !hero.isConnected) return;
+          if (!ok) {
+            attempts++;
+            var following = (n + (direction || 1) + slides.length) % slides.length;
+            if (attempts < slides.length && following !== current) attempt(following);
+            return;
+          }
+          var prev = current;
+          imgs.forEach(function(im){ im.classList.remove('is-leaving'); });
+          imgs[n].style.transform = '';
+          imgs[n].classList.toggle('from-prev', (direction || 1) < 0);
+          imgs[prev].classList.remove('is-active');
+          imgs[prev].classList.add('is-leaving');
+          imgs[n].classList.add('is-active');
+          current = n;
+          hero.setAttribute('data-hero-index', String(n));
+          dotEls.forEach(function(d,i){
+            d.classList.toggle('is-active',i === n);
+            d.setAttribute('aria-current',i === n ? 'true' : 'false');
+          });
+          capEls.forEach(function(c,i){
+            c.hidden = i !== n;
+            if (i === n) c.removeAttribute('aria-hidden'); else c.setAttribute('aria-hidden','true');
+          });
+          schedule();
+        });
+      }
+      attempt(next);
+    }
+    hero.setAttribute('data-hero-index','0');
+    bar.querySelector('.dghs-prev').addEventListener('click',function(){ go(current-1,-1); });
+    bar.querySelector('.dghs-next').addEventListener('click',function(){ go(current+1,1); });
+    dotEls.forEach(function(d,i){ d.addEventListener('click',function(){ go(i,i >= current ? 1 : -1); }); });
+    pauseBtn.addEventListener('click',function(){ userPaused = !userPaused; paintPause(); schedule(); });
+    hero.addEventListener('mouseenter',function(){ hovered = true; });
+    hero.addEventListener('mouseleave',function(){ hovered = false; schedule(); });
+    hero.addEventListener('focusin',function(e){
+      focused = !!(e.target && (e.target.matches('input,select,textarea') || e.target.matches(':focus-visible')));
+    });
+    hero.addEventListener('focusout',function(e){
+      if (!e.relatedTarget || !hero.contains(e.relatedTarget)) {
+        focused = false;
+        schedule();
+      }
+    });
+    document.addEventListener('visibilitychange',function onvis(){
+      if (!hero.isConnected) { document.removeEventListener('visibilitychange',onvis); return; }
+      schedule();
+    });
+    function onMotion(){
+      if (!hero.isConnected) {
+        if (motion.removeEventListener) motion.removeEventListener('change',onMotion);
+        return;
+      }
+      paintPause(); schedule();
+    }
+    if (motion.addEventListener) motion.addEventListener('change',onMotion);
+    paintPause();
+    schedule();
+  }
+
+  function enhanceHeroSliders(){
+    if (!window.matchMedia || !window.matchMedia('(min-width: 1024px)').matches) return;
+    var feed = document.querySelector('#view-home .dg-feed');
+    if (feed && !feed.querySelector('.dghs') && !feed.hasAttribute('data-hero-init')) {
+      feed.setAttribute('data-hero-init','1');
+      var slides = heroRentalSlides(HERO_ROOMS);
+      if (slides.length) {
+        var hero = document.createElement('section');
+        hero.className = 'dghs dghs-home';
+        var content = document.createElement('div');
+        content.className = 'dghs-content dg-wrap';
+        var intro = feed.querySelector('.dg-intro');
+        var top = feed.querySelector('.dg-top');
+        if (intro) content.appendChild(intro);
+        var buy = typeof isBuyIntent === 'function' && isBuyIntent();
+        var title = document.createElement('h2');
+        title.className = 'dghs-title';
+        title.innerHTML = (buy ? heroLang('ขายคอนโดและบ้าน ใกล้ BTS / MRT','Condos & houses for sale near BTS / MRT') : heroLang('คอนโดให้เช่า ใกล้ BTS / MRT','Condos for rent near BTS / MRT')) +
+          '<em>' + (buy ? heroLang('ขายขาด ขายดาวน์ ขายใบจอง','Resale, down-payment and reservation sales') : heroLang('ห้องว่างจริง พร้อมเข้าอยู่','Verified available, ready to move in')) + '</em>';
+        content.appendChild(title);
+        if (top) content.appendChild(top);
+        hero.appendChild(content);
+        feed.insertBefore(hero,feed.firstChild);
+        buildHeroSlider(hero,slides);
+      }
+    }
+
+    var rel = location.pathname.indexOf(BASE) === 0 ? location.pathname.slice(BASE.length) : location.pathname.replace(/^\//,'');
+    if (rel === 'buy/' || rel === 'buy' || rel === 'buy/index.html') {
+      wrapHeroHeader(document.querySelector('#main > header.page-intro'), 'dghs-sale', heroSaleSlides());
+    } else if (rel === 'guides/' || rel === 'guides' || rel === 'guides/index.html') {
+      wrapHeroHeader(document.querySelector('.dg-bhero'), 'dghs-blog', heroRentalSlides(HERO_THONGLOR));
+    } else if (rel === 'saved/' || rel === 'saved' || rel === 'saved/index.html') {
+      var ss = heroRentalSlides(HERO_ROOMS);
+      if (ss.length > 1) ss = ss.slice(1).concat(ss.slice(0,1));
+      wrapHeroHeader(document.querySelector('.dg-shead'), 'dghs-saved', ss);
+    }
+  }
+
+  function wrapHeroHeader(hero, cls, slides){
+    if (!hero || !slides.length || hero.classList.contains('dghs')) return;
+    hero.classList.add('dghs',cls);
+    var content;
+    if (cls === 'dghs-blog') {
+      var original = hero.querySelector(':scope > img');
+      if (original) original.classList.add('dghs-original');
+      content = hero.querySelector(':scope > .t');
+    } else {
+      content = document.createElement('div');
+      while (hero.firstChild) content.appendChild(hero.firstChild);
+      hero.appendChild(content);
+    }
+    content.classList.add('dghs-content');
+    buildHeroSlider(hero,slides);
+  }
+
+  function runAll(){
+    enhanceHeader();
+    ensureNeedsModal();
+    enhanceHome();
+    enhanceHeroSliders();
+    enhanceRoomPage();
+    renderSavedPage();
+    renderGuidesRooms();
+    enhanceCards(document);
+    syncButtons();
+  }
+
+  // Click delegation
+  document.addEventListener('click', function(e){
+    var b;
+    if ((b = e.target.closest('[data-dg-like]'))) {
+      e.preventDefault(); e.stopPropagation();
+      var on = toggle('liked', b.getAttribute('data-dg-like'));
+      syncButtons(); renderSavedPage();
+      toast(on ? 'ถูกใจห้องนี้แล้ว' : 'เลิกถูกใจแล้ว', on ? 'Liked' : 'Like removed');
+      return;
+    }
+    if ((b = e.target.closest('[data-dg-save]'))) {
+      e.preventDefault(); e.stopPropagation();
+      var on2 = toggle('saved', b.getAttribute('data-dg-save'));
+      syncButtons(); renderSavedPage();
+      toast(on2 ? 'บันทึกแล้ว · ดูได้ที่ “บันทึกไว้”' : 'เอาออกจากที่บันทึกไว้แล้ว', on2 ? 'Saved · see Saved rooms' : 'Removed from saved');
+      return;
+    }
+    if ((b = e.target.closest('[data-dg-remove]'))) {
+      e.preventDefault();
+      toggle(b.getAttribute('data-dg-remove'), b.getAttribute('data-id'));
+      syncButtons(); renderSavedPage();
+      return;
+    }
+    if ((b = e.target.closest('.dg-stab'))) {
+      document.querySelectorAll('.dg-stab').forEach(function(x){ x.classList.toggle('on', x === b); });
+      var sl = document.getElementById('dgSavedList');
+      var ll = document.getElementById('dgLikedList');
+      if (sl) sl.hidden = b.dataset.tab !== 'saved';
+      if (ll) ll.hidden = b.dataset.tab !== 'liked';
+      renderSavedPage(); syncButtons();
+      return;
+    }
+    if (e.target.closest('[data-dg-open-needs]')) {
+      var s = document.getElementById('dgNeedsSheet');
+      if (s) s.hidden = false;
+      return;
+    }
+    if (e.target.closest('[data-dg-close-needs]')) {
+      var s2 = document.getElementById('dgNeedsSheet');
+      if (s2) s2.hidden = true;
+      return;
+    }
+    if (e.target.closest('#dgCopyList')) {
+      var txt = shareText(currentSavedTab());
+      if (navigator.clipboard) navigator.clipboard.writeText(txt).catch(function(){});
+      toast('คัดลอกรายการแล้ว', 'List copied');
+      return;
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape') {
+      var s = document.getElementById('dgNeedsSheet');
+      if (s) s.hidden = true;
+    }
+  });
+  window.addEventListener('storage', function(){ syncButtons(); renderSavedPage(); });
+  window.addEventListener('hashchange', function(){ setTimeout(runAll, 30); });
+
+  // Observe SPA view updates inside #view-home / #view-results
+  var main = document.getElementById('main');
+  if (main && typeof MutationObserver !== 'undefined') {
+    var timer = null;
+    new MutationObserver(function(){
+      if (timer) return;
+      timer = setTimeout(function(){
+        timer = null;
+        enhanceHome();
+        enhanceCards(main);
+        syncButtons();
+      }, 40);
+    }).observe(main, { childList: true, subtree: true });
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', runAll);
+  else runAll();
+})();
