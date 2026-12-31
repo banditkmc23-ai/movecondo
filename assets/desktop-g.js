@@ -12,7 +12,7 @@
     var fl = document.createElement('link');
     fl.id = 'dg-fonts';
     fl.rel = 'stylesheet';
-    fl.href = 'https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&family=Trirong:wght@400;500;600&display=swap';
+    fl.href = isDesktop ? 'https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&family=Trirong:wght@400;500;600&display=swap' : 'https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap';
     document.head.appendChild(fl);
   }
 
@@ -306,6 +306,74 @@
     '</div></section>';
   }
 
+  var STATION_ORDER = [
+    { key:'BTS อ่อนนุช', th:'อ่อนนุช', en:'On Nut', slug:'bts-on-nut' },
+    { key:'BTS พระโขนง', th:'พระโขนง', en:'Phra Khanong', slug:'bts-phra-khanong' },
+    { key:'BTS เอกมัย', th:'เอกมัย', en:'Ekkamai', slug:'bts-ekkamai' },
+    { key:'BTS ทองหล่อ', th:'ทองหล่อ', en:'Thonglor', slug:'bts-thong-lo' },
+    { key:'BTS พร้อมพงษ์', th:'พร้อมพงษ์', en:'Phrom Phong', slug:'bts-phrom-phong' },
+    { key:'BTS อโศก', th:'อโศก', en:'Asoke', slug:'bts-asok' },
+    { key:'MRT พระราม 9', th:'พระราม 9', en:'Rama 9', slug:'mrt-phra-ram-9' }
+  ];
+  var stationFilter = '';
+
+  function availableRooms(){
+    return getListings().filter(function(l){
+      return l.status === 'AVAILABLE' && !EXCLUDED_IDS[l.id] && !(typeof soonFrom === 'function' && soonFrom(l));
+    });
+  }
+  function stationCounts(){
+    var c = {};
+    availableRooms().forEach(function(l){
+      var k = l.transit || '';
+      if (!k) return;
+      c[k] = (c[k] || 0) + 1;
+    });
+    return c;
+  }
+  function stationBarHTML(){
+    var counts = stationCounts();
+    var chips = STATION_ORDER.map(function(st){
+      var n = counts[st.key] || 0;
+      return '<button type="button" class="dg-stchip' + (stationFilter === st.key ? ' on' : '') + '" data-dg-station="' + st.key + '" data-slug="' + st.slug + '">' +
+        '<i></i><span class="t-th">' + st.th + '</span><span class="t-en">' + st.en + '</span> <b>' + n + '</b></button>';
+    }).join('');
+    return '<div class="dg-stline" id="dgStationBar"><span class="dg-stlbl"><span class="t-th">แนว BTS</span><span class="t-en">BTS line</span></span>' + chips + '</div>';
+  }
+  function applyStationFilter(key){
+    var track = document.getElementById('dgTrack');
+    if (!track) return;
+    stationFilter = key || '';
+    var rooms;
+    if (!stationFilter) {
+      rooms = pickFeedRooms().picked;
+    } else {
+      rooms = availableRooms().filter(function(l){ return l.transit === stationFilter; });
+      rooms.sort(function(a, b){ return String(b.lastVerified || '').localeCompare(String(a.lastVerified || '')); });
+    }
+    track.innerHTML = rooms.map(function(l, i){ return feedSlideHTML(l, i, rooms.length); }).join('');
+    track.scrollLeft = 0;
+    document.querySelectorAll('.dg-stchip').forEach(function(b){
+      b.classList.toggle('on', b.getAttribute('data-dg-station') === stationFilter);
+    });
+    var hint = document.querySelector('.dg-feed .dg-hint b');
+    if (hint) {
+      var total = availableRooms().length;
+      hint.innerHTML = '<span class="t-th">' + rooms.length + ' จาก ' + total + ' ห้องว่าง</span><span class="t-en">' + rooms.length + ' of ' + total + ' available rooms</span>';
+    }
+    syncButtons();
+  }
+  function ensureStationBar(){
+    if (isDesktop) return;
+    var feed = document.querySelector('#view-home .dg-feed');
+    if (!feed || feed.querySelector('#dgStationBar')) return;
+    var wrap = feed.querySelector('.dg-track-wrap');
+    if (!wrap) return;
+    var box = document.createElement('div');
+    box.innerHTML = stationBarHTML();
+    wrap.parentNode.insertBefore(box.firstChild, wrap);
+  }
+
   function enhanceHome(){
     var vh = document.getElementById('view-home');
     if (!vh || !vh.classList.contains('on')) return;
@@ -350,6 +418,7 @@
       sec.querySelector('.dg-arrow.next').addEventListener('click', function(){ tr.scrollBy({ left: 430, behavior: 'smooth' }); });
     }
     enhanceHeroSliders();
+    ensureStationBar();
     if (!vh.querySelector('.dg-blog')) {
       var wrap = document.createElement('div');
       wrap.innerHTML = blogTeaserHTML();
@@ -828,6 +897,11 @@
       if (sl) sl.hidden = b.dataset.tab !== 'saved';
       if (ll) ll.hidden = b.dataset.tab !== 'liked';
       renderSavedPage(); syncButtons();
+      return;
+    }
+    if ((b = e.target.closest('[data-dg-station]'))) {
+      var key = b.getAttribute('data-dg-station');
+      applyStationFilter(stationFilter === key ? '' : key);
       return;
     }
     if (e.target.closest('[data-dg-open-needs]')) {
