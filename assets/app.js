@@ -822,7 +822,7 @@ function cardHTML(l, score, breakdown){
   const isMobCard = typeof window !== "undefined" && window.matchMedia && window.matchMedia("(max-width: 1023px)").matches;
   const cardSrc = (file) => {
     const u = photoUrl(l.id, file);
-    return isMobCard && /\.webp(\?|$)/i.test(u) && !/-th\.webp/i.test(u) ? u.replace(/\.webp(\?|$)/i, "-th.webp$1") : u;
+    return u; // m4: full-size images on mobile (owner request); memory bounded by the mobile image window below
   };
   if(files.length>1 && !isMobCard){
     const figs = files.map((p,i)=>{
@@ -1953,7 +1953,7 @@ function areaTilesHTML(){
   const areas = Object.keys(counts).filter(a => AREA_SLUGS[a]).sort((a,b)=> counts[b]-counts[a] || a.localeCompare(b, "th"));
   const tiles = areas.map(a => {
     const l = LISTINGS.find(x => x.area===a && (PHOTOS[x.id]||[]).length);
-    const _au = l ? photoUrl(l.id, PHOTOS[l.id][0].file) : ""; const _asrc = (_au && window.matchMedia && window.matchMedia("(max-width: 1023px)").matches && /\.webp(\?|$)/i.test(_au) && !/-th\.webp/i.test(_au)) ? _au.replace(/\.webp(\?|$)/i, "-th.webp$1") : _au; const img = _asrc ? `<img src="${_asrc}" alt="" width="400" height="300" loading="lazy" decoding="async">` : "";
+    const _au = l ? photoUrl(l.id, PHOTOS[l.id][0].file) : ""; const _asrc = _au; const img = _asrc ? `<img src="${_asrc}" alt="" width="400" height="300" loading="lazy" decoding="async">` : "";
     return `<a class="area-tile" href="${areaHref(a)}" data-cat-all="area">${img}<span class="area-tile-txt"><b>${a}</b><small>${counts[a]} ห้อง</small></span></a>`;
   }).join("");
   return `<section class="cat-row cat-areas" id="row-areas" data-cat-row="areas" aria-labelledby="row-areas-h">
@@ -3440,11 +3440,75 @@ document.addEventListener("keydown", (e)=>{
   document.addEventListener("mouseenter", function(e){ hydrate(e.target); }, { passive: true, capture: true });
 })();
 
+// m4: mobile full-image memory window. Full-size photos load when within ~1 viewport and are
+// released (src removed, box kept by CSS) when more than ~2.5 viewports away; at most 16 stay loaded.
+(function(){
+  if (typeof window === 'undefined' || !window.matchMedia || !window.matchMedia('(max-width: 1023px)').matches) return;
+  var CAP = 12, LOAD_VP = 1, DROP_VP = 2, queued = false;
+  function managed(im){
+    if (im.closest('.dg-ph, .dghs-media, .gallery-stage, .gallery-track, .thumbs')) return false;
+    var s = im.getAttribute('src') || im.getAttribute('data-mc-src') || '';
+    return /images\/(rooms|sale|places)\//.test(s);
+  }
+  function gap(r, vw, vh){
+    var dy = r.bottom < 0 ? -r.bottom : (r.top > vh ? r.top - vh : 0);
+    var dx = r.right < 0 ? -r.right : (r.left > vw ? r.left - vw : 0);
+    return Math.max(dy / vh, dx / vw) + (dx > 0 ? 0.001 : 0);
+  }
+  function release(im){
+    var s = im.getAttribute('src');
+    if (!s) return;
+    im.setAttribute('data-mc-src', s);
+    im.removeAttribute('src');
+  }
+  function sweep(){
+    queued = false;
+    var vw = window.innerWidth || 390, vh = window.innerHeight || 844;
+    var list = [], loaded = [];
+    document.querySelectorAll('img').forEach(function(im){
+      if (!managed(im)) return;
+      var r = im.getBoundingClientRect();
+      if (!r.width && !r.height) return; // hidden (e.g. display:none hero image): leave as is
+      var d = gap(r, vw, vh);
+      list.push({ im: im, d: d });
+    });
+    list.forEach(function(o){
+      var has = !!o.im.getAttribute('src');
+      if (o.d <= LOAD_VP && !has && o.im.getAttribute('data-mc-src')) {
+        if (o.im.getAttribute('loading') === 'lazy') o.im.setAttribute('loading', 'eager');
+        o.im.setAttribute('decoding', 'async');
+        o.im.setAttribute('src', o.im.getAttribute('data-mc-src'));
+        has = true;
+      } else if (o.d > DROP_VP && has) { release(o.im); has = false; }
+      if (has) loaded.push(o);
+    });
+    if (loaded.length > CAP) {
+      loaded.sort(function(a, b){ return b.d - a.d; });
+      for (var i = 0; i < loaded.length && loaded.length - i > CAP; i++) {
+        if (loaded[i].d > 0.05) release(loaded[i].im);
+      }
+    }
+  }
+  function schedule(){ if (queued) return; queued = true; requestAnimationFrame(sweep); }
+  window.addEventListener('scroll', schedule, { passive: true });
+  document.addEventListener('scroll', schedule, { passive: true, capture: true });
+  window.addEventListener('resize', schedule, { passive: true });
+  window.addEventListener('hashchange', function(){ setTimeout(schedule, 80); });
+  window.addEventListener('pageshow', schedule);
+  if (typeof MutationObserver !== 'undefined') {
+    new MutationObserver(function(muts){
+      for (var i = 0; i < muts.length; i++) { if (muts[i].addedNodes && muts[i].addedNodes.length) { schedule(); return; } }
+    }).observe(document.documentElement, { childList: true, subtree: true });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', schedule); else schedule();
+  window.addEventListener('load', schedule);
+})();
+
 // Editorial Style G loader (desktop and mobile)
 (function(){
   if (document.querySelector('script[src*="desktop-g.js"]')) return;
   var s = document.createElement("script");
-  s.src = (typeof SITE_BASE !== "undefined" ? SITE_BASE : "/") + "assets/desktop-g.js?v=20261231m3";
+  s.src = (typeof SITE_BASE !== "undefined" ? SITE_BASE : "/") + "assets/desktop-g.js?v=20261231m4";
   s.defer = true;
   document.head.appendChild(s);
 })();

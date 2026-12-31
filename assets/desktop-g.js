@@ -37,8 +37,7 @@
   function rHref(id){ return BASE + 'rooms/' + String(id).toLowerCase() + '/'; }
   function rImg(id, file){ return BASE + 'images/rooms/' + String(id).toLowerCase() + '/' + (file || '1.webp'); }
   function thumbUrl(u){
-    if (isDesktop || !u) return u;
-    return (/images\/rooms\/[^/]+\/[^/]+\.webp$/i.test(u) && !/-th\.webp$/i.test(u)) ? u.replace(/\.webp$/i, '-th.webp') : u;
+    return u; // m4: full-size images on mobile (owner request)
   }
   function fmtPrice(n){ return Number(n || 0).toLocaleString('th-TH'); }
 
@@ -195,7 +194,7 @@
 
   function feedSlideHTML(l, idx, total){
     var fullUrl = rImg(l.id);
-    var imgUrl = thumbUrl(fullUrl);
+    var imgUrl = fullUrl;
     var useDeferred = !isDesktop && idx >= 4;
     var imgAttr = (useDeferred ? ('data-src="' + imgUrl + '"') : ('src="' + imgUrl + '"')) + (imgUrl !== fullUrl ? (' data-full="' + fullUrl + '" onerror="if(this.dataset.full&&this.src!==this.dataset.full){this.src=this.dataset.full;}"') : '');
     var eagerCut = isDesktop ? 4 : 2;
@@ -360,6 +359,14 @@
   }
   function updateFeedWindow(track, force){
     if (!track || isDesktop) return;
+    var _fr = track.getBoundingClientRect(), _vh = window.innerHeight || 844;
+    if (_fr.bottom < -1.5 * _vh || _fr.top > 2.5 * _vh) {
+      track.querySelectorAll('.dg-ph img[src]').forEach(function(im){ if (!im.getAttribute('data-src')) im.setAttribute('data-src', im.getAttribute('src')); im.removeAttribute('src'); });
+      track.__dgLastCur = -1;
+      track.__dgFar = true;
+      return;
+    }
+    if (track.__dgFar) { track.__dgFar = false; force = true; }
     var slides = track.querySelectorAll('.dg-slide');
     if (!slides.length) return;
     var step = track.__dgStep || ((slides[0].offsetWidth || 330) + 12);
@@ -382,7 +389,7 @@
     for (var i = 0; i < slides.length; i++) {
       var im = slides[i].querySelector('.dg-ph img');
       if (!im) continue;
-      if (Math.abs(i - cur) <= 2) {
+      if (Math.abs(i - cur) <= 1) {
         if (!im.getAttribute('src') && im.getAttribute('data-src')) im.setAttribute('src', im.getAttribute('data-src'));
       } else {
         var s = im.getAttribute('src');
@@ -402,6 +409,7 @@
       if (raf) return;
       raf = requestAnimationFrame(function(){ raf = 0; updateFeedWindow(track); });
     }, { passive: true });
+    if (!track.__dgVBound) { track.__dgVBound = true; window.addEventListener('scroll', function(){ if (raf) return; raf = requestAnimationFrame(function(){ raf = 0; updateFeedWindow(track); }); }, { passive: true }); }
   }
   function applyStationFilter(key){
     var track = document.getElementById('dgTrack');
