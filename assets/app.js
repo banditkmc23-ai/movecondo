@@ -3515,7 +3515,7 @@ document.addEventListener("keydown", (e)=>{
 (function(){
   if (document.querySelector('script[src*="desktop-g.js"]')) return;
   var s = document.createElement("script");
-  s.src = (typeof SITE_BASE !== "undefined" ? SITE_BASE : "/") + "assets/desktop-g.js?v=20270101m7";
+  s.src = (typeof SITE_BASE !== "undefined" ? SITE_BASE : "/") + "assets/desktop-g.js?v=20270101m8";
   s.defer = true;
   s.onerror = function(){ if (window.__mcDgShow) window.__mcDgShow(); };
   document.head.appendChild(s);

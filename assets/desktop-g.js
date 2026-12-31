@@ -489,7 +489,7 @@
         train.classList.add('is-moving');
         moveTimer = setTimeout(function(){ train.classList.remove('is-moving'); }, 720);
       }
-      train.style.transform = 'translate3d(' + (x - 27) + 'px,0,0)';
+      train.style.transform = 'translate3d(' + (x - 20.25) + 'px,0,0)';
       train.setAttribute('data-station', c.getAttribute('data-slug'));
       lastCenter = x;
     }
@@ -497,7 +497,7 @@
       var c = chips[current < 0 ? 0 : current];
       var x = center(c);
       var left = bar.scrollLeft, right = left + bar.clientWidth;
-      var half = Math.max(27, c.getBoundingClientRect().width / 2);
+      var half = Math.max(20.25, c.getBoundingClientRect().width / 2);
       if (!centerIt && x - half >= left && x + half <= right) return;
       var max = Math.max(0, bar.scrollWidth - bar.clientWidth);
       var target = Math.max(0, Math.min(max, x - bar.clientWidth / 2));
