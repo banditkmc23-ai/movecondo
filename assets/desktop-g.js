@@ -806,7 +806,7 @@
         var buy = typeof isBuyIntent === 'function' && isBuyIntent();
         var title = document.createElement('h2');
         title.className = 'dghs-title';
-        title.innerHTML = (buy ? heroLang('ขายคอนโดและบ้าน ใกล้ BTS / MRT','Condos & houses for sale near BTS / MRT') : heroLang('คอนโดให้เช่า ใกล้ BTS / MRT','Condos for rent near BTS / MRT')) +
+        title.innerHTML = (buy ? heroLang('ขายคอนโดและบ้าน ใกล้ BTS / MRT','Condos & houses for sale near BTS / MRT') : heroLang('คอนโดให้เช่า ใกล้ BTS / MRT','Condos for rent near BTS / MRT')) +
           '<em>' + (buy ? heroLang('ขายขาด ขายดาวน์ ขายใบจอง','Resale, down-payment and reservation sales') : heroLang('ห้องว่างจริง พร้อมเข้าอยู่','Verified available, ready to move in')) + '</em>';
         content.appendChild(title);
         if (top) content.appendChild(top);
