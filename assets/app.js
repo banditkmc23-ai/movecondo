@@ -3227,7 +3227,14 @@ window.addEventListener("popstate", () => {
   const next = intentFromURL();
   if(next !== homeIntent) setHomeIntent(next);
 });
-window.addEventListener("DOMContentLoaded", ()=>{ render(); });
+window.__mcAppWillRender = true;
+window.addEventListener("DOMContentLoaded", ()=>{
+  try { render(); }
+  finally {
+    window.__mcAppRendered = true;
+    if (typeof window.MCDesktopGInitial === "function") window.MCDesktopGInitial();
+  }
+});
 document.addEventListener("click", (e) => {
   const clearBtn = e.target.closest("[data-clear-search]");
   if(clearBtn){
@@ -3508,7 +3515,8 @@ document.addEventListener("keydown", (e)=>{
 (function(){
   if (document.querySelector('script[src*="desktop-g.js"]')) return;
   var s = document.createElement("script");
-  s.src = (typeof SITE_BASE !== "undefined" ? SITE_BASE : "/") + "assets/desktop-g.js?v=20261231m4";
+  s.src = (typeof SITE_BASE !== "undefined" ? SITE_BASE : "/") + "assets/desktop-g.js?v=20261231m5";
   s.defer = true;
+  s.onerror = function(){ if (window.__mcDgShow) window.__mcDgShow(); };
   document.head.appendChild(s);
 })();

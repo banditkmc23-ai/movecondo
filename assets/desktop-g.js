@@ -1098,6 +1098,22 @@
     }).observe(main, { childList: true, subtree: true });
   }
 
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', runAll);
-  else runAll();
+  // Deferred scripts run while the document is already "interactive", before app.js
+  // renders on DOMContentLoaded. Wait until that render has finished, then reveal.
+  var initialDone = false;
+  function initialRun(){
+    if (initialDone) return;
+    initialDone = true;
+    try { runAll(); }
+    finally {
+      if (window.__mcDgShow) window.__mcDgShow();
+      else document.documentElement.classList.remove('mc-dg-wait');
+    }
+  }
+  if (window.__mcAppWillRender && !window.__mcAppRendered) {
+    window.MCDesktopGInitial = initialRun;
+    window.addEventListener('load', initialRun, { once: true });
+  } else {
+    initialRun();
+  }
 })();

@@ -23,8 +23,8 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 os.chdir(ROOT)
 
 BASE = "https://banditkmc23-ai.github.io/movecondo/"
-ASSET_V = "20261231m4"
-STYLES_V = "20261231m4"
+ASSET_V = "20261231m5"
+STYLES_V = "20261231m5"
 I18N_JS_V = "20261231n1"
 TODAY = date.today()
 TH_MON = ["ม.ค.", "ก.พ.", "มี.ค.", "เม.ย.", "พ.ค.", "มิ.ย.",
@@ -291,10 +291,20 @@ def patch_area_page(s, area_slug, hubs, listings):
             s = s.replace("</main>", sec + "  </main>", 1)
     return s
 
+DG_WAIT_HTML = '<style id="mc-dg-wait-style">html.mc-dg-wait{background:#fff!important}html.mc-dg-wait body{opacity:0!important}</style><script id="mc-dg-wait-js">(function(){var d=document.documentElement;d.classList.add(\'mc-dg-wait\');var t=setTimeout(show,1500);function show(){clearTimeout(t);d.classList.remove(\'mc-dg-wait\');var s=document.getElementById(\'mc-dg-wait-style\');if(s)s.remove();}window.__mcDgShow=show;window.addEventListener(\'error\',function(e){var x=e.target;if(x&&x.tagName===\'SCRIPT\'&&/assets\\/(app|desktop-g)\\.js/.test(x.src||\'\'))show();},true);})();</script>'
+
+
 def stamp_assets(s):
     s = re.sub(r'(assets/styles\.css\?v=)[^"\']+', rf'\g<1>{STYLES_V}', s)
     s = re.sub(r'(assets/i18n\.js\?v=)[^"\']+', rf'\g<1>{I18N_JS_V}', s)
     s = re.sub(r'(assets/app\.js\?v=)[^"\']+', rf'\g<1>{ASSET_V}', s)
+    s = re.sub(r'(assets/desktop-g\.js\?v=)[^"\']+', rf'\g<1>{ASSET_V}', s)
+    m = re.search(r'<script src="([^"]*)assets/app\.js\?v=[^"\']+" defer></script>', s)
+    if m:
+        if 'assets/desktop-g.js' not in s:
+            s = s[:m.end()] + '<script src="' + m.group(1) + 'assets/desktop-g.js?v=' + ASSET_V + '" defer></script>' + s[m.end():]
+        if 'mc-dg-wait' not in s:
+            s = re.sub(r'(<meta charset=["\']utf-8["\']\s*/?>)', lambda c: c.group(1) + '\n  ' + DG_WAIT_HTML, s, count=1, flags=re.I)
     return s
 
 def inject_station_slugs(hubs):

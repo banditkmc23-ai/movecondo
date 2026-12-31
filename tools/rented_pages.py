@@ -16,7 +16,7 @@ from pathlib import Path
 
 ROOT = Path("/workspace/movecondo")
 BASE = "https://banditkmc23-ai.github.io/movecondo/"
-ASSET_V = "20261231m4"
+ASSET_V = "20261231m5"
 RENTED_LABEL = {"rented": "มีผู้เช่าแล้ว", "sold": "ขายแล้ว"}
 RENTED_NOTE = {
     "rented": (
@@ -112,8 +112,17 @@ def _set_html_attr(html: str, extra: str) -> str:
     return re.sub(r"<html\b[^>]*>", repl, html, count=1)
 
 
+DG_WAIT_HTML = '<style id="mc-dg-wait-style">html.mc-dg-wait{background:#fff!important}html.mc-dg-wait body{opacity:0!important}</style><script id="mc-dg-wait-js">(function(){var d=document.documentElement;d.classList.add(\'mc-dg-wait\');var t=setTimeout(show,1500);function show(){clearTimeout(t);d.classList.remove(\'mc-dg-wait\');var s=document.getElementById(\'mc-dg-wait-style\');if(s)s.remove();}window.__mcDgShow=show;window.addEventListener(\'error\',function(e){var x=e.target;if(x&&x.tagName===\'SCRIPT\'&&/assets\\/(app|desktop-g)\\.js/.test(x.src||\'\'))show();},true);})();</script>'
+
 def _bump_tokens(html: str, token: str) -> str:
-    return re.sub(r"(\?v=)2026\d{4}[a-z0-9]+", rf"\g<1>{token}", html)
+    html = re.sub(r"(\?v=)2026\d{4}[a-z0-9]+", rf"\g<1>{token}", html)
+    m = re.search(r'<script src="([^"]*)assets/app\.js\?v=[^"\']+" defer><\/script>', html)
+    if m:
+        if 'assets/desktop-g.js' not in html:
+            html = html[:m.end()] + '<script src="' + m.group(1) + 'assets/desktop-g.js?v=' + token + '" defer><\/script>' + html[m.end():]
+        if 'mc-dg-wait' not in html:
+            html = re.sub(r'(<meta charset=["\']utf-8["\']\s*/?>)', lambda c: c.group(1) + '\n  ' + DG_WAIT_HTML, html, count=1, flags=re.I)
+    return html
 
 
 def _replace_main_badge(html: str, label: str, cls: str) -> str:

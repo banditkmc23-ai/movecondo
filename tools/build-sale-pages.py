@@ -18,7 +18,7 @@ os.chdir(ROOT)
 
 BASE = "https://banditkmc23-ai.github.io/movecondo/"
 LINE_URL = "https://line.me/R/ti/p/%40576yhgtz"
-ASSET_V = "20261231m4"
+ASSET_V = "20261231m5"
 I18N_CSS_V = "20261112i1"
 CAROUSEL_V = "20261118r4"
 ADS_V = "20261118r4"
@@ -559,12 +559,14 @@ def page_shell(rel, title, desc, path, body_class, main, extra_head="", og_image
         f'<script src="{rel}assets/i18n.js?v={ASSET_V}" defer></script>',
         f'<script src="{rel}assets/stats.js?v={STATS_V}" defer></script>',
         f'<script src="{rel}assets/app.js?v={ASSET_V}" defer></script>',
+        f'<script src="{rel}assets/desktop-g.js?v={ASSET_V}" defer></script>',
         f'<script src="{rel}assets/ads.js?v={ADS_V}" defer></script>',
     ]
     return f'''<!DOCTYPE html>
 <html lang="th">
 <head>
   <meta charset="UTF-8" />
+  <style id="mc-dg-wait-style">html.mc-dg-wait{{background:#fff!important}}html.mc-dg-wait body{{opacity:0!important}}</style><script id="mc-dg-wait-js">(function(){{var d=document.documentElement;d.classList.add('mc-dg-wait');var t=setTimeout(show,1500);function show(){{clearTimeout(t);d.classList.remove('mc-dg-wait');var s=document.getElementById('mc-dg-wait-style');if(s)s.remove();}}window.__mcDgShow=show;window.addEventListener('error',function(e){{var x=e.target;if(x&&x.tagName==='SCRIPT'&&/assets\/(app|desktop-g)\.js/.test(x.src||''))show();}},true);}})();</script>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>{esc(title)}</title>
   <meta name="description" content="{esc(desc)}" />
@@ -1113,6 +1115,7 @@ def detail_page(l):
         f'<script src="{rel}assets/i18n.js?v={ASSET_V}" defer></script>',
         f'<script src="{rel}assets/stats.js?v={STATS_V}" defer></script>',
         f'<script src="{rel}assets/app.js?v={ASSET_V}" defer></script>',
+        f'<script src="{rel}assets/desktop-g.js?v={ASSET_V}" defer></script>',
         f'<script src="{rel}assets/ads.js?v={ADS_V}" defer></script>',
     ]
     # Scan page text for forbidden before write — done on assembled html
