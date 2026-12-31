@@ -6263,6 +6263,11 @@ body.dg-page [hidden] { display: none !important; }
   }
 }
 
+/* Mobile Safari WebKit memory hygiene: avoid full-document transform animation */
+@media (max-width: 1023px) {
+  .view { animation: none !important; }
+  .card .cover { position: relative; }
+}
 /* Mobile Safari WebKit memory hygiene: avoid full-width backdrop-filter GPU blur layer */
 @media (max-width: 1023px) {
   .sticky-cta {

@@ -824,7 +824,7 @@ function cardHTML(l, score, breakdown){
     const u = photoUrl(l.id, file);
     return isMobCard && /\.webp(\?|$)/i.test(u) && !/-th\.webp/i.test(u) ? u.replace(/\.webp(\?|$)/i, "-th.webp$1") : u;
   };
-  if(files.length>1){
+  if(files.length>1 && !isMobCard){
     const figs = files.map((p,i)=>{
       const src = cardSrc(p.file);
       const imgAttr = i===0 ? `src="${src}"` : `data-src="${src}"`;
@@ -840,7 +840,7 @@ function cardHTML(l, score, breakdown){
     </div>`;
   } else {
     const src = files[0] ? cardSrc(files[0].file) : coverSrc(l.id);
-    media = `<div class="cover">
+    media = `<div class="cover" data-listing="${l.id}">
       ${src?`<a href="${href}"><img class="cover-photo" src="${src}" alt="${alt}" width="800" height="450" loading="lazy" decoding="async"></a>`:""}
       ${score!=null?`<span class="score-pill"><span>เข้ากัน</span>${score}%</span>`:""}
       ${badgeTag}
@@ -2071,21 +2071,49 @@ function paintHomeIntent(){
     bindHomeBrowse();
   }
 }
+let _mobLazyRows = [], _mobRowIO = null;
+function _hydrateLazyRow(el){
+  if(!el || !el.hasAttribute("data-lazy-row")) return el;
+  const idx = Number(el.getAttribute("data-lazy-row"));
+  const fn = _mobLazyRows[idx];
+  if(!fn) return el;
+  _mobLazyRows[idx] = null;
+  const wrap = document.createElement("div");
+  wrap.innerHTML = fn();
+  const node = wrap.firstElementChild;
+  if(node && el.parentNode){
+    el.parentNode.replaceChild(node, el);
+    const tr = node.querySelector("[data-cat-track]");
+    if(tr && !tr.__catBound){
+      tr.__catBound = true;
+      tr.addEventListener("scroll", () => catArrowSync(tr), { passive: true });
+      catArrowSync(tr);
+    }
+    return node;
+  }
+  return el;
+}
 function homeBrowseHTML(){
-  const used = new Set(), out = [], made = [];
+  const isMob = typeof window !== "undefined" && window.matchMedia && window.matchMedia("(max-width: 1023px)").matches;
+  const used = new Set(), items = [], made = [];
   let first = true;
   catRowDefs().forEach(def => {
     const all = def.state ? searchSort(searchFilter(def.state), def.state.sort) : def.rows();
     if(all.length < (def.min || CAT_ROW_MIN)) return;
     const picks = catPick(all, used);
     const href = def.state ? "#/search?" + searchQS(def.state) : null;
-    out.push({ group: def.group, html: catRowHTML(def, picks, all.length, href, first) });
+    const isFirst = first;
+    items.push({ id: def.id, group: def.group, render: () => catRowHTML(def, picks, all.length, href, isFirst) });
     made.push(def.group); first = false;
   });
-  const areaRow = areaTilesHTML();
-  // areas strip goes right after the first two rows
-  const html = out.map(r => r.html);
-  html.splice(Math.min(2, html.length), 0, areaRow);
+  items.splice(Math.min(2, items.length), 0, { id: "areas", group: "areas", render: () => areaTilesHTML() });
+  _mobLazyRows = [];
+  const html = items.map((item, i) => {
+    if (!isMob || i < 2) return item.render();
+    const li = _mobLazyRows.length;
+    _mobLazyRows.push(item.render);
+    return `<section class="cat-row cat-row-lazy" id="row-${item.id}" data-cat-row="${item.id}" data-cat-group="${item.group}" data-lazy-row="${li}" style="min-height:320px"></section>`;
+  });
   const has = g => made.includes(g);
   const chips = [
     ["areas", "ทำเล", true], ["budget", "งบ", has("budget")], ["type", "ประเภทห้อง", has("type")],
@@ -2113,6 +2141,21 @@ function bindHomeBrowse(){
     t.addEventListener("scroll", () => catArrowSync(t), { passive: true });
     catArrowSync(t);
   });
+  const lazies = document.querySelectorAll("#view-home [data-lazy-row]");
+  if(_mobRowIO){ try { _mobRowIO.disconnect(); } catch(e){} _mobRowIO = null; }
+  if(lazies.length && typeof IntersectionObserver !== "undefined"){
+    _mobRowIO = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        if(en.isIntersecting){
+          _mobRowIO.unobserve(en.target);
+          _hydrateLazyRow(en.target);
+        }
+      });
+    }, { rootMargin: "700px 0px" });
+    lazies.forEach(el => _mobRowIO.observe(el));
+  } else {
+    lazies.forEach(el => _hydrateLazyRow(el));
+  }
 }
 document.addEventListener("click", (e) => {
   const t = e.target.closest ? e.target : null; if(!t) return;
@@ -2129,7 +2172,8 @@ document.addEventListener("click", (e) => {
   if(jump){
     e.preventDefault();
     const g = jump.dataset.catJump;
-    const target = g === "areas" ? document.getElementById("row-areas") : document.querySelector(`#view-home .cat-row[data-cat-group="${g}"]`);
+    let target = g === "areas" ? document.getElementById("row-areas") : document.querySelector(`#view-home .cat-row[data-cat-group="${g}"]`);
+    if(target && target.hasAttribute("data-lazy-row")) target = _hydrateLazyRow(target);
     if(target) target.scrollIntoView({ behavior: "smooth", block: "start" });
     catTrack(jump.textContent.trim());
     return;
@@ -3400,7 +3444,7 @@ document.addEventListener("keydown", (e)=>{
 (function(){
   if (document.querySelector('script[src*="desktop-g.js"]')) return;
   var s = document.createElement("script");
-  s.src = (typeof SITE_BASE !== "undefined" ? SITE_BASE : "/") + "assets/desktop-g.js?v=20261231m2";
+  s.src = (typeof SITE_BASE !== "undefined" ? SITE_BASE : "/") + "assets/desktop-g.js?v=20261231m3";
   s.defer = true;
   document.head.appendChild(s);
 })();

@@ -194,9 +194,10 @@
   }
 
   function feedSlideHTML(l, idx, total){
-    var imgUrl = rImg(l.id);
+    var fullUrl = rImg(l.id);
+    var imgUrl = thumbUrl(fullUrl);
     var useDeferred = !isDesktop && idx >= 4;
-    var imgAttr = useDeferred ? ('data-src="' + imgUrl + '"') : ('src="' + imgUrl + '"');
+    var imgAttr = (useDeferred ? ('data-src="' + imgUrl + '"') : ('src="' + imgUrl + '"')) + (imgUrl !== fullUrl ? (' data-full="' + fullUrl + '" onerror="if(this.dataset.full&&this.src!==this.dataset.full){this.src=this.dataset.full;}"') : '');
     var eagerCut = isDesktop ? 4 : 2;
     return '<article class="dg-slide" data-dg-id="' + l.id + '" data-dg-idx="' + idx + '">' +
       '<a class="dg-ph" href="' + rHref(l.id) + '">' +
@@ -348,26 +349,40 @@
     }).join('');
     return '<div class="dg-stline" id="dgStationBar"><span class="dg-stlbl"><span class="t-th">แนว BTS</span><span class="t-en">BTS line</span></span>' + chips + '</div>';
   }
-  var feedRooms = [], feedRendered = 0, FEED_BATCH = 12;
-  function updateFeedWindow(track){
+  var feedRooms = [], feedRendered = 0, FEED_BATCH = 8, _suppressMO = false;
+  function releaseTrackImages(track){
+    if (!track) return;
+    track.querySelectorAll('.dg-ph img').forEach(function(im){
+      if (im.getAttribute('src')) {
+        im.removeAttribute('src');
+      }
+    });
+  }
+  function updateFeedWindow(track, force){
     if (!track || isDesktop) return;
     var slides = track.querySelectorAll('.dg-slide');
     if (!slides.length) return;
-    var step = (slides[0].offsetWidth || 330) + 12;
+    var step = track.__dgStep || ((slides[0].offsetWidth || 330) + 12);
+    track.__dgStep = step;
     var cur = Math.max(0, Math.round(track.scrollLeft / step));
-    if (feedRendered < feedRooms.length && cur >= feedRendered - 4) {
+    var needMore = feedRendered < feedRooms.length && cur >= feedRendered - 3;
+    if (!force && !needMore && track.__dgLastCur === cur) return;
+    track.__dgLastCur = cur;
+    if (needMore) {
       var end = Math.min(feedRooms.length, feedRendered + FEED_BATCH);
       var chunk = '';
       for (var j = feedRendered; j < end; j++) chunk += feedSlideHTML(feedRooms[j], j, feedRooms.length);
       feedRendered = end;
+      _suppressMO = true;
       track.insertAdjacentHTML('beforeend', chunk);
+      _suppressMO = false;
       syncButtons();
       slides = track.querySelectorAll('.dg-slide');
     }
     for (var i = 0; i < slides.length; i++) {
       var im = slides[i].querySelector('.dg-ph img');
       if (!im) continue;
-      if (Math.abs(i - cur) <= 3) {
+      if (Math.abs(i - cur) <= 2) {
         if (!im.getAttribute('src') && im.getAttribute('data-src')) im.setAttribute('src', im.getAttribute('data-src'));
       } else {
         var s = im.getAttribute('src');
@@ -402,10 +417,15 @@
     feedRooms = rooms;
     var initCount = isDesktop ? rooms.length : Math.min(rooms.length, FEED_BATCH);
     feedRendered = initCount;
+    track.__dgLastCur = -1;
+    track.__dgStep = 0;
+    _suppressMO = true;
+    releaseTrackImages(track);
     track.innerHTML = rooms.slice(0, initCount).map(function(l, i){ return feedSlideHTML(l, i, rooms.length); }).join('');
+    _suppressMO = false;
     track.scrollLeft = 0;
     bindFeedTrack(track);
-    updateFeedWindow(track);
+    updateFeedWindow(track, true);
     document.querySelectorAll('.dg-stchip').forEach(function(b){
       b.classList.toggle('on', b.getAttribute('data-dg-station') === stationFilter);
     });
@@ -495,7 +515,7 @@
         if (m) id = m[1].toUpperCase();
       }
       if (!id || EXCLUDED_IDS[id]) return;
-      var host = card.querySelector('.card-slider') || card;
+      var host = card.querySelector('.card-slider, .cover') || card;
       var mini = document.createElement('span');
       mini.className = 'dg-mini';
       mini.innerHTML =
@@ -1059,7 +1079,7 @@
   if (main && typeof MutationObserver !== 'undefined') {
     var timer = null;
     new MutationObserver(function(){
-      if (timer) return;
+      if (_suppressMO || timer) return;
       timer = setTimeout(function(){
         timer = null;
         enhanceHome();
