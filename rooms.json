@@ -6,7 +6,7 @@
   },
   "home": "https://banditkmc23-ai.github.io/movecondo/",
   "home_en": "https://banditkmc23-ai.github.io/movecondo/?lang=en",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "currency": "THB",
   "contact": {
     "line": "https://line.me/R/ti/p/%40576yhgtz"
@@ -54,7 +54,7 @@
       "th": "เอกมัย",
       "en": "Ekkamai",
       "url": "https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/",
-      "rooms": 46
+      "rooms": 48
     },
     {
       "slug": "huai-khwang",
@@ -68,7 +68,7 @@
       "th": "อ่อนนุช",
       "en": "On Nut",
       "url": "https://banditkmc23-ai.github.io/movecondo/areas/on-nut/",
-      "rooms": 94
+      "rooms": 97
     },
     {
       "slug": "phrakhanong",
@@ -96,7 +96,7 @@
       "th": "พระราม 9",
       "en": "Rama 9",
       "url": "https://banditkmc23-ai.github.io/movecondo/areas/rama-9/",
-      "rooms": 31
+      "rooms": 33
     },
     {
       "slug": "samyan-silom",
@@ -110,7 +110,7 @@
       "th": "ทองหล่อ",
       "en": "Thonglor",
       "url": "https://banditkmc23-ai.github.io/movecondo/areas/thonglor/",
-      "rooms": 78
+      "rooms": 79
     }
   ],
   "projects": [
@@ -174,9 +174,20 @@
       "url": "https://banditkmc23-ai.github.io/movecondo/condo/kawa-haus/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/kawa-haus/?lang=en",
       "area_th": "อ่อนนุช",
-      "rooms": 14,
-      "price_min": 20000,
+      "rooms": 15,
+      "price_min": 19000,
       "price_max": 55000,
+      "station_th": "BTS อ่อนนุช",
+      "walk_min": 14
+    },
+    {
+      "name": "Mori Haus",
+      "url": "https://banditkmc23-ai.github.io/movecondo/condo/mori-haus/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/mori-haus/?lang=en",
+      "area_th": "อ่อนนุช",
+      "rooms": 4,
+      "price_min": 24000,
+      "price_max": 28000,
       "station_th": "BTS อ่อนนุช",
       "walk_min": 14
     },
@@ -592,7 +603,7 @@
       "url": "https://banditkmc23-ai.github.io/movecondo/condo/noble-form-thonglor/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/noble-form-thonglor/?lang=en",
       "area_th": "ทองหล่อ",
-      "rooms": 7,
+      "rooms": 8,
       "price_min": 33000,
       "price_max": 70000,
       "station_th": "BTS ทองหล่อ",
@@ -636,7 +647,7 @@
       "url": "https://banditkmc23-ai.github.io/movecondo/condo/ceil-by-sansiri/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/ceil-by-sansiri/?lang=en",
       "area_th": "เอกมัย",
-      "rooms": 3,
+      "rooms": 4,
       "price_min": 23000,
       "price_max": 32000,
       "station_th": "BTS ทองหล่อ",
@@ -1094,17 +1105,6 @@
       "walk_min": 10
     },
     {
-      "name": "Mori Haus",
-      "url": "https://banditkmc23-ai.github.io/movecondo/condo/mori-haus/",
-      "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/mori-haus/?lang=en",
-      "area_th": "อ่อนนุช",
-      "rooms": 3,
-      "price_min": 24000,
-      "price_max": 28000,
-      "station_th": "BTS อ่อนนุช",
-      "walk_min": 18
-    },
-    {
       "name": "Rhythm Ekkamai",
       "url": "https://banditkmc23-ai.github.io/movecondo/condo/rhythm-ekkamai/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/rhythm-ekkamai/?lang=en",
@@ -1153,9 +1153,9 @@
       "url": "https://banditkmc23-ai.github.io/movecondo/condo/one9five-asoke-rama-9/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/one9five-asoke-rama-9/?lang=en",
       "area_th": "พระราม 9",
-      "rooms": 2,
+      "rooms": 3,
       "price_min": 23000,
-      "price_max": 56000,
+      "price_max": 89000,
       "station_th": "MRT พระราม 9",
       "walk_min": 5
     },
@@ -1809,6 +1809,17 @@
       "walk_min": null
     },
     {
+      "name": "MODE Sukhumvit 61",
+      "url": "https://banditkmc23-ai.github.io/movecondo/condo/mode-sukhumvit-61/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/mode-sukhumvit-61/?lang=en",
+      "area_th": "เอกมัย",
+      "rooms": 1,
+      "price_min": 45000,
+      "price_max": 45000,
+      "station_th": "BTS เอกมัย",
+      "walk_min": null
+    },
+    {
       "name": "Ramada Plaza by Wyndham Bangkok Sukhumvit 48",
       "url": "https://banditkmc23-ai.github.io/movecondo/condo/ramada-plaza-by-wyndham-bangkok-sukhumvit-48/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/ramada-plaza-by-wyndham-bangkok-sukhumvit-48/?lang=en",
@@ -1816,6 +1827,39 @@
       "rooms": 1,
       "price_min": 20000,
       "price_max": 20000,
+      "station_th": "BTS อ่อนนุช",
+      "walk_min": null
+    },
+    {
+      "name": "Belle Grand Rama 9",
+      "url": "https://banditkmc23-ai.github.io/movecondo/condo/belle-grand-rama-9/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/belle-grand-rama-9/?lang=en",
+      "area_th": "พระราม 9",
+      "rooms": 1,
+      "price_min": 25000,
+      "price_max": 25000,
+      "station_th": "MRT พระราม 9",
+      "walk_min": null
+    },
+    {
+      "name": "MARU Ekkamai 2",
+      "url": "https://banditkmc23-ai.github.io/movecondo/condo/maru-ekkamai-2/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/maru-ekkamai-2/?lang=en",
+      "area_th": "เอกมัย",
+      "rooms": 1,
+      "price_min": 25000,
+      "price_max": 25000,
+      "station_th": "BTS เอกมัย",
+      "walk_min": null
+    },
+    {
+      "name": "Knightsbridge Prime Onnut",
+      "url": "https://banditkmc23-ai.github.io/movecondo/condo/knightsbridge-prime-onnut/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/knightsbridge-prime-onnut/?lang=en",
+      "area_th": "อ่อนนุช",
+      "rooms": 1,
+      "price_min": 18000,
+      "price_max": 18000,
       "station_th": "BTS อ่อนนุช",
       "walk_min": null
     },
@@ -1829,17 +1873,6 @@
       "price_max": 20000,
       "station_th": "BTS เอกมัย",
       "walk_min": 2
-    },
-    {
-      "name": "MODE Sukhumvit 61",
-      "url": "https://banditkmc23-ai.github.io/movecondo/condo/mode-sukhumvit-61/",
-      "url_en": "https://banditkmc23-ai.github.io/movecondo/condo/mode-sukhumvit-61/?lang=en",
-      "area_th": "เอกมัย",
-      "rooms": 1,
-      "price_min": 45000,
-      "price_max": 45000,
-      "station_th": "BTS เอกมัย",
-      "walk_min": null
     },
     {
       "name": "Artemis Sukhumvit 77",
@@ -1874,7 +1907,7 @@
         "th": "ชั้น 4",
         "en": "Floor 4"
       },
-      "rent_thb_per_month": 21000,
+      "rent_thb_per_month": 22000,
       "currency": "THB",
       "deposit": {
         "th": "2 เดือน",
@@ -1972,7 +2005,7 @@
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-001/7.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-001/8.webp"
       ],
-      "last_verified": "2026-11-11",
+      "last_verified": "2027-01-01",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/aspire-onnut-station/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
@@ -2303,7 +2336,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -2434,6 +2467,146 @@
       }
     },
     {
+      "id": "MC-007",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-007/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-007/?lang=en",
+      "project": "Kawa Haus",
+      "area": {
+        "th": "อ่อนนุช",
+        "en": "On Nut",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/on-nut/"
+      },
+      "type": {
+        "th": "1 ห้องนอน",
+        "en": "1 bedroom"
+      },
+      "bedrooms": 1,
+      "size_sqm": 33,
+      "floor": {
+        "th": "ชั้น 3",
+        "en": "Floor 3"
+      },
+      "rent_thb_per_month": 19000,
+      "currency": "THB",
+      "deposit": {
+        "th": "2 เดือน",
+        "en": "2 months"
+      },
+      "advance_rent": {
+        "th": "1 เดือน",
+        "en": "1 month"
+      },
+      "minimum_lease": {
+        "th": "1 ปี",
+        "en": "1 year"
+      },
+      "availability": "available_now",
+      "available_from": null,
+      "status": {
+        "th": "ว่าง",
+        "en": "Available"
+      },
+      "move_in": {
+        "th": "พร้อมเข้าอยู่",
+        "en": "Ready to move in"
+      },
+      "nearest_station": {
+        "th": "BTS อ่อนนุช",
+        "en": "BTS On Nut",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-on-nut/"
+      },
+      "walk_minutes_to_station": 14,
+      "shuttle_to_station": true,
+      "building_location": {
+        "lat": 13.7150067,
+        "lng": 100.6052636,
+        "approximate": false,
+        "note": "Project building location, not a unit."
+      },
+      "summary": {
+        "th": "ห้องเฟอร์นิเจอร์ครบ พร้อมเข้าอยู่ ที่ Kawa Haus ย่านอ่อนนุช มีรถรับ-ส่งใน T77 และไป BTS อ่อนนุช ใกล้ Habito Mall และ Bangkok Prep",
+        "en": "Fully furnished unit, ready to move in, at Kawa Haus in On Nut, with a shuttle within T77 and to BTS On Nut, near Habito Mall and Bangkok Prep."
+      },
+      "features": [
+        {
+          "group": {
+            "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า",
+            "en": "Furniture & appliances"
+          },
+          "items": [
+            {
+              "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้าครบ",
+              "en": "Fully furnished with appliances"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "ส่วนกลางโครงการ",
+            "en": "Building facilities"
+          },
+          "items": [
+            {
+              "th": "ฟิตเนส",
+              "en": "Fitness center"
+            },
+            {
+              "th": "สระว่ายน้ำ",
+              "en": "Swimming pool"
+            },
+            {
+              "th": "บ่อแช่น้ำอุ่น–เย็น",
+              "en": "Hot and cold plunge pools"
+            },
+            {
+              "th": "Co-working Space",
+              "en": "Co-working Space"
+            },
+            {
+              "th": "Co-Kitchen",
+              "en": "Co-Kitchen"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "การเดินทางและสถานที่ใกล้",
+            "en": "Getting around & nearby"
+          },
+          "items": [
+            {
+              "th": "รถรับ-ส่งใน T77 Sansiri Campus และไป BTS อ่อนนุช",
+              "en": "Shuttle within T77 Sansiri Campus and to BTS On Nut"
+            },
+            {
+              "th": "ใกล้ Habito Mall",
+              "en": "Near Habito Mall"
+            },
+            {
+              "th": "ใกล้ Bangkok Prep",
+              "en": "Near Bangkok Prep"
+            }
+          ]
+        }
+      ],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-007/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-007/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-007/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-007/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-007/5.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-007/6.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-007/7.webp"
+      ],
+      "last_verified": "2027-01-01",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/kawa-haus/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
       "id": "MC-009",
       "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-009/",
       "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-009/?lang=en",
@@ -2467,11 +2640,11 @@
         "th": "1 ปี",
         "en": "1 year"
       },
-      "availability": "reserved",
+      "availability": "available_now",
       "available_from": null,
       "status": {
-        "th": "จองแล้ว",
-        "en": "Reserved"
+        "th": "ว่าง",
+        "en": "Available"
       },
       "move_in": {
         "th": "สอบถามวันเข้าอยู่",
@@ -2547,8 +2720,194 @@
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-009/7.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-009/8.webp"
       ],
-      "last_verified": "2026-11-28",
+      "last_verified": "2027-01-01",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/kawa-haus/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
+      "id": "MC-011",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-011/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-011/?lang=en",
+      "project": "Mori Haus",
+      "area": {
+        "th": "อ่อนนุช",
+        "en": "On Nut",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/on-nut/"
+      },
+      "type": {
+        "th": "1 ห้องนอน",
+        "en": "1 bedroom"
+      },
+      "bedrooms": 1,
+      "size_sqm": 47,
+      "floor": {
+        "th": "ชั้น 5",
+        "en": "Floor 5"
+      },
+      "rent_thb_per_month": 28000,
+      "currency": "THB",
+      "deposit": {
+        "th": "2 เดือน",
+        "en": "2 months"
+      },
+      "advance_rent": {
+        "th": "1 เดือน",
+        "en": "1 month"
+      },
+      "minimum_lease": {
+        "th": "1 ปี",
+        "en": "1 year"
+      },
+      "availability": "available_now",
+      "available_from": null,
+      "status": {
+        "th": "ว่าง",
+        "en": "Available"
+      },
+      "move_in": {
+        "th": "พร้อมเข้าอยู่",
+        "en": "Ready to move in"
+      },
+      "nearest_station": {
+        "th": "BTS อ่อนนุช",
+        "en": "BTS On Nut",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-on-nut/"
+      },
+      "walk_minutes_to_station": 14,
+      "shuttle_to_station": true,
+      "building_location": {
+        "lat": 13.7152917,
+        "lng": 100.6029639,
+        "approximate": false,
+        "note": "Project building location, not a unit."
+      },
+      "summary": {
+        "th": "ห้องมีอ่างอาบน้ำ วิวสระว่ายน้ำ ที่ Mori Haus ใน T77 Community ย่านอ่อนนุช มีรถรับ-ส่งและรถกอล์ฟฟรี ใกล้ Habito Mall และ Bangkok Prep",
+        "en": "Unit with a bathtub and a pool view, at Mori Haus in T77 Community, On Nut, with a free shuttle and golf cart, near Habito Mall and Bangkok Prep."
+      },
+      "features": [
+        {
+          "group": {
+            "th": "ไฮไลต์ห้อง",
+            "en": "Room highlights"
+          },
+          "items": [
+            {
+              "th": "อ่างอาบน้ำ",
+              "en": "Bathtub"
+            },
+            {
+              "th": "วิวสระว่ายน้ำ",
+              "en": "Pool view"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า",
+            "en": "Furniture & appliances"
+          },
+          "items": [
+            {
+              "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้าครบ",
+              "en": "Fully furnished with appliances"
+            },
+            {
+              "th": "เตียงนอนนุ่ม",
+              "en": "Comfortable bed"
+            },
+            {
+              "th": "โทรทัศน์",
+              "en": "TV"
+            },
+            {
+              "th": "เครื่องซักผ้า",
+              "en": "Washing machine"
+            },
+            {
+              "th": "ตู้เย็น / Freezer",
+              "en": "Fridge / freezer"
+            },
+            {
+              "th": "ไมโครเวฟ",
+              "en": "Microwave"
+            },
+            {
+              "th": "กลอนดิจิทัล",
+              "en": "Digital door lock"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "ส่วนกลางโครงการ",
+            "en": "Building facilities"
+          },
+          "items": [
+            {
+              "th": "สระว่ายน้ำกลางแจ้ง",
+              "en": "Outdoor swimming pool"
+            },
+            {
+              "th": "ฟิตเนส",
+              "en": "Fitness center"
+            },
+            {
+              "th": "สวนและพื้นที่สีเขียว",
+              "en": "Garden and green space"
+            },
+            {
+              "th": "ระบบคีย์การ์ด",
+              "en": "Key-card access"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "การเดินทางและสถานที่ใกล้",
+            "en": "Getting around & nearby"
+          },
+          "items": [
+            {
+              "th": "รถรับ-ส่งและรถกอล์ฟฟรี",
+              "en": "Free shuttle and golf cart"
+            },
+            {
+              "th": "ใกล้ T77 Community",
+              "en": "Near T77 Community"
+            },
+            {
+              "th": "ใกล้ Habito Mall",
+              "en": "Near Habito Mall"
+            },
+            {
+              "th": "300 ม. ถึง Big C และตลาดอาหาร",
+              "en": "300 m to Big C and a food market"
+            },
+            {
+              "th": "ตรงข้าม Bangkok Prep International School",
+              "en": "Opposite Bangkok Prep International School"
+            }
+          ]
+        }
+      ],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-011/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-011/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-011/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-011/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-011/5.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-011/6.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-011/7.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-011/8.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-011/9.webp"
+      ],
+      "last_verified": "2027-01-01",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/mori-haus/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
         "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
@@ -2656,7 +3015,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working Space",
@@ -2810,7 +3169,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -2931,7 +3290,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -3052,7 +3411,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working Space",
@@ -3204,7 +3563,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ห้องสมุด",
@@ -3457,7 +3816,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -4112,7 +4471,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -4218,7 +4577,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -4325,7 +4684,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -4570,7 +4929,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -4675,7 +5034,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -4782,7 +5141,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -4889,7 +5248,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -5117,7 +5476,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -5233,7 +5592,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -5356,7 +5715,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -5472,7 +5831,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -5579,7 +5938,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -5791,7 +6150,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -6553,7 +6912,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -6668,7 +7027,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -6771,7 +7130,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         },
@@ -6885,7 +7244,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -7007,7 +7366,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ที่จอดรถ",
@@ -7122,7 +7481,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -7327,7 +7686,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ที่จอดรถ",
@@ -7532,7 +7891,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -7638,7 +7997,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ซาวน่า",
@@ -7761,7 +8120,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -7871,7 +8230,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ที่จอดรถ",
@@ -7995,7 +8354,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -8107,7 +8466,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -8206,7 +8565,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -8316,7 +8675,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -8427,7 +8786,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -8555,7 +8914,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -8651,7 +9010,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -8762,7 +9121,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ที่จอดรถ",
@@ -8876,7 +9235,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ที่จอดรถ",
@@ -8986,7 +9345,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -9100,7 +9459,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -9198,7 +9557,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -9300,7 +9659,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -9402,7 +9761,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -9504,7 +9863,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -9608,7 +9967,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -9703,7 +10062,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ที่จอดรถ",
@@ -9806,7 +10165,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ที่จอดรถ",
@@ -9921,7 +10280,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -10028,7 +10387,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -10135,7 +10494,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -10241,7 +10600,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ที่จอดรถ",
@@ -10348,7 +10707,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -10455,7 +10814,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -10712,7 +11071,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -10823,7 +11182,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ที่จอดรถ",
@@ -11667,7 +12026,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ที่จอดรถ",
@@ -11976,7 +12335,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         },
@@ -12111,7 +12470,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ที่จอดรถ",
@@ -12486,7 +12845,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -12599,7 +12958,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ซาวน่า",
@@ -12714,7 +13073,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ที่จอดรถ",
@@ -12849,7 +13208,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         },
@@ -12980,7 +13339,7 @@
           "items": [
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ซาวน่า",
@@ -13082,7 +13441,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -13336,7 +13695,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -13443,7 +13802,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -13930,7 +14289,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ซาวน่า",
@@ -14036,7 +14395,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -14817,7 +15176,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -15251,7 +15610,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ที่จอดรถ",
@@ -16453,7 +16812,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -16668,7 +17027,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -17129,7 +17488,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -17414,7 +17773,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -17522,7 +17881,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ซาวน่า",
@@ -18026,11 +18385,11 @@
         "th": "1 ปี",
         "en": "1 year"
       },
-      "availability": "reserved",
+      "availability": "available_now",
       "available_from": null,
       "status": {
-        "th": "จองแล้ว",
-        "en": "Reserved"
+        "th": "ว่าง",
+        "en": "Available"
       },
       "move_in": {
         "th": "สอบถามวันเข้าอยู่",
@@ -18050,8 +18409,8 @@
         "note": "Project building location, not a unit."
       },
       "summary": {
-        "th": "ห้อง 1 ห้องนอน ขนาด 28 ตร.ม. ที่ Aspire Sukhumvit 48 ย่านพระโขนง เฟอร์นิเจอร์บิลต์อิน เครื่องใช้ไฟฟ้าครบ จองแล้ว",
-        "en": "1-bedroom, 28 sq.m. at Aspire Sukhumvit 48, Phra Khanong. Built-in furniture, Appliances included. Reserved."
+        "th": "ห้อง 1 ห้องนอน ขนาด 28 ตร.ม. ที่ Aspire Sukhumvit 48 ย่านพระโขนง เฟอร์นิเจอร์บิลต์อิน เครื่องใช้ไฟฟ้าครบ",
+        "en": "1-bedroom, 28 sq.m. at Aspire Sukhumvit 48, Phra Khanong. Built-in furniture, Appliances included."
       },
       "features": [
         {
@@ -18080,7 +18439,7 @@
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-177/5.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-177/6.webp"
       ],
-      "last_verified": "2026-12-11",
+      "last_verified": "2027-01-01",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/aspire-sukhumvit-48/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
@@ -18280,7 +18639,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -18473,7 +18832,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -18583,7 +18942,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ที่จอดรถ",
@@ -18712,7 +19071,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ซาวน่า",
@@ -18907,7 +19266,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -19375,7 +19734,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -19488,7 +19847,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ที่จอดรถ",
@@ -19615,7 +19974,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         },
@@ -20117,7 +20476,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -20227,7 +20586,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ซาวน่า",
@@ -20960,7 +21319,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ซาวน่า",
@@ -21306,7 +21665,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ที่จอดรถ",
@@ -21680,7 +22039,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ซาวน่า",
@@ -21806,7 +22165,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         },
@@ -22221,7 +22580,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -22348,7 +22707,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -22517,7 +22876,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -22736,7 +23095,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -22859,7 +23218,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -23350,7 +23709,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ที่จอดรถ",
@@ -23741,7 +24100,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ซาวน่า",
@@ -23835,7 +24194,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -24190,7 +24549,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -24309,7 +24668,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -24598,7 +24957,7 @@
           "items": [
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         },
@@ -24714,7 +25073,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -25283,7 +25642,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ซาวน่า",
@@ -25466,7 +25825,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -27234,7 +27593,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ที่จอดรถ",
@@ -27364,7 +27723,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ซาวน่า",
@@ -27700,7 +28059,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -27954,7 +28313,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ซาวน่า",
@@ -28191,7 +28550,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -28408,7 +28767,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ซาวน่า",
@@ -28995,7 +29354,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ที่จอดรถ",
@@ -29117,7 +29476,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ซาวน่า",
@@ -29393,7 +29752,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -29535,7 +29894,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -29836,7 +30195,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         },
@@ -29964,7 +30323,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -30118,7 +30477,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         },
@@ -30250,7 +30609,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -30387,7 +30746,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -30503,7 +30862,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -30646,7 +31005,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -30883,7 +31242,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -31220,7 +31579,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ซาวน่า",
@@ -31440,7 +31799,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ซาวน่า",
@@ -31551,7 +31910,7 @@
           "items": [
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -31757,7 +32116,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -31895,7 +32254,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -32019,7 +32378,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         },
@@ -32221,7 +32580,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -32340,7 +32699,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -32549,7 +32908,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ที่จอดรถ",
@@ -32676,7 +33035,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -32808,7 +33167,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -32917,7 +33276,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -35622,7 +35981,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ซาวน่า",
@@ -35836,7 +36195,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -35952,7 +36311,7 @@
           "items": [
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ที่จอดรถ",
@@ -36078,7 +36437,7 @@
           "items": [
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ซาวน่า",
@@ -36329,7 +36688,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -36868,7 +37227,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ที่จอดรถ",
@@ -37002,7 +37361,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -37125,7 +37484,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -37367,7 +37726,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -37690,7 +38049,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ที่จอดรถ",
@@ -38104,11 +38463,11 @@
         "th": "1 ปี",
         "en": "1 year"
       },
-      "availability": "available_from",
-      "available_from": "2027-01-01",
+      "availability": "available_now",
+      "available_from": null,
       "status": {
-        "th": "เข้าอยู่ได้ 1 ม.ค. 2027",
-        "en": "Available from 1 Jan 2027"
+        "th": "ว่าง",
+        "en": "Available"
       },
       "move_in": {
         "th": "ว่าง 1 ม.ค. 2570",
@@ -38213,8 +38572,8 @@
       "availability": "available_from",
       "available_from": "2027-01-08",
       "status": {
-        "th": "เข้าอยู่ได้ 8 ม.ค. 2027",
-        "en": "Available from 8 Jan 2027"
+        "th": "เข้าอยู่ได้ 8 ม.ค.",
+        "en": "Available from 8 Jan"
       },
       "move_in": {
         "th": "ว่าง 8 ม.ค. 2570",
@@ -38383,7 +38742,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -38611,7 +38970,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -38673,8 +39032,8 @@
       "availability": "available_from",
       "available_from": "2027-01-05",
       "status": {
-        "th": "เข้าอยู่ได้ 5 ม.ค. 2027",
-        "en": "Available from 5 Jan 2027"
+        "th": "เข้าอยู่ได้ 5 ม.ค.",
+        "en": "Available from 5 Jan"
       },
       "move_in": {
         "th": "ว่าง 5 ม.ค. 2570",
@@ -38734,7 +39093,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -38846,7 +39205,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ซาวน่า",
@@ -38976,7 +39335,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -39042,8 +39401,8 @@
       "availability": "available_from",
       "available_from": "2027-01-15",
       "status": {
-        "th": "เข้าอยู่ได้ 15 ม.ค. 2027",
-        "en": "Available from 15 Jan 2027"
+        "th": "เข้าอยู่ได้ 15 ม.ค.",
+        "en": "Available from 15 Jan"
       },
       "move_in": {
         "th": "ว่าง 15 ม.ค. 2570",
@@ -39272,8 +39631,8 @@
       "availability": "available_from",
       "available_from": "2027-01-14",
       "status": {
-        "th": "เข้าอยู่ได้ 14 ม.ค. 2027",
-        "en": "Available from 14 Jan 2027"
+        "th": "เข้าอยู่ได้ 14 ม.ค.",
+        "en": "Available from 14 Jan"
       },
       "move_in": {
         "th": "ว่าง 14 ม.ค. 2570",
@@ -39572,7 +39931,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -39808,7 +40167,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         },
@@ -39945,7 +40304,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ซาวน่า",
@@ -40068,7 +40427,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -40183,7 +40542,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ที่จอดรถ",
@@ -40332,7 +40691,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         }
@@ -40455,7 +40814,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ที่จอดรถ",
@@ -40586,7 +40945,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ที่จอดรถ",
@@ -40737,7 +41096,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ซาวน่า",
@@ -41097,7 +41456,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             }
           ]
         },
@@ -41342,7 +41701,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -41593,7 +41952,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -41731,7 +42090,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ซาวน่า",
@@ -41871,7 +42230,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ซาวน่า",
@@ -42013,7 +42372,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "Co-working space",
@@ -42130,7 +42489,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "สวนดาดฟ้า",
@@ -42193,8 +42552,8 @@
       "availability": "available_from",
       "available_from": "2027-01-22",
       "status": {
-        "th": "เข้าอยู่ได้ 22 ม.ค. 2027",
-        "en": "Available from 22 Jan 2027"
+        "th": "เข้าอยู่ได้ 22 ม.ค.",
+        "en": "Available from 22 Jan"
       },
       "move_in": {
         "th": "ว่าง 22 ม.ค. 2570",
@@ -42266,7 +42625,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ซาวน่า",
@@ -42394,7 +42753,7 @@
             },
             {
               "th": "ฟิตเนส",
-              "en": "Fitness"
+              "en": "Fitness center"
             },
             {
               "th": "ที่จอดรถ",
@@ -42648,15 +43007,15 @@
         "en": "1 month"
       },
       "minimum_lease": null,
-      "availability": "available_from",
-      "available_from": "2027-01-10",
+      "availability": "available_now",
+      "available_from": null,
       "status": {
-        "th": "เข้าอยู่ได้ 10 ม.ค. 2027",
-        "en": "Available from 10 Jan 2027"
+        "th": "ว่าง",
+        "en": "Available"
       },
       "move_in": {
-        "th": "ว่าง 10 ม.ค. 2570",
-        "en": "Available 10 Jan 2027"
+        "th": "สอบถามวันเข้าอยู่",
+        "en": "Ask for move-in date"
       },
       "nearest_station": {
         "th": "BTS เอกมัย",
@@ -42667,8 +43026,8 @@
       "shuttle_to_station": false,
       "building_location": null,
       "summary": {
-        "th": "ห้อง 1 ห้องนอน ขนาด 63 ตร.ม. ที่ MODE Sukhumvit 61 ย่านเอกมัย เฟอร์นิเจอร์ครบ ว่างตั้งแต่ 10 ม.ค. 2570",
-        "en": "1-bedroom, 63 sq.m. at MODE Sukhumvit 61, Ekkamai. Fully furnished. Available from 10 Jan 2027."
+        "th": "ห้อง 1 ห้องนอน ขนาด 63 ตร.ม. ที่ MODE Sukhumvit 61 ย่านเอกมัย เฟอร์นิเจอร์ครบ",
+        "en": "1-bedroom, 63 sq.m. at MODE Sukhumvit 61, Ekkamai. Fully furnished."
       },
       "features": [
         {
@@ -42699,7 +43058,7 @@
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-450/11.webp",
         "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-450/12.webp"
       ],
-      "last_verified": "2026-12-31",
+      "last_verified": "2027-01-01",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/mode-sukhumvit-61/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
@@ -42989,6 +43348,831 @@
       ],
       "last_verified": "2026-12-31",
       "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/ramada-plaza-by-wyndham-bangkok-sukhumvit-48/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
+      "id": "MC-454",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-454/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-454/?lang=en",
+      "project": "Ceil By Sansiri",
+      "area": {
+        "th": "เอกมัย",
+        "en": "Ekkamai",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/"
+      },
+      "type": {
+        "th": "1 ห้องนอน",
+        "en": "1 bedroom"
+      },
+      "bedrooms": 1,
+      "size_sqm": 47,
+      "floor": {
+        "th": "ชั้น 8",
+        "en": "Floor 8"
+      },
+      "rent_thb_per_month": 28000,
+      "currency": "THB",
+      "deposit": {
+        "th": "2 เดือน",
+        "en": "2 months"
+      },
+      "advance_rent": {
+        "th": "1 เดือน",
+        "en": "1 month"
+      },
+      "minimum_lease": null,
+      "availability": "available_now",
+      "available_from": null,
+      "status": {
+        "th": "ว่าง",
+        "en": "Available"
+      },
+      "move_in": {
+        "th": "สอบถามวันเข้าอยู่",
+        "en": "Ask for move-in date"
+      },
+      "nearest_station": {
+        "th": "BTS ทองหล่อ",
+        "en": "BTS Thong Lo",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-thong-lo/"
+      },
+      "walk_minutes_to_station": 20,
+      "shuttle_to_station": false,
+      "building_location": {
+        "lat": 13.730557,
+        "lng": 100.587795,
+        "approximate": false,
+        "note": "Project building location, not a unit."
+      },
+      "summary": {
+        "th": "ห้อง 1 ห้องนอน ขนาด 47 ตร.ม. ที่ Ceil By Sansiri ย่านเอกมัย ห้องมุม วิวสระว่ายน้ำ เฟอร์นิเจอร์ครบ โซฟาตัวแอล",
+        "en": "1-bedroom, 47 sq.m. at Ceil By Sansiri, Ekkamai. Corner unit, Pool view, Fully furnished, L-shaped sofa."
+      },
+      "features": [
+        {
+          "group": {
+            "th": "ไฮไลต์ห้อง",
+            "en": "Room highlights"
+          },
+          "items": [
+            {
+              "th": "ห้องมุม",
+              "en": "Corner unit"
+            },
+            {
+              "th": "วิวสระว่ายน้ำ",
+              "en": "Pool view"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า",
+            "en": "Furniture & appliances"
+          },
+          "items": [
+            {
+              "th": "เฟอร์นิเจอร์ครบ",
+              "en": "Fully furnished"
+            },
+            {
+              "th": "โซฟาตัวแอล",
+              "en": "L-shaped sofa"
+            },
+            {
+              "th": "โต๊ะอาหาร",
+              "en": "Dining table"
+            },
+            {
+              "th": "ทีวี",
+              "en": "TV"
+            },
+            {
+              "th": "ตู้เย็น",
+              "en": "Refrigerator"
+            },
+            {
+              "th": "ไมโครเวฟ",
+              "en": "Microwave"
+            },
+            {
+              "th": "เครื่องซักผ้า",
+              "en": "Washing machine"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "ส่วนกลางโครงการ",
+            "en": "Building facilities"
+          },
+          "items": [
+            {
+              "th": "สระว่ายน้ำ",
+              "en": "Swimming pool"
+            },
+            {
+              "th": "ฟิตเนส",
+              "en": "Fitness center"
+            }
+          ]
+        }
+      ],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-454/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-454/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-454/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-454/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-454/5.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-454/6.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-454/7.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-454/8.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-454/9.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-454/10.webp"
+      ],
+      "last_verified": "2027-01-01",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/ceil-by-sansiri/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
+      "id": "MC-455",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-455/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-455/?lang=en",
+      "project": "Belle Grand Rama 9",
+      "area": {
+        "th": "พระราม 9",
+        "en": "Rama 9",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/rama-9/"
+      },
+      "type": {
+        "th": "1 ห้องนอน",
+        "en": "1 bedroom"
+      },
+      "bedrooms": 1,
+      "size_sqm": 43,
+      "floor": {
+        "th": "ชั้น 12A",
+        "en": "Floor 12A"
+      },
+      "rent_thb_per_month": 25000,
+      "currency": "THB",
+      "deposit": {
+        "th": "2 เดือน",
+        "en": "2 months"
+      },
+      "advance_rent": {
+        "th": "1 เดือน",
+        "en": "1 month"
+      },
+      "minimum_lease": null,
+      "availability": "available_now",
+      "available_from": null,
+      "status": {
+        "th": "ว่าง",
+        "en": "Available"
+      },
+      "move_in": {
+        "th": "สอบถามวันเข้าอยู่",
+        "en": "Ask for move-in date"
+      },
+      "nearest_station": {
+        "th": "MRT พระราม 9",
+        "en": "MRT Phra Ram 9",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/mrt-phra-ram-9/"
+      },
+      "walk_minutes_to_station": null,
+      "shuttle_to_station": false,
+      "building_location": null,
+      "summary": {
+        "th": "ห้อง 1 ห้องนอน ขนาด 43 ตร.ม. ที่ Belle Grand Rama 9 ย่านพระราม 9 มีระเบียง เฟอร์นิเจอร์ครบ โซฟา",
+        "en": "1-bedroom, 43 sq.m. at Belle Grand Rama 9, Rama 9. Balcony, Fully furnished, Sofa."
+      },
+      "features": [
+        {
+          "group": {
+            "th": "ไฮไลต์ห้อง",
+            "en": "Room highlights"
+          },
+          "items": [
+            {
+              "th": "มีระเบียง",
+              "en": "Balcony"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า",
+            "en": "Furniture & appliances"
+          },
+          "items": [
+            {
+              "th": "เฟอร์นิเจอร์ครบ",
+              "en": "Fully furnished"
+            },
+            {
+              "th": "โซฟา",
+              "en": "Sofa"
+            },
+            {
+              "th": "โต๊ะอาหาร",
+              "en": "Dining table"
+            },
+            {
+              "th": "ตู้เสื้อผ้าบิวท์อิน",
+              "en": "Built-in wardrobe"
+            },
+            {
+              "th": "ทีวี",
+              "en": "TV"
+            },
+            {
+              "th": "ตู้เย็น",
+              "en": "Refrigerator"
+            },
+            {
+              "th": "ไมโครเวฟ",
+              "en": "Microwave"
+            },
+            {
+              "th": "เครื่องซักผ้า",
+              "en": "Washing machine"
+            }
+          ]
+        }
+      ],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-455/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-455/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-455/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-455/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-455/5.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-455/6.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-455/7.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-455/8.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-455/9.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-455/10.webp"
+      ],
+      "last_verified": "2027-01-01",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/belle-grand-rama-9/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
+      "id": "MC-456",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-456/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-456/?lang=en",
+      "project": "One9Five Asoke-Rama 9",
+      "area": {
+        "th": "พระราม 9",
+        "en": "Rama 9",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/rama-9/"
+      },
+      "type": {
+        "th": "3 ห้องนอน",
+        "en": "3 bedrooms"
+      },
+      "bedrooms": 3,
+      "size_sqm": 110,
+      "floor": {
+        "th": "ชั้น 7",
+        "en": "Floor 7"
+      },
+      "rent_thb_per_month": 89000,
+      "currency": "THB",
+      "deposit": {
+        "th": "2 เดือน",
+        "en": "2 months"
+      },
+      "advance_rent": {
+        "th": "1 เดือน",
+        "en": "1 month"
+      },
+      "minimum_lease": null,
+      "availability": "available_now",
+      "available_from": null,
+      "status": {
+        "th": "ว่าง",
+        "en": "Available"
+      },
+      "move_in": {
+        "th": "พร้อมเข้าอยู่",
+        "en": "Ready to move in"
+      },
+      "nearest_station": {
+        "th": "MRT พระราม 9",
+        "en": "MRT Phra Ram 9",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/mrt-phra-ram-9/"
+      },
+      "walk_minutes_to_station": 5,
+      "shuttle_to_station": false,
+      "building_location": {
+        "lat": 13.757425,
+        "lng": 100.568316,
+        "approximate": false,
+        "note": "Project building location, not a unit."
+      },
+      "summary": {
+        "th": "ห้อง 3 ห้องนอน ขนาด 110 ตร.ม. ที่ One9Five Asoke-Rama 9 ย่านพระราม 9 ห้องดูเพล็กซ์ 2 ชั้น ห้องนั่งเล่นเพดานสูง เฟอร์นิเจอร์ครบ ทีวี พร้อมเข้าอยู่",
+        "en": "3-bedroom, 110 sq.m. at One9Five Asoke-Rama 9, Rama 9. 2-storey duplex, High-ceiling living room, Fully furnished, TV. Ready to move in."
+      },
+      "features": [
+        {
+          "group": {
+            "th": "ไฮไลต์ห้อง",
+            "en": "Room highlights"
+          },
+          "items": [
+            {
+              "th": "ห้องดูเพล็กซ์ 2 ชั้น",
+              "en": "2-storey duplex"
+            },
+            {
+              "th": "ห้องนั่งเล่นเพดานสูง",
+              "en": "High-ceiling living room"
+            },
+            {
+              "th": "พร้อมเข้าอยู่",
+              "en": "Ready to move in"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า",
+            "en": "Furniture & appliances"
+          },
+          "items": [
+            {
+              "th": "เฟอร์นิเจอร์ครบ",
+              "en": "Fully furnished"
+            },
+            {
+              "th": "ทีวี",
+              "en": "TV"
+            },
+            {
+              "th": "ตู้เย็น",
+              "en": "Refrigerator"
+            },
+            {
+              "th": "เครื่องซักผ้า",
+              "en": "Washing machine"
+            },
+            {
+              "th": "เครื่องอบผ้า",
+              "en": "Dryer"
+            }
+          ]
+        }
+      ],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-456/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-456/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-456/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-456/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-456/5.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-456/6.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-456/7.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-456/8.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-456/9.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-456/10.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-456/11.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-456/12.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-456/13.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-456/14.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-456/15.webp"
+      ],
+      "last_verified": "2027-01-01",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/one9five-asoke-rama-9/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
+      "id": "MC-457",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-457/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-457/?lang=en",
+      "project": "Noble Form Thonglor",
+      "area": {
+        "th": "ทองหล่อ",
+        "en": "Thonglor",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/thonglor/"
+      },
+      "type": {
+        "th": "1 ห้องนอน (ดูเพล็กซ์)",
+        "en": "1-bedroom duplex"
+      },
+      "bedrooms": 1,
+      "size_sqm": 48,
+      "floor": {
+        "th": "ชั้น 43",
+        "en": "Floor 43"
+      },
+      "rent_thb_per_month": 58000,
+      "currency": "THB",
+      "deposit": {
+        "th": "2 เดือน",
+        "en": "2 months"
+      },
+      "advance_rent": {
+        "th": "1 เดือน",
+        "en": "1 month"
+      },
+      "minimum_lease": null,
+      "availability": "available_now",
+      "available_from": null,
+      "status": {
+        "th": "ว่าง",
+        "en": "Available"
+      },
+      "move_in": {
+        "th": "พร้อมเข้าอยู่",
+        "en": "Ready to move in"
+      },
+      "nearest_station": {
+        "th": "BTS ทองหล่อ",
+        "en": "BTS Thong Lo",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-thong-lo/"
+      },
+      "walk_minutes_to_station": null,
+      "shuttle_to_station": false,
+      "building_location": null,
+      "summary": {
+        "th": "ห้อง 1 ห้องนอน (ดูเพล็กซ์) ขนาด 48 ตร.ม. ที่ Noble Form Thonglor ย่านทองหล่อ ห้องดูเพล็กซ์เพดานสูง 4.85 ม. ห้องใหม่ไม่เคยมีผู้พักอาศัย วิวเมืองพาโนรามา เฟอร์นิเจอร์ครบ ทีวี พร้อมเข้าอยู่",
+        "en": "1-bedroom duplex, 48 sq.m. at Noble Form Thonglor, Thonglor. Duplex 4.85m high ceiling, Brand new unit, Panoramic city view, Fully furnished, TV. Ready to move in."
+      },
+      "features": [
+        {
+          "group": {
+            "th": "ไฮไลต์ห้อง",
+            "en": "Room highlights"
+          },
+          "items": [
+            {
+              "th": "ห้องดูเพล็กซ์เพดานสูง 4.85 ม.",
+              "en": "Duplex 4.85m high ceiling"
+            },
+            {
+              "th": "ห้องใหม่ไม่เคยมีผู้พักอาศัย",
+              "en": "Brand new unit"
+            },
+            {
+              "th": "วิวเมืองพาโนรามา",
+              "en": "Panoramic city view"
+            },
+            {
+              "th": "พร้อมเข้าอยู่",
+              "en": "Ready to move in"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า",
+            "en": "Furniture & appliances"
+          },
+          "items": [
+            {
+              "th": "เฟอร์นิเจอร์ครบ",
+              "en": "Fully furnished"
+            },
+            {
+              "th": "ทีวี",
+              "en": "TV"
+            },
+            {
+              "th": "โต๊ะอาหาร",
+              "en": "Dining table"
+            },
+            {
+              "th": "เครื่องปรับอากาศ",
+              "en": "Air conditioning"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "ส่วนกลางโครงการ",
+            "en": "Building facilities"
+          },
+          "items": [
+            {
+              "th": "สระว่ายน้ำ",
+              "en": "Swimming pool"
+            }
+          ]
+        }
+      ],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-457/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-457/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-457/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-457/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-457/5.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-457/6.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-457/7.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-457/8.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-457/9.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-457/10.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-457/11.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-457/12.webp"
+      ],
+      "last_verified": "2027-01-01",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/noble-form-thonglor/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
+      "id": "MC-458",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-458/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-458/?lang=en",
+      "project": "MARU Ekkamai 2",
+      "area": {
+        "th": "เอกมัย",
+        "en": "Ekkamai",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/"
+      },
+      "type": {
+        "th": "1 ห้องนอน",
+        "en": "1 bedroom"
+      },
+      "bedrooms": 1,
+      "size_sqm": 29,
+      "floor": {
+        "th": "ชั้น 24",
+        "en": "Floor 24"
+      },
+      "rent_thb_per_month": 25000,
+      "currency": "THB",
+      "deposit": {
+        "th": "2 เดือน",
+        "en": "2 months"
+      },
+      "advance_rent": {
+        "th": "1 เดือน",
+        "en": "1 month"
+      },
+      "minimum_lease": null,
+      "availability": "available_now",
+      "available_from": null,
+      "status": {
+        "th": "ว่าง",
+        "en": "Available"
+      },
+      "move_in": {
+        "th": "สอบถามวันเข้าอยู่",
+        "en": "Ask for move-in date"
+      },
+      "nearest_station": {
+        "th": "BTS เอกมัย",
+        "en": "BTS Ekkamai",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-ekkamai/"
+      },
+      "walk_minutes_to_station": null,
+      "shuttle_to_station": false,
+      "building_location": null,
+      "summary": {
+        "th": "ห้อง 1 ห้องนอน ขนาด 29 ตร.ม. ที่ MARU Ekkamai 2 ย่านเอกมัย ห้องใหม่พร้อมเข้าอยู่ วิวถนนเอกมัย เฟอร์นิเจอร์ครบ เตียงนอน",
+        "en": "1-bedroom, 29 sq.m. at MARU Ekkamai 2, Ekkamai. New unit ready to move in, Ekkamai Road view, Fully furnished, Bed."
+      },
+      "features": [
+        {
+          "group": {
+            "th": "ไฮไลต์ห้อง",
+            "en": "Room highlights"
+          },
+          "items": [
+            {
+              "th": "ห้องใหม่พร้อมเข้าอยู่",
+              "en": "New unit ready to move in"
+            },
+            {
+              "th": "วิวถนนเอกมัย",
+              "en": "Ekkamai Road view"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า",
+            "en": "Furniture & appliances"
+          },
+          "items": [
+            {
+              "th": "เฟอร์นิเจอร์ครบ",
+              "en": "Fully furnished"
+            },
+            {
+              "th": "เตียงนอน",
+              "en": "Bed"
+            },
+            {
+              "th": "ตู้เสื้อผ้า",
+              "en": "Wardrobe"
+            },
+            {
+              "th": "โต๊ะอาหาร",
+              "en": "Dining table"
+            },
+            {
+              "th": "ครัวขนาดเล็ก",
+              "en": "Kitchenette"
+            },
+            {
+              "th": "ทีวี",
+              "en": "TV"
+            },
+            {
+              "th": "ตู้เย็น",
+              "en": "Refrigerator"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "ส่วนกลางโครงการ",
+            "en": "Building facilities"
+          },
+          "items": [
+            {
+              "th": "สระว่ายน้ำ",
+              "en": "Swimming pool"
+            },
+            {
+              "th": "Co-working space",
+              "en": "Co-working space"
+            },
+            {
+              "th": "เลานจ์ส่วนกลาง",
+              "en": "Sky lounge"
+            }
+          ]
+        }
+      ],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-458/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-458/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-458/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-458/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-458/5.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-458/6.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-458/7.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-458/8.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-458/9.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-458/10.webp"
+      ],
+      "last_verified": "2027-01-01",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/maru-ekkamai-2/",
+      "contact": {
+        "line": "https://line.me/R/ti/p/%40576yhgtz",
+        "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"
+      }
+    },
+    {
+      "id": "MC-459",
+      "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-459/",
+      "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-459/?lang=en",
+      "project": "Knightsbridge Prime Onnut",
+      "area": {
+        "th": "อ่อนนุช",
+        "en": "On Nut",
+        "url": "https://banditkmc23-ai.github.io/movecondo/areas/on-nut/"
+      },
+      "type": {
+        "th": "1 ห้องนอน",
+        "en": "1 bedroom"
+      },
+      "bedrooms": 1,
+      "size_sqm": 27,
+      "floor": {
+        "th": "ชั้น 33",
+        "en": "Floor 33"
+      },
+      "rent_thb_per_month": 18000,
+      "currency": "THB",
+      "deposit": {
+        "th": "2 เดือน",
+        "en": "2 months"
+      },
+      "advance_rent": {
+        "th": "1 เดือน",
+        "en": "1 month"
+      },
+      "minimum_lease": null,
+      "availability": "available_now",
+      "available_from": null,
+      "status": {
+        "th": "ว่าง",
+        "en": "Available"
+      },
+      "move_in": {
+        "th": "สอบถามวันเข้าอยู่",
+        "en": "Ask for move-in date"
+      },
+      "nearest_station": {
+        "th": "BTS อ่อนนุช",
+        "en": "BTS On Nut",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-on-nut/"
+      },
+      "walk_minutes_to_station": null,
+      "shuttle_to_station": false,
+      "building_location": null,
+      "summary": {
+        "th": "ห้อง 1 ห้องนอน ขนาด 27 ตร.ม. ที่ Knightsbridge Prime Onnut ย่านอ่อนนุช พื้นที่นอนกั้นด้วยกระจก วิวเมือง เฟอร์นิเจอร์บิวท์อินครบ ทีวี",
+        "en": "1-bedroom, 27 sq.m. at Knightsbridge Prime Onnut, On Nut. Glass-partitioned bedroom, City view, Built-in furniture, TV."
+      },
+      "features": [
+        {
+          "group": {
+            "th": "ไฮไลต์ห้อง",
+            "en": "Room highlights"
+          },
+          "items": [
+            {
+              "th": "พื้นที่นอนกั้นด้วยกระจก",
+              "en": "Glass-partitioned bedroom"
+            },
+            {
+              "th": "วิวเมือง",
+              "en": "City view"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า",
+            "en": "Furniture & appliances"
+          },
+          "items": [
+            {
+              "th": "เฟอร์นิเจอร์บิวท์อินครบ",
+              "en": "Built-in furniture"
+            },
+            {
+              "th": "ทีวี",
+              "en": "TV"
+            },
+            {
+              "th": "ตู้เย็น",
+              "en": "Refrigerator"
+            },
+            {
+              "th": "ไมโครเวฟ",
+              "en": "Microwave"
+            },
+            {
+              "th": "เครื่องซักผ้า",
+              "en": "Washing machine"
+            },
+            {
+              "th": "เครื่องปรับอากาศ",
+              "en": "Air conditioning"
+            }
+          ]
+        },
+        {
+          "group": {
+            "th": "ส่วนกลางโครงการ",
+            "en": "Building facilities"
+          },
+          "items": [
+            {
+              "th": "ฟิตเนส",
+              "en": "Fitness center"
+            }
+          ]
+        }
+      ],
+      "petsAllowed": false,
+      "images": [
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-459/1.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-459/2.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-459/3.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-459/4.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-459/5.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-459/6.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-459/7.webp",
+        "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-459/8.webp"
+      ],
+      "last_verified": "2027-01-01",
+      "project_url": "https://banditkmc23-ai.github.io/movecondo/condo/knightsbridge-prime-onnut/",
       "contact": {
         "line": "https://line.me/R/ti/p/%40576yhgtz",
         "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T01:29:55+07:00",
+  "updated": "2027-01-01T02:26:46+07:00",
   "rooms": [
     {
       "id": "MC-004",
@@ -12,8 +12,9 @@
       "id": "MC-007",
       "slug": "mc-007",
       "kind": "rented",
-      "restored": false,
-      "markedAt": "2026-11-19T10:36:40+07:00"
+      "restored": true,
+      "markedAt": "2026-11-19T10:36:40+07:00",
+      "restoredAt": "2027-01-01T02:26:46+07:00"
     },
     {
       "id": "MC-008",
@@ -41,8 +42,9 @@
       "id": "MC-011",
       "slug": "mc-011",
       "kind": "rented",
-      "restored": false,
-      "markedAt": "2026-11-22T01:25:30+07:00"
+      "restored": true,
+      "markedAt": "2026-11-22T01:25:30+07:00",
+      "restoredAt": "2027-01-01T02:26:46+07:00"
     },
     {
       "id": "MC-015",

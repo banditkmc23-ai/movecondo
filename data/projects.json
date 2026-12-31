@@ -105,11 +105,12 @@
    "areaSlug": "on-nut",
    "station": "BTS อ่อนนุช",
    "walk": 14,
-   "count": 14,
+   "count": 15,
    "soon": 0,
-   "priceMin": 20000,
+   "priceMin": 19000,
    "priceMax": 55000,
    "rooms": [
+    "MC-007",
     "MC-327",
     "MC-381",
     "MC-036",
@@ -126,6 +127,25 @@
     "MC-403"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/kawa-haus/"
+  },
+  {
+   "name": "Mori Haus",
+   "slug": "mori-haus",
+   "area": "อ่อนนุช",
+   "areaSlug": "on-nut",
+   "station": "BTS อ่อนนุช",
+   "walk": 14,
+   "count": 4,
+   "soon": 0,
+   "priceMin": 24000,
+   "priceMax": 28000,
+   "rooms": [
+    "MC-153",
+    "MC-366",
+    "MC-011",
+    "MC-318"
+   ],
+   "url": "https://banditkmc23-ai.github.io/movecondo/condo/mori-haus/"
   },
   {
    "name": "Nia By Sansiri",
@@ -814,7 +834,7 @@
    "areaSlug": "thonglor",
    "station": "BTS ทองหล่อ",
    "walk": null,
-   "count": 7,
+   "count": 8,
    "soon": 0,
    "priceMin": 33000,
    "priceMax": 70000,
@@ -825,6 +845,7 @@
     "MC-083",
     "MC-350",
     "MC-429",
+    "MC-457",
     "MC-287"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/noble-form-thonglor/"
@@ -887,13 +908,14 @@
    "areaSlug": "ekkamai",
    "station": "BTS ทองหล่อ",
    "walk": 20,
-   "count": 3,
+   "count": 4,
    "soon": 0,
    "priceMin": 23000,
    "priceMax": 32000,
    "rooms": [
     "MC-078",
     "MC-117",
+    "MC-454",
     "MC-118"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/ceil-by-sansiri/"
@@ -1612,24 +1634,6 @@
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/grand-park-view-asoke/"
   },
   {
-   "name": "Mori Haus",
-   "slug": "mori-haus",
-   "area": "อ่อนนุช",
-   "areaSlug": "on-nut",
-   "station": "BTS อ่อนนุช",
-   "walk": 18,
-   "count": 3,
-   "soon": 0,
-   "priceMin": 24000,
-   "priceMax": 28000,
-   "rooms": [
-    "MC-153",
-    "MC-366",
-    "MC-318"
-   ],
-   "url": "https://banditkmc23-ai.github.io/movecondo/condo/mori-haus/"
-  },
-  {
    "name": "Rhythm Ekkamai",
    "slug": "rhythm-ekkamai",
    "area": "เอกมัย",
@@ -1703,13 +1707,14 @@
    "areaSlug": "rama-9",
    "station": "MRT พระราม 9",
    "walk": 5,
-   "count": 2,
+   "count": 3,
    "soon": 0,
    "priceMin": 23000,
-   "priceMax": 56000,
+   "priceMax": 89000,
    "rooms": [
     "MC-395",
-    "MC-166"
+    "MC-166",
+    "MC-456"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/one9five-asoke-rama-9/"
   },
@@ -2707,6 +2712,22 @@
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/valles-haus/"
   },
   {
+   "name": "MODE Sukhumvit 61",
+   "slug": "mode-sukhumvit-61",
+   "area": "เอกมัย",
+   "areaSlug": "ekkamai",
+   "station": "BTS เอกมัย",
+   "walk": null,
+   "count": 1,
+   "soon": 0,
+   "priceMin": 45000,
+   "priceMax": 45000,
+   "rooms": [
+    "MC-450"
+   ],
+   "url": "https://banditkmc23-ai.github.io/movecondo/condo/mode-sukhumvit-61/"
+  },
+  {
    "name": "Ramada Plaza by Wyndham Bangkok Sukhumvit 48",
    "slug": "ramada-plaza-by-wyndham-bangkok-sukhumvit-48",
    "area": "อ่อนนุช",
@@ -2723,6 +2744,54 @@
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/ramada-plaza-by-wyndham-bangkok-sukhumvit-48/"
   },
   {
+   "name": "Belle Grand Rama 9",
+   "slug": "belle-grand-rama-9",
+   "area": "พระราม 9",
+   "areaSlug": "rama-9",
+   "station": "MRT พระราม 9",
+   "walk": null,
+   "count": 1,
+   "soon": 0,
+   "priceMin": 25000,
+   "priceMax": 25000,
+   "rooms": [
+    "MC-455"
+   ],
+   "url": "https://banditkmc23-ai.github.io/movecondo/condo/belle-grand-rama-9/"
+  },
+  {
+   "name": "MARU Ekkamai 2",
+   "slug": "maru-ekkamai-2",
+   "area": "เอกมัย",
+   "areaSlug": "ekkamai",
+   "station": "BTS เอกมัย",
+   "walk": null,
+   "count": 1,
+   "soon": 0,
+   "priceMin": 25000,
+   "priceMax": 25000,
+   "rooms": [
+    "MC-458"
+   ],
+   "url": "https://banditkmc23-ai.github.io/movecondo/condo/maru-ekkamai-2/"
+  },
+  {
+   "name": "Knightsbridge Prime Onnut",
+   "slug": "knightsbridge-prime-onnut",
+   "area": "อ่อนนุช",
+   "areaSlug": "on-nut",
+   "station": "BTS อ่อนนุช",
+   "walk": null,
+   "count": 1,
+   "soon": 0,
+   "priceMin": 18000,
+   "priceMax": 18000,
+   "rooms": [
+    "MC-459"
+   ],
+   "url": "https://banditkmc23-ai.github.io/movecondo/condo/knightsbridge-prime-onnut/"
+  },
+  {
    "name": "The Address Sukhumvit 42",
    "slug": "the-address-sukhumvit-42",
    "area": "เอกมัย",
@@ -2737,22 +2806,6 @@
     "MC-412"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/the-address-sukhumvit-42/"
-  },
-  {
-   "name": "MODE Sukhumvit 61",
-   "slug": "mode-sukhumvit-61",
-   "area": "เอกมัย",
-   "areaSlug": "ekkamai",
-   "station": "BTS เอกมัย",
-   "walk": null,
-   "count": 1,
-   "soon": 1,
-   "priceMin": 45000,
-   "priceMax": 45000,
-   "rooms": [
-    "MC-450"
-   ],
-   "url": "https://banditkmc23-ai.github.io/movecondo/condo/mode-sukhumvit-61/"
   },
   {
    "name": "Artemis Sukhumvit 77",

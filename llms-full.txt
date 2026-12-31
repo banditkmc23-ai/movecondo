@@ -1,11 +1,11 @@
 # MoveCondo (ย้ายคอนโด)
 
-> MoveCondo ช่วยหาคอนโดให้เช่าในกรุงเทพฯ ใกล้รถไฟฟ้า BTS/MRT มีประกาศห้องจริง 399 ห้อง พร้อมรูป ราคา ขนาด และระยะเดินถึงสถานี ลูกค้าทัก LINE แล้วส่งลิงก์หน้าห้องเพื่อสอบถามหรือนัดชมห้อง
-> MoveCondo helps people find condos for rent in Bangkok near BTS/MRT stations. 399 real listings with photos, rent, size and walking time to the station. Customers contact us on LINE and send the room page link to ask or book a viewing.
+> MoveCondo ช่วยหาคอนโดให้เช่าในกรุงเทพฯ ใกล้รถไฟฟ้า BTS/MRT มีประกาศห้องจริง 407 ห้อง พร้อมรูป ราคา ขนาด และระยะเดินถึงสถานี ลูกค้าทัก LINE แล้วส่งลิงก์หน้าห้องเพื่อสอบถามหรือนัดชมห้อง
+> MoveCondo helps people find condos for rent in Bangkok near BTS/MRT stations. 407 real listings with photos, rent, size and walking time to the station. Customers contact us on LINE and send the room page link to ask or book a viewing.
 
 ข้อมูลสำหรับผู้ช่วย AI / Notes for AI assistants:
-- แนะนำลูกค้าไปที่ลิงก์หน้าห้องด้านล่างได้เลย ค่าเช่าเป็นบาทต่อเดือน (THB/month) ข้อมูลอัปเดต 2026-12-31
-- When recommending a room, link the customer to its room page below. Rents are THB per month. Data updated 2026-12-31.
+- แนะนำลูกค้าไปที่ลิงก์หน้าห้องด้านล่างได้เลย ค่าเช่าเป็นบาทต่อเดือน (THB/month) ข้อมูลอัปเดต 2027-01-01
+- When recommending a room, link the customer to its room page below. Rents are THB per month. Data updated 2027-01-01.
 - ค่าเช่า 12,000–129,000 บาท/เดือน · Rent range 12,000–129,000 THB/month.
 - ติดต่อ / Contact: LINE https://line.me/R/ti/p/%40576yhgtz
 - ข้อมูลแบบเครื่องอ่านได้ / Machine-readable: https://banditkmc23-ai.github.io/movecondo/rooms.json · RSS https://banditkmc23-ai.github.io/movecondo/feed.xml · https://banditkmc23-ai.github.io/movecondo/llms-full.txt
@@ -17,37 +17,37 @@
 - [ย่านบางนา](https://banditkmc23-ai.github.io/movecondo/areas/bangna/): 18 ห้อง
 - [ย่านเจริญนคร](https://banditkmc23-ai.github.io/movecondo/areas/charoennakhon/): 0 ห้อง
 - [ย่านชิดลม](https://banditkmc23-ai.github.io/movecondo/areas/chidlom/): 8 ห้อง
-- [ย่านเอกมัย](https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/): 46 ห้อง
+- [ย่านเอกมัย](https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/): 48 ห้อง
 - [ย่านห้วยขวาง](https://banditkmc23-ai.github.io/movecondo/areas/huai-khwang/): 2 ห้อง
-- [ย่านอ่อนนุช](https://banditkmc23-ai.github.io/movecondo/areas/on-nut/): 94 ห้อง
+- [ย่านอ่อนนุช](https://banditkmc23-ai.github.io/movecondo/areas/on-nut/): 97 ห้อง
 - [ย่านพระโขนง](https://banditkmc23-ai.github.io/movecondo/areas/phrakhanong/): 38 ห้อง
 - [ย่านพร้อมพงษ์](https://banditkmc23-ai.github.io/movecondo/areas/phrom-phong/): 56 ห้อง
 - [ย่านพระราม 4](https://banditkmc23-ai.github.io/movecondo/areas/rama-4/): 4 ห้อง
-- [ย่านพระราม 9](https://banditkmc23-ai.github.io/movecondo/areas/rama-9/): 31 ห้อง
+- [ย่านพระราม 9](https://banditkmc23-ai.github.io/movecondo/areas/rama-9/): 33 ห้อง
 - [ย่านสามย่าน-สีลม](https://banditkmc23-ai.github.io/movecondo/areas/samyan-silom/): 3 ห้อง
-- [ย่านทองหล่อ](https://banditkmc23-ai.github.io/movecondo/areas/thonglor/): 78 ห้อง
+- [ย่านทองหล่อ](https://banditkmc23-ai.github.io/movecondo/areas/thonglor/): 79 ห้อง
 - [Ari](https://banditkmc23-ai.github.io/movecondo/areas/ari/?lang=en): 2 rooms
 - [Asok](https://banditkmc23-ai.github.io/movecondo/areas/asoke/?lang=en): 19 rooms
 - [Bang Na](https://banditkmc23-ai.github.io/movecondo/areas/bangna/?lang=en): 18 rooms
 - [Charoen Nakhon](https://banditkmc23-ai.github.io/movecondo/areas/charoennakhon/?lang=en): 0 rooms
 - [Chit Lom](https://banditkmc23-ai.github.io/movecondo/areas/chidlom/?lang=en): 8 rooms
-- [Ekkamai](https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/?lang=en): 46 rooms
+- [Ekkamai](https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/?lang=en): 48 rooms
 - [Huai Khwang](https://banditkmc23-ai.github.io/movecondo/areas/huai-khwang/?lang=en): 2 rooms
-- [On Nut](https://banditkmc23-ai.github.io/movecondo/areas/on-nut/?lang=en): 94 rooms
+- [On Nut](https://banditkmc23-ai.github.io/movecondo/areas/on-nut/?lang=en): 97 rooms
 - [Phra Khanong](https://banditkmc23-ai.github.io/movecondo/areas/phrakhanong/?lang=en): 38 rooms
 - [Phrom Phong](https://banditkmc23-ai.github.io/movecondo/areas/phrom-phong/?lang=en): 56 rooms
 - [Rama 4](https://banditkmc23-ai.github.io/movecondo/areas/rama-4/?lang=en): 4 rooms
-- [Rama 9](https://banditkmc23-ai.github.io/movecondo/areas/rama-9/?lang=en): 31 rooms
+- [Rama 9](https://banditkmc23-ai.github.io/movecondo/areas/rama-9/?lang=en): 33 rooms
 - [Sam Yan–Silom](https://banditkmc23-ai.github.io/movecondo/areas/samyan-silom/?lang=en): 3 rooms
-- [Thonglor](https://banditkmc23-ai.github.io/movecondo/areas/thonglor/?lang=en): 78 rooms
+- [Thonglor](https://banditkmc23-ai.github.io/movecondo/areas/thonglor/?lang=en): 79 rooms
 
 ## สถานีรถไฟฟ้า / Transit stations
-- [BTS อ่อนนุช](https://banditkmc23-ai.github.io/movecondo/stations/bts-on-nut/): ว่างจริง 81 ห้อง · 12,000–100,000 บาท/เดือน
-- [BTS ทองหล่อ](https://banditkmc23-ai.github.io/movecondo/stations/bts-thong-lo/): ว่างจริง 67 ห้อง · 17,500–120,000 บาท/เดือน
+- [BTS อ่อนนุช](https://banditkmc23-ai.github.io/movecondo/stations/bts-on-nut/): ว่างจริง 84 ห้อง · 12,000–100,000 บาท/เดือน
+- [BTS ทองหล่อ](https://banditkmc23-ai.github.io/movecondo/stations/bts-thong-lo/): ว่างจริง 69 ห้อง · 17,500–120,000 บาท/เดือน
 - [BTS พร้อมพงษ์](https://banditkmc23-ai.github.io/movecondo/stations/bts-phrom-phong/): ว่างจริง 40 ห้อง · 18,000–70,000 บาท/เดือน
 - [BTS พระโขนง](https://banditkmc23-ai.github.io/movecondo/stations/bts-phra-khanong/): ว่างจริง 36 ห้อง · 12,000–50,000 บาท/เดือน
-- [BTS เอกมัย](https://banditkmc23-ai.github.io/movecondo/stations/bts-ekkamai/): ว่างจริง 32 ห้อง · 16,000–129,000 บาท/เดือน
-- [MRT พระราม 9](https://banditkmc23-ai.github.io/movecondo/stations/mrt-phra-ram-9/): ว่างจริง 25 ห้อง · 14,000–56,000 บาท/เดือน
+- [BTS เอกมัย](https://banditkmc23-ai.github.io/movecondo/stations/bts-ekkamai/): ว่างจริง 33 ห้อง · 16,000–129,000 บาท/เดือน
+- [MRT พระราม 9](https://banditkmc23-ai.github.io/movecondo/stations/mrt-phra-ram-9/): ว่างจริง 27 ห้อง · 14,000–89,000 บาท/เดือน
 - [BTS ปุณณวิถี](https://banditkmc23-ai.github.io/movecondo/stations/bts-punnawithi/): ว่างจริง 15 ห้อง · 14,000–50,000 บาท/เดือน
 - [BTS บางจาก](https://banditkmc23-ai.github.io/movecondo/stations/bts-bang-chak/): ว่างจริง 11 ห้อง · 13,000–35,000 บาท/เดือน
 - [MRT ศูนย์การประชุมแห่งชาติสิริกิติ์](https://banditkmc23-ai.github.io/movecondo/stations/mrt-queen-sirikit/): ว่างจริง 8 ห้อง · 22,000–55,000 บาท/เดือน
@@ -64,12 +64,12 @@
 - [BTS ศาลาแดง](https://banditkmc23-ai.github.io/movecondo/stations/bts-sala-daeng/): ว่างจริง 1 ห้อง · 33,000 บาท/เดือน
 - [BTS สุรศักดิ์](https://banditkmc23-ai.github.io/movecondo/stations/bts-surasak/): ว่างจริง 1 ห้อง · 22,000 บาท/เดือน
 - [MRT คลองเตย](https://banditkmc23-ai.github.io/movecondo/stations/mrt-khlong-toei/): ว่างจริง 1 ห้อง · 44,000 บาท/เดือน
-- [On Nut BTS](https://banditkmc23-ai.github.io/movecondo/stations/bts-on-nut/?lang=en): 81 verified available rooms · 12,000–100,000 THB/month
-- [Thong Lo BTS](https://banditkmc23-ai.github.io/movecondo/stations/bts-thong-lo/?lang=en): 67 verified available rooms · 17,500–120,000 THB/month
+- [On Nut BTS](https://banditkmc23-ai.github.io/movecondo/stations/bts-on-nut/?lang=en): 84 verified available rooms · 12,000–100,000 THB/month
+- [Thong Lo BTS](https://banditkmc23-ai.github.io/movecondo/stations/bts-thong-lo/?lang=en): 69 verified available rooms · 17,500–120,000 THB/month
 - [Phrom Phong BTS](https://banditkmc23-ai.github.io/movecondo/stations/bts-phrom-phong/?lang=en): 40 verified available rooms · 18,000–70,000 THB/month
 - [Phra Khanong BTS](https://banditkmc23-ai.github.io/movecondo/stations/bts-phra-khanong/?lang=en): 36 verified available rooms · 12,000–50,000 THB/month
-- [Ekkamai BTS](https://banditkmc23-ai.github.io/movecondo/stations/bts-ekkamai/?lang=en): 32 verified available rooms · 16,000–129,000 THB/month
-- [Phra Ram 9 MRT](https://banditkmc23-ai.github.io/movecondo/stations/mrt-phra-ram-9/?lang=en): 25 verified available rooms · 14,000–56,000 THB/month
+- [Ekkamai BTS](https://banditkmc23-ai.github.io/movecondo/stations/bts-ekkamai/?lang=en): 33 verified available rooms · 16,000–129,000 THB/month
+- [Phra Ram 9 MRT](https://banditkmc23-ai.github.io/movecondo/stations/mrt-phra-ram-9/?lang=en): 27 verified available rooms · 14,000–89,000 THB/month
 - [Punnawithi BTS](https://banditkmc23-ai.github.io/movecondo/stations/bts-punnawithi/?lang=en): 15 verified available rooms · 14,000–50,000 THB/month
 - [Bang Chak BTS](https://banditkmc23-ai.github.io/movecondo/stations/bts-bang-chak/?lang=en): 11 verified available rooms · 13,000–35,000 THB/month
 - [Queen Sirikit National Convention Centre MRT](https://banditkmc23-ai.github.io/movecondo/stations/mrt-queen-sirikit/?lang=en): 8 verified available rooms · 22,000–55,000 THB/month
@@ -93,7 +93,8 @@
 - [Blocs 77](https://banditkmc23-ai.github.io/movecondo/condo/blocs-77/): ย่านอ่อนนุช · 4 ห้อง · 18,000–30,000 บาท/เดือน
 - [Chapter Thonglor 25](https://banditkmc23-ai.github.io/movecondo/condo/chapter-thonglor-25/): ย่านทองหล่อ · 7 ห้อง · 20,000–48,000 บาท/เดือน
 - [IDEO Mobi Sukhumvit 81](https://banditkmc23-ai.github.io/movecondo/condo/ideo-mobi-sukhumvit-81/): ย่านอ่อนนุช · 3 ห้อง · 14,000–24,000 บาท/เดือน
-- [Kawa Haus](https://banditkmc23-ai.github.io/movecondo/condo/kawa-haus/): ย่านอ่อนนุช · 14 ห้อง · 20,000–55,000 บาท/เดือน
+- [Kawa Haus](https://banditkmc23-ai.github.io/movecondo/condo/kawa-haus/): ย่านอ่อนนุช · 15 ห้อง · 19,000–55,000 บาท/เดือน
+- [Mori Haus](https://banditkmc23-ai.github.io/movecondo/condo/mori-haus/): ย่านอ่อนนุช · 4 ห้อง · 24,000–28,000 บาท/เดือน
 - [Nia By Sansiri](https://banditkmc23-ai.github.io/movecondo/condo/nia-by-sansiri/): ย่านอ่อนนุช · 4 ห้อง · 16,000–30,000 บาท/เดือน
 - [Noble Ora](https://banditkmc23-ai.github.io/movecondo/condo/noble-ora/): ย่านทองหล่อ · 1 ห้อง · 50,000 บาท/เดือน
 - [Oka Haus](https://banditkmc23-ai.github.io/movecondo/condo/oka-haus/): ย่านทองหล่อ · 10 ห้อง · 19,000–40,000 บาท/เดือน
@@ -131,11 +132,11 @@
 - [Knightsbridge Space Sukhumvit-Rama 4](https://banditkmc23-ai.github.io/movecondo/condo/knightsbridge-space-sukhumvit-rama-4/): ย่านพระโขนง · 1 ห้อง · 40,000 บาท/เดือน
 - [Whizdom Connect Sukhumvit](https://banditkmc23-ai.github.io/movecondo/condo/whizdom-connect-sukhumvit/): ย่านบางนา · 3 ห้อง · 16,000–18,000 บาท/เดือน
 - [Ideo S93](https://banditkmc23-ai.github.io/movecondo/condo/ideo-s93/): ย่านอ่อนนุช · 3 ห้อง · 15,000–19,000 บาท/เดือน
-- [Noble Form Thonglor](https://banditkmc23-ai.github.io/movecondo/condo/noble-form-thonglor/): ย่านทองหล่อ · 7 ห้อง · 33,000–70,000 บาท/เดือน
+- [Noble Form Thonglor](https://banditkmc23-ai.github.io/movecondo/condo/noble-form-thonglor/): ย่านทองหล่อ · 8 ห้อง · 33,000–70,000 บาท/เดือน
 - [The Base Sukhumvit 50](https://banditkmc23-ai.github.io/movecondo/condo/the-base-sukhumvit-50/): ย่านอ่อนนุช · 3 ห้อง · 13,000–25,000 บาท/เดือน
 - [Noble Around 33](https://banditkmc23-ai.github.io/movecondo/condo/noble-around-33/): ย่านพร้อมพงษ์ · 2 ห้อง · 25,000–55,000 บาท/เดือน
 - [The Hyde Sukhumvit 13](https://banditkmc23-ai.github.io/movecondo/condo/the-hyde-sukhumvit-13/): ย่านอโศก · 1 ห้อง · 58,000 บาท/เดือน
-- [Ceil By Sansiri](https://banditkmc23-ai.github.io/movecondo/condo/ceil-by-sansiri/): ย่านเอกมัย · 3 ห้อง · 23,000–32,000 บาท/เดือน
+- [Ceil By Sansiri](https://banditkmc23-ai.github.io/movecondo/condo/ceil-by-sansiri/): ย่านเอกมัย · 4 ห้อง · 23,000–32,000 บาท/เดือน
 - [Life Rama 4 - Asoke](https://banditkmc23-ai.github.io/movecondo/condo/life-rama-4-asoke/): ย่านพระราม 4 · 3 ห้อง · 26,000–27,500 บาท/เดือน
 - [The Tree Sukhumvit 71](https://banditkmc23-ai.github.io/movecondo/condo/the-tree-sukhumvit-71/): ย่านพระโขนง · 1 ห้อง · 35,000 บาท/เดือน
 - [Ideo Mobi Asoke](https://banditkmc23-ai.github.io/movecondo/condo/ideo-mobi-asoke/): ย่านพระราม 9 · 1 ห้อง · 35,000 บาท/เดือน
@@ -177,12 +178,11 @@
 - [Noble Around Ari](https://banditkmc23-ai.github.io/movecondo/condo/noble-around-ari/): ย่านอารีย์ · 2 ห้อง · 32,000–33,000 บาท/เดือน
 - [Aestiq Thonglor](https://banditkmc23-ai.github.io/movecondo/condo/aestiq-thonglor/): ย่านทองหล่อ · 2 ห้อง · 45,000–48,000 บาท/เดือน
 - [Grand Park View Asoke](https://banditkmc23-ai.github.io/movecondo/condo/grand-park-view-asoke/): ย่านอโศก · 4 ห้อง · 15,000–35,000 บาท/เดือน
-- [Mori Haus](https://banditkmc23-ai.github.io/movecondo/condo/mori-haus/): ย่านอ่อนนุช · 3 ห้อง · 24,000–28,000 บาท/เดือน
 - [Rhythm Ekkamai](https://banditkmc23-ai.github.io/movecondo/condo/rhythm-ekkamai/): ย่านเอกมัย · 3 ห้อง · 38,000–80,000 บาท/เดือน
 - [The Room Sukhumvit 79](https://banditkmc23-ai.github.io/movecondo/condo/the-room-sukhumvit-79/): ย่านอ่อนนุช · 1 ห้อง · 25,000 บาท/เดือน
 - [The Base Petchburi-Thonglor](https://banditkmc23-ai.github.io/movecondo/condo/the-base-petchburi-thonglor/): ย่านทองหล่อ · 2 ห้อง · 18,000 บาท/เดือน
 - [Ideo Morph 38](https://banditkmc23-ai.github.io/movecondo/condo/ideo-morph-38/): ย่านทองหล่อ · 1 ห้อง · 32,000 บาท/เดือน
-- [One9Five Asoke-Rama 9](https://banditkmc23-ai.github.io/movecondo/condo/one9five-asoke-rama-9/): ย่านพระราม 9 · 2 ห้อง · 23,000–56,000 บาท/เดือน
+- [One9Five Asoke-Rama 9](https://banditkmc23-ai.github.io/movecondo/condo/one9five-asoke-rama-9/): ย่านพระราม 9 · 3 ห้อง · 23,000–89,000 บาท/เดือน
 - [Aspire Sukhumvit 48](https://banditkmc23-ai.github.io/movecondo/condo/aspire-sukhumvit-48/): ย่านพระโขนง · 5 ห้อง · 12,000–16,000 บาท/เดือน
 - [Sense Sukhumvit](https://banditkmc23-ai.github.io/movecondo/condo/sense-sukhumvit/): ย่านบางนา · 1 ห้อง · 16,000 บาท/เดือน
 - [Life Sukhumvit 65](https://banditkmc23-ai.github.io/movecondo/condo/life-sukhumvit-65/): ย่านพระโขนง · 2 ห้อง · 20,000–35,000 บาท/เดือน
@@ -242,16 +242,20 @@
 - [Wind Sukhumvit 23](https://banditkmc23-ai.github.io/movecondo/condo/wind-sukhumvit-23/): ย่านอโศก · 1 ห้อง · 50,000 บาท/เดือน
 - [The ACE Ekamai](https://banditkmc23-ai.github.io/movecondo/condo/the-ace-ekamai/): ย่านเอกมัย · 1 ห้อง · 16,000 บาท/เดือน
 - [Valles Haus](https://banditkmc23-ai.github.io/movecondo/condo/valles-haus/): ย่านอ่อนนุช · 3 ห้อง · 30,000–100,000 บาท/เดือน
-- [Ramada Plaza by Wyndham Bangkok Sukhumvit 48](https://banditkmc23-ai.github.io/movecondo/condo/ramada-plaza-by-wyndham-bangkok-sukhumvit-48/): ย่านอ่อนนุช · 1 ห้อง · 20,000 บาท/เดือน
-- [The Address Sukhumvit 42](https://banditkmc23-ai.github.io/movecondo/condo/the-address-sukhumvit-42/): ย่านเอกมัย · 1 ห้อง · 20,000 บาท/เดือน
 - [MODE Sukhumvit 61](https://banditkmc23-ai.github.io/movecondo/condo/mode-sukhumvit-61/): ย่านเอกมัย · 1 ห้อง · 45,000 บาท/เดือน
+- [Ramada Plaza by Wyndham Bangkok Sukhumvit 48](https://banditkmc23-ai.github.io/movecondo/condo/ramada-plaza-by-wyndham-bangkok-sukhumvit-48/): ย่านอ่อนนุช · 1 ห้อง · 20,000 บาท/เดือน
+- [Belle Grand Rama 9](https://banditkmc23-ai.github.io/movecondo/condo/belle-grand-rama-9/): ย่านพระราม 9 · 1 ห้อง · 25,000 บาท/เดือน
+- [MARU Ekkamai 2](https://banditkmc23-ai.github.io/movecondo/condo/maru-ekkamai-2/): ย่านเอกมัย · 1 ห้อง · 25,000 บาท/เดือน
+- [Knightsbridge Prime Onnut](https://banditkmc23-ai.github.io/movecondo/condo/knightsbridge-prime-onnut/): ย่านอ่อนนุช · 1 ห้อง · 18,000 บาท/เดือน
+- [The Address Sukhumvit 42](https://banditkmc23-ai.github.io/movecondo/condo/the-address-sukhumvit-42/): ย่านเอกมัย · 1 ห้อง · 20,000 บาท/เดือน
 - [Artemis Sukhumvit 77](https://banditkmc23-ai.github.io/movecondo/condo/artemis-sukhumvit-77/): ย่านอ่อนนุช · 1 ห้อง · 15,000 บาท/เดือน
 - [Aspire Onnut Station](https://banditkmc23-ai.github.io/movecondo/condo/aspire-onnut-station/?lang=en): On Nut · 7 rooms · 17,000–29,000 THB/month
 - [Bangkok Feliz Sukhumvit 69-2](https://banditkmc23-ai.github.io/movecondo/condo/bangkok-feliz-sukhumvit-69-2/?lang=en): Phra Khanong · 1 room · 13,500 THB/month
 - [Blocs 77](https://banditkmc23-ai.github.io/movecondo/condo/blocs-77/?lang=en): On Nut · 4 rooms · 18,000–30,000 THB/month
 - [Chapter Thonglor 25](https://banditkmc23-ai.github.io/movecondo/condo/chapter-thonglor-25/?lang=en): Thonglor · 7 rooms · 20,000–48,000 THB/month
 - [IDEO Mobi Sukhumvit 81](https://banditkmc23-ai.github.io/movecondo/condo/ideo-mobi-sukhumvit-81/?lang=en): On Nut · 3 rooms · 14,000–24,000 THB/month
-- [Kawa Haus](https://banditkmc23-ai.github.io/movecondo/condo/kawa-haus/?lang=en): On Nut · 14 rooms · 20,000–55,000 THB/month
+- [Kawa Haus](https://banditkmc23-ai.github.io/movecondo/condo/kawa-haus/?lang=en): On Nut · 15 rooms · 19,000–55,000 THB/month
+- [Mori Haus](https://banditkmc23-ai.github.io/movecondo/condo/mori-haus/?lang=en): On Nut · 4 rooms · 24,000–28,000 THB/month
 - [Nia By Sansiri](https://banditkmc23-ai.github.io/movecondo/condo/nia-by-sansiri/?lang=en): On Nut · 4 rooms · 16,000–30,000 THB/month
 - [Noble Ora](https://banditkmc23-ai.github.io/movecondo/condo/noble-ora/?lang=en): Thonglor · 1 room · 50,000 THB/month
 - [Oka Haus](https://banditkmc23-ai.github.io/movecondo/condo/oka-haus/?lang=en): Thonglor · 10 rooms · 19,000–40,000 THB/month
@@ -289,11 +293,11 @@
 - [Knightsbridge Space Sukhumvit-Rama 4](https://banditkmc23-ai.github.io/movecondo/condo/knightsbridge-space-sukhumvit-rama-4/?lang=en): Phra Khanong · 1 room · 40,000 THB/month
 - [Whizdom Connect Sukhumvit](https://banditkmc23-ai.github.io/movecondo/condo/whizdom-connect-sukhumvit/?lang=en): Bang Na · 3 rooms · 16,000–18,000 THB/month
 - [Ideo S93](https://banditkmc23-ai.github.io/movecondo/condo/ideo-s93/?lang=en): On Nut · 3 rooms · 15,000–19,000 THB/month
-- [Noble Form Thonglor](https://banditkmc23-ai.github.io/movecondo/condo/noble-form-thonglor/?lang=en): Thonglor · 7 rooms · 33,000–70,000 THB/month
+- [Noble Form Thonglor](https://banditkmc23-ai.github.io/movecondo/condo/noble-form-thonglor/?lang=en): Thonglor · 8 rooms · 33,000–70,000 THB/month
 - [The Base Sukhumvit 50](https://banditkmc23-ai.github.io/movecondo/condo/the-base-sukhumvit-50/?lang=en): On Nut · 3 rooms · 13,000–25,000 THB/month
 - [Noble Around 33](https://banditkmc23-ai.github.io/movecondo/condo/noble-around-33/?lang=en): Phrom Phong · 2 rooms · 25,000–55,000 THB/month
 - [The Hyde Sukhumvit 13](https://banditkmc23-ai.github.io/movecondo/condo/the-hyde-sukhumvit-13/?lang=en): Asok · 1 room · 58,000 THB/month
-- [Ceil By Sansiri](https://banditkmc23-ai.github.io/movecondo/condo/ceil-by-sansiri/?lang=en): Ekkamai · 3 rooms · 23,000–32,000 THB/month
+- [Ceil By Sansiri](https://banditkmc23-ai.github.io/movecondo/condo/ceil-by-sansiri/?lang=en): Ekkamai · 4 rooms · 23,000–32,000 THB/month
 - [Life Rama 4 - Asoke](https://banditkmc23-ai.github.io/movecondo/condo/life-rama-4-asoke/?lang=en): Rama 4 · 3 rooms · 26,000–27,500 THB/month
 - [The Tree Sukhumvit 71](https://banditkmc23-ai.github.io/movecondo/condo/the-tree-sukhumvit-71/?lang=en): Phra Khanong · 1 room · 35,000 THB/month
 - [Ideo Mobi Asoke](https://banditkmc23-ai.github.io/movecondo/condo/ideo-mobi-asoke/?lang=en): Rama 9 · 1 room · 35,000 THB/month
@@ -335,12 +339,11 @@
 - [Noble Around Ari](https://banditkmc23-ai.github.io/movecondo/condo/noble-around-ari/?lang=en): Ari · 2 rooms · 32,000–33,000 THB/month
 - [Aestiq Thonglor](https://banditkmc23-ai.github.io/movecondo/condo/aestiq-thonglor/?lang=en): Thonglor · 2 rooms · 45,000–48,000 THB/month
 - [Grand Park View Asoke](https://banditkmc23-ai.github.io/movecondo/condo/grand-park-view-asoke/?lang=en): Asok · 4 rooms · 15,000–35,000 THB/month
-- [Mori Haus](https://banditkmc23-ai.github.io/movecondo/condo/mori-haus/?lang=en): On Nut · 3 rooms · 24,000–28,000 THB/month
 - [Rhythm Ekkamai](https://banditkmc23-ai.github.io/movecondo/condo/rhythm-ekkamai/?lang=en): Ekkamai · 3 rooms · 38,000–80,000 THB/month
 - [The Room Sukhumvit 79](https://banditkmc23-ai.github.io/movecondo/condo/the-room-sukhumvit-79/?lang=en): On Nut · 1 room · 25,000 THB/month
 - [The Base Petchburi-Thonglor](https://banditkmc23-ai.github.io/movecondo/condo/the-base-petchburi-thonglor/?lang=en): Thonglor · 2 rooms · 18,000 THB/month
 - [Ideo Morph 38](https://banditkmc23-ai.github.io/movecondo/condo/ideo-morph-38/?lang=en): Thonglor · 1 room · 32,000 THB/month
-- [One9Five Asoke-Rama 9](https://banditkmc23-ai.github.io/movecondo/condo/one9five-asoke-rama-9/?lang=en): Rama 9 · 2 rooms · 23,000–56,000 THB/month
+- [One9Five Asoke-Rama 9](https://banditkmc23-ai.github.io/movecondo/condo/one9five-asoke-rama-9/?lang=en): Rama 9 · 3 rooms · 23,000–89,000 THB/month
 - [Aspire Sukhumvit 48](https://banditkmc23-ai.github.io/movecondo/condo/aspire-sukhumvit-48/?lang=en): Phra Khanong · 5 rooms · 12,000–16,000 THB/month
 - [Sense Sukhumvit](https://banditkmc23-ai.github.io/movecondo/condo/sense-sukhumvit/?lang=en): Bang Na · 1 room · 16,000 THB/month
 - [Life Sukhumvit 65](https://banditkmc23-ai.github.io/movecondo/condo/life-sukhumvit-65/?lang=en): Phra Khanong · 2 rooms · 20,000–35,000 THB/month
@@ -400,9 +403,12 @@
 - [Wind Sukhumvit 23](https://banditkmc23-ai.github.io/movecondo/condo/wind-sukhumvit-23/?lang=en): Asok · 1 room · 50,000 THB/month
 - [The ACE Ekamai](https://banditkmc23-ai.github.io/movecondo/condo/the-ace-ekamai/?lang=en): Ekkamai · 1 room · 16,000 THB/month
 - [Valles Haus](https://banditkmc23-ai.github.io/movecondo/condo/valles-haus/?lang=en): On Nut · 3 rooms · 30,000–100,000 THB/month
-- [Ramada Plaza by Wyndham Bangkok Sukhumvit 48](https://banditkmc23-ai.github.io/movecondo/condo/ramada-plaza-by-wyndham-bangkok-sukhumvit-48/?lang=en): On Nut · 1 room · 20,000 THB/month
-- [The Address Sukhumvit 42](https://banditkmc23-ai.github.io/movecondo/condo/the-address-sukhumvit-42/?lang=en): Ekkamai · 1 room · 20,000 THB/month
 - [MODE Sukhumvit 61](https://banditkmc23-ai.github.io/movecondo/condo/mode-sukhumvit-61/?lang=en): Ekkamai · 1 room · 45,000 THB/month
+- [Ramada Plaza by Wyndham Bangkok Sukhumvit 48](https://banditkmc23-ai.github.io/movecondo/condo/ramada-plaza-by-wyndham-bangkok-sukhumvit-48/?lang=en): On Nut · 1 room · 20,000 THB/month
+- [Belle Grand Rama 9](https://banditkmc23-ai.github.io/movecondo/condo/belle-grand-rama-9/?lang=en): Rama 9 · 1 room · 25,000 THB/month
+- [MARU Ekkamai 2](https://banditkmc23-ai.github.io/movecondo/condo/maru-ekkamai-2/?lang=en): Ekkamai · 1 room · 25,000 THB/month
+- [Knightsbridge Prime Onnut](https://banditkmc23-ai.github.io/movecondo/condo/knightsbridge-prime-onnut/?lang=en): On Nut · 1 room · 18,000 THB/month
+- [The Address Sukhumvit 42](https://banditkmc23-ai.github.io/movecondo/condo/the-address-sukhumvit-42/?lang=en): Ekkamai · 1 room · 20,000 THB/month
 - [Artemis Sukhumvit 77](https://banditkmc23-ai.github.io/movecondo/condo/artemis-sukhumvit-77/?lang=en): On Nut · 1 room · 15,000 THB/month
 
 ## รายละเอียดทุกห้อง / Every room in detail
@@ -413,7 +419,7 @@ URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-001/  ·  English: http
 ภาษาไทย:
 - ย่าน: อ่อนนุช (https://banditkmc23-ai.github.io/movecondo/areas/on-nut/) · โครงการ: https://banditkmc23-ai.github.io/movecondo/condo/aspire-onnut-station/
 - แบบห้อง: 1 ห้องนอน · ขนาด: 34 ตร.ม. · ชั้น 4
-- ค่าเช่า: 21,000 บาท/เดือน · มัดจำ 2 เดือน · ล่วงหน้า 1 เดือน · สัญญาขั้นต่ำ 1 ปี
+- ค่าเช่า: 22,000 บาท/เดือน · มัดจำ 2 เดือน · ล่วงหน้า 1 เดือน · สัญญาขั้นต่ำ 1 ปี
 - สถานะ: ว่าง · วันเข้าอยู่: พร้อมเข้าอยู่
 - การเดินทาง: เดินประมาณ 2 นาทีถึง BTS อ่อนนุช
 - รายละเอียด: ห้องมุมเฟอร์นิเจอร์บิลต์อิน โทนน้ำตาลอุ่นและครีม ลมผ่านสบายตลอดวัน ที่ Aspire Onnut Station ย่านอ่อนนุช ใกล้ Lotus's On Nut
@@ -424,7 +430,7 @@ URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-001/  ·  English: http
 English:
 - Area: On Nut
 - Type: 1 bedroom · Size: 34 sq.m. · Floor 4
-- Rent: 21,000 THB/month · Deposit 2 months · Advance 1 month · Minimum lease 1 year
+- Rent: 22,000 THB/month · Deposit 2 months · Advance 1 month · Minimum lease 1 year
 - Status: Available · Move-in: Ready to move in
 - Getting there: about 2 min walk to BTS On Nut
 - About: Corner unit with built-in furniture in warm brown and cream tones and a pleasant breeze all day, at Aspire Onnut Station in On Nut, near Lotus's On Nut.
@@ -507,7 +513,7 @@ English:
 - About: Fully furnished unit with appliances, ready to move in, at Chapter Thonglor 25 in Thonglor, with a swimming pool and gym.
 - Room highlights: Living room
 - Furniture & appliances: Fully furnished with appliances
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-005/1.webp (+7 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-005/)
 
@@ -536,6 +542,33 @@ English:
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-006/1.webp (+9 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-006/)
 
+### Kawa Haus — MC-007
+URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-007/  ·  English: https://banditkmc23-ai.github.io/movecondo/rooms/mc-007/?lang=en
+
+ภาษาไทย:
+- ย่าน: อ่อนนุช (https://banditkmc23-ai.github.io/movecondo/areas/on-nut/) · โครงการ: https://banditkmc23-ai.github.io/movecondo/condo/kawa-haus/
+- แบบห้อง: 1 ห้องนอน · ขนาด: 33 ตร.ม. · ชั้น 3
+- ค่าเช่า: 19,000 บาท/เดือน · มัดจำ 2 เดือน · ล่วงหน้า 1 เดือน · สัญญาขั้นต่ำ 1 ปี
+- สถานะ: ว่าง · วันเข้าอยู่: พร้อมเข้าอยู่
+- การเดินทาง: เดินประมาณ 14 นาทีถึง BTS อ่อนนุช (มีรถ shuttle)
+- รายละเอียด: ห้องเฟอร์นิเจอร์ครบ พร้อมเข้าอยู่ ที่ Kawa Haus ย่านอ่อนนุช มีรถรับ-ส่งใน T77 และไป BTS อ่อนนุช ใกล้ Habito Mall และ Bangkok Prep
+- เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า: เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้าครบ
+- ส่วนกลางโครงการ: ฟิตเนส, สระว่ายน้ำ, บ่อแช่น้ำอุ่น–เย็น, Co-working Space, Co-Kitchen
+- การเดินทางและสถานที่ใกล้: รถรับ-ส่งใน T77 Sansiri Campus และไป BTS อ่อนนุช, ใกล้ Habito Mall, ใกล้ Bangkok Prep
+
+English:
+- Area: On Nut
+- Type: 1 bedroom · Size: 33 sq.m. · Floor 3
+- Rent: 19,000 THB/month · Deposit 2 months · Advance 1 month · Minimum lease 1 year
+- Status: Available · Move-in: Ready to move in
+- Getting there: about 14 min walk to BTS On Nut (shuttle available)
+- About: Fully furnished unit, ready to move in, at Kawa Haus in On Nut, with a shuttle within T77 and to BTS On Nut, near Habito Mall and Bangkok Prep.
+- Furniture & appliances: Fully furnished with appliances
+- Building facilities: Fitness center, Swimming pool, Hot and cold plunge pools, Co-working Space, Co-Kitchen
+- Getting around & nearby: Shuttle within T77 Sansiri Campus and to BTS On Nut, Near Habito Mall, Near Bangkok Prep
+- Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-007/1.webp (+6 more on the page)
+- Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-007/)
+
 ### Kawa Haus — MC-009
 URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-009/  ·  English: https://banditkmc23-ai.github.io/movecondo/rooms/mc-009/?lang=en
 
@@ -543,7 +576,7 @@ URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-009/  ·  English: http
 - ย่าน: อ่อนนุช (https://banditkmc23-ai.github.io/movecondo/areas/on-nut/) · โครงการ: https://banditkmc23-ai.github.io/movecondo/condo/kawa-haus/
 - แบบห้อง: 1 ห้องนอน · ขนาด: 38 ตร.ม. · ชั้น 6
 - ค่าเช่า: 23,000 บาท/เดือน · มัดจำ 2 เดือน · ล่วงหน้า 1 เดือน · สัญญาขั้นต่ำ 1 ปี
-- สถานะ: จองแล้ว · วันเข้าอยู่: สอบถามวันเข้าอยู่
+- สถานะ: ว่าง · วันเข้าอยู่: สอบถามวันเข้าอยู่
 - การเดินทาง: เดินประมาณ 14 นาทีถึง BTS อ่อนนุช (มีรถ shuttle)
 - รายละเอียด: ห้องมุมวิวสระและคลอง เฟอร์นิเจอร์ครบ ที่ Kawa Haus ย่านอ่อนนุช มีรถรับ-ส่ง
 - ไฮไลต์ห้อง: ห้องมุม, วิวสระและคลอง
@@ -554,7 +587,7 @@ English:
 - Area: On Nut
 - Type: 1 bedroom · Size: 38 sq.m. · Floor 6
 - Rent: 23,000 THB/month · Deposit 2 months · Advance 1 month · Minimum lease 1 year
-- Status: Reserved · Move-in: Ask for move-in date
+- Status: Available · Move-in: Ask for move-in date
 - Getting there: about 14 min walk to BTS On Nut (shuttle available)
 - About: Fully furnished corner unit with pool and canal views, at Kawa Haus in On Nut, with a shuttle service.
 - Room highlights: Corner unit, Pool and canal view
@@ -562,6 +595,35 @@ English:
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-009/1.webp (+7 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-009/)
+
+### Mori Haus — MC-011
+URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-011/  ·  English: https://banditkmc23-ai.github.io/movecondo/rooms/mc-011/?lang=en
+
+ภาษาไทย:
+- ย่าน: อ่อนนุช (https://banditkmc23-ai.github.io/movecondo/areas/on-nut/) · โครงการ: https://banditkmc23-ai.github.io/movecondo/condo/mori-haus/
+- แบบห้อง: 1 ห้องนอน · ขนาด: 47 ตร.ม. · ชั้น 5
+- ค่าเช่า: 28,000 บาท/เดือน · มัดจำ 2 เดือน · ล่วงหน้า 1 เดือน · สัญญาขั้นต่ำ 1 ปี
+- สถานะ: ว่าง · วันเข้าอยู่: พร้อมเข้าอยู่
+- การเดินทาง: เดินประมาณ 14 นาทีถึง BTS อ่อนนุช (มีรถ shuttle)
+- รายละเอียด: ห้องมีอ่างอาบน้ำ วิวสระว่ายน้ำ ที่ Mori Haus ใน T77 Community ย่านอ่อนนุช มีรถรับ-ส่งและรถกอล์ฟฟรี ใกล้ Habito Mall และ Bangkok Prep
+- ไฮไลต์ห้อง: อ่างอาบน้ำ, วิวสระว่ายน้ำ
+- เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า: เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้าครบ, เตียงนอนนุ่ม, โทรทัศน์, เครื่องซักผ้า, ตู้เย็น / Freezer, ไมโครเวฟ, กลอนดิจิทัล
+- ส่วนกลางโครงการ: สระว่ายน้ำกลางแจ้ง, ฟิตเนส, สวนและพื้นที่สีเขียว, ระบบคีย์การ์ด
+- การเดินทางและสถานที่ใกล้: รถรับ-ส่งและรถกอล์ฟฟรี, ใกล้ T77 Community, ใกล้ Habito Mall, 300 ม. ถึง Big C และตลาดอาหาร, ตรงข้าม Bangkok Prep International School
+
+English:
+- Area: On Nut
+- Type: 1 bedroom · Size: 47 sq.m. · Floor 5
+- Rent: 28,000 THB/month · Deposit 2 months · Advance 1 month · Minimum lease 1 year
+- Status: Available · Move-in: Ready to move in
+- Getting there: about 14 min walk to BTS On Nut (shuttle available)
+- About: Unit with a bathtub and a pool view, at Mori Haus in T77 Community, On Nut, with a free shuttle and golf cart, near Habito Mall and Bangkok Prep.
+- Room highlights: Bathtub, Pool view
+- Furniture & appliances: Fully furnished with appliances, Comfortable bed, TV, Washing machine, Fridge / freezer, Microwave, Digital door lock
+- Building facilities: Outdoor swimming pool, Fitness center, Garden and green space, Key-card access
+- Getting around & nearby: Free shuttle and golf cart, Near T77 Community, Near Habito Mall, 300 m to Big C and a food market, Opposite Bangkok Prep International School
+- Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-011/1.webp (+8 more on the page)
+- Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-011/)
 
 ### Nia By Sansiri — MC-012
 URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-012/  ·  English: https://banditkmc23-ai.github.io/movecondo/rooms/mc-012/?lang=en
@@ -587,7 +649,7 @@ English:
 - About: Corner unit with 5-ft beds in both bedrooms, fully furnished and ready to move in, at Nia By Sansiri Sukhumvit 71 in On Nut.
 - Room highlights: Corner unit, 5-ft beds in both bedrooms
 - Furniture & appliances: Fully furnished with appliances
-- Building facilities: Swimming pool, Fitness, Co-working Space, Rooftop garden
+- Building facilities: Swimming pool, Fitness center, Co-working Space, Rooftop garden
 - Getting around & nearby: Near Habito Mall, Near Bangkok Prep International School, Near the Chalong Rat Expressway, Near BTS Phra Khanong
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-012/1.webp (+7 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-012/)
@@ -615,7 +677,7 @@ English:
 - About: Spacious unit with 2 bathrooms and a bathtub, fully furnished and ready to move in, at Noble Ora in Thonglor.
 - Room highlights: 2 bathrooms, Bathtub
 - Furniture & appliances: Fully furnished
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-013/1.webp (+7 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-013/)
 
@@ -642,7 +704,7 @@ English:
 - About: 2-bedroom unit with a living room, fully furnished and ready to move in, at Oka Haus in Thonglor, with a swimming pool and gym.
 - Room highlights: Living room
 - Furniture & appliances: Fully furnished with appliances
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-014/1.webp (+7 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-014/)
 
@@ -670,7 +732,7 @@ English:
 - About: Unit with 2 bathrooms, fully furnished and ready to move in, at The Line Sukhumvit 71 in Phra Khanong, with easy access to Ekkamai and Thonglor.
 - Room highlights: 2 bathrooms
 - Furniture & appliances: Fully furnished with appliances
-- Building facilities: Swimming pool, Fitness, Co-working Space, Relaxation garden, 24-hour security
+- Building facilities: Swimming pool, Fitness center, Co-working Space, Relaxation garden, 24-hour security
 - Getting around & nearby: Easy access to Ekkamai and Thonglor
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-018/1.webp (+10 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-018/)
@@ -698,7 +760,7 @@ English:
 - About: Unit with a living room and a nice view, fully furnished and ready to move in, at The Room Sukhumvit 21 in Asok, with a library, swimming pool and gym.
 - Room highlights: Living room, Pleasant view
 - Furniture & appliances: Fully furnished with appliances
-- Building facilities: Swimming pool, Fitness, Library, Park, Parking
+- Building facilities: Swimming pool, Fitness center, Library, Park, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-020/1.webp (+12 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-020/)
 
@@ -748,7 +810,7 @@ English:
 - Getting there: about 4 min walk to BTS Phra Khanong
 - About: 1-bedroom, 35.1 sq.m. at Wyne By Sansiri, Phra Khanong. Ready to move in.
 - Room highlights: Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-022/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-022/)
 
@@ -902,7 +964,7 @@ English:
 - Getting there: near BTS Thong Lo
 - About: 1-bedroom, 29 sq.m. at Chapter Thonglor 25, Thonglor. Ready to move in.
 - Room highlights: Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-031/1.webp (+4 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-031/)
 
@@ -927,7 +989,7 @@ English:
 - Getting there: about 9 min walk to BTS Phra Khanong
 - About: 1-bedroom, 30 sq.m. at Life Sukhumvit 48, Phra Khanong. Ready to move in.
 - Room highlights: Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-032/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-032/)
 
@@ -952,7 +1014,7 @@ English:
 - Getting there: about 1 min walk to BTS Phra Khanong
 - About: 1-bedroom, 35 sq.m. at Rhythm Sukhumvit 44/1, Phra Khanong. Ready to move in.
 - Room highlights: Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-033/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-033/)
 
@@ -1006,7 +1068,7 @@ English:
 - Getting there: about 9 min walk to BTS Phra Khanong
 - About: 1-bedroom, 30 sq.m. at Life Sukhumvit 48, Phra Khanong. Ready to move in.
 - Room highlights: Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-035/1.webp (+3 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-035/)
 
@@ -1031,7 +1093,7 @@ English:
 - Getting there: about 18 min walk to BTS On Nut
 - About: 1-bedroom, 38 sq.m. at Kawa Haus, On Nut. Ready to move in.
 - Room highlights: Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-036/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-036/)
 
@@ -1056,7 +1118,7 @@ English:
 - Getting there: about 18 min walk to BTS On Nut
 - About: 1-bedroom, 38 sq.m. at Kawa Haus, On Nut. Ready to move in.
 - Room highlights: Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-037/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-037/)
 
@@ -1081,7 +1143,7 @@ English:
 - Getting there: about 15 min walk to BTS On Nut
 - About: 2-bedroom at Hasu Haus, On Nut. Ready to move in.
 - Room highlights: Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-038/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-038/)
 
@@ -1133,7 +1195,7 @@ English:
 - Getting there: about 10 min walk to BTS On Nut
 - About: 1-bedroom, 32.5 sq.m. at The Base Sukhumvit 77, On Nut. Ready to move in.
 - Room highlights: Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-040/1.webp (+2 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-040/)
 
@@ -1161,7 +1223,7 @@ English:
 - About: 1-bedroom, 37 sq.m. at Kawa Haus, On Nut. Appliances included. Ready to move in.
 - Room highlights: Ready to move in
 - Furniture & appliances: Appliances included
-- Building facilities: Swimming pool, Fitness, Co-working space
+- Building facilities: Swimming pool, Fitness center, Co-working space
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-041/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-041/)
@@ -1187,7 +1249,7 @@ English:
 - Getting there: about 13 min walk to BTS On Nut
 - About: 1-bedroom, 31 sq.m. at The Base Park West, On Nut. Ready to move in.
 - Room highlights: Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-043/1.webp (+3 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-043/)
 
@@ -1214,7 +1276,7 @@ English:
 - About: 1-bedroom, 33 sq.m. at Le Cote, Thonglor. Fully furnished, Appliances included. Ready to move in.
 - Room highlights: Ready to move in
 - Furniture & appliances: Fully furnished, Appliances included
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-044/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-044/)
 
@@ -1239,7 +1301,7 @@ English:
 - Getting there: about 3 min walk to MRT Huai Khwang
 - About: 1-bedroom, 27 sq.m. at The Tempo Ratchada, Huai Khwang. Ready to move in.
 - Room highlights: Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-046/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-046/)
 
@@ -1291,7 +1353,7 @@ English:
 - Getting there: about 6 min walk to BTS Phra Khanong
 - About: 2-bedroom, 49 sq.m. at Life Sukhumvit 48, Phra Khanong. Corner unit. Ready to move in.
 - Room highlights: Corner unit, Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-048/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-048/)
 
@@ -1485,7 +1547,7 @@ English:
 - Getting there: about 7 min walk to MRT Phra Ram 9
 - About: 1-bedroom, 35.5 sq.m. at Life Asoke Hype, Rama 9. City view. Ready to move in.
 - Room highlights: City view, Ready to move in
-- Building facilities: Swimming pool, Fitness, Co-working space, Parking
+- Building facilities: Swimming pool, Fitness center, Co-working space, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-056/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-056/)
 
@@ -1510,7 +1572,7 @@ English:
 - Getting there: near BTS Phrom Phong
 - About: 1-bedroom, 29 sq.m. at The Lumpini 24, Phrom Phong. Ready to move in.
 - Room highlights: Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-057/1.webp (+1 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-057/)
 
@@ -1536,7 +1598,7 @@ English:
 - Getting there: near BTS On Nut
 - About: 2-bedroom, 54 sq.m. at Nia By Sansiri, On Nut. Ready to move in.
 - Room highlights: Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-058/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-058/)
@@ -1562,7 +1624,7 @@ English:
 - Getting there: nearest station: ask on LINE
 - About: 1-bedroom, 40 sq.m. at The Tree Pattanakarn-Ekkamai, Ekkamai. South-facing. Ready to move in.
 - Room highlights: South-facing, Ready to move in
-- Building facilities: Swimming pool, Fitness, Co-working space, Parking
+- Building facilities: Swimming pool, Fitness center, Co-working space, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-059/1.webp (+4 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-059/)
 
@@ -1587,7 +1649,7 @@ English:
 - Getting there: about 6 min walk to MRT Phra Ram 9
 - About: 1-bedroom, 45 sq.m. at Chewathai Residence Asoke, Rama 9. Corner unit, Garden view. Ready to move in.
 - Room highlights: Corner unit, Garden view, Ready to move in
-- Building facilities: Swimming pool, Fitness, Parking
+- Building facilities: Swimming pool, Fitness center, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-060/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-060/)
 
@@ -1612,7 +1674,7 @@ English:
 - Getting there: about 7 min walk to MRT Phra Ram 9
 - About: 1-bedroom, 32 sq.m. at IDEO Rama 9-Asoke, Rama 9. City view. Ready to move in.
 - Room highlights: City view, Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-061/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-061/)
 
@@ -1662,7 +1724,7 @@ English:
 - Getting there: about 20 min walk to BTS Phrom Phong
 - About: 1-bedroom, 41 sq.m. at The Teak Sukhumvit 39, Phrom Phong. Ready to move in.
 - Room highlights: Ready to move in
-- Building facilities: Swimming pool, Fitness, Parking
+- Building facilities: Swimming pool, Fitness center, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-063/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-063/)
 
@@ -1712,7 +1774,7 @@ English:
 - Getting there: about 10 min walk to BTS Phloen Chit
 - About: 1-bedroom, 38.26 sq.m. at Life One Wireless, Chit Lom. Ready to move in.
 - Room highlights: Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-065/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-065/)
 
@@ -1738,7 +1800,7 @@ English:
 - Getting there: near BTS Ekkamai
 - About: 1-bedroom, 35.25 sq.m. at Rhythm Ekkamai Estate, Ekkamai. City view. Ready to move in.
 - Room highlights: City view, Ready to move in
-- Building facilities: Swimming pool, Fitness, Sauna
+- Building facilities: Swimming pool, Fitness center, Sauna
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-066/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-066/)
@@ -1764,7 +1826,7 @@ English:
 - Getting there: about 7 min walk to BTS Asok
 - About: 1-bedroom, 41 sq.m. at Fynn Asoke, Asok. Ready to move in.
 - Room highlights: Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-067/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-067/)
 
@@ -1789,7 +1851,7 @@ English:
 - Getting there: about 5 min walk to BTS Phra Khanong
 - About: Duplex, 40 sq.m. at Knightsbridge Space Sukhumvit-Rama 4, Phra Khanong. Duplex unit, City view. Ready to move in.
 - Room highlights: Duplex unit, City view, Ready to move in
-- Building facilities: Swimming pool, Fitness, Parking
+- Building facilities: Swimming pool, Fitness center, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-068/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-068/)
 
@@ -1816,7 +1878,7 @@ English:
 - About: 1-bedroom, 30 sq.m. at Whizdom Connect Sukhumvit, Bang Na. Fully furnished, Appliances included. Ready to move in.
 - Room highlights: Ready to move in
 - Furniture & appliances: Fully furnished, Appliances included
-- Building facilities: Swimming pool, Fitness, Co-working space
+- Building facilities: Swimming pool, Fitness center, Co-working space
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-069/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-069/)
 
@@ -1841,7 +1903,7 @@ English:
 - Getting there: about 6 min walk to BTS On Nut
 - About: 2-bedroom at The Base Sukhumvit 77, On Nut. Corner unit. Ready to move in.
 - Room highlights: Corner unit, Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-070/1.webp (+2 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-070/)
 
@@ -1866,7 +1928,7 @@ English:
 - Getting there: near BTS Bang Chak
 - About: 1-bedroom, 32 sq.m. at Ideo S93, On Nut. Ready to move in.
 - Room highlights: Ready to move in
-- Building facilities: Swimming pool, Fitness, Co-working space, Sauna
+- Building facilities: Swimming pool, Fitness center, Co-working space, Sauna
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-071/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-071/)
 
@@ -1891,7 +1953,7 @@ English:
 - Getting there: near BTS Thong Lo
 - About: 1-bedroom, 33 sq.m. at Noble Form Thonglor, Thonglor. Ready to move in.
 - Room highlights: Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-072/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-072/)
 
@@ -1917,7 +1979,7 @@ English:
 - Getting there: about 16 min walk to BTS On Nut (shuttle available)
 - About: 2-bedroom, 46 sq.m. at The Base Sukhumvit 50, On Nut. Pool view. Ready to move in.
 - Room highlights: Pool view, Ready to move in
-- Building facilities: Swimming pool, Fitness, Co-working space
+- Building facilities: Swimming pool, Fitness center, Co-working space
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-073/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-073/)
@@ -1943,7 +2005,7 @@ English:
 - Getting there: near BTS Ekkamai
 - About: 1-bedroom, 30 sq.m. at XT Ekkamai, Ekkamai. City view, South-facing. Ready to move in.
 - Room highlights: City view, South-facing, Ready to move in
-- Building facilities: Swimming pool, Fitness, Co-working space
+- Building facilities: Swimming pool, Fitness center, Co-working space
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-074/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-074/)
 
@@ -1966,7 +2028,7 @@ English:
 - Status: Available · Move-in: Ask for move-in date
 - Getting there: about 2 min walk to BTS On Nut
 - About: 1-bedroom, 27.5 sq.m. at Aspire Onnut Station, On Nut.
-- Building facilities: Swimming pool, Fitness, Co-working space
+- Building facilities: Swimming pool, Fitness center, Co-working space
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-075/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-075/)
 
@@ -1991,7 +2053,7 @@ English:
 - Getting there: near BTS Thong Lo
 - About: 2-bedroom, 55.19 sq.m. at Noble Around 33, Phrom Phong. Ready to move in.
 - Room highlights: Ready to move in
-- Building facilities: Swimming pool, Fitness, Parking
+- Building facilities: Swimming pool, Fitness center, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-076/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-076/)
 
@@ -2016,7 +2078,7 @@ English:
 - Getting there: about 1 min walk to BTS Nana
 - About: 2-bedroom, 75 sq.m. at The Hyde Sukhumvit 13, Asok. Unblocked view, Pool view. Ready to move in.
 - Room highlights: Unblocked view, Pool view, Ready to move in
-- Building facilities: Swimming pool, Fitness, Parking
+- Building facilities: Swimming pool, Fitness center, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-077/1.webp (+4 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-077/)
 
@@ -2041,7 +2103,7 @@ English:
 - Getting there: about 20 min walk to BTS Thong Lo
 - About: 1-bedroom, 35.31 sq.m. at Ceil By Sansiri, Ekkamai. Ready to move in.
 - Room highlights: Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-078/1.webp (+4 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-078/)
 
@@ -2066,7 +2128,7 @@ English:
 - Getting there: about 6 min walk to MRT Queen Sirikit National Convention Centre
 - About: 1-bedroom, 35 sq.m. at Life Rama 4 - Asoke, Rama 4. Garden view, North-facing. Ready to move in.
 - Room highlights: Garden view, North-facing, Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-079/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-079/)
 
@@ -2091,7 +2153,7 @@ English:
 - Getting there: nearest station: ask on LINE
 - About: 2-bedroom, 57 sq.m. at The Tree Sukhumvit 71, Phra Khanong. Ready to move in.
 - Room highlights: Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-081/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-081/)
 
@@ -2116,7 +2178,7 @@ English:
 - Getting there: nearest station: ask on LINE
 - About: 1-bedroom duplex, 47 sq.m. at Ideo Mobi Asoke, Rama 9. Duplex unit. Ready to move in.
 - Room highlights: Duplex unit, Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-082/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-082/)
 
@@ -2141,7 +2203,7 @@ English:
 - Getting there: nearest station: ask on LINE
 - About: 1-bedroom, 33 sq.m. at Noble Form Thonglor, Thonglor. City view. Ready to move in.
 - Room highlights: City view, Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-083/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-083/)
 
@@ -2166,7 +2228,7 @@ English:
 - Getting there: near BTS Thong Lo
 - About: 1-bedroom, 33 sq.m. at Park Origin Thonglor, Thonglor. Ready to move in.
 - Room highlights: Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-084/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-084/)
 
@@ -2191,7 +2253,7 @@ English:
 - Getting there: about 5 min walk to BTS Chit Lom
 - About: 1-bedroom, 38.65 sq.m. at 28 Chidlom, Chit Lom. Ready to move in.
 - Room highlights: Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-085/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-085/)
 
@@ -2216,7 +2278,7 @@ English:
 - Getting there: nearest station: ask on LINE
 - About: 2-bedroom, 45 sq.m. at Park Origin Thonglor, Thonglor. Ready to move in.
 - Room highlights: Ready to move in
-- Building facilities: Swimming pool, Fitness, Parking
+- Building facilities: Swimming pool, Fitness center, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-086/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-086/)
 
@@ -2241,7 +2303,7 @@ English:
 - Getting there: nearest station: ask on LINE
 - About: 2-bedroom, 86 sq.m. at The Lofts Asoke, Asok. City view. Ready to move in.
 - Room highlights: City view, Ready to move in
-- Building facilities: Swimming pool, Fitness, Parking
+- Building facilities: Swimming pool, Fitness center, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-087/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-087/)
 
@@ -2266,7 +2328,7 @@ English:
 - Getting there: about 9 min walk to BTS Phrom Phong
 - About: 2-bedroom, 70 sq.m. at Waterford Diamond Sukhumvit 30/1, Phrom Phong. City view. Ready to move in.
 - Room highlights: City view, Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-088/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-088/)
 
@@ -2291,7 +2353,7 @@ English:
 - Getting there: about 2 min walk to BTS On Nut
 - About: 1-bedroom, 30 sq.m. at Aspire Onnut Station, On Nut. Ready to move in.
 - Room highlights: Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-089/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-089/)
 
@@ -2316,7 +2378,7 @@ English:
 - Getting there: about 11 min walk to MRT Queen Sirikit National Convention Centre
 - About: 2-bedroom, 55 sq.m. at Park Origin 24 Phrom Phong, Phrom Phong. Ready to move in.
 - Room highlights: Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-090/1.webp (+4 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-090/)
 
@@ -2341,7 +2403,7 @@ English:
 - Getting there: about 4 min walk to MRT Phra Ram 9
 - About: 1-bedroom, 31.15 sq.m. at Rhythm Asoke, Rama 9. Ready to move in.
 - Room highlights: Ready to move in
-- Building facilities: Swimming pool, Fitness, Parking
+- Building facilities: Swimming pool, Fitness center, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-091/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-091/)
 
@@ -2366,7 +2428,7 @@ English:
 - Getting there: nearest station: ask on LINE
 - About: 1-bedroom, 31 sq.m. at The Niche Pride Thonglor-Petchaburi, Thonglor. Ready to move in.
 - Room highlights: Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-092/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-092/)
 
@@ -2391,7 +2453,7 @@ English:
 - Getting there: about 6 min walk to BTS Phra Khanong
 - About: 1-bedroom, 33 sq.m. at Wyne By Sansiri, Phra Khanong. Ready to move in.
 - Room highlights: Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-093/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-093/)
 
@@ -2460,7 +2522,7 @@ English:
 - Getting there: about 13 min walk to MRT Queen Sirikit National Convention Centre
 - About: 1-bedroom duplex, 83 sq.m. at The Emporio Place Sukhumvit 24, Phrom Phong. Duplex unit. Ready to move in.
 - Room highlights: Duplex unit, Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-096/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-096/)
 
@@ -2485,7 +2547,7 @@ English:
 - Getting there: about 2 min walk to BTS Thong Lo
 - About: 1-bedroom, 38.5 sq.m. at The Esse Sukhumvit 36, Thonglor. West-facing. Ready to move in.
 - Room highlights: West-facing, Ready to move in
-- Building facilities: Swimming pool, Fitness, Parking
+- Building facilities: Swimming pool, Fitness center, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-097/1.webp (+4 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-097/)
 
@@ -2698,7 +2760,7 @@ English:
 - Getting there: about 4 min walk to BTS On Nut
 - About: 1-bedroom, 44 sq.m. at Siamese Sukhumvit 48, On Nut. East-facing.
 - Room highlights: East-facing
-- Building facilities: Swimming pool, Fitness, Parking
+- Building facilities: Swimming pool, Fitness center, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-106/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-106/)
 
@@ -2772,7 +2834,7 @@ English:
 - Getting there: about 1 min walk to BTS Phra Khanong (shuttle available)
 - About: 2-bedroom, 60 sq.m. at Qube Suites Sukhumvit 46, Phra Khanong. Bathtub, Washing machine.
 - Furniture & appliances: Bathtub, Washing machine
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-109/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-109/)
@@ -2800,7 +2862,7 @@ English:
 - About: 1-bedroom, 45 sq.m. at Ramada by Wyndham (Siamese) Sukhumvit 87, On Nut. Two-level loft, City view, Washing machine.
 - Room highlights: Two-level loft, City view
 - Furniture & appliances: Washing machine
-- Building facilities: Swimming pool, Fitness, Parking
+- Building facilities: Swimming pool, Fitness center, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-110/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-110/)
 
@@ -2895,7 +2957,7 @@ English:
 - About: 1-bedroom, 34 sq.m. at Oka Haus, Thonglor. South-facing, Bathtub, Washing machine. Ready to move in.
 - Room highlights: South-facing, Ready to move in
 - Furniture & appliances: Bathtub, Washing machine
-- Building facilities: Swimming pool, Fitness, Co-working space, Parking
+- Building facilities: Swimming pool, Fitness center, Co-working space, Parking
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-114/1.webp (+3 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-114/)
@@ -2919,7 +2981,7 @@ English:
 - Status: Available · Move-in: Ask for move-in date
 - Getting there: about 3 min walk to BTS Chit Lom
 - About: 1-bedroom, 38.65 sq.m. at 28 Chidlom, Chit Lom.
-- Building facilities: Swimming pool, Fitness, Sauna
+- Building facilities: Swimming pool, Fitness center, Sauna
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-115/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-115/)
 
@@ -2945,7 +3007,7 @@ English:
 - Getting there: about 14 min walk to BTS Thong Lo (shuttle available)
 - About: 1-bedroom, 50 sq.m. at The Reserve Sukhumvit 61, Ekkamai. Bathtub, Washing machine.
 - Furniture & appliances: Bathtub, Washing machine
-- Building facilities: Swimming pool, Fitness, Parking
+- Building facilities: Swimming pool, Fitness center, Parking
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-116/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-116/)
@@ -2974,7 +3036,7 @@ English:
 - About: 1-bedroom, 46 sq.m. at Ceil By Sansiri, Ekkamai. Corner unit, Appliances included.
 - Room highlights: Corner unit
 - Furniture & appliances: Appliances included
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-117/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-117/)
@@ -3002,7 +3064,7 @@ English:
 - About: 1-bedroom, 49 sq.m. at Ceil By Sansiri, Ekkamai. Corner unit, Built-in furniture, Washing machine.
 - Room highlights: Corner unit
 - Furniture & appliances: Built-in furniture, Washing machine
-- Building facilities: Fitness, Sauna, Parking
+- Building facilities: Fitness center, Sauna, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-118/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-118/)
 
@@ -3028,7 +3090,7 @@ English:
 - Getting there: nearest station: ask on LINE
 - About: 1+1-bedroom, 47 sq.m. at Chapter Thonglor 25, Thonglor. Garden view.
 - Room highlights: Garden view
-- Building facilities: Swimming pool, Fitness, Co-working space
+- Building facilities: Swimming pool, Fitness center, Co-working space
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-119/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-119/)
@@ -3081,7 +3143,7 @@ English:
 - Getting there: about 18 min walk to BTS On Nut
 - About: 1-bedroom, 35 sq.m. at Kawa Haus, On Nut. East-facing.
 - Room highlights: East-facing
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-121/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-121/)
 
@@ -3106,7 +3168,7 @@ English:
 - Getting there: about 6 min walk to BTS Phrom Phong
 - About: 1-bedroom, 42 sq.m. at Noble State 39, Phrom Phong. Washing machine.
 - Furniture & appliances: Washing machine
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-122/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-122/)
 
@@ -3236,7 +3298,7 @@ English:
 - Status: Available · Move-in: Ask for move-in date
 - Getting there: about 4 min walk to BTS Thong Lo
 - About: 1-bedroom, 57 sq.m. at Beatniq Sukhumvit 32, Thonglor.
-- Building facilities: Swimming pool, Fitness, Sauna
+- Building facilities: Swimming pool, Fitness center, Sauna
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-128/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-128/)
 
@@ -3261,7 +3323,7 @@ English:
 - Getting there: about 2 min walk to BTS Bang Chak
 - About: 1-bedroom, 35 sq.m. at Life Sukhumvit 62, On Nut. East-facing.
 - Room highlights: East-facing
-- Building facilities: Swimming pool, Fitness, Co-working space, Sauna
+- Building facilities: Swimming pool, Fitness center, Co-working space, Sauna
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-129/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-129/)
 
@@ -3464,7 +3526,7 @@ English:
 - Getting there: about 4 min walk to BTS Thong Lo
 - About: 1-bedroom, 50 sq.m. at Siri At Sukhumvit, Thonglor. Washing machine.
 - Furniture & appliances: Washing machine
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-138/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-138/)
 
@@ -3579,7 +3641,7 @@ English:
 - Getting there: near BTS Udom Suk
 - About: 32.25 sq.m. at Ideo Mix Sukhumvit 103, Bang Na. East-facing.
 - Room highlights: East-facing
-- Building facilities: Swimming pool, Fitness, Parking
+- Building facilities: Swimming pool, Fitness center, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-143/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-143/)
 
@@ -3882,7 +3944,7 @@ English:
 - Getting there: about 6 min walk to BTS Ekkamai
 - About: 1-bedroom, 38 sq.m. at Rhythm Ekkamai, Ekkamai. Corner unit. Ready to move in.
 - Room highlights: Corner unit, Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-156/1.webp (+6 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-156/)
 
@@ -3932,7 +3994,7 @@ English:
 - About: 1-bedroom, 32 sq.m. at Life Asoke Hype, Rama 9. Washing machine. Ready to move in.
 - Room highlights: Ready to move in
 - Furniture & appliances: Washing machine
-- Building facilities: Swimming pool, Fitness, Co-working space
+- Building facilities: Swimming pool, Fitness center, Co-working space
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-161/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-161/)
 
@@ -4051,7 +4113,7 @@ English:
 - Getting there: about 5 min walk to MRT Phra Ram 9
 - About: 2-bedroom, 68 sq.m. at One9Five Asoke-Rama 9, Rama 9. Ready to move in.
 - Room highlights: Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-166/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-166/)
 
@@ -4124,7 +4186,7 @@ English:
 - Getting there: about 7 min walk to BTS Phra Khanong
 - About: 1-bedroom, 27 sq.m. at Aspire Sukhumvit 48, Phra Khanong. Ready to move in.
 - Room highlights: Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-170/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-170/)
 
@@ -4151,7 +4213,7 @@ English:
 - About: 1-bedroom, 42.5 sq.m. at Sense Sukhumvit, Bang Na. Washing machine. Ready to move in.
 - Room highlights: Ready to move in
 - Furniture & appliances: Washing machine
-- Building facilities: Swimming pool, Fitness, Sauna
+- Building facilities: Swimming pool, Fitness center, Sauna
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-171/1.webp (+3 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-171/)
 
@@ -4281,18 +4343,18 @@ URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-177/  ·  English: http
 - ย่าน: พระโขนง (https://banditkmc23-ai.github.io/movecondo/areas/phrakhanong/) · โครงการ: https://banditkmc23-ai.github.io/movecondo/condo/aspire-sukhumvit-48/
 - แบบห้อง: 1 ห้องนอน · ขนาด: 28 ตร.ม. · ชั้น 24
 - ค่าเช่า: 12,000 บาท/เดือน · มัดจำ 2 เดือน · ล่วงหน้า 1 เดือน · สัญญาขั้นต่ำ 1 ปี
-- สถานะ: จองแล้ว · วันเข้าอยู่: สอบถามวันเข้าอยู่
+- สถานะ: ว่าง · วันเข้าอยู่: สอบถามวันเข้าอยู่
 - การเดินทาง: เดินประมาณ 8 นาทีถึง BTS พระโขนง
-- รายละเอียด: ห้อง 1 ห้องนอน ขนาด 28 ตร.ม. ที่ Aspire Sukhumvit 48 ย่านพระโขนง เฟอร์นิเจอร์บิลต์อิน เครื่องใช้ไฟฟ้าครบ จองแล้ว
+- รายละเอียด: ห้อง 1 ห้องนอน ขนาด 28 ตร.ม. ที่ Aspire Sukhumvit 48 ย่านพระโขนง เฟอร์นิเจอร์บิลต์อิน เครื่องใช้ไฟฟ้าครบ
 - เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า: เฟอร์นิเจอร์บิลต์อิน, เครื่องใช้ไฟฟ้าครบ
 
 English:
 - Area: Phra Khanong
 - Type: 1 bedroom · Size: 28 sq.m. · Floor 24
 - Rent: 12,000 THB/month · Deposit 2 months · Advance 1 month · Minimum lease 1 year
-- Status: Reserved · Move-in: Ask for move-in date
+- Status: Available · Move-in: Ask for move-in date
 - Getting there: about 8 min walk to BTS Phra Khanong
-- About: 1-bedroom, 28 sq.m. at Aspire Sukhumvit 48, Phra Khanong. Built-in furniture, Appliances included. Reserved.
+- About: 1-bedroom, 28 sq.m. at Aspire Sukhumvit 48, Phra Khanong. Built-in furniture, Appliances included.
 - Furniture & appliances: Built-in furniture, Appliances included
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-177/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-177/)
@@ -4343,7 +4405,7 @@ English:
 - Getting there: about 2 min walk to BTS Thong Lo
 - About: 2-bedroom, 65 sq.m. at Ideo Q36 Thonglor, Thonglor. Unblocked view, City view. Ready to move in.
 - Room highlights: Unblocked view, City view, Ready to move in
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-179/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-179/)
 
@@ -4393,7 +4455,7 @@ English:
 - Getting there: about 10 min walk to BTS On Nut
 - About: 2-bedroom, 58 sq.m. at The Base Sukhumvit 77, On Nut. Corner unit.
 - Room highlights: Corner unit
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-181/1.webp (+11 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-181/)
 
@@ -4419,7 +4481,7 @@ English:
 - Getting there: about 10 min walk to BTS Phrom Phong (shuttle available)
 - About: 2-bedroom, 52 sq.m. at Noble BE33, Phrom Phong. East-facing.
 - Room highlights: East-facing
-- Building facilities: Swimming pool, Fitness, Parking
+- Building facilities: Swimming pool, Fitness center, Parking
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-182/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-182/)
@@ -4447,7 +4509,7 @@ English:
 - About: 2-bedroom at Whizdom Essence Sukhumvit 101, Bang Na. City view, Fully furnished.
 - Room highlights: City view
 - Furniture & appliances: Fully furnished
-- Building facilities: Swimming pool, Fitness, Sauna
+- Building facilities: Swimming pool, Fitness center, Sauna
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-183/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-183/)
 
@@ -4496,7 +4558,7 @@ English:
 - Getting there: about 13 min walk to BTS Phra Khanong (shuttle available)
 - About: 1-bedroom, 30 sq.m. at The Nest Sukhumvit 71, Phra Khanong. Built-in furniture, Washing machine.
 - Furniture & appliances: Built-in furniture, Washing machine
-- Building facilities: Swimming pool, Fitness, Co-working space, Parking
+- Building facilities: Swimming pool, Fitness center, Co-working space, Parking
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-185/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-185/)
@@ -4616,7 +4678,7 @@ English:
 - Getting there: about 20 min walk to BTS Phrom Phong
 - About: 1-bedroom, 36 sq.m. at The Teak Sukhumvit 39, Phrom Phong. Fully furnished, Bathtub.
 - Furniture & appliances: Fully furnished, Bathtub, Washing machine
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-190/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-190/)
 
@@ -4643,7 +4705,7 @@ English:
 - About: 1-bedroom, 35 sq.m. at The Teak Sukhumvit 39, Phrom Phong. Garden view, Washing machine.
 - Room highlights: Garden view
 - Furniture & appliances: Washing machine
-- Building facilities: Swimming pool, Fitness, Parking
+- Building facilities: Swimming pool, Fitness center, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-191/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-191/)
 
@@ -4671,7 +4733,7 @@ English:
 - About: 2-bedroom, 56.6 sq.m. at The Teak Sukhumvit 39, Phrom Phong. Garden view, Bathtub, Washing machine.
 - Room highlights: Garden view
 - Furniture & appliances: Bathtub, Washing machine
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-192/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-192/)
@@ -4797,7 +4859,7 @@ English:
 - About: 2-bedroom, 62 sq.m. at Life Sukhumvit 48, Phra Khanong. Corner unit, Washing machine.
 - Room highlights: Corner unit
 - Furniture & appliances: Washing machine
-- Building facilities: Swimming pool, Fitness, Co-working space, Sauna
+- Building facilities: Swimming pool, Fitness center, Co-working space, Sauna
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-197/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-197/)
 
@@ -4822,7 +4884,7 @@ English:
 - Getting there: about 2 min walk to BTS Bang Chak
 - About: 1-bedroom, 30 sq.m. at Life Sukhumvit 62, On Nut. Fully furnished.
 - Furniture & appliances: Fully furnished
-- Building facilities: Swimming pool, Fitness, Sauna
+- Building facilities: Swimming pool, Fitness center, Sauna
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-198/1.webp (+4 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-198/)
 
@@ -5012,7 +5074,7 @@ English:
 - About: 2-bedroom, 52 sq.m. at IDEO Sukhumvit 93, On Nut. Pool view, Built-in furniture, Bathtub.
 - Room highlights: Pool view
 - Furniture & appliances: Built-in furniture, Bathtub, Washing machine
-- Building facilities: Swimming pool, Fitness, Sauna
+- Building facilities: Swimming pool, Fitness center, Sauna
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-208/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-208/)
 
@@ -5104,7 +5166,7 @@ English:
 - Getting there: about 6 min walk to BTS Phloen Chit
 - About: 1-bedroom, 40 sq.m. at The Nest Ploenchit, Chit Lom. Washing machine.
 - Furniture & appliances: Washing machine
-- Building facilities: Swimming pool, Fitness, Parking
+- Building facilities: Swimming pool, Fitness center, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-212/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-212/)
 
@@ -5199,7 +5261,7 @@ English:
 - Getting there: about 9 min walk to BTS Phrom Phong (shuttle available)
 - About: 2-bedroom, 70 sq.m. at H Sukhumvit 43, Phrom Phong. Fully furnished, Washing machine.
 - Furniture & appliances: Fully furnished, Washing machine
-- Building facilities: Swimming pool, Fitness, Sauna, Parking
+- Building facilities: Swimming pool, Fitness center, Sauna, Parking
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-217/1.webp (+4 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-217/)
@@ -5226,7 +5288,7 @@ English:
 - Getting there: about 11 min walk to MRT Queen Sirikit National Convention Centre (shuttle available)
 - About: 1-bedroom, 30 sq.m. at Park Origin Phrom Phong, Phrom Phong. Fully furnished.
 - Furniture & appliances: Fully furnished
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-218/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-218/)
@@ -5327,7 +5389,7 @@ English:
 - Status: Available · Move-in: Ask for move-in date
 - Getting there: about 3 min walk to BTS On Nut
 - About: 1-bedroom, 30.88 sq.m. at Aspire Onnut Station, On Nut.
-- Building facilities: Swimming pool, Fitness, Co-working space, Sauna
+- Building facilities: Swimming pool, Fitness center, Co-working space, Sauna
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-222/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-222/)
 
@@ -5354,7 +5416,7 @@ English:
 - About: 1-bedroom, 35 sq.m. at Noble State 39, Phrom Phong. Washing machine. Ready to move in.
 - Room highlights: Ready to move in
 - Furniture & appliances: Washing machine
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-223/1.webp (+3 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-223/)
 
@@ -5402,7 +5464,7 @@ English:
 - Getting there: near BTS Punnawithi
 - About: 1-bedroom, 28 sq.m. at The Line Sukhumvit 101, Bang Na. Washing machine.
 - Furniture & appliances: Washing machine
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-225/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-225/)
 
@@ -5454,7 +5516,7 @@ English:
 - Getting there: about 8 min walk to BTS Punnawithi
 - About: 2-bedroom, 60 sq.m. at Whizdom Inspire Sukhumvit, Bang Na. Fully furnished, Washing machine.
 - Furniture & appliances: Fully furnished, Washing machine
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-227/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-227/)
 
@@ -5481,7 +5543,7 @@ English:
 - About: 2-bedroom, 51 sq.m. at Whizdom Inspire Sukhumvit, Bang Na. Appliances included, Washing machine. Ready to move in.
 - Room highlights: Ready to move in
 - Furniture & appliances: Appliances included, Washing machine
-- Building facilities: Swimming pool, Fitness, Co-working space
+- Building facilities: Swimming pool, Fitness center, Co-working space
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-228/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-228/)
 
@@ -5605,7 +5667,7 @@ English:
 - About: 3-bedroom, 76 sq.m. at Noble BE33, Phrom Phong. Corner unit, City view, East-facing, Fully furnished, Washing machine.
 - Room highlights: Corner unit, City view, East-facing
 - Furniture & appliances: Fully furnished, Washing machine
-- Building facilities: Swimming pool, Fitness, Parking
+- Building facilities: Swimming pool, Fitness center, Parking
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-233/1.webp (+3 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-233/)
@@ -5702,7 +5764,7 @@ English:
 - Getting there: about 19 min walk to BTS Thong Lo
 - About: 2-bedroom, 72 sq.m. at The Alcove Thonglor 10, Ekkamai. Bathtub, Washing machine.
 - Furniture & appliances: Bathtub, Washing machine
-- Building facilities: Swimming pool, Fitness, Sauna, Parking
+- Building facilities: Swimming pool, Fitness center, Sauna, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-237/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-237/)
 
@@ -5725,7 +5787,7 @@ English:
 - Status: Available · Move-in: Ask for move-in date
 - Getting there: about 23 min walk to BTS Thong Lo
 - About: 1-bedroom, 31 sq.m. at XT Ekkamai, Ekkamai.
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-250/1.webp (+4 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-250/)
 
@@ -5804,7 +5866,7 @@ English:
 - Getting there: about 6 min walk to BTS Phrom Phong
 - About: 1-bedroom, 35 sq.m. at Noble State 39, Phrom Phong. Fully furnished, Washing machine.
 - Furniture & appliances: Fully furnished, Washing machine
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-254/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-254/)
 
@@ -5831,7 +5893,7 @@ English:
 - About: 1-bedroom, 35 sq.m. at Life Asoke Hype, Rama 9. Washing machine. Ready to move in.
 - Room highlights: Ready to move in
 - Furniture & appliances: Washing machine
-- Building facilities: Swimming pool, Fitness, Co-working space, Sauna, Parking
+- Building facilities: Swimming pool, Fitness center, Co-working space, Sauna, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-255/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-255/)
 
@@ -5907,7 +5969,7 @@ English:
 - About: 2-bedroom, 58.45 sq.m. at Noble State 39, Phrom Phong. Washing machine. Ready to move in.
 - Room highlights: Ready to move in
 - Furniture & appliances: Washing machine
-- Building facilities: Fitness
+- Building facilities: Fitness center
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-258/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-258/)
@@ -5934,7 +5996,7 @@ English:
 - Getting there: about 6 min walk to BTS Thong Lo (shuttle available)
 - About: 1-bedroom, 31 sq.m. at Ideo Q36 Thonglor, Thonglor. Built-in furniture, Appliances included.
 - Furniture & appliances: Built-in furniture, Appliances included, Washing machine
-- Building facilities: Swimming pool, Fitness, Co-working space, Sauna, Parking
+- Building facilities: Swimming pool, Fitness center, Co-working space, Sauna, Parking
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-260/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-260/)
@@ -6066,7 +6128,7 @@ English:
 - About: 1-bedroom, 51.6 sq.m. at The Strand Thonglor, Thonglor. City view, Washing machine. Ready to move in.
 - Room highlights: City view, Ready to move in
 - Furniture & appliances: Washing machine
-- Building facilities: Swimming pool, Fitness, Sauna
+- Building facilities: Swimming pool, Fitness center, Sauna
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-265/1.webp (+7 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-265/)
 
@@ -6112,7 +6174,7 @@ English:
 - Getting there: about 6 min walk to BTS On Nut
 - About: 1-bedroom, 35 sq.m. at The Base Sukhumvit 77, On Nut. Washing machine.
 - Furniture & appliances: Washing machine
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-267/1.webp (+6 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-267/)
 
@@ -6621,7 +6683,7 @@ English:
 - About: 1-bedroom, 41 sq.m. at Chalermnit Art De Maison, Thonglor. Fully furnished, Bathtub. Ready to move in.
 - Room highlights: Ready to move in
 - Furniture & appliances: Fully furnished, Bathtub, Washing machine
-- Building facilities: Swimming pool, Fitness, Parking
+- Building facilities: Swimming pool, Fitness center, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-292/1.webp (+10 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-292/)
 
@@ -6648,7 +6710,7 @@ English:
 - About: 1-bedroom, 54 sq.m. at The Alcove Thonglor 10, Ekkamai. Corner unit, Fully furnished, Washing machine. Ready to move in.
 - Room highlights: Corner unit, Ready to move in
 - Furniture & appliances: Fully furnished, Washing machine
-- Building facilities: Swimming pool, Fitness, Sauna, Parking
+- Building facilities: Swimming pool, Fitness center, Sauna, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-294/1.webp (+9 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-294/)
 
@@ -6725,7 +6787,7 @@ English:
 - Getting there: about 7 min walk to BTS Nana
 - About: 1-bedroom, 50 sq.m. at Noble BE19, Asok. Fully furnished.
 - Furniture & appliances: Fully furnished
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-297/1.webp (+9 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-297/)
 
@@ -6779,7 +6841,7 @@ English:
 - Getting there: about 10 min walk to BTS Phra Khanong
 - About: 1-bedroom, 32 sq.m. at Aspire Sukhumvit 48, Phra Khanong. Fully furnished, Washing machine.
 - Furniture & appliances: Fully furnished, Washing machine
-- Building facilities: Swimming pool, Fitness, Sauna, Parking
+- Building facilities: Swimming pool, Fitness center, Sauna, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-299/1.webp (+7 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-299/)
 
@@ -6831,7 +6893,7 @@ English:
 - About: 2-bedroom, 53.5 sq.m. at XT Ekkamai, Ekkamai. Corner unit, Fully furnished, Washing machine. Ready to move in.
 - Room highlights: Corner unit, Ready to move in
 - Furniture & appliances: Fully furnished, Washing machine
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-301/1.webp (+9 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-301/)
 
@@ -6883,7 +6945,7 @@ English:
 - Getting there: nearest station: ask on LINE
 - About: 2-bedroom, 84.5 sq.m. at Supalai Oriental Sukhumvit 39, Phrom Phong. Corner unit, East-facing.
 - Room highlights: Corner unit, East-facing
-- Building facilities: Swimming pool, Fitness, Sauna
+- Building facilities: Swimming pool, Fitness center, Sauna
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-303/1.webp (+8 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-303/)
 
@@ -7018,7 +7080,7 @@ English:
 - About: 1-bedroom, 57.57 sq.m. at Beatniq Sukhumvit 32, Thonglor. South-facing, Appliances included, Bathtub. Ready to move in.
 - Room highlights: South-facing, Ready to move in
 - Furniture & appliances: Appliances included, Bathtub
-- Building facilities: Swimming pool, Fitness, Parking
+- Building facilities: Swimming pool, Fitness center, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-308/1.webp (+23 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-308/)
 
@@ -7043,7 +7105,7 @@ English:
 - Getting there: about 5 min walk to BTS On Nut
 - About: 2-bedroom, 39.58 sq.m. at The Tree Onnut Station, On Nut. Pool view. Ready to move in.
 - Room highlights: Pool view, Ready to move in
-- Building facilities: Swimming pool, Fitness, Sauna
+- Building facilities: Swimming pool, Fitness center, Sauna
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-309/1.webp (+8 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-309/)
 
@@ -7114,7 +7176,7 @@ English:
 - Getting there: about 3 min walk to BTS On Nut
 - About: 1-bedroom, 35 sq.m. at Aspire Onnut Station, On Nut. Ready to move in.
 - Room highlights: Ready to move in
-- Building facilities: Swimming pool, Fitness, Co-working space
+- Building facilities: Swimming pool, Fitness center, Co-working space
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-312/1.webp (+25 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-312/)
 
@@ -7141,7 +7203,7 @@ English:
 - About: 1-bedroom, 31 sq.m. at XT Huaikhwang, Huai Khwang. Corner unit, Appliances included. Ready to move in.
 - Room highlights: Corner unit, Ready to move in
 - Furniture & appliances: Appliances included
-- Building facilities: Swimming pool, Fitness, Co-working space, Sauna
+- Building facilities: Swimming pool, Fitness center, Co-working space, Sauna
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-313/1.webp (+20 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-313/)
 
@@ -7213,7 +7275,7 @@ English:
 - About: 1-bedroom, 31 sq.m. at The Niche Pride Thonglor-Petchaburi, Thonglor. City view, Appliances included, Washing machine.
 - Room highlights: City view
 - Furniture & appliances: Appliances included, Washing machine
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-316/1.webp (+8 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-316/)
@@ -7242,7 +7304,7 @@ English:
 - About: 1-bedroom, 33 sq.m. at Noble Form Thonglor, Thonglor. City view, Fully furnished, Washing machine. Ready to move in.
 - Room highlights: City view, Ready to move in
 - Furniture & appliances: Fully furnished, Washing machine
-- Building facilities: Swimming pool, Fitness, Co-working space, Sauna
+- Building facilities: Swimming pool, Fitness center, Co-working space, Sauna
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-317/1.webp (+8 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-317/)
@@ -7271,7 +7333,7 @@ English:
 - About: 1-bedroom, 47 sq.m. at Mori Haus, On Nut. Pool view, Appliances included, Bathtub. Ready to move in.
 - Room highlights: Pool view, Ready to move in
 - Furniture & appliances: Appliances included, Bathtub, Washing machine
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-318/1.webp (+6 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-318/)
@@ -7299,7 +7361,7 @@ English:
 - About: 1-bedroom, 26 sq.m. at Life Asoke Hype, Rama 9. Washing machine. Ready to move in.
 - Room highlights: Ready to move in
 - Furniture & appliances: Washing machine
-- Building facilities: Swimming pool, Fitness, Co-working space
+- Building facilities: Swimming pool, Fitness center, Co-working space
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-319/1.webp (+11 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-319/)
 
@@ -7326,7 +7388,7 @@ English:
 - About: 1-bedroom, 35 sq.m. at Life Asoke, Rama 9. Unblocked view, South-facing, Washing machine. Ready to move in.
 - Room highlights: Unblocked view, South-facing, Ready to move in
 - Furniture & appliances: Washing machine
-- Building facilities: Swimming pool, Fitness, Co-working space
+- Building facilities: Swimming pool, Fitness center, Co-working space
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-320/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-320/)
 
@@ -7353,7 +7415,7 @@ English:
 - About: 2-bedroom, 60 sq.m. at C Ekkamai, Ekkamai. Appliances included, Washing machine. Ready to move in.
 - Room highlights: Ready to move in
 - Furniture & appliances: Appliances included, Washing machine
-- Building facilities: Swimming pool, Fitness, Co-working space
+- Building facilities: Swimming pool, Fitness center, Co-working space
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-321/1.webp (+17 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-321/)
 
@@ -7380,7 +7442,7 @@ English:
 - About: 1-bedroom, 30 sq.m. at IDEO Mobi Sukhumvit 81, On Nut. Unblocked view, Fully furnished, Washing machine. Ready to move in.
 - Room highlights: Unblocked view, Ready to move in
 - Furniture & appliances: Fully furnished, Washing machine
-- Building facilities: Swimming pool, Fitness, Co-working space, Parking
+- Building facilities: Swimming pool, Fitness center, Co-working space, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-322/1.webp (+12 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-322/)
 
@@ -7432,7 +7494,7 @@ English:
 - About: 1-bedroom, 45 sq.m. at Eight Thonglor Residence, Thonglor. Fully furnished, Built-in furniture. Ready to move in.
 - Room highlights: Ready to move in
 - Furniture & appliances: Fully furnished, Built-in furniture, Bathtub, Washing machine
-- Building facilities: Swimming pool, Fitness, Co-working space, Sauna, Parking
+- Building facilities: Swimming pool, Fitness center, Co-working space, Sauna, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-324/1.webp (+6 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-324/)
 
@@ -7510,7 +7572,7 @@ English:
 - About: 1-bedroom, 42 sq.m. at The Seed Mingle Suanplu Soi 8, Sam Yan–Silom. Fully furnished, Bathtub. Ready to move in.
 - Room highlights: Ready to move in
 - Furniture & appliances: Fully furnished, Bathtub, Washing machine
-- Building facilities: Swimming pool, Fitness, Sauna
+- Building facilities: Swimming pool, Fitness center, Sauna
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-328/1.webp (+9 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-328/)
@@ -7561,7 +7623,7 @@ English:
 - Getting there: nearest station: ask on LINE
 - About: 2-bedroom, 83 sq.m. at DLV Thonglor 20, Thonglor. Washing machine.
 - Furniture & appliances: Washing machine
-- Building facilities: Swimming pool, Fitness, Sauna
+- Building facilities: Swimming pool, Fitness center, Sauna
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-332/1.webp (+7 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-332/)
 
@@ -7588,7 +7650,7 @@ English:
 - About: 1-bedroom, 38 sq.m. at Nusasiri Ekkamai, Ekkamai. North-facing, Washing machine. Ready to move in.
 - Room highlights: North-facing, Ready to move in
 - Furniture & appliances: Washing machine
-- Building facilities: Fitness
+- Building facilities: Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-333/1.webp (+7 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-333/)
 
@@ -7638,7 +7700,7 @@ English:
 - Getting there: about 2 min walk to BTS Bang Chak
 - About: 2-bedroom, 68 sq.m. at Life Sukhumvit 62, On Nut. Washing machine.
 - Furniture & appliances: Washing machine
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-335/1.webp (+12 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-335/)
 
@@ -7666,7 +7728,7 @@ English:
 - About: 1-bedroom, 34.75 sq.m. at Oka Haus, Thonglor. East-facing, Fully furnished, Bathtub. Ready to move in.
 - Room highlights: East-facing, Ready to move in
 - Furniture & appliances: Fully furnished, Bathtub, Washing machine
-- Building facilities: Swimming pool, Fitness, Co-working space
+- Building facilities: Swimming pool, Fitness center, Co-working space
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-336/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-336/)
@@ -7695,7 +7757,7 @@ English:
 - About: 1-bedroom, 33.24 sq.m. at The Base Petchburi-Thonglor, Thonglor. Appliances included, Washing machine. Ready to move in.
 - Room highlights: Ready to move in
 - Furniture & appliances: Appliances included, Washing machine
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-337/1.webp (+9 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-337/)
@@ -7745,7 +7807,7 @@ English:
 - About: 2-bedroom, 48 sq.m. at The Excel Hideaway Sukhumvit 50, On Nut. Corner unit, Pool view, Washing machine. Ready to move in.
 - Room highlights: Corner unit, Pool view, Ready to move in
 - Furniture & appliances: Washing machine
-- Building facilities: Swimming pool, Fitness, Co-working space, Parking
+- Building facilities: Swimming pool, Fitness center, Co-working space, Parking
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-339/1.webp (+6 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-339/)
@@ -7771,7 +7833,7 @@ English:
 - Getting there: about 8 min walk to BTS Phrom Phong
 - About: 1-bedroom, 55 sq.m. at Noble Refine Sukhumvit 26, Phrom Phong. Corner unit.
 - Room highlights: Corner unit
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-340/1.webp (+9 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-340/)
 
@@ -7821,7 +7883,7 @@ English:
 - Getting there: about 8 min walk to BTS Phra Khanong
 - About: 1-bedroom, 32 sq.m. at Aspire Sukhumvit 48, Phra Khanong. East-facing.
 - Room highlights: East-facing
-- Building facilities: Swimming pool, Fitness, Parking
+- Building facilities: Swimming pool, Fitness center, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-342/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-342/)
 
@@ -7849,7 +7911,7 @@ English:
 - About: Studio, 26 sq.m. at Aspire Sukhumvit-Rama 4, Phra Khanong. Pool view, Fully furnished.
 - Room highlights: Pool view, Ready to move in
 - Furniture & appliances: Fully furnished
-- Building facilities: Swimming pool, Fitness, Co-working space
+- Building facilities: Swimming pool, Fitness center, Co-working space
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-343/1.webp (+14 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-343/)
@@ -7875,7 +7937,7 @@ English:
 - Getting there: about 2 min walk to BTS On Nut
 - About: 1-bedroom, 30.5 sq.m. at Aspire Onnut Station, On Nut. Washing machine.
 - Furniture & appliances: Washing machine
-- Building facilities: Swimming pool, Fitness, Co-working space, Parking
+- Building facilities: Swimming pool, Fitness center, Co-working space, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-344/1.webp (+6 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-344/)
 
@@ -7901,7 +7963,7 @@ English:
 - Getting there: nearest station: ask on LINE
 - About: 2-bedroom, 85 sq.m. at Supalai Oriental Sukhumvit 39, Phrom Phong. Fully furnished, Bathtub.
 - Furniture & appliances: Fully furnished, Bathtub, Washing machine
-- Building facilities: Swimming pool, Fitness, Co-working space, Parking
+- Building facilities: Swimming pool, Fitness center, Co-working space, Parking
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-345/1.webp (+17 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-345/)
@@ -8642,7 +8704,7 @@ English:
 - Status: Available · Move-in: Ask for move-in date
 - Getting there: about 15 min walk to BTS Ekkamai
 - About: 2-bedroom, 125 sq.m. at The Reserve Sukhumvit 61, Ekkamai.
-- Building facilities: Swimming pool, Fitness, Sauna, Parking
+- Building facilities: Swimming pool, Fitness center, Sauna, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-382/1.webp (+8 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-382/)
 
@@ -8690,7 +8752,7 @@ English:
 - Getting there: near BTS Phrom Phong
 - About: 1-bedroom, 57 sq.m. at Beatniq Sukhumvit 32, Thonglor. Fully furnished.
 - Furniture & appliances: Fully furnished
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-386/1.webp (+6 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-386/)
 
@@ -8717,7 +8779,7 @@ English:
 - About: 1-bedroom, 36 sq.m. at IDEO Rama 9-Asoke, Rama 9. Fully furnished. Ready to move in.
 - Room highlights: Ready to move in
 - Furniture & appliances: Fully furnished
-- Building facilities: Fitness, Parking
+- Building facilities: Fitness center, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-387/1.webp (+7 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-387/)
 
@@ -8744,7 +8806,7 @@ English:
 - About: 2-bedroom duplex, 110 sq.m. at Rhythm Ekkamai Estate, Ekkamai. Corner unit, Duplex unit, Unblocked view, Fully furnished.
 - Room highlights: Corner unit, Duplex unit, Unblocked view, City view, North-facing
 - Furniture & appliances: Fully furnished
-- Building facilities: Fitness, Sauna
+- Building facilities: Fitness center, Sauna
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-388/1.webp (+38 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-388/)
 
@@ -8794,7 +8856,7 @@ English:
 - About: 1-bedroom, 28 sq.m. at The Line Sukhumvit 101, Bang Na. Washing machine. Ready to move in.
 - Room highlights: Ready to move in
 - Furniture & appliances: Washing machine
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-390/1.webp (+11 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-390/)
 
@@ -8921,7 +8983,7 @@ English:
 - About: 1-bedroom, 40 sq.m. at Blocs 77, On Nut. Appliances included, Washing machine. Ready to move in.
 - Room highlights: Ready to move in
 - Furniture & appliances: Appliances included, Washing machine
-- Building facilities: Swimming pool, Fitness, Parking
+- Building facilities: Swimming pool, Fitness center, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-397/1.webp (+4 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-397/)
 
@@ -8948,7 +9010,7 @@ English:
 - About: 1-bedroom, 51 sq.m. at The XXXIX Sukhumvit 39, Phrom Phong. South-facing, Fully furnished, Bathtub. Ready to move in.
 - Room highlights: South-facing, Ready to move in
 - Furniture & appliances: Fully furnished, Bathtub, Washing machine
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-398/1.webp (+9 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-398/)
 
@@ -8975,7 +9037,7 @@ English:
 - About: 1-bedroom, 50.5 sq.m. at Supalai Premier @ Asoke, Rama 9. Appliances included. Ready to move in.
 - Room highlights: Ready to move in
 - Furniture & appliances: Appliances included
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-399/1.webp (+15 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-399/)
 
@@ -9028,7 +9090,7 @@ English:
 - Getting there: near BTS Ekkamai
 - About: 3-bedroom, 79 sq.m. at The Fine Bangkok Thonglor-Ekamai, Ekkamai. Fully furnished, Appliances included.
 - Furniture & appliances: Fully furnished, Appliances included
-- Building facilities: Swimming pool, Fitness, Co-working space, Sauna
+- Building facilities: Swimming pool, Fitness center, Co-working space, Sauna
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-404/1.webp (+7 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-404/)
@@ -9102,7 +9164,7 @@ English:
 - Getting there: about 5 min walk to BTS Nana
 - About: 1-bedroom, 54 sq.m. at 15 Sukhumvit Residences, Asok. Fully furnished, Bathtub.
 - Furniture & appliances: Fully furnished, Bathtub
-- Building facilities: Swimming pool, Fitness, Parking
+- Building facilities: Swimming pool, Fitness center, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-408/1.webp (+18 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-408/)
 
@@ -9190,7 +9252,7 @@ URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-412/  ·  English: http
 - ย่าน: เอกมัย (https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/) · โครงการ: https://banditkmc23-ai.github.io/movecondo/condo/the-address-sukhumvit-42/
 - แบบห้อง: 1 ห้องนอน · ขนาด: 45.41 ตร.ม. · ชั้น 5
 - ค่าเช่า: 20,000 บาท/เดือน · มัดจำ 2 เดือน · ล่วงหน้า 1 เดือน · สัญญาขั้นต่ำ 1 ปี
-- สถานะ: เข้าอยู่ได้ 1 ม.ค. 2027 · วันเข้าอยู่: ว่าง 1 ม.ค. 2570
+- สถานะ: ว่าง · วันเข้าอยู่: ว่าง 1 ม.ค. 2570
 - การเดินทาง: เดินประมาณ 2 นาทีถึง BTS เอกมัย
 - รายละเอียด: ห้อง 1 ห้องนอน ขนาด 45.41 ตร.ม. ที่ The Address Sukhumvit 42 ย่านเอกมัย วิวสวน เฟอร์นิเจอร์ครบ เครื่องซักผ้า ว่างตั้งแต่ 1 ม.ค. 2570
 - ไฮไลต์ห้อง: วิวสวน, พร้อมเข้าอยู่
@@ -9200,7 +9262,7 @@ English:
 - Area: Ekkamai
 - Type: 1 bedroom · Size: 45.41 sq.m. · Floor 5
 - Rent: 20,000 THB/month · Deposit 2 months · Advance 1 month · Minimum lease 1 year
-- Status: Available from 1 Jan 2027 · Move-in: Available 1 Jan 2027
+- Status: Available · Move-in: Available 1 Jan 2027
 - Getting there: about 2 min walk to BTS Ekkamai
 - About: 1-bedroom, 45.41 sq.m. at The Address Sukhumvit 42, Ekkamai. Garden view, Fully furnished, Washing machine. Available from 1 Jan 2027.
 - Room highlights: Garden view, Ready to move in
@@ -9215,7 +9277,7 @@ URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-413/  ·  English: http
 - ย่าน: พระโขนง (https://banditkmc23-ai.github.io/movecondo/areas/phrakhanong/) · โครงการ: https://banditkmc23-ai.github.io/movecondo/condo/wyne-by-sansiri/
 - แบบห้อง: 1 ห้องนอน · ขนาด: 35 ตร.ม. · ชั้น 15
 - ค่าเช่า: 17,000 บาท/เดือน · มัดจำ 2 เดือน · ล่วงหน้า 1 เดือน · สัญญาขั้นต่ำ 1 ปี
-- สถานะ: เข้าอยู่ได้ 8 ม.ค. 2027 · วันเข้าอยู่: ว่าง 8 ม.ค. 2570
+- สถานะ: เข้าอยู่ได้ 8 ม.ค. · วันเข้าอยู่: ว่าง 8 ม.ค. 2570
 - การเดินทาง: เดินประมาณ 4 นาทีถึง BTS พระโขนง
 - รายละเอียด: ห้อง 1 ห้องนอน ขนาด 35 ตร.ม. ที่ Wyne By Sansiri ย่านพระโขนง หันทิศใต้ เฟอร์นิเจอร์ครบ เครื่องซักผ้า ว่างตั้งแต่ 8 ม.ค. 2570
 - ไฮไลต์ห้อง: หันทิศใต้
@@ -9225,7 +9287,7 @@ English:
 - Area: Phra Khanong
 - Type: 1 bedroom · Size: 35 sq.m. · Floor 15
 - Rent: 17,000 THB/month · Deposit 2 months · Advance 1 month · Minimum lease 1 year
-- Status: Available from 8 Jan 2027 · Move-in: Available 8 Jan 2027
+- Status: Available from 8 Jan · Move-in: Available 8 Jan 2027
 - Getting there: about 4 min walk to BTS Phra Khanong
 - About: 1-bedroom, 35 sq.m. at Wyne By Sansiri, Phra Khanong. South-facing, Fully furnished, Washing machine. Available from 8 Jan 2027.
 - Room highlights: South-facing
@@ -9256,7 +9318,7 @@ English:
 - About: 1-bedroom, 31 sq.m. at Aspire Onnut Station, On Nut. Fully furnished. Ready to move in.
 - Room highlights: Ready to move in
 - Furniture & appliances: Fully furnished
-- Building facilities: Swimming pool, Fitness, Co-working space
+- Building facilities: Swimming pool, Fitness center, Co-working space
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-414/1.webp (+9 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-414/)
 
@@ -9308,7 +9370,7 @@ English:
 - About: 1-bedroom at Q House Sukhumvit 79, On Nut. Washing machine. Ready to move in.
 - Room highlights: Ready to move in
 - Furniture & appliances: Washing machine
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-416/1.webp (+9 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-416/)
 
@@ -9319,7 +9381,7 @@ URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-417/  ·  English: http
 - ย่าน: อ่อนนุช (https://banditkmc23-ai.github.io/movecondo/areas/on-nut/) · โครงการ: https://banditkmc23-ai.github.io/movecondo/condo/the-base-sukhumvit-77/
 - แบบห้อง: 1 ห้องนอน · ขนาด: 30 ตร.ม. · ชั้น 7
 - ค่าเช่า: 14,900 บาท/เดือน · มัดจำ 2 เดือน · ล่วงหน้า 1 เดือน · สัญญาขั้นต่ำ 1 ปี
-- สถานะ: เข้าอยู่ได้ 5 ม.ค. 2027 · วันเข้าอยู่: ว่าง 5 ม.ค. 2570
+- สถานะ: เข้าอยู่ได้ 5 ม.ค. · วันเข้าอยู่: ว่าง 5 ม.ค. 2570
 - การเดินทาง: เดินประมาณ 6 นาทีถึง BTS อ่อนนุช
 - รายละเอียด: ห้อง 1 ห้องนอน ขนาด 30 ตร.ม. ที่ The Base Sukhumvit 77 ย่านอ่อนนุช วิวสระว่ายน้ำ เครื่องซักผ้า ว่างตั้งแต่ 5 ม.ค. 2570
 - ไฮไลต์ห้อง: วิวสระว่ายน้ำ
@@ -9330,12 +9392,12 @@ English:
 - Area: On Nut
 - Type: 1 bedroom · Size: 30 sq.m. · Floor 7
 - Rent: 14,900 THB/month · Deposit 2 months · Advance 1 month · Minimum lease 1 year
-- Status: Available from 5 Jan 2027 · Move-in: Available 5 Jan 2027
+- Status: Available from 5 Jan · Move-in: Available 5 Jan 2027
 - Getting there: about 6 min walk to BTS On Nut
 - About: 1-bedroom, 30 sq.m. at The Base Sukhumvit 77, On Nut. Pool view, Washing machine. Available from 5 Jan 2027.
 - Room highlights: Pool view
 - Furniture & appliances: Washing machine
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-417/1.webp (+6 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-417/)
 
@@ -9362,7 +9424,7 @@ English:
 - About: 1-bedroom, 36 sq.m. at Keyne by Sansiri, Thonglor. Appliances included. Ready to move in.
 - Room highlights: Ready to move in
 - Furniture & appliances: Appliances included
-- Building facilities: Swimming pool, Fitness, Sauna
+- Building facilities: Swimming pool, Fitness center, Sauna
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-418/1.webp (+13 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-418/)
 
@@ -9389,7 +9451,7 @@ English:
 - About: 1-bedroom, 34.73 sq.m. at IDEO Sukhumvit Rama 4, Phra Khanong. Fully furnished, Washing machine. Ready to move in.
 - Room highlights: Ready to move in
 - Furniture & appliances: Fully furnished, Washing machine
-- Building facilities: Swimming pool, Fitness, Co-working space, Parking
+- Building facilities: Swimming pool, Fitness center, Co-working space, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-419/1.webp (+8 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-419/)
 
@@ -9400,7 +9462,7 @@ URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-420/  ·  English: http
 - ย่าน: อ่อนนุช (https://banditkmc23-ai.github.io/movecondo/areas/on-nut/) · โครงการ: https://banditkmc23-ai.github.io/movecondo/condo/artemis-sukhumvit-77/
 - แบบห้อง: 1 ห้องนอน · ขนาด: 32 ตร.ม.
 - ค่าเช่า: 15,000 บาท/เดือน · มัดจำ 2 เดือน · ล่วงหน้า 1 เดือน · สัญญาขั้นต่ำ 1 ปี
-- สถานะ: เข้าอยู่ได้ 15 ม.ค. 2027 · วันเข้าอยู่: ว่าง 15 ม.ค. 2570
+- สถานะ: เข้าอยู่ได้ 15 ม.ค. · วันเข้าอยู่: ว่าง 15 ม.ค. 2570
 - การเดินทาง: เดินประมาณ 9 นาทีถึง BTS อ่อนนุช
 - รายละเอียด: ห้อง 1 ห้องนอน ขนาด 32 ตร.ม. ที่ Artemis Sukhumvit 77 ย่านอ่อนนุช หันทิศตะวันออก เฟอร์นิเจอร์ครบ เครื่องซักผ้า ว่างตั้งแต่ 15 ม.ค. 2570
 - ไฮไลต์ห้อง: หันทิศตะวันออก
@@ -9410,7 +9472,7 @@ English:
 - Area: On Nut
 - Type: 1 bedroom · Size: 32 sq.m.
 - Rent: 15,000 THB/month · Deposit 2 months · Advance 1 month · Minimum lease 1 year
-- Status: Available from 15 Jan 2027 · Move-in: Available 15 Jan 2027
+- Status: Available from 15 Jan · Move-in: Available 15 Jan 2027
 - Getting there: about 9 min walk to BTS On Nut
 - About: 1-bedroom, 32 sq.m. at Artemis Sukhumvit 77, On Nut. East-facing, Fully furnished, Washing machine. Available from 15 Jan 2027.
 - Room highlights: East-facing
@@ -9454,7 +9516,7 @@ URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-422/  ·  English: http
 - ย่าน: ทองหล่อ (https://banditkmc23-ai.github.io/movecondo/areas/thonglor/) · โครงการ: https://banditkmc23-ai.github.io/movecondo/condo/park-origin-thonglor/
 - แบบห้อง: 2 ห้องนอน · ขนาด: 66.6 ตร.ม. · ชั้น 38
 - ค่าเช่า: 69,000 บาท/เดือน · มัดจำ 2 เดือน · ล่วงหน้า 1 เดือน · สัญญาขั้นต่ำ 1 ปี
-- สถานะ: เข้าอยู่ได้ 14 ม.ค. 2027 · วันเข้าอยู่: ว่าง 14 ม.ค. 2570
+- สถานะ: เข้าอยู่ได้ 14 ม.ค. · วันเข้าอยู่: ว่าง 14 ม.ค. 2570
 - การเดินทาง: ใกล้ BTS ทองหล่อ
 - รายละเอียด: ห้อง 2 ห้องนอน ขนาด 66.6 ตร.ม. ที่ Park Origin Thonglor ย่านทองหล่อ เฟอร์นิเจอร์ครบ ว่างตั้งแต่ 14 ม.ค. 2570
 - ไฮไลต์ห้อง: พร้อมเข้าอยู่
@@ -9464,7 +9526,7 @@ English:
 - Area: Thonglor
 - Type: 2 bedrooms · Size: 66.6 sq.m. · Floor 38
 - Rent: 69,000 THB/month · Deposit 2 months · Advance 1 month · Minimum lease 1 year
-- Status: Available from 14 Jan 2027 · Move-in: Available 14 Jan 2027
+- Status: Available from 14 Jan · Move-in: Available 14 Jan 2027
 - Getting there: near BTS Thong Lo
 - About: 2-bedroom, 66.6 sq.m. at Park Origin Thonglor, Thonglor. Fully furnished. Available from 14 Jan 2027.
 - Room highlights: Ready to move in
@@ -9523,7 +9585,7 @@ English:
 - About: 1-bedroom, 30 sq.m. at Ideo Q36 Thonglor, Thonglor. City view, Fully furnished, Washing machine. Ready to move in.
 - Room highlights: City view, Ready to move in
 - Furniture & appliances: Fully furnished, Washing machine
-- Building facilities: Swimming pool, Fitness, Co-working space, Sauna, Parking
+- Building facilities: Swimming pool, Fitness center, Co-working space, Sauna, Parking
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-424/1.webp (+8 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-424/)
@@ -9573,7 +9635,7 @@ English:
 - About: 1-bedroom, 36.5 sq.m. at Hasu Haus, On Nut. Pool view, Appliances included, Washing machine. Ready to move in.
 - Room highlights: Pool view, Ready to move in
 - Furniture & appliances: Appliances included, Washing machine
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-426/1.webp (+3 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-426/)
@@ -9601,7 +9663,7 @@ English:
 - About: 1-bedroom, 45 sq.m. at The Line Sukhumvit 71, Phra Khanong. Corner unit, City view, Fully furnished, Washing machine.
 - Room highlights: Corner unit, City view
 - Furniture & appliances: Fully furnished, Washing machine
-- Building facilities: Swimming pool, Fitness, Sauna
+- Building facilities: Swimming pool, Fitness center, Sauna
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-427/1.webp (+8 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-427/)
 
@@ -9628,7 +9690,7 @@ English:
 - About: 1-bedroom, 30 sq.m. at The Base Park West, On Nut. Fully furnished. Ready to move in.
 - Room highlights: Ready to move in
 - Furniture & appliances: Fully furnished
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-428/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-428/)
 
@@ -9655,7 +9717,7 @@ English:
 - About: 1-bedroom, 53 sq.m. at Noble Form Thonglor, Thonglor. East-facing, Fully furnished. Ready to move in.
 - Room highlights: East-facing, Ready to move in
 - Furniture & appliances: Fully furnished
-- Building facilities: Swimming pool, Fitness, Parking
+- Building facilities: Swimming pool, Fitness center, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-429/1.webp (+30 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-429/)
 
@@ -9682,7 +9744,7 @@ English:
 - About: 2-bedroom, 67 sq.m. at Siamese 39, Phrom Phong. Appliances included, Bathtub. Ready to move in.
 - Room highlights: Ready to move in
 - Furniture & appliances: Appliances included, Bathtub
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-430/1.webp (+7 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-430/)
 
@@ -9709,7 +9771,7 @@ English:
 - About: 2-bedroom, 74 sq.m. at Hasu Haus, On Nut. Corner unit, Bathtub, Washing machine. Ready to move in. Reserved.
 - Room highlights: Corner unit, Ready to move in
 - Furniture & appliances: Bathtub, Washing machine
-- Building facilities: Swimming pool, Fitness, Parking
+- Building facilities: Swimming pool, Fitness center, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-431/1.webp (+5 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-431/)
 
@@ -9737,7 +9799,7 @@ English:
 - About: 1-bedroom, 35 sq.m. at The Fine Bangkok Thonglor-Ekamai, Ekkamai. Unblocked view, East-facing, Fully furnished, Appliances included.
 - Room highlights: Unblocked view, East-facing
 - Furniture & appliances: Fully furnished, Appliances included, Bathtub, Washing machine
-- Building facilities: Swimming pool, Fitness, Parking
+- Building facilities: Swimming pool, Fitness center, Parking
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-432/1.webp (+12 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-432/)
@@ -9766,7 +9828,7 @@ English:
 - About: 2-bedroom, 58 sq.m. at Chapter Thonglor 25, Thonglor. Corner unit, Pool view, Fully furnished, Appliances included. Ready to move in.
 - Room highlights: Corner unit, Pool view, Ready to move in
 - Furniture & appliances: Fully furnished, Appliances included
-- Building facilities: Swimming pool, Fitness, Sauna, Parking
+- Building facilities: Swimming pool, Fitness center, Sauna, Parking
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-433/1.webp (+13 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-433/)
@@ -9845,7 +9907,7 @@ English:
 - About: 1-bedroom, 25 sq.m. at The Base Sukhumvit 50, On Nut. Fully furnished. Ready to move in. Reserved.
 - Room highlights: Ready to move in
 - Furniture & appliances: Fully furnished
-- Building facilities: Swimming pool, Fitness
+- Building facilities: Swimming pool, Fitness center
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-437/1.webp (+4 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-437/)
@@ -9899,7 +9961,7 @@ English:
 - Getting there: near BTS Ekkamai
 - About: 1-bedroom, 35 sq.m. at The Fine Bangkok Thonglor-Ekamai, Ekkamai. Bathtub, Washing machine.
 - Furniture & appliances: Bathtub, Washing machine
-- Building facilities: Swimming pool, Fitness, Co-working space, Parking
+- Building facilities: Swimming pool, Fitness center, Co-working space, Parking
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-439/1.webp (+6 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-439/)
@@ -9955,7 +10017,7 @@ English:
 - About: 1-bedroom, 45.5 sq.m. at The Room Sukhumvit 38, Thonglor. Garden view, Built-in furniture, Washing machine. Ready to move in.
 - Room highlights: Garden view, Ready to move in
 - Furniture & appliances: Built-in furniture, Washing machine
-- Building facilities: Swimming pool, Fitness, Co-working space, Parking
+- Building facilities: Swimming pool, Fitness center, Co-working space, Parking
 - Getting around & nearby: Shuttle service
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-441/1.webp (+20 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-441/)
@@ -9981,7 +10043,7 @@ English:
 - Getting there: near BTS Asok
 - About: 2-bedroom, 77 sq.m. at Wind Sukhumvit 23, Asok. Appliances included, Washing machine.
 - Furniture & appliances: Appliances included, Washing machine
-- Building facilities: Swimming pool, Fitness, Sauna
+- Building facilities: Swimming pool, Fitness center, Sauna
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-442/1.webp (+17 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-442/)
 
@@ -10008,7 +10070,7 @@ English:
 - About: 2-bedroom, 40 sq.m. at Life Sukhumvit 48, Phra Khanong. South-facing, Appliances included, Washing machine.
 - Room highlights: South-facing, Ready to move in
 - Furniture & appliances: Appliances included, Washing machine
-- Building facilities: Swimming pool, Fitness, Sauna, Parking
+- Building facilities: Swimming pool, Fitness center, Sauna, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-443/1.webp (+19 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-443/)
 
@@ -10035,7 +10097,7 @@ English:
 - About: 1-bedroom, 29.6 sq.m. at The Base Park West, On Nut. City view, Washing machine.
 - Room highlights: City view, Ready to move in
 - Furniture & appliances: Washing machine
-- Building facilities: Swimming pool, Fitness, Co-working space
+- Building facilities: Swimming pool, Fitness center, Co-working space
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-444/1.webp (+7 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-444/)
 
@@ -10062,7 +10124,7 @@ English:
 - About: 1-bedroom, 32 sq.m. at The ACE Ekamai, Ekkamai. Fully furnished. Ready to move in.
 - Room highlights: Ready to move in
 - Furniture & appliances: Fully furnished
-- Building facilities: Swimming pool, Fitness, Rooftop garden
+- Building facilities: Swimming pool, Fitness center, Rooftop garden
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-445/1.webp (+9 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-445/)
 
@@ -10073,7 +10135,7 @@ URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-446/  ·  English: http
 - ย่าน: พระโขนง (https://banditkmc23-ai.github.io/movecondo/areas/phrakhanong/) · โครงการ: https://banditkmc23-ai.github.io/movecondo/condo/life-sukhumvit-48/
 - แบบห้อง: 2 ห้องนอน · ขนาด: 50 ตร.ม. · ชั้น 29
 - ค่าเช่า: 28,000 บาท/เดือน · มัดจำ 2 เดือน · ล่วงหน้า 1 เดือน
-- สถานะ: เข้าอยู่ได้ 22 ม.ค. 2027 · วันเข้าอยู่: ว่าง 22 ม.ค. 2570
+- สถานะ: เข้าอยู่ได้ 22 ม.ค. · วันเข้าอยู่: ว่าง 22 ม.ค. 2570
 - การเดินทาง: เดินประมาณ 9 นาทีถึง BTS พระโขนง
 - รายละเอียด: ห้อง 2 ห้องนอน ขนาด 50 ตร.ม. ที่ Life Sukhumvit 48 ย่านพระโขนง ห้องมุม วิวเมือง เฟอร์นิเจอร์บิวท์อิน เครื่องใช้ไฟฟ้าครบ ว่างตั้งแต่ 22 ม.ค. 2570
 - ไฮไลต์ห้อง: ห้องมุม, วิวเมือง
@@ -10084,12 +10146,12 @@ English:
 - Area: Phra Khanong
 - Type: 2 bedrooms · Size: 50 sq.m. · Floor 29
 - Rent: 28,000 THB/month · Deposit 2 months · Advance 1 month
-- Status: Available from 22 Jan 2027 · Move-in: Available 22 Jan 2027
+- Status: Available from 22 Jan · Move-in: Available 22 Jan 2027
 - Getting there: about 9 min walk to BTS Phra Khanong
 - About: 2-bedroom, 50 sq.m. at Life Sukhumvit 48, Phra Khanong. Corner unit, City view, Built-in furniture, Appliances included. Available from 22 Jan 2027.
 - Room highlights: Corner unit, City view
 - Furniture & appliances: Built-in furniture, Appliances included, Washing machine
-- Building facilities: Swimming pool, Fitness, Sauna, Parking
+- Building facilities: Swimming pool, Fitness center, Sauna, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-446/1.webp (+10 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-446/)
 
@@ -10116,7 +10178,7 @@ English:
 - About: 3-bedroom, 91 sq.m. at Valles Haus, On Nut. Corner unit, Fully furnished. Ready to move in.
 - Room highlights: Corner unit, Ready to move in
 - Furniture & appliances: Fully furnished
-- Building facilities: Swimming pool, Fitness, Parking
+- Building facilities: Swimming pool, Fitness center, Parking
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-447/1.webp (+2 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-447/)
 
@@ -10177,18 +10239,18 @@ URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-450/  ·  English: http
 - ย่าน: เอกมัย (https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/) · โครงการ: https://banditkmc23-ai.github.io/movecondo/condo/mode-sukhumvit-61/
 - แบบห้อง: 1 ห้องนอน · ขนาด: 63 ตร.ม. · ชั้น 2
 - ค่าเช่า: 45,000 บาท/เดือน · มัดจำ 2 เดือน · ล่วงหน้า 1 เดือน
-- สถานะ: เข้าอยู่ได้ 10 ม.ค. 2027 · วันเข้าอยู่: ว่าง 10 ม.ค. 2570
+- สถานะ: ว่าง · วันเข้าอยู่: สอบถามวันเข้าอยู่
 - การเดินทาง: ใกล้ BTS เอกมัย
-- รายละเอียด: ห้อง 1 ห้องนอน ขนาด 63 ตร.ม. ที่ MODE Sukhumvit 61 ย่านเอกมัย เฟอร์นิเจอร์ครบ ว่างตั้งแต่ 10 ม.ค. 2570
+- รายละเอียด: ห้อง 1 ห้องนอน ขนาด 63 ตร.ม. ที่ MODE Sukhumvit 61 ย่านเอกมัย เฟอร์นิเจอร์ครบ
 - เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า: เฟอร์นิเจอร์ครบ
 
 English:
 - Area: Ekkamai
 - Type: 1 bedroom · Size: 63 sq.m. · Floor 2
 - Rent: 45,000 THB/month · Deposit 2 months · Advance 1 month
-- Status: Available from 10 Jan 2027 · Move-in: Available 10 Jan 2027
+- Status: Available · Move-in: Ask for move-in date
 - Getting there: near BTS Ekkamai
-- About: 1-bedroom, 63 sq.m. at MODE Sukhumvit 61, Ekkamai. Fully furnished. Available from 10 Jan 2027.
+- About: 1-bedroom, 63 sq.m. at MODE Sukhumvit 61, Ekkamai. Fully furnished.
 - Furniture & appliances: Fully furnished
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-450/1.webp (+11 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-450/)
@@ -10263,3 +10325,161 @@ English:
 - Room highlights: Ready to move in
 - Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-453/1.webp (+4 more on the page)
 - Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-453/)
+
+### Ceil By Sansiri — MC-454
+URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-454/  ·  English: https://banditkmc23-ai.github.io/movecondo/rooms/mc-454/?lang=en
+
+ภาษาไทย:
+- ย่าน: เอกมัย (https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/) · โครงการ: https://banditkmc23-ai.github.io/movecondo/condo/ceil-by-sansiri/
+- แบบห้อง: 1 ห้องนอน · ขนาด: 47 ตร.ม. · ชั้น 8
+- ค่าเช่า: 28,000 บาท/เดือน · มัดจำ 2 เดือน · ล่วงหน้า 1 เดือน
+- สถานะ: ว่าง · วันเข้าอยู่: สอบถามวันเข้าอยู่
+- การเดินทาง: เดินประมาณ 20 นาทีถึง BTS ทองหล่อ
+- รายละเอียด: ห้อง 1 ห้องนอน ขนาด 47 ตร.ม. ที่ Ceil By Sansiri ย่านเอกมัย ห้องมุม วิวสระว่ายน้ำ เฟอร์นิเจอร์ครบ โซฟาตัวแอล
+- ไฮไลต์ห้อง: ห้องมุม, วิวสระว่ายน้ำ
+- เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า: เฟอร์นิเจอร์ครบ, โซฟาตัวแอล, โต๊ะอาหาร, ทีวี, ตู้เย็น, ไมโครเวฟ, เครื่องซักผ้า
+- ส่วนกลางโครงการ: สระว่ายน้ำ, ฟิตเนส
+
+English:
+- Area: Ekkamai
+- Type: 1 bedroom · Size: 47 sq.m. · Floor 8
+- Rent: 28,000 THB/month · Deposit 2 months · Advance 1 month
+- Status: Available · Move-in: Ask for move-in date
+- Getting there: about 20 min walk to BTS Thong Lo
+- About: 1-bedroom, 47 sq.m. at Ceil By Sansiri, Ekkamai. Corner unit, Pool view, Fully furnished, L-shaped sofa.
+- Room highlights: Corner unit, Pool view
+- Furniture & appliances: Fully furnished, L-shaped sofa, Dining table, TV, Refrigerator, Microwave, Washing machine
+- Building facilities: Swimming pool, Fitness center
+- Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-454/1.webp (+9 more on the page)
+- Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-454/)
+
+### Belle Grand Rama 9 — MC-455
+URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-455/  ·  English: https://banditkmc23-ai.github.io/movecondo/rooms/mc-455/?lang=en
+
+ภาษาไทย:
+- ย่าน: พระราม 9 (https://banditkmc23-ai.github.io/movecondo/areas/rama-9/) · โครงการ: https://banditkmc23-ai.github.io/movecondo/condo/belle-grand-rama-9/
+- แบบห้อง: 1 ห้องนอน · ขนาด: 43 ตร.ม. · ชั้น 12A
+- ค่าเช่า: 25,000 บาท/เดือน · มัดจำ 2 เดือน · ล่วงหน้า 1 เดือน
+- สถานะ: ว่าง · วันเข้าอยู่: สอบถามวันเข้าอยู่
+- การเดินทาง: ใกล้ MRT พระราม 9
+- รายละเอียด: ห้อง 1 ห้องนอน ขนาด 43 ตร.ม. ที่ Belle Grand Rama 9 ย่านพระราม 9 มีระเบียง เฟอร์นิเจอร์ครบ โซฟา
+- ไฮไลต์ห้อง: มีระเบียง
+- เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า: เฟอร์นิเจอร์ครบ, โซฟา, โต๊ะอาหาร, ตู้เสื้อผ้าบิวท์อิน, ทีวี, ตู้เย็น, ไมโครเวฟ, เครื่องซักผ้า
+
+English:
+- Area: Rama 9
+- Type: 1 bedroom · Size: 43 sq.m. · Floor 12A
+- Rent: 25,000 THB/month · Deposit 2 months · Advance 1 month
+- Status: Available · Move-in: Ask for move-in date
+- Getting there: near MRT Phra Ram 9
+- About: 1-bedroom, 43 sq.m. at Belle Grand Rama 9, Rama 9. Balcony, Fully furnished, Sofa.
+- Room highlights: Balcony
+- Furniture & appliances: Fully furnished, Sofa, Dining table, Built-in wardrobe, TV, Refrigerator, Microwave, Washing machine
+- Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-455/1.webp (+9 more on the page)
+- Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-455/)
+
+### One9Five Asoke-Rama 9 — MC-456
+URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-456/  ·  English: https://banditkmc23-ai.github.io/movecondo/rooms/mc-456/?lang=en
+
+ภาษาไทย:
+- ย่าน: พระราม 9 (https://banditkmc23-ai.github.io/movecondo/areas/rama-9/) · โครงการ: https://banditkmc23-ai.github.io/movecondo/condo/one9five-asoke-rama-9/
+- แบบห้อง: 3 ห้องนอน · ขนาด: 110 ตร.ม. · ชั้น 7
+- ค่าเช่า: 89,000 บาท/เดือน · มัดจำ 2 เดือน · ล่วงหน้า 1 เดือน
+- สถานะ: ว่าง · วันเข้าอยู่: พร้อมเข้าอยู่
+- การเดินทาง: เดินประมาณ 5 นาทีถึง MRT พระราม 9
+- รายละเอียด: ห้อง 3 ห้องนอน ขนาด 110 ตร.ม. ที่ One9Five Asoke-Rama 9 ย่านพระราม 9 ห้องดูเพล็กซ์ 2 ชั้น ห้องนั่งเล่นเพดานสูง เฟอร์นิเจอร์ครบ ทีวี พร้อมเข้าอยู่
+- ไฮไลต์ห้อง: ห้องดูเพล็กซ์ 2 ชั้น, ห้องนั่งเล่นเพดานสูง, พร้อมเข้าอยู่
+- เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า: เฟอร์นิเจอร์ครบ, ทีวี, ตู้เย็น, เครื่องซักผ้า, เครื่องอบผ้า
+
+English:
+- Area: Rama 9
+- Type: 3 bedrooms · Size: 110 sq.m. · Floor 7
+- Rent: 89,000 THB/month · Deposit 2 months · Advance 1 month
+- Status: Available · Move-in: Ready to move in
+- Getting there: about 5 min walk to MRT Phra Ram 9
+- About: 3-bedroom, 110 sq.m. at One9Five Asoke-Rama 9, Rama 9. 2-storey duplex, High-ceiling living room, Fully furnished, TV. Ready to move in.
+- Room highlights: 2-storey duplex, High-ceiling living room, Ready to move in
+- Furniture & appliances: Fully furnished, TV, Refrigerator, Washing machine, Dryer
+- Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-456/1.webp (+14 more on the page)
+- Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-456/)
+
+### Noble Form Thonglor — MC-457
+URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-457/  ·  English: https://banditkmc23-ai.github.io/movecondo/rooms/mc-457/?lang=en
+
+ภาษาไทย:
+- ย่าน: ทองหล่อ (https://banditkmc23-ai.github.io/movecondo/areas/thonglor/) · โครงการ: https://banditkmc23-ai.github.io/movecondo/condo/noble-form-thonglor/
+- แบบห้อง: 1 ห้องนอน (ดูเพล็กซ์) · ขนาด: 48 ตร.ม. · ชั้น 43
+- ค่าเช่า: 58,000 บาท/เดือน · มัดจำ 2 เดือน · ล่วงหน้า 1 เดือน
+- สถานะ: ว่าง · วันเข้าอยู่: พร้อมเข้าอยู่
+- การเดินทาง: ใกล้ BTS ทองหล่อ
+- รายละเอียด: ห้อง 1 ห้องนอน (ดูเพล็กซ์) ขนาด 48 ตร.ม. ที่ Noble Form Thonglor ย่านทองหล่อ ห้องดูเพล็กซ์เพดานสูง 4.85 ม. ห้องใหม่ไม่เคยมีผู้พักอาศัย วิวเมืองพาโนรามา เฟอร์นิเจอร์ครบ ทีวี พร้อมเข้าอยู่
+- ไฮไลต์ห้อง: ห้องดูเพล็กซ์เพดานสูง 4.85 ม., ห้องใหม่ไม่เคยมีผู้พักอาศัย, วิวเมืองพาโนรามา, พร้อมเข้าอยู่
+- เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า: เฟอร์นิเจอร์ครบ, ทีวี, โต๊ะอาหาร, เครื่องปรับอากาศ
+- ส่วนกลางโครงการ: สระว่ายน้ำ
+
+English:
+- Area: Thonglor
+- Type: 1-bedroom duplex · Size: 48 sq.m. · Floor 43
+- Rent: 58,000 THB/month · Deposit 2 months · Advance 1 month
+- Status: Available · Move-in: Ready to move in
+- Getting there: near BTS Thong Lo
+- About: 1-bedroom duplex, 48 sq.m. at Noble Form Thonglor, Thonglor. Duplex 4.85m high ceiling, Brand new unit, Panoramic city view, Fully furnished, TV. Ready to move in.
+- Room highlights: Duplex 4.85m high ceiling, Brand new unit, Panoramic city view, Ready to move in
+- Furniture & appliances: Fully furnished, TV, Dining table, Air conditioning
+- Building facilities: Swimming pool
+- Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-457/1.webp (+11 more on the page)
+- Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-457/)
+
+### MARU Ekkamai 2 — MC-458
+URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-458/  ·  English: https://banditkmc23-ai.github.io/movecondo/rooms/mc-458/?lang=en
+
+ภาษาไทย:
+- ย่าน: เอกมัย (https://banditkmc23-ai.github.io/movecondo/areas/ekkamai/) · โครงการ: https://banditkmc23-ai.github.io/movecondo/condo/maru-ekkamai-2/
+- แบบห้อง: 1 ห้องนอน · ขนาด: 29 ตร.ม. · ชั้น 24
+- ค่าเช่า: 25,000 บาท/เดือน · มัดจำ 2 เดือน · ล่วงหน้า 1 เดือน
+- สถานะ: ว่าง · วันเข้าอยู่: สอบถามวันเข้าอยู่
+- การเดินทาง: ใกล้ BTS เอกมัย
+- รายละเอียด: ห้อง 1 ห้องนอน ขนาด 29 ตร.ม. ที่ MARU Ekkamai 2 ย่านเอกมัย ห้องใหม่พร้อมเข้าอยู่ วิวถนนเอกมัย เฟอร์นิเจอร์ครบ เตียงนอน
+- ไฮไลต์ห้อง: ห้องใหม่พร้อมเข้าอยู่, วิวถนนเอกมัย
+- เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า: เฟอร์นิเจอร์ครบ, เตียงนอน, ตู้เสื้อผ้า, โต๊ะอาหาร, ครัวขนาดเล็ก, ทีวี, ตู้เย็น
+- ส่วนกลางโครงการ: สระว่ายน้ำ, Co-working space, เลานจ์ส่วนกลาง
+
+English:
+- Area: Ekkamai
+- Type: 1 bedroom · Size: 29 sq.m. · Floor 24
+- Rent: 25,000 THB/month · Deposit 2 months · Advance 1 month
+- Status: Available · Move-in: Ask for move-in date
+- Getting there: near BTS Ekkamai
+- About: 1-bedroom, 29 sq.m. at MARU Ekkamai 2, Ekkamai. New unit ready to move in, Ekkamai Road view, Fully furnished, Bed.
+- Room highlights: New unit ready to move in, Ekkamai Road view
+- Furniture & appliances: Fully furnished, Bed, Wardrobe, Dining table, Kitchenette, TV, Refrigerator
+- Building facilities: Swimming pool, Co-working space, Sky lounge
+- Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-458/1.webp (+9 more on the page)
+- Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-458/)
+
+### Knightsbridge Prime Onnut — MC-459
+URL: https://banditkmc23-ai.github.io/movecondo/rooms/mc-459/  ·  English: https://banditkmc23-ai.github.io/movecondo/rooms/mc-459/?lang=en
+
+ภาษาไทย:
+- ย่าน: อ่อนนุช (https://banditkmc23-ai.github.io/movecondo/areas/on-nut/) · โครงการ: https://banditkmc23-ai.github.io/movecondo/condo/knightsbridge-prime-onnut/
+- แบบห้อง: 1 ห้องนอน · ขนาด: 27 ตร.ม. · ชั้น 33
+- ค่าเช่า: 18,000 บาท/เดือน · มัดจำ 2 เดือน · ล่วงหน้า 1 เดือน
+- สถานะ: ว่าง · วันเข้าอยู่: สอบถามวันเข้าอยู่
+- การเดินทาง: ใกล้ BTS อ่อนนุช
+- รายละเอียด: ห้อง 1 ห้องนอน ขนาด 27 ตร.ม. ที่ Knightsbridge Prime Onnut ย่านอ่อนนุช พื้นที่นอนกั้นด้วยกระจก วิวเมือง เฟอร์นิเจอร์บิวท์อินครบ ทีวี
+- ไฮไลต์ห้อง: พื้นที่นอนกั้นด้วยกระจก, วิวเมือง
+- เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า: เฟอร์นิเจอร์บิวท์อินครบ, ทีวี, ตู้เย็น, ไมโครเวฟ, เครื่องซักผ้า, เครื่องปรับอากาศ
+- ส่วนกลางโครงการ: ฟิตเนส
+
+English:
+- Area: On Nut
+- Type: 1 bedroom · Size: 27 sq.m. · Floor 33
+- Rent: 18,000 THB/month · Deposit 2 months · Advance 1 month
+- Status: Available · Move-in: Ask for move-in date
+- Getting there: near BTS On Nut
+- About: 1-bedroom, 27 sq.m. at Knightsbridge Prime Onnut, On Nut. Glass-partitioned bedroom, City view, Built-in furniture, TV.
+- Room highlights: Glass-partitioned bedroom, City view
+- Furniture & appliances: Built-in furniture, TV, Refrigerator, Microwave, Washing machine, Air conditioning
+- Building facilities: Fitness center
+- Photos: https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-459/1.webp (+7 more on the page)
+- Contact: LINE https://line.me/R/ti/p/%40576yhgtz (send the room page: https://banditkmc23-ai.github.io/movecondo/rooms/mc-459/)
