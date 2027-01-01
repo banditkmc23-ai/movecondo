@@ -1393,11 +1393,13 @@ const TYPE_OPTS = [["studio","สตูดิโอ"],["1","1 ห้องนอ
 const PRICE_STEPS = [10000,15000,20000,25000,30000,40000,50000,70000,100000];
 const SIZE_STEPS = [25,30,35,40,50,60,80,100,150];
 const PRICE_PRESETS = [["","15000","ไม่เกิน 15,000"],["15000","25000","15,000–25,000"],["25000","40000","25,000–40,000"],["40000","","40,000 ขึ้นไป"]];
-function emptySearchState(){ return { q:"", pmin:null, pmax:null, smin:null, smax:null, walk:null, type:[], st:[], sort:"rec" }; }
+function emptySearchState(){ return { q:"", pmin:null, pmax:null, smin:null, smax:null, walk:null, type:[], st:[], sort:"rec", project:"", searcharea:"" }; }
 function readSearchState(params){
   const s = emptySearchState();
   const num = k => { const v = parseInt(params.get(k)||"", 10); return isFinite(v) && v > 0 ? v : null; };
   s.q = (params.get("q")||"").trim().slice(0,80);
+  s.project = (params.get("project")||"").trim().slice(0,160);
+  s.searcharea = (params.get("searcharea")||"").trim().slice(0,80);
   s.pmin = num("pmin"); s.pmax = num("pmax"); s.smin = num("smin"); s.smax = num("smax");
   s.walk = num("walk"); if(s.walk && s.walk > 30) s.walk = null;
   s.type = (params.get("type")||"").split(",").filter(t => TYPE_OPTS.some(o => o[0]===t));
@@ -1409,6 +1411,8 @@ function readSearchState(params){
 function searchQS(s){
   const p = new URLSearchParams();
   if(s.q) p.set("q", s.q);
+  if(s.project) p.set("project", s.project);
+  if(s.searcharea) p.set("searcharea", s.searcharea);
   ["pmin","pmax","smin","smax","walk"].forEach(k => { if(s[k]) p.set(k, String(s[k])); });
   if(s.type.length) p.set("type", s.type.join(","));
   if(s.st.length) p.set("st", s.st.join(","));
@@ -1426,6 +1430,11 @@ function typeKeys(l){
 }
 function searchFilter(s){
   return LISTINGS.filter(l => {
+    if(s.project || s.searcharea){
+      if(l.status !== "AVAILABLE" || l.id === "MC-080" || l.id === "MC-372" || soonFrom(l)) return false;
+      if(s.project && l.project !== s.project) return false;
+      if(s.searcharea && l.area !== s.searcharea) return false;
+    }
     if(s.q && !listingMatchesQuery(l, s.q)) return false;
     if(s.pmin && l.price < s.pmin) return false;
     if(s.pmax && l.price > s.pmax) return false;
@@ -1504,6 +1513,10 @@ function readFilterForm(form){
   s.st = [...form.querySelectorAll('[data-ff="st"].on')].map(b => b.dataset.val);
   s.sort = v("sort") || "rec";
   s.walk = (typeof SEARCH_STATE !== "undefined" && SEARCH_STATE && SEARCH_STATE.walk) || null;
+  if(typeof SEARCH_STATE !== "undefined" && SEARCH_STATE && location.hash.indexOf("#/search") === 0){
+    s.project = SEARCH_STATE.project || "";
+    s.searcharea = SEARCH_STATE.searcharea || "";
+  }
   return s;
 }
 function syncPresets(form){
@@ -1578,6 +1591,8 @@ let SEARCH_STATE = emptySearchState();
 function activeChipsHTML(s){
   const chips = [];
   const x = (k, v, label) => chips.push(`<button type="button" class="act-chip" data-unset="${k}" data-val="${escapeHtml(v)}">${label}<span aria-hidden="true">×</span></button>`);
+  if(s.project) x("project", "", escapeHtml(s.project));
+  if(s.searcharea) x("searcharea", "", escapeHtml(s.searcharea));
   if(s.q) x("q", "", escapeHtml(`“${s.q}”`));
   if(s.pmin || s.pmax) x("price", "", s.pmin && s.pmax ? `${money(s.pmin)}–${money(s.pmax)} บาท` : s.pmin ? `ตั้งแต่ ${money(s.pmin)} บาท` : `ไม่เกิน ${money(s.pmax)} บาท`);
   if(s.smin || s.smax) x("size", "", s.smin && s.smax ? `${s.smin}–${s.smax} ตร.ม.` : s.smin ? `ตั้งแต่ ${s.smin} ตร.ม.` : `ไม่เกิน ${s.smax} ตร.ม.`);
@@ -1592,7 +1607,7 @@ function searchResultsInner(s){
   const k = filterCount(s);
   const body = rows.length ? pagedGrid(rows, l => cardHTML(l)) : searchEmptyHTML();
   return `<div class="search-bar">
-      <div><h1 class="search-h">ผลการค้นหา</h1><p class="search-count" role="status">พบ ${rows.length} ห้อง</p>${searchStationHubHTML(s)}</div>
+      <div><h1 class="search-h">${s.project ? escapeHtml(s.project) : "ผลการค้นหา"}</h1><p class="search-count" role="status">พบ ${rows.length} ห้อง</p>${searchStationHubHTML(s)}</div>
       <div class="search-tools">
         <button type="button" class="btn-filter" data-open-filters aria-haspopup="dialog">${ICON_SLIDERS}<span>ตัวกรอง</span>${k ? `<b class="btn-filter-n">${k}</b>` : ""}</button>
         <label class="sort-wrap"><span>เรียงตาม</span><select class="ff-select sort-select" data-sort aria-label="เรียงตาม">${SEARCH_SORTS.map(([v,l]) => `<option value="${v}"${s.sort===v?" selected":""}>${l}</option>`).join("")}</select></label>
@@ -1679,7 +1694,7 @@ function bindSearchV2(){
       e.preventDefault();
       const s = Object.assign({}, SEARCH_STATE, { type: SEARCH_STATE.type.slice(), st: SEARCH_STATE.st.slice() });
       const k = un.dataset.unset, v = un.dataset.val;
-      if(k==="q") s.q = ""; else if(k==="price"){ s.pmin = s.pmax = null; } else if(k==="size"){ s.smin = s.smax = null; } else if(k==="walk"){ s.walk = null; }
+      if(k==="project") s.project = ""; else if(k==="searcharea") s.searcharea = ""; else if(k==="q") s.q = ""; else if(k==="price"){ s.pmin = s.pmax = null; } else if(k==="size"){ s.smin = s.smax = null; } else if(k==="walk"){ s.walk = null; }
       else if(k==="type") s.type = s.type.filter(x => x!==v); else if(k==="st") s.st = s.st.filter(x => x!==v);
       goSearch(s, "chip"); return;
     }
@@ -1770,7 +1785,7 @@ function applyHomeSearch(raw, scroll){
   }
   homeSearchQuery = next;
   homeSearchScroll = !!scroll;
-  const hash = next ? "#/search?" + searchQS(Object.assign({}, currentRoute()==="search" ? SEARCH_STATE : emptySearchState(), { q: next })) : (currentRoute()==="search" ? "#/search" : "#/");
+  const hash = next ? "#/search?" + searchQS(Object.assign({}, currentRoute()==="search" ? SEARCH_STATE : emptySearchState(), { q: next, project:"", searcharea:"" })) : (currentRoute()==="search" ? "#/search" : "#/");
   const cur = location.hash || "#/";
   const same = cur === hash || (next === "" && (cur === "" || cur === "#" || cur === "#/"));
   if(same) render();

@@ -1652,4 +1652,556 @@
   } else {
     initialRun();
   }
+
+  // Preview: full-screen project search. Nothing is built or fetched until it opens.
+  (function(){
+    var overlay = null, panel = null, input = null, content = null, status = null;
+    var projects = [], stations = [], areas = [], limit = 30, timer = null;
+    var triggerEl = null, pending = null, closing = false, session = 0;
+    var near = null, nearBusy = false, savedY = 0, inertEls = [], pushed = false;
+    var restoring = false;
+    var PAGE = 30;
+
+    function en(){ return document.documentElement.classList.contains('mc-en') || document.documentElement.lang === 'en'; }
+    function t(th, eng){ return en() ? eng : th; }
+    function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+    function norm(s){
+      var v = String(s || '').toLowerCase();
+      if (v.normalize) v = v.normalize('NFKC');
+      return v.replace(/[\s\-–—_.,'’()/]+/g, '');
+    }
+    function icon(d){ return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + d + '</svg>'; }
+    var I = {
+      x: icon('<path d="M6 6l12 12M18 6L6 18"/>'),
+      search: icon('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>'),
+      near: icon('<path d="m21 3-7.5 18-3.8-7.7L2 9.5 21 3Z"/><path d="m9.7 13.3 5-5"/>'),
+      map: icon('<path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6Z"/><path d="M9 3v15M15 6v15"/>'),
+      pin: icon('<path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/>'),
+      train: icon('<rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M8 21l2-4m6 4-2-4M8.5 14h.01m7 0h.01"/>')
+    };
+    var extra = {
+      'ทองหล่อ':['Thonglor','Thong Lo','ทองหลอ'],
+      'อ่อนนุช':['On Nut','Onnut'],
+      'อโศก':['Asoke','Asok'],
+      'พระราม 9':['Rama 9','Phra Ram 9','พระรามเก้า'],
+      'พร้อมพงษ์':['Phrom Phong','Prompong'],
+      'พระโขนง':['Phra Khanong','Phrakhanong']
+    };
+    // Search-only spellings; project names are displayed exactly as listed.
+    var projectWords = {
+      'ideo':['ไอดีโอ','ไอเดโอ'], 'noble':['โนเบิล'], 'aspire':['แอสปาย','แอสไพร์'],
+      'life':['ไลฟ์'], 'supalai':['ศุภาลัย','ศุภาลัย'], 'kawa':['คาวะ','คาว่า'],
+      'mori':['โมริ'], 'oka':['โอกะ'], 'the base':['เดอะเบส'], 'rhythm':['ริธึ่ม','ริทึ่ม'],
+      'chapter':['แชปเตอร์'], 'condo':['คอนโด']
+    };
+    function names(){ return (window.MC_I18N && window.MC_I18N.names) || {}; }
+    function local(v){
+      if (!v) return '';
+      if (!en()) return v;
+      var n = names();
+      return n[v] || AREA_EN[v] || v;
+    }
+    function variants(v){
+      var out = [v || ''];
+      var n = names();
+      if (n[v]) out.push(n[v]);
+      if (AREA_EN[v]) out.push(AREA_EN[v]);
+      Object.keys(extra).forEach(function(k){ if (String(v || '').indexOf(k) >= 0) out = out.concat(extra[k]); });
+      if (typeof AREA_ALIASES !== 'undefined') {
+        AREA_ALIASES.forEach(function(row){ if (row[0] === v) out = out.concat(row[1]); });
+      }
+      return out;
+    }
+    function searchable(list){ return list.map(norm).filter(Boolean).join('|'); }
+    function has(text, q){ return text.indexOf(q) >= 0; }
+    function countText(n){ return en() ? n + (n === 1 ? ' available room' : ' available rooms') : 'ว่าง ' + n + ' ห้อง'; }
+    function mode(obj){
+      return Object.keys(obj).sort(function(a,b){ return obj[b]-obj[a] || a.localeCompare(b,'th'); })[0] || '';
+    }
+    function build(){
+      var pm = Object.create(null), sm = Object.create(null), am = Object.create(null);
+      availableRooms().forEach(function(l){
+        var name = String(l.project || '').trim();
+        if (!name) return;
+        var key = norm(name);
+        var p = pm[key];
+        if (!p) p = pm[key] = { name:name, count:0, areas:Object.create(null), stations:Object.create(null), aliases:[], lat:l.lat, lng:l.lng };
+        p.count++;
+        if (l.area) p.areas[l.area] = (p.areas[l.area] || 0) + 1;
+        if (l.transit) p.stations[l.transit] = (p.stations[l.transit] || 0) + 1;
+        [l.projectTh,l.projectEn,l.nameTh,l.nameEn].forEach(function(a){ if(a) p.aliases.push(a); });
+        if (l.transit) sm[l.transit] = (sm[l.transit] || 0) + 1;
+        if (l.area) am[l.area] = (am[l.area] || 0) + 1;
+      });
+      projects = Object.keys(pm).map(function(k){
+        var p = pm[k];
+        p.area = mode(p.areas); p.station = mode(p.stations);
+        p.aliases.unshift(p.name);
+        var lower = p.name.toLowerCase();
+        // Translate place names within a project name so Thai and English both match.
+        var translated = lower;
+        var pairs = [];
+        Object.keys(names()).forEach(function(th){
+          if (th.indexOf('BTS ') !== 0 && th.indexOf('MRT ') !== 0 && names()[th]) pairs.push([String(names()[th]).toLowerCase(),th]);
+        });
+        Object.keys(extra).forEach(function(th){
+          extra[th].forEach(function(alias){ if (/^[a-z0-9 ]+$/i.test(alias)) pairs.push([alias.toLowerCase(),th]); });
+        });
+        pairs.forEach(function(pair){
+          if (lower.indexOf(pair[0]) >= 0) p.aliases.push(lower.split(pair[0]).join(pair[1]));
+        });
+        Object.keys(projectWords).forEach(function(w){
+          if (lower.indexOf(w) >= 0) p.aliases = p.aliases.concat(projectWords[w]);
+        });
+        var loc = [];
+        Object.keys(p.areas).concat(Object.keys(p.stations)).forEach(function(v){ loc = loc.concat(variants(v)); });
+        p.nameIndex = searchable(p.aliases);
+        p.index = searchable(p.aliases.concat(loc));
+        delete p.areas; delete p.stations;
+        return p;
+      }).sort(function(a,b){ return b.count-a.count || a.name.localeCompare(b.name); });
+      stations = Object.keys(sm).map(function(k){ return {kind:'station',name:k,count:sm[k],index:searchable(variants(k))}; })
+        .sort(function(a,b){return b.count-a.count;});
+      areas = Object.keys(am).map(function(k){ return {kind:'area',name:k,count:am[k],index:searchable([k,names()[k]||'',AREA_EN[k]||''].concat(extra[k]||[],typeof AREA_ALIASES !== 'undefined' ? (AREA_ALIASES.filter(function(r){return r[0]===k;})[0] || [k,[]])[1] : []))}; })
+        .sort(function(a,b){return b.count-a.count;});
+    }
+
+    function distance(a,b,c,d){
+      var r = Math.PI/180, x=(c-a)*r, y=(d-b)*r;
+      var h=Math.sin(x/2)*Math.sin(x/2)+Math.cos(a*r)*Math.cos(c*r)*Math.sin(y/2)*Math.sin(y/2);
+      return 12742*Math.atan2(Math.sqrt(h),Math.sqrt(1-h));
+    }
+    function distText(d){ return d < 1 ? Math.round(d*1000) + (en()?' m':' ม.') : d.toFixed(1) + (en()?' km':' กม.'); }
+    function filteredProjects(q){
+      var list = projects;
+      if (q) list = list.filter(function(p){
+        if (has(p.index,q)) return true;
+        // Allow combined queries such as "ideo อ่อนนุช".
+        var raw = input.value.trim().split(/\s+/).map(norm).filter(Boolean);
+        return raw.length > 1 && raw.every(function(w){ return has(p.index,w); });
+      });
+      if (near) list = list.slice().sort(function(a,b){
+        var ad = a.distance == null ? Infinity : a.distance;
+        var bd = b.distance == null ? Infinity : b.distance;
+        return ad === bd ? b.count-a.count : ad-bd;
+      });
+      else if(q) {
+        list=list.slice().sort(function(a,b){
+          var ar=has(a.nameIndex,q)?0:1, br=has(b.nameIndex,q)?0:1;
+          return ar-br || b.count-a.count || a.name.localeCompare(b.name);
+        });
+      }
+      return list;
+    }
+
+    var shownProjects = [], shownPlaces = [];
+    function projectRow(p){
+      var i = shownProjects.length; shownProjects.push(p);
+      var sub=[local(p.area),local(p.station),countText(p.count)].filter(Boolean).join(' · ');
+      var d=near && p.distance != null ? '<span class="mcps-distance">'+esc(distText(p.distance))+'</span>' : '';
+      return '<li><button type="button" class="mcps-row" data-ps-project="'+i+'"><span class="mcps-pin">'+I.pin+'</span><span class="mcps-text"><b>'+esc(p.name)+'</b><span class="mcps-sub">'+esc(sub)+'</span></span>'+d+'</button></li>';
+    }
+    function render(){
+      if(!overlay) return;
+      clearTimeout(timer); timer=null;
+      var q=norm(input.value);
+      var list=filteredProjects(q);
+      shownProjects=[]; shownPlaces=[];
+      var html='';
+      var secondary=[];
+      if(q){
+        var sq=q.replace(/^(bts|mrt)/,'');
+        stations.forEach(function(s){ if(has(s.index,q) && secondary.length<6) secondary.push(s); });
+        if(sq && sq!==q) stations.forEach(function(s){ if(secondary.indexOf(s)<0 && has(s.index,sq) && secondary.length<6) secondary.push(s); });
+        areas.filter(function(a){return has(a.index,q);}).slice(0,4).forEach(function(a){secondary.push(a);});
+      }
+      var top=overlay.querySelector('.mcps-shortcuts');
+      top.hidden=!!q;
+      overlay.querySelector('.mcps-clear').hidden=!input.value;
+      if(secondary.length){
+        shownPlaces=secondary;
+        html+='<section class="mcps-secondary" aria-label="'+esc(t('สถานีและย่าน','Stations and areas'))+'"><h3>'+t('สถานีและย่าน','Stations & areas')+'</h3><div class="mcps-chips">'+
+          secondary.map(function(s,i){
+            var label=s.kind==='area'?t('ย่าน'+s.name,local(s.name)):local(s.name);
+            return '<button type="button" class="mcps-chip" data-ps-place="'+i+'">'+(s.kind==='station'?I.train:I.pin)+'<span>'+esc(label)+'</span></button>';
+          }).join('')+'</div></section>';
+      }
+      if(list.length){
+        html+='<div class="mcps-section"><h3>'+t('โครงการ','Projects')+'</h3><span>'+list.length+(en()?(list.length===1?' project':' projects'):' โครงการ')+'</span>'+
+          (near?'<button type="button" data-ps-reset>'+t('เรียงตามจำนวนห้อง','Sort by availability')+'</button>':'')+'</div>';
+        html+='<ul class="mcps-list">'+list.slice(0,limit).map(projectRow).join('')+'</ul>';
+        if(list.length>limit) html+='<button type="button" class="mcps-more" data-ps-more>'+t('ดูเพิ่ม','Show more')+'</button>';
+      } else if(!secondary.length){
+        html+='<div class="mcps-empty">'+I.search+'<b>'+t('ไม่พบโครงการ ทำเล หรือสถานีที่ค้นหา','No matching projects, areas or stations')+'</b><p>'+t('ลองค้นหาด้วยชื่อโครงการ ย่าน หรือสถานีอื่น','Try another project name, area or station.')+'</p><button type="button" class="mcps-more" data-ps-clear>'+t('ล้างคำค้นหา','Clear search')+'</button></div>';
+      }
+      content.innerHTML=html;
+    }
+    function more(){
+      var q=norm(input.value), list=filteredProjects(q), start=limit;
+      limit+=PAGE;
+      var ul=content.querySelector('.mcps-list');
+      if(ul) ul.insertAdjacentHTML('beforeend',list.slice(start,limit).map(projectRow).join(''));
+      var b=content.querySelector('[data-ps-more]');
+      if(b && limit>=list.length) b.remove();
+    }
+
+    function message(th,eng){ if(status){status.textContent=t(th,eng);status.hidden=!status.textContent;} }
+    function validCoord(lat,lng){return typeof lat==='number' && typeof lng==='number' && isFinite(lat) && isFinite(lng) && !(lat===0 && lng===0);}
+    function locate(){
+      if(nearBusy) return;
+      input.blur();
+      if(!navigator.geolocation){
+        message('อุปกรณ์นี้ไม่รองรับการระบุตำแหน่ง คุณยังค้นหาโครงการได้ตามปกติ','Location is not available on this device. You can still search for projects.');
+        return;
+      }
+      var id=session;
+      nearBusy=true;
+      message('กำลังค้นหาคอนโดใกล้คุณ…','Finding condos near you…');
+      function fail(err){
+        if(id!==session || !overlay) return;
+        nearBusy=false;
+        if(err && err.code===1) message('ไม่ได้รับอนุญาตให้เข้าถึงตำแหน่ง คุณยังค้นหาโครงการหรือเลือกบนแผนที่ได้','Location permission was denied. You can still search for projects or choose on the map.');
+        else message('ไม่สามารถระบุตำแหน่งได้ในขณะนี้ กรุณาลองอีกครั้งหรือค้นหาโครงการ','Could not get your location. Please try again or search for a project.');
+      }
+      try{
+        navigator.geolocation.getCurrentPosition(function(pos){
+          if(id!==session || !overlay) return;
+          var allHaveCoords=projects.every(function(p){return validCoord(p.lat,p.lng);});
+          var loading=allHaveCoords?Promise.resolve({projects:{}}):fetch(BASE+'data/project-coords.json?v=20270101m9').then(function(r){if(!r.ok)throw new Error('coords');return r.json();});
+          loading.then(function(d){
+            if(id!==session || !overlay) return;
+            var coords=d.projects||{}, missing=0;
+            projects.forEach(function(p){
+              var c=validCoord(p.lat,p.lng)?p:coords[p.name];
+              if(c && validCoord(c.lat,c.lng)) p.distance=distance(pos.coords.latitude,pos.coords.longitude,c.lat,c.lng);
+              else {p.distance=null;missing++;}
+            });
+            near=true;nearBusy=false;limit=PAGE;
+            var th='เรียงโครงการจากใกล้คุณที่สุด',eng='Projects sorted by distance from you';
+            if(missing){th+=' · โครงการที่ไม่มีข้อมูลตำแหน่งแสดงอยู่ท้ายรายการ';eng+=' · Projects without location data are listed last';}
+            message(th,eng);
+            render();scrollBody();
+          }).catch(function(){
+            if(id!==session || !overlay)return;
+            nearBusy=false;
+            message('ไม่สามารถโหลดตำแหน่งโครงการได้ กรุณาลองอีกครั้ง','Could not load project locations. Please try again.');
+          });
+        },fail,{enableHighAccuracy:false,timeout:10000,maximumAge:60000});
+      }catch(e){fail(e);}
+    }
+    function scrollBody(){if(overlay)overlay.querySelector('.mcps-body').scrollTop=0;}
+
+    function syncViewport(){
+      if(!overlay || !window.visualViewport || isDesktop)return;
+      var v=window.visualViewport;
+      overlay.style.height=v.height+'px';
+      overlay.style.top=v.offsetTop+'px';
+    }
+    function langUrl(url){
+      if(!en())return url;
+      var parts=url.split('#');
+      var u=parts[0] || BASE;
+      if(!/[?&]lang=en(?:&|$)/.test(u))u+=(u.indexOf('?')>=0?'&':'?')+'lang=en';
+      return u+(parts.length>1?'#'+parts.slice(1).join('#'):'');
+    }
+    function isIndex(){
+      return !!document.getElementById('view-home') && (location.pathname===BASE || location.pathname===BASE+'index.html');
+    }
+    function goHash(hash){
+      if(isIndex()){
+        if(location.hash===hash){
+          window.dispatchEvent(new Event('hashchange'));
+        }else location.hash=hash;
+      }else location.href=langUrl(BASE+hash);
+    }
+    function pendingStation(){
+      var h=location.hash||'';
+      var idx=h.indexOf('#/?searchstation=');
+      if(idx!==0)return;
+      var key='';
+      try{key=new URLSearchParams(h.slice(3)).get('searchstation')||'';}catch(e){}
+      try{history.replaceState(history.state,'',location.pathname+location.search+'#/');}catch(e){}
+      var tries=0;
+      function apply(){
+        if(document.getElementById('dgTrack') && (document.getElementById('dgStationBar') || isDesktop)){
+          selectStation(key);
+        }else if(++tries<40)setTimeout(apply,50);
+      }
+      apply();
+    }
+    function selectStation(key){
+      applyStationFilter(key);
+      var target=document.getElementById('dgStationBar') || document.getElementById('dgTrack');
+      if(target){
+        var header=document.querySelector('header.app');
+        var offset=header?header.getBoundingClientRect().height+12:80;
+        var y=target.getBoundingClientRect().top+window.scrollY-offset;
+        window.scrollTo({top:Math.max(0,y),behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+      }
+    }
+    function stationAction(key){
+      var rail=STATION_ORDER.some(function(s){return s.key===key;});
+      if(!rail){goHash('#/search?st='+encodeURIComponent(key));return;}
+      if(isIndex() && document.getElementById('dgTrack') && location.hash.indexOf('#/search')!==0){selectStation(key);return;}
+      goHash('#/?searchstation='+encodeURIComponent(key));
+    }
+
+    function destroy(restore){
+      if(!overlay)return;
+      session++;
+      clearTimeout(timer);timer=null;
+      if(input)input.blur();
+      overlay.remove();
+      overlay=panel=input=content=status=null;
+      projects=[];stations=[];areas=[];shownProjects=[];shownPlaces=[];
+      near=null;nearBusy=false;
+      document.documentElement.classList.remove('mcps-open');
+      inertEls.forEach(function(e){e.inert=false;});inertEls=[];
+      if(window.visualViewport){
+        window.visualViewport.removeEventListener('resize',syncViewport);
+        window.visualViewport.removeEventListener('scroll',syncViewport);
+      }
+      if(window.scrollY!==savedY)window.scrollTo(0,savedY);
+      if(restore && triggerEl && triggerEl.isConnected){
+        restoring=true;
+        try{triggerEl.focus({preventScroll:true});}catch(e){}
+        if(triggerEl.matches && triggerEl.matches('input'))triggerEl.blur();
+        restoring=false;
+      }
+      triggerEl=null;
+    }
+    function close(action){
+      if(!overlay || closing)return;
+      var cb=typeof action==='function'?action:null;
+      destroy(!cb);
+      if(pushed && history.state && history.state.mcProjectSearch){
+        closing=true;
+        pending={cb:cb};
+        history.back();
+      }else{
+        pushed=false;
+        if(cb)cb();
+      }
+    }
+    window.addEventListener('popstate',function(e){
+      if(closing){
+        var p=pending;pending=null;
+        // Let every popstate listener finish before opening another overlay or navigating.
+        setTimeout(function(){
+          closing=false;pushed=false;
+          if(p && p.cb)p.cb();
+        },0);
+        return;
+      }
+      if(overlay){
+        pushed=false;
+        destroy(true);
+      }else if(history.state && history.state.mcProjectSearch){
+        var clean=Object.assign({},history.state);delete clean.mcProjectSearch;
+        try{history.replaceState(clean,'',location.href);}catch(err){}
+      }
+    });
+    window.addEventListener('hashchange',function(){
+      if(overlay){pushed=false;destroy(false);}
+      setTimeout(pendingStation,45);
+    });
+
+    function open(el){
+      if(overlay || closing)return;
+      if(typeof isBuyIntent==='function' && isBuyIntent() && el && el.closest('.hero-search'))return;
+      triggerEl=el;
+      savedY=window.scrollY;
+      session++;limit=PAGE;
+      build();
+      if(isDesktop && !document.getElementById('mcps-font')){
+        var f=document.createElement('link');f.id='mcps-font';f.rel='stylesheet';
+        f.href='https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600&display=swap';
+        document.head.appendChild(f);
+      }
+      var ph=t('ค้นหาด้วยชื่อโครงการ ทำเล หรือสถานีรถไฟฟ้า','Search by project, area or BTS/MRT station');
+      overlay=document.createElement('div');
+      overlay.id='mcProjectSearch';
+      overlay.setAttribute('data-i18n-skip','');
+      overlay.innerHTML='<div class="mcps-panel" role="dialog" aria-modal="true" aria-labelledby="mcps-title">'+
+        '<div class="mcps-head"><span class="mcps-grab" aria-hidden="true"></span><h2 id="mcps-title">'+t('ค้นหา','Search')+'</h2><button type="button" class="mcps-close" aria-label="'+t('ปิด','Close')+'">'+I.x+'</button></div>'+
+        '<form class="mcps-search" role="search">'+I.search+'<input type="search" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search" maxlength="100" placeholder="'+esc(ph)+'" aria-label="'+esc(ph)+'"><button type="button" class="mcps-clear" aria-label="'+t('ล้างคำค้นหา','Clear search')+'" hidden>'+I.x+'</button></form>'+
+        '<div class="mcps-body"><div class="mcps-shortcuts">'+
+        '<button type="button" class="mcps-action" data-ps-near>'+I.near+'<span>'+t('คอนโดใกล้ฉัน','Condos near me')+'</span></button>'+
+        '<button type="button" class="mcps-action" data-ps-map>'+I.map+'<span>'+t('เลือกบนแผนที่','Choose on the map')+'</span></button></div>'+
+        '<p class="mcps-status" role="status" aria-live="polite" hidden></p><div class="mcps-content"></div></div></div>';
+      Array.prototype.forEach.call(document.body.children,function(e){
+        if(!e.inert && e.tagName!=='SCRIPT' && e.tagName!=='STYLE'){e.inert=true;inertEls.push(e);}
+      });
+      document.body.appendChild(overlay);
+      panel=overlay.querySelector('.mcps-panel');
+      input=overlay.querySelector('input');
+      content=overlay.querySelector('.mcps-content');
+      status=overlay.querySelector('.mcps-status');
+      document.documentElement.classList.add('mcps-open');
+      try{
+        var state=Object.assign({},history.state||{},{mcProjectSearch:1});
+        history.pushState(state,'',location.href);pushed=true;
+      }catch(e){pushed=false;}
+      render();
+      input.focus({preventScroll:true});
+      if(window.visualViewport){
+        window.visualViewport.addEventListener('resize',syncViewport);
+        window.visualViewport.addEventListener('scroll',syncViewport);
+        syncViewport();
+      }
+
+      input.addEventListener('input',function(e){
+        overlay && (overlay.querySelector('.mcps-clear').hidden=!input.value);
+        clearTimeout(timer);
+        if(e.isComposing)return;
+        timer=setTimeout(function(){limit=PAGE;render();scrollBody();},120);
+      });
+      input.addEventListener('compositionend',function(){
+        clearTimeout(timer);
+        timer=setTimeout(function(){limit=PAGE;render();scrollBody();},120);
+      });
+      overlay.querySelector('form').addEventListener('submit',function(e){
+        e.preventDefault();render();input.blur();
+      });
+      overlay.addEventListener('click',function(e){
+        if(e.target===overlay){close();return;}
+        var b=e.target.closest('button');
+        if(!b)return;
+        if(b.classList.contains('mcps-close')){close();return;}
+        if(b.classList.contains('mcps-clear') || b.hasAttribute('data-ps-clear')){
+          input.value='';limit=PAGE;render();scrollBody();input.focus({preventScroll:true});return;
+        }
+        if(b.hasAttribute('data-ps-more')){more();return;}
+        if(b.hasAttribute('data-ps-near')){locate();return;}
+        if(b.hasAttribute('data-ps-reset')){
+          near=null;limit=PAGE;message('','');render();scrollBody();return;
+        }
+        if(b.hasAttribute('data-ps-map')){
+          close(function(){
+            if(window.MoveCondoMapFab && window.MCMapBridge){
+              var route=window.MCMapBridge.route();
+              if(isIndex() && (route==='home'||route==='search')){window.MoveCondoMapFab.open();return;}
+            }
+            try{sessionStorage.setItem('mc-open-map','1');}catch(err){}
+            location.href=langUrl(BASE);
+          });return;
+        }
+        if(b.hasAttribute('data-ps-project')){
+          var p=shownProjects[Number(b.getAttribute('data-ps-project'))];
+          if(p){var name=p.name;close(function(){goHash('#/search?project='+encodeURIComponent(name));});}
+          return;
+        }
+        if(b.hasAttribute('data-ps-place')){
+          var place=shownPlaces[Number(b.getAttribute('data-ps-place'))];
+          if(place)close(function(){
+            if(place.kind==='station')stationAction(place.name);
+            else goHash('#/search?searcharea='+encodeURIComponent(place.name));
+          });
+        }
+      });
+
+      var startX=0,startY=0,lastY=0,tracking=false,dragging=false;
+      panel.addEventListener('touchstart',function(e){
+        if(isDesktop || e.touches.length!==1){tracking=false;return;}
+        var body=panel.querySelector('.mcps-body');
+        tracking=!!e.target.closest('.mcps-head') || (body.scrollTop<=0 && !e.target.closest('input'));
+        dragging=false;
+        startX=e.touches[0].clientX;startY=lastY=e.touches[0].clientY;
+      },{passive:true});
+      panel.addEventListener('touchmove',function(e){
+        if(!tracking || !panel)return;
+        var dx=e.touches[0].clientX-startX,dy=e.touches[0].clientY-startY;
+        lastY=e.touches[0].clientY;
+        if(!dragging){
+          if(dy<0 || Math.abs(dx)>Math.abs(dy)){if(Math.abs(dx)>8 || dy<-8)tracking=false;return;}
+          if(dy<8)return;
+          dragging=true;
+        }
+        if(e.cancelable)e.preventDefault();
+        panel.style.transform='translateY('+Math.max(0,dy)+'px)';
+      },{passive:false});
+      function endSwipe(cancelled){
+        if(!panel)return;
+        var dy=lastY-startY;
+        if(!cancelled && dragging && dy>100){close();return;}
+        if(dragging){
+          panel.style.transition='transform .18s ease';
+          panel.style.transform='';
+          var p=panel;setTimeout(function(){p.style.transition='';},200);
+        }
+        tracking=dragging=false;
+      }
+      panel.addEventListener('touchend',function(){endSwipe(false);},{passive:true});
+      panel.addEventListener('touchcancel',function(){endSwipe(true);},{passive:true});
+    }
+
+    function findTrigger(target){
+      if(!target || !target.closest)return null;
+      if(target.closest('[data-dg-open-needs],.dg-search-filter,.hero-search-filters,.hero-search-clear,[data-open-filters],.hero-search-suggest'))return null;
+      var form=target.closest('.dg-qsearch,.hero-search-pill');
+      if(!form)form=target.closest('header [data-header-search],header [role="search"],header input[type="search"]');
+      if(!form)return null;
+      if(form.closest('[data-intent="buy"]') || (typeof isBuyIntent==='function' && isBuyIntent()))return null;
+      var rel=location.pathname.indexOf(BASE)===0?location.pathname.slice(BASE.length):'';
+      if(/^(buy|type)\//.test(rel))return null;
+      return form;
+    }
+    document.addEventListener('pointerdown',function(e){
+      if(overlay || e.pointerType==='mouse')return;
+      var f=findTrigger(e.target);
+      if(f && e.target.matches('input')){
+        // Keep the keyboard from opening for the underlying search field.
+        e.target.setAttribute('inputmode','none');
+      }
+    },true);
+    document.addEventListener('mousedown',function(e){
+      if(overlay)return;
+      if(findTrigger(e.target))e.preventDefault();
+    },true);
+    document.addEventListener('click',function(e){
+      if(overlay)return;
+      var f=findTrigger(e.target);
+      if(!f)return;
+      e.preventDefault();e.stopImmediatePropagation();
+      var inp=f.querySelector('input');
+      if(inp)inp.removeAttribute('inputmode');
+      open(inp||f);
+    },true);
+    document.addEventListener('submit',function(e){
+      if(overlay)return;
+      var f=findTrigger(e.target);
+      if(!f)return;
+      e.preventDefault();e.stopImmediatePropagation();
+      open(f.querySelector('input')||f);
+    },true);
+    document.addEventListener('focusin',function(e){
+      if(overlay || restoring || closing)return;
+      if(!e.target.matches || !e.target.matches('input'))return;
+      var f=findTrigger(e.target);
+      if(f)open(e.target);
+    },true);
+    document.addEventListener('keydown',function(e){
+      if(!overlay){
+        return;
+      }
+      if(e.key==='Escape'){e.preventDefault();e.stopPropagation();close();return;}
+      if(e.key==='Tab'){
+        var els=Array.prototype.filter.call(panel.querySelectorAll('button,input,a[href]'),function(x){return !x.disabled && x.getClientRects().length;});
+        if(!els.length)return;
+        var first=els[0],last=els[els.length-1];
+        if(e.shiftKey && (document.activeElement===first || !panel.contains(document.activeElement))){e.preventDefault();last.focus();}
+        else if(!e.shiftKey && (document.activeElement===last || !panel.contains(document.activeElement))){e.preventDefault();first.focus();}
+      }
+    },true);
+
+    window.addEventListener('load',function(){
+      setTimeout(pendingStation,60);
+      if(isIndex()){
+        var openMap=false;
+        try{openMap=sessionStorage.getItem('mc-open-map')==='1';if(openMap)sessionStorage.removeItem('mc-open-map');}catch(e){}
+        if(openMap && window.MoveCondoMapFab)window.MoveCondoMapFab.open();
+      }
+    });
+  })();
+
 })();
