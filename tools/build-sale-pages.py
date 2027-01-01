@@ -20,7 +20,7 @@ BASE = "https://banditkmc23-ai.github.io/movecondo/"
 import urllib.parse
 LINE_URL = "https://line.me/R/ti/p/%40576yhgtz"
 LINE_OA_MSG = "https://line.me/R/oaMessage/%40576yhgtz/?"
-ASSET_V = "20270101m17"
+ASSET_V = "20270101m18"
 I18N_CSS_V = "20261112i1"
 CAROUSEL_V = "20261118r4"
 ADS_V = "20261118r4"
@@ -552,7 +552,13 @@ def type_cats_nav(rel, intent="rent", current=None):
 
 def page_shell(rel, title, desc, path, body_class, main, extra_head="", og_image=None, scripts=None, jsonld=None):
     url = BASE + path
-    og = og_image or (BASE + "images/og.jpg")
+    og = og_image or (BASE + "images/og-view.jpg")
+    default_og_meta = ""
+    default_twitter_meta = ""
+    if og == BASE + "images/og-view.jpg":
+        default_alt = 'MoveCondo — คอนโดที่ใช่ ในราคาที่ชอบ พร้อมวิวเมืองกรุงเทพฯ ในเวลากลางวัน'
+        default_og_meta = '\n  <meta property="og:image:type" content="image/jpeg" />\n  <meta property="og:image:alt" content="' + esc(default_alt) + '" />'
+        default_twitter_meta = '\n  <meta name="twitter:image:alt" content="' + esc(default_alt) + '" />'
     ld = ""
     if jsonld:
         blocks = jsonld if isinstance(jsonld, list) else [jsonld]
@@ -586,11 +592,11 @@ def page_shell(rel, title, desc, path, body_class, main, extra_head="", og_image
   <meta property="og:url" content="{url}" />
   <meta property="og:image" content="{esc(og)}" />
   <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
+  <meta property="og:image:height" content="630" />{default_og_meta}
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="{esc(title)}" />
   <meta name="twitter:description" content="{esc(desc)}" />
-  <meta name="twitter:image" content="{esc(og)}" />
+  <meta name="twitter:image" content="{esc(og)}" />{default_twitter_meta}
   <link rel="icon" href="{rel}favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="{rel}favicon.ico" sizes="32x32" />
   <link rel="apple-touch-icon" href="{rel}apple-touch-icon.png" />

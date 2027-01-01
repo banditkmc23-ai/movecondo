@@ -92,6 +92,7 @@ def page(p):
     head = re.sub(r'(<meta (?:name="description"|property="og:description"|name="twitter:description") content=")[^"]*"', lambda m: m.group(1) + esc(desc) + '"', head)
     head = re.sub(r'(<meta (?:property="og:title"|name="twitter:title") content=")[^"]*"', lambda m: m.group(1) + esc(title) + '"', head)
     head = re.sub(r'(<meta (?:property="og:image"|name="twitter:image") content=")[^"]*"', lambda m: m.group(1) + og + '"', head)
+    head = re.sub(r'\n[ \t]*<meta (?:property="og:image:(?:type|alt|secure_url)"|name="twitter:image:alt") content="[^"]*"\s*/?>', "", head)
     head = head.replace('content="630"', 'content="675"')
     head = head.replace(f"{BASE}areas/chidlom/", url)
     head = head.replace("<!-- Google Search Console: owner must add a verification meta tag from Search Console, then submit sitemap.xml. Do not invent a code. -->", "")
