@@ -72,7 +72,8 @@ function refreshSoonBadges(root){
     if(el.classList.contains("badge-rented") || el.classList.contains("badge-sold") || el.classList.contains("badge-reserved")) return;
     if((el.getAttribute("data-avail-from")||"") > lim){ const c = el.closest(".card"); if(c) c.classList.add("soon-out"); return; }
     if((el.getAttribute("data-avail-from")||"") <= t){
-      const host = el.closest("[data-listing]");
+      const moved = el.closest("article.card.mcc");
+      const host = el.closest("[data-listing]") || (moved && moved.querySelector("[data-listing]"));
       const l = host ? listingById(host.getAttribute("data-listing")) : null;
       const next = verifiedBadgeHTML(l ? Object.assign({}, l, {status:"AVAILABLE", available:null}) : {lastVerified: el.getAttribute("data-last-verified")||""});
       el.outerHTML = next;
@@ -85,7 +86,8 @@ function enhanceVerifiedBadges(root){
   scope.querySelectorAll("[data-listing]").forEach(el => {
     const id = el.getAttribute("data-listing");
     if(!id || seen.has(el)) return;
-    const badge = el.querySelector(".badge-vacant");
+    const movedCard = el.closest("article.card.mcc");
+    const badge = (movedCard && movedCard.querySelector(".mcc-status .badge-vacant")) || el.querySelector(".badge-vacant");
     if(!badge || badge.classList.contains("badge-rented") || badge.classList.contains("badge-sold")) return;
     const l = listingById(id);
     if(!l) return;
