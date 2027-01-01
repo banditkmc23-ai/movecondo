@@ -7869,3 +7869,11 @@ html.mcps-open, html.mcps-open body { overflow: hidden !important; overscroll-be
     outline-offset: 2px;
   }
 }
+
+/* Desktop home: the top hero already provides the heading and search.
+   Keep the original controls in the DOM for existing search and intent handlers. */
+@media (min-width: 1024px) {
+  html body #view-home > #dg-feed ~ .hero {
+    display: none !important;
+  }
+}

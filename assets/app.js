@@ -869,7 +869,6 @@ function cardHTML(l, score, breakdown){
       <div class="meta">${meta}</div>
       ${matchBits}
     </a>
-    ${dual ? dualCrossHTML(saleHref(dual.slug), "ดูประกาศขาย") : ""}
   </article>`;
 }
 function nearbyPlaces(area){
@@ -2738,10 +2737,6 @@ function enhanceDualListings(){
     if(price && !price.classList.contains("price-dual") && sale.rentPrice){
       price.insertAdjacentHTML("beforebegin", dualPriceHTML(sale.salePrice, sale.rentPrice));
       price.remove();
-    }
-    const body = card.querySelector(":scope > .card-body, .card-body");
-    if(body && !card.querySelector(".dual-cross")){
-      body.insertAdjacentHTML("afterend", dualCrossHTML(saleHref(sale.slug), "ดูประกาศขาย"));
     }
   });
   const m = (location.pathname || "").match(/\/rooms\/(mc-\d+)\//i);
