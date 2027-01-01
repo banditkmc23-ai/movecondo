@@ -3037,8 +3037,6 @@ function osmEmbedUrl(lat, lng){
 }
 async function loadNearbyMap(ctx){
   const urls = [];
-  const src = document.querySelector("[data-map3d][data-src]")?.getAttribute("data-src");
-  if(src) urls.push(src);
   if(ctx.slug) urls.push(SITE_BASE + "data/maps/rooms/" + ctx.slug + ".json");
   if(ctx.kind === "sale" && ctx.project){
     (LISTINGS || []).filter((l) => l.project === ctx.project).forEach((l) => {
@@ -3144,7 +3142,7 @@ async function enhanceRoomExtras(card){
   extras.className = "room-extras";
   const movein = buildMoveInBlock(ctx);
   if(movein) extras.appendChild(movein);
-  const hasLowerMap = !!document.querySelector(".nearby-box, .map3d-section, #nearby, #map");
+  const hasLowerMap = document.body.hasAttribute("data-no-side-map") || !!document.querySelector(".nearby-box, #nearby, #map");
   if(!hasLowerMap){
     let map = null;
     try { map = await loadNearbyMap(ctx); } catch (err) { map = null; }

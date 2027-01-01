@@ -1,7 +1,7 @@
 /* MoveCondo i18n — Thai (default) / English.
  * Thai stays the source of truth in the HTML and in app.js. In English mode this file
  * translates visible text, a few attributes, the page title and the meta description,
- * using the central dictionary below, then keeps translating anything app.js / map3d.js /
+ * using the central dictionary below, then keeps translating anything app.js /
  * area-illo.js render later (MutationObserver). Switching language reloads the page with
  * ?lang=en or without the param (Thai), and the choice is remembered in localStorage.
  * Rules: never output the LINE ID or owner details.
@@ -105,20 +105,12 @@
     "สถานที่จริงใกล้โครงการ · ระยะเดินเป็นค่าประมาณ": "Real places near the project · walking times are estimates",
     "ระยะเดินเป็นค่าประมาณจากสถานี": "Walking times are estimates from the station",
     "หน้านี้รวบรวมบรรยากาศย่าน ร้านดังใกล้สถานี และการเดินทาง ร้านอาหารและคาเฟ่เป็นสถานที่จริงที่เปิดให้บริการ": "This page covers the area's vibe, popular spots near the station, and getting around. The restaurants and cafés are real and open for business.",
-    "แผนที่ 3 มิติรอบสถานี": "3D map around the station",
-    "สถานีรถไฟฟ้าและร้านดังใกล้เคียง — หมุน เอียง และซูมได้ อาคารแสดงเป็นสามมิติเมื่อซูมใกล้ เมื่อมีประกาศห้องจริง จะปักหมุดคอนโดสีน้ำตาลแดงบนแผนที่นี้": "Train stations and popular spots nearby. Rotate, tilt and zoom; buildings turn 3D when you zoom in. When real rooms are listed, condos are pinned in terracotta on this map.",
     "ยังไม่มีประกาศในย่านนี้": "No listings in this area yet", "สำรวจย่านอื่น หรือทัก LINE เพื่อบอกความต้องการ": "Explore other areas, or chat on LINE and tell us what you need.",
     "คอนโดเช่าในย่านนี้": "Rental condos in this area", "ห้องให้เช่าในย่านนี้": "Rooms for rent in this area",
     "เครดิตภาพ": "Photo credits", "เปิดใน Google Maps": "Open in Google Maps", "แผนที่": "Map",
     "ทั้งหมด": "All", "ช็อปปิ้ง": "Shopping", "คาเฟ่": "Café", "ร้านอาหาร": "Restaurant", "บาร์": "Bar", "สวน": "Park", "สปา": "Spa",
-    "นั่งรถ": "By car", "คอนโด": "Condo", "ตำแหน่งโดยประมาณ": "Approximate location", "รีเซ็ตมุมมอง": "Reset view",
-    "กำลังเตรียมแผนที่…": "Preparing the map…", "ใช้ Ctrl + เลื่อนเพื่อซูมแผนที่": "Use Ctrl + scroll to zoom the map",
-    "ใช้ ⌘ + เลื่อนเพื่อซูมแผนที่": "Use ⌘ + scroll to zoom the map",
-    "โหลดข้อมูลแผนที่ไม่สำเร็จ": "Couldn't load the map data", "โหลดไลบรารีแผนที่ไม่สำเร็จ": "Couldn't load the map library",
-    "เบราว์เซอร์นี้ไม่รองรับแผนที่ 3 มิติ": "This browser doesn't support the 3D map",
+    "นั่งรถ": "By car", "คอนโด": "Condo", "ตำแหน่งโดยประมาณ": "Approximate location",
     "ตำแหน่งโครงการ": "Project location", "ดูตำแหน่งบนแผนที่": "View on map", "ดูแผนที่โครงการ": "View the project on the map", "หมุดแสดงตำแหน่งโครงการโดยประมาณ ไม่ใช่ตำแหน่งห้อง": "The pin shows the approximate location of the project, not of a specific room", "แตะเพื่อดูแผนที่": "Tap to view the map", "แผนที่ตำแหน่งโครงการ": "Project location map", "แผนที่ © OpenStreetMap": "Map © OpenStreetMap", "ค้นหาตำแหน่งโครงการบนแผนที่": "Look up the project location on the map", "ค้นหาใน Google Maps": "Search in Google Maps", "แผนที่โครงการใกล้สถานี": "Map of projects near the station",
-    "ดูรายการสถานีและร้านดังด้านล่างได้เลย": "See the list of stations and popular spots below.",
-    "OpenFreeMap © OpenMapTiles · ข้อมูลจาก OpenStreetMap": "OpenFreeMap © OpenMapTiles · Data from OpenStreetMap",
     "OpenFreeMap © OpenMapTiles · ข้อมูลจาก OpenStreetMap · พิกัดสถานีจาก Wikipedia |": "OpenFreeMap © OpenMapTiles · Data from OpenStreetMap · Station coordinates from Wikipedia |",
     "OpenFreeMap © OpenMapTiles · ข้อมูลจาก OpenStreetMap · พิกัดสถานีจาก Wikipedia": "OpenFreeMap © OpenMapTiles · Data from OpenStreetMap · Station coordinates from Wikipedia",
     /* area profiles */
@@ -187,7 +179,7 @@
     "การเดินทางและสถานที่ใกล้": "Getting around & nearby", "ส่วนกลางโครงการ": "Building facilities",
     "ขนาด": "Size", "ชั้น": "Floor", "เงินมัดจำ": "Deposit", "ล่วงหน้า": "Advance rent", "ค่าใช้จ่ายวันเข้าอยู่": "Move-in cost", "ค่าเช่าล่วงหน้า": "Advance rent", "แผนที่และที่เที่ยวใกล้ ๆ": "Map and nearby", "เปิดแผนที่": "Open map", "ห้องอื่นในโครงการเดียวกัน": "Other rooms in this project", "ดูทั้งหมดในโครงการนี้": "See all rooms in this project", "วันเข้าอยู่": "Move-in",
     "สถานีใกล้ที่สุด": "Nearest station", "ระยะเดิน": "Walking time", "1 เดือน": "1 month", "2 เดือน": "2 months", "3 เดือน": "3 months",
-    "แผนที่ 3 มิติ": "3D map", "สถานีรถไฟฟ้าและร้านดังใกล้เคียงในรัศมีประมาณ 1.5 กม.": "Train stations and popular spots within about 1.5 km.",
+    "สถานีรถไฟฟ้าและร้านดังใกล้เคียงในรัศมีประมาณ 1.5 กม.": "Train stations and popular spots within about 1.5 km.",
     "ภาพก่อนหน้า": "Previous photo", "ภาพถัดไป": "Next photo",
     /* room features & amenities */
     "โทนน้ำตาลอุ่นและครีม": "Warm brown and cream tones", "ลมผ่านสบายตลอดวัน": "Pleasant breeze all day",
@@ -454,8 +446,6 @@
     [/^ทำเลย่าน(.+)$/, function (m) { return name(m[1]) + " location"; }],
     [/^ห้องอื่นในย่าน(.+)$/, function (m) { return "Other rooms in " + name(m[1]); }],
     [/^ภาพประกอบแผนที่อย่างง่ายของย่าน(.+) ไม่ใช่แผนที่จริง$/, function (m) { return "Simple illustrated map of " + name(m[1]) + ", not an actual map"; }],
-    [/^แผนที่ 3 มิติย่าน(.*)$/, function (m) { return "3D map of " + name(m[1]); }],
-    [/^แผนที่ 3 มิติ (.+)$/, function (m) { return "3D map: " + m[1]; }],
     [/^ภาพห้อง (.+?) ย่าน(.+) ภาพที่ (\d+)$/, function (m) { return m[1] + ", " + name(m[2]) + " — photo " + m[3]; }],
     [/^ห้อง (.+?) ย่าน(.+) ภาพที่ (\d+)$/, function (m) { return m[1] + ", " + name(m[2]) + " — photo " + m[3]; }],
     [/^ห้อง (.+?) ย่าน(.+)$/, function (m) { return m[1] + ", " + name(m[2]); }],

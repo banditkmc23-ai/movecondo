@@ -187,8 +187,9 @@ def patch_room_pages(by_id, store, projects):
         s = strip_sections(s)
         coord = store["projects"].get(l["project"])
         sec = map_section(l["project"], pr_area.get(l["project"]) or l.get("area"), coord)
-        anchor = re.search(r'[ \t]*<section class="section map3d-section" id="map">', s) or \
-                 re.search(r'[ \t]*<section class="nearby-box" id="nearby">', s)
+        anchor = re.search(r'[ \t]*<section class="nearby-box" id="nearby">', s)
+        if not anchor and re.search(r'<body\b[^>]*\bdata-no-side-map\b', s):
+            anchor = re.search(r'[ \t]*<section class="section section-related"', s)
         if anchor:
             s = s[:anchor.start()] + sec + s[anchor.start():]
         elif "</main>" in s:

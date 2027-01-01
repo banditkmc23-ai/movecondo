@@ -1282,18 +1282,17 @@
 
     /* Prevent carousels and long Thai strings from causing page-level horizontal scroll */
     .detail, .detail-main, .detail-side, .detail-more, .nearby-box, .section,
-    .gallery-hero, .map3d-section, .contact-cta, .faq-wrap, .hero {
+    .gallery-hero, .contact-cta, .faq-wrap, .hero {
       min-width: 0;
       max-width: 100%;
     }
-    .detail-more, .nearby-box, .section, .gallery-hero, .map3d-section, .place-marquee {
+    .detail-more, .nearby-box, .section, .gallery-hero, .place-marquee {
       overflow-x: clip;
     }
     .detail-main, .detail { min-width: 0; }
     #nearby .place-marquee { margin: 0 -24px; }
     .place-card, .place-body, .place-media { min-width: 0; max-width: 100%; }
     .place-body h3 { overflow-wrap: anywhere; }
-    .map3d-shell { max-width: 100%; overflow: hidden; }
 
 
 
@@ -1447,7 +1446,7 @@
 
 
     /* In-page sections shouldn't hide under the sticky header */
-    .section, .map3d-section, .room-specs, .detail-more, .nearby-box,
+    .section, .room-specs, .detail-more, .nearby-box,
     .page-hero, #listings, #contact, #map, #nearby, #details, #highlights, #rooms {
       scroll-margin-top: calc(var(--header-h) + 12px);
     }
@@ -1455,9 +1454,8 @@
     /* Full-width related rooms and map below the 2-col details block */
     .section-related { width: min(var(--max), calc(100% - 48px)); margin: 0 auto; }
     .section-related h2 { font-size: clamp(22px, 3vw, 28px); font-weight: 600; letter-spacing: -.02em; margin: 0 0 16px; }
-    main > .map3d-section { width: min(var(--max), calc(100% - 48px)); margin: 28px auto 0; }
     @media (max-width: 640px) {
-      .section-related, main > .map3d-section { width: calc(100% - 32px); }
+      .section-related { width: calc(100% - 32px); }
     }
 
 
@@ -2645,7 +2643,6 @@ html.mc-en .type-cat-label { font-size: 10.5px; }
   .room-page .book-card .price {
     margin: 0;
   }
-  .room-page main > .map3d-section,
   .room-page .nearby-box,
   .room-page .section-related,
   .room-page .contact-cta,
