@@ -31,7 +31,7 @@ OVERRIDES = "data/project-coords-overrides.json"
 START, END = "<!-- pmap:start -->", "<!-- pmap:end -->"
 SEC_RE = re.compile(r"\n?[ \t]*" + re.escape(START) + r".*?" + re.escape(END) + r"[ \t]*\n?", re.S)
 BAN = re.compile(r"MC-\d{3}")
-MAP_V = "20270101m13"
+MAP_V = "20270101p2"
 
 def read(p):
     with open(p, encoding="utf-8") as f:
