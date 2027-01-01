@@ -61,6 +61,21 @@
   var EXACT = {
     /* header / nav / footer */
     "ข้ามไปยังเนื้อหา": "Skip to content",
+    "สิ่งอำนวยความสะดวก": "Amenities",
+    "แสดงเฉพาะห้องที่มีข้อมูลระบุไว้": "Shows rooms with these amenities listed",
+    "เครื่องซักผ้า": "Washing machine",
+    "เฟอร์นิเจอร์ครบ": "Fully furnished",
+    "ห้องมุม": "Corner unit",
+    "ซาวน่า": "Sauna",
+    "อ่างอาบน้ำ": "Bathtub",
+    "บันทึกการค้นหา": "Save search",
+    "บันทึกการค้นหาแล้ว": "Search saved",
+    "การค้นหาที่บันทึก": "Saved searches",
+    "เปรียบเทียบ": "Compare",
+    "ช่วงค่าเช่าห้องว่างบน MoveCondo": "Available rent ranges on MoveCondo",
+    "ส่วนกลางของโครงการ": "Project facilities",
+    "รวบรวมจากข้อมูลห้องว่างของโครงการนี้": "Compiled from listed rooms in this project",
+
     "ย้ายคอนโด · หาคอนโดเช่าที่ใช่": "Find a condo that fits",
     "MoveCondo ย้ายคอนโด · หาคอนโดเช่าที่ใช่": "MoveCondo · Find a condo that fits",
     "หลัก": "Main", "หน้าแรก": "Home", "จับคู่ห้อง": "Match me", "สำรวจย่าน": "Explore areas",

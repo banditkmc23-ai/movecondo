@@ -16,6 +16,8 @@ neighbourhood copy. Never print owner PII, the LINE ID text, pet wording,
 or room codes in visible/meta text.
 """
 import glob, html, json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from rent_stats_helper import rent_stats_html
 from collections import defaultdict
 from datetime import date, timedelta
 
@@ -23,9 +25,9 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 os.chdir(ROOT)
 
 BASE = "https://banditkmc23-ai.github.io/movecondo/"
-ASSET_V = "20270101m13"
-STYLES_V = "20270101m13"
-I18N_JS_V = "20270101m13"
+ASSET_V = "20270101m14"
+STYLES_V = "20270101m14"
+I18N_JS_V = "20270101m14"
 TODAY = date.today()
 TH_MON = ["ม.ค.", "ก.พ.", "มี.ค.", "เม.ย.", "พ.ค.", "มิ.ย.",
           "ก.ค.", "ส.ค.", "ก.ย.", "ต.ค.", "พ.ย.", "ธ.ค."]
@@ -275,11 +277,24 @@ def area_station_section(area_slug, hubs, listings):
         '    </section>\n'
     )
 
+AREA_SLUGS_REV = {
+    "ทองหล่อ": "thonglor", "พร้อมพงษ์": "phrom-phong", "เอกมัย": "ekkamai",
+    "พระโขนง": "phrakhanong", "อ่อนนุช": "on-nut", "อโศก": "asoke",
+    "อารีย์": "ari", "พระราม 9": "rama-9", "เจริญนคร": "charoennakhon",
+    "บางนา": "bangna", "ชิดลม": "chidlom", "พระราม 4": "rama-4",
+    "สามย่าน-สีลม": "samyan-silom", "ห้วยขวาง": "huai-khwang",
+}
+
 def patch_area_page(s, area_slug, hubs, listings):
     s = patch_badges_in_html(s, listings)
     s = strip_codes_in_html(s)
     sec = area_station_section(area_slug, hubs, listings)
     s = STATIONS_SEC_RE.sub("", s)
+    s = re.sub(r'<!-- rent-stats:start -->.*?<!-- rent-stats:end -->\n?', '', s, flags=re.S)
+    area_rooms = [l for l in (listings.values() if isinstance(listings, dict) else listings) if AREA_SLUGS_REV.get(l.get("area")) == area_slug]
+    rs = rent_stats_html(area_rooms, min_rooms=2, wrap_markers=True)
+    if rs:
+        sec = (sec or "") + rs
     if sec:
         if re.search(r'<section class="section" id="rooms">', s):
             s = s.replace(
@@ -571,7 +586,7 @@ def build_hub_page(h, cards, template_head_foot):
       <h1 data-en="{esc(title_en.replace(" | MoveCondo", ""))}">{esc(h1)}</h1>
       <p class="lead" data-en="{esc(intro_en)}">{esc(intro_th)}</p>
     </article>
-    <section class="section" id="rooms">
+{rent_stats_html(h["rooms"], min_rooms=2)}    <section class="section" id="rooms">
       <div class="section-head">
         <div>
           <div class="eyebrow">คอนโดเช่าใกล้สถานี</div>

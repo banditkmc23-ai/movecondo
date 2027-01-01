@@ -17,8 +17,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 
 BASE = "https://banditkmc23-ai.github.io/movecondo/"
+import urllib.parse
 LINE_URL = "https://line.me/R/ti/p/%40576yhgtz"
-ASSET_V = "20270101m13"
+LINE_OA_MSG = "https://line.me/R/oaMessage/%40576yhgtz/?"
+ASSET_V = "20270101m14"
 I18N_CSS_V = "20261112i1"
 CAROUSEL_V = "20261118r4"
 ADS_V = "20261118r4"
@@ -1065,11 +1067,40 @@ def detail_page(l):
     updated_en = en_date(l["lastVerified"])
     updated = f'<p class="room-facts-updated"><span class="t-th">ข้อมูลล่าสุด {updated_th}</span><span class="t-en">Last verified {updated_en}</span></p>' if updated_th else ""
     area_crumb = f'<a href="{rel}areas/{esc(l["areaSlug"])}/"><span class="t-th">ย่าน{esc(l["area"])}</span><span class="t-en">{esc(l.get("areaEn") or l["area"])}</span></a> <span aria-hidden="true">/</span> ' if l["areaSlug"] and os.path.isdir(f"areas/{l['areaSlug']}") else (f'<span>ย่าน{esc(l["area"])}</span> <span aria-hidden="true">/</span> ' if l["area"] else "")
+    psm_html = ""
+    if l.get("size") and l["size"] > 0 and l.get("salePrice"):
+        psm_v = round(l["salePrice"] / l["size"])
+        psm_html = f' <span class="mc-psm"><span class="t-th">฿{psm_v:,}/ตร.ม.</span><span class="t-en">฿{psm_v:,}/sq.m.</span></span>'
+    def _sale_oa(kind, lang="th"):
+        spec_parts = [beds_label(l["bedrooms"], lang), size_label(l["size"], lang), floor_label(l["floor"], lang), money(l["salePrice"])]
+        spec = l["project"] + " (" + " · ".join(x for x in spec_parts if x) + ")"
+        u = BASE + path
+        if lang == "en":
+            if kind == "view": h = f"Hi, I'd like to schedule a viewing for {spec} (for sale)."
+            elif kind == "avail": h = f"Hi, is {spec} (for sale) still available?"
+            else: h = f"Hi, could you share the transfer fees and purchase terms for {spec}?"
+        else:
+            if kind == "view": h = f"สวัสดีครับ สนใจนัดดูห้องประกาศขาย {spec} สะดวกช่วงไหนครับ"
+            elif kind == "avail": h = f"สวัสดีครับ ห้องประกาศขาย {spec} ยังว่าง/ยังขายอยู่ไหมครับ"
+            else: h = f"สวัสดีครับ สอบถามค่าใช้จ่ายวันโอนและเงื่อนไขของ {spec} ครับ"
+        return LINE_OA_MSG + urllib.parse.quote(h + "\n" + u, safe="")
+    sale_qq_html = (
+        '<div class="mc-qq">'
+        f'<a class="mc-qq-book t-th" href="{esc(_sale_oa("view", "th"))}" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><span>นัดดูห้องผ่าน LINE</span></a>'
+        f'<a class="mc-qq-book t-en" href="{esc(_sale_oa("view", "en"))}" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><span>Book a viewing on LINE</span></a>'
+        '<div class="mc-qq-label"><span class="t-th">ถามด่วนผ่าน LINE</span><span class="t-en">Quick questions via LINE</span></div>'
+        '<div class="mc-qq-chips">'
+        f'<a class="mc-qq-chip t-th" href="{esc(_sale_oa("avail", "th"))}" target="_blank" rel="noopener noreferrer">ยังขายอยู่ไหม?</a>'
+        f'<a class="mc-qq-chip t-en" href="{esc(_sale_oa("avail", "en"))}" target="_blank" rel="noopener noreferrer">Still available?</a>'
+        f'<a class="mc-qq-chip t-th" href="{esc(_sale_oa("terms", "th"))}" target="_blank" rel="noopener noreferrer">สอบถามค่าโอน/เงื่อนไข</a>'
+        f'<a class="mc-qq-chip t-en" href="{esc(_sale_oa("terms", "en"))}" target="_blank" rel="noopener noreferrer">Transfer fees &amp; terms</a>'
+        '</div></div>'
+    )
     main = f'''    <nav class="crumbs" aria-label="เส้นทาง"><a href="{rel}"><span class="t-th">หน้าแรก</span><span class="t-en">Home</span></a> <span aria-hidden="true">/</span> <a href="{rel}buy/"><span class="t-th">ประกาศขาย</span><span class="t-en">For sale</span></a> <span aria-hidden="true">/</span> {area_crumb}<span>{esc(l["project"])}</span></nav>
     <header class="room-intro">
       <h1>{esc(l["project"])}</h1>
       <p class="room-kicker"><span class="t-th">{esc(meta_th)}</span><span class="t-en">{esc(meta_en)}</span></p>
-      {dual_price_html(l["salePrice"], l["rentPrice"]) if is_dual(l) else f'<p class="room-price">{money(l["salePrice"])}</p>'}
+      {(dual_price_html(l["salePrice"], l["rentPrice"]) + psm_html) if is_dual(l) else f'<p class="room-price">{money(l["salePrice"])}{psm_html}</p>'}
       {f'<a class="dual-cross" href="{rel}rooms/{esc(l["rentRoomSlug"])}/"><span class="t-th">ดูประกาศเช่า</span><span class="t-en">See the rental listing</span></a>' if is_dual(l) else ""}
     </header>
     <div class="gallery-hero" id="gallery">
@@ -1097,9 +1128,10 @@ def detail_page(l):
       </div>
       <aside class="detail-side">
         <div class="book-card">
-          {dual_price_html(l["salePrice"], l["rentPrice"]) if is_dual(l) else f'<div class="price">{money(l["salePrice"])}</div>'}
+          {(dual_price_html(l["salePrice"], l["rentPrice"]) + psm_html) if is_dual(l) else f'<div class="price">{money(l["salePrice"])}{psm_html}</div>'}
           {f'<a class="dual-cross" href="{rel}rooms/{esc(l["rentRoomSlug"])}/"><span class="t-th">ดูประกาศเช่า</span><span class="t-en">See the rental listing</span></a>' if is_dual(l) else ""}
-          <a class="btn btn-lg btn-line" href="{LINE_URL}" target="_blank" rel="noopener noreferrer">{LINE_SVG} ทัก LINE</a>
+          <a class="btn btn-lg btn-line" href="{esc(_sale_oa("avail", "th"))}" target="_blank" rel="noopener noreferrer">{LINE_SVG} <span class="t-th">ทัก LINE</span><span class="t-en">Chat on LINE</span></a>
+          {sale_qq_html}
         </div>
       </aside>
     </div>'''

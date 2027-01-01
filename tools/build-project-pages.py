@@ -10,7 +10,9 @@ identical. Also:
 Run from the repo root before tools/build-agent-files.py (that script calls this one).
 Never add owner names, phones, unit numbers, room codes in visible text, or the LINE ID text.
 """
-import glob, html, json, os, re, shutil, collections
+import glob, html, json, os, re, shutil, collections, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from rent_stats_helper import bed_key, extract_project_facilities, project_facilities_html, bedroom_filter_html, rent_stats_html
 
 BASE = "https://banditkmc23-ai.github.io/movecondo/"
 def read(p): return open(p, encoding="utf-8").read()
@@ -97,7 +99,21 @@ def page(p):
     stats = [f'<span class="proj-stat proj-stat-main">{p["count"]} ห้องว่าง</span>', f'<span class="proj-stat">{price_range(p)}</span>']
     if near: stats.append(f'<span class="proj-stat">{esc(near)}</span>')
     soon_note = f'<p class="proj-note">รวมห้องที่กำลังจะว่างภายใน 30 วัน</p>' if p["soon"] else ""
-    cards = "\n".join(CARDS[l["id"]] for l in p["rooms"])
+    def _room_html(rid):
+        fp = f"rooms/{rid.lower()}/index.html"
+        return read(fp) if os.path.exists(fp) else ""
+    facs = extract_project_facilities(p["rooms"], _room_html)
+    fac_html = project_facilities_html(facs)
+    stats_html = rent_stats_html(p["rooms"], min_rooms=2)
+    bed_html = bedroom_filter_html(p["rooms"])
+    card_list = []
+    for l in p["rooms"]:
+        c = CARDS[l["id"]]
+        bk = bed_key(l)
+        if bk:
+            c = c.replace('<article class="card">', f'<article class="card" data-bed-key="{bk}">', 1)
+        card_list.append(c)
+    cards = "\n".join(card_list)
     main = f'''<main id="main">
     <nav class="crumbs" aria-label="เส้นทาง"><a href="../../">หน้าแรก</a> <span aria-hidden="true">/</span> <a href="../../areas/{p["areaSlug"]}/">ย่าน{esc(p["area"])}</a> <span aria-hidden="true">/</span> <span>{esc(p["name"])}</span></nav>
     <header class="proj-hero">
@@ -106,7 +122,7 @@ def page(p):
       <p class="proj-area"><a href="../../areas/{p["areaSlug"]}/">ย่าน{esc(p["area"])}</a></p>
       <div class="proj-stats">{"".join(stats)}</div>
     </header>
-    <section class="section" id="rooms">
+{fac_html}{stats_html}    <section class="section" id="rooms">
       <div class="section-head">
         <div>
           <div class="eyebrow">ห้องว่างในโครงการนี้</div>
@@ -115,7 +131,7 @@ def page(p):
           {soon_note}
         </div>
       </div>
-      <div class="grid">
+{bed_html}      <div class="grid">
 {cards}
       </div>
       <div class="proj-more"><a class="btn btn-md btn-ghost" href="../../areas/{p["areaSlug"]}/">ดูห้องอื่นในย่าน{esc(p["area"])}</a> <a class="btn btn-md btn-ghost" href="../../#/search">ค้นหาแบบละเอียด</a></div>

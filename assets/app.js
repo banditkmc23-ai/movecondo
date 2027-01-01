@@ -865,7 +865,7 @@ function cardHTML(l, score, breakdown){
     ${media}
     <a class="card-body" href="${href}">
       <h3>${l.project}</h3>
-      ${dual ? dualPriceHTML(dual.salePrice, l.price) : `<div class="price">${money(l.price)} บาท/เดือน</div>`}
+      ${dual ? dualPriceHTML(dual.salePrice, l.price) : `<div class="price">${money(l.price)} บาท/เดือน${l.price && l.size ? ` <span class="mc-psm mc-psm-card" data-i18n-skip>฿${money(Math.round(l.price/l.size))}/ตร.ม.</span>` : ""}</div>`}
       <div class="meta">${meta}</div>
       ${matchBits}
     </a>
@@ -1392,7 +1392,26 @@ const TYPE_OPTS = [["studio","สตูดิโอ"],["1","1 ห้องนอ
 const PRICE_STEPS = [10000,15000,20000,25000,30000,40000,50000,70000,100000];
 const SIZE_STEPS = [25,30,35,40,50,60,80,100,150];
 const PRICE_PRESETS = [["","15000","ไม่เกิน 15,000"],["15000","25000","15,000–25,000"],["25000","40000","25,000–40,000"],["40000","","40,000 ขึ้นไป"]];
-function emptySearchState(){ return { q:"", pmin:null, pmax:null, smin:null, smax:null, walk:null, type:[], st:[], sort:"rec", project:"", searcharea:"" }; }
+const AMENITY_OPTS = [
+  ["pool", "สระว่ายน้ำ", "Pool", /สระว่ายน้ำ/i],
+  ["gym", "ฟิตเนส", "Gym", /ฟิตเนส|ห้องออกกำลังกาย/i],
+  ["washer", "เครื่องซักผ้า", "Washing machine", /เครื่องซักผ้า/i],
+  ["furnished", "เฟอร์นิเจอร์ครบ", "Fully furnished", /เฟอร์นิเจอร์ครบ/i],
+  ["parking", "ที่จอดรถ", "Parking", /ที่จอดรถ/i],
+  ["corner", "ห้องมุม", "Corner unit", /ห้องมุม/i],
+  ["coworking", "Co-working space", "Co-working space", /co-?working/i],
+  ["sauna", "ซาวน่า", "Sauna", /ซาวน่า/i],
+  ["bathtub", "อ่างอาบน้ำ", "Bathtub", /อ่างอาบน้ำ/i]
+];
+function listingHasAmenity(l, key){
+  const opt = AMENITY_OPTS.find(o => o[0] === key);
+  if(!opt || !Array.isArray(l.amenities) || !l.amenities.length) return false;
+  return l.amenities.some(a => opt[3].test(String(a||"")));
+}
+function amenitiesInData(){
+  return AMENITY_OPTS.map(o => ({ key: o[0], th: o[1], en: o[2], n: LISTINGS.filter(l => l.status === "AVAILABLE" && listingHasAmenity(l, o[0])).length })).filter(x => x.n > 0);
+}
+function emptySearchState(){ return { q:"", pmin:null, pmax:null, smin:null, smax:null, walk:null, type:[], st:[], am:[], sort:"rec", project:"", searcharea:"" }; }
 function readSearchState(params){
   const s = emptySearchState();
   const num = k => { const v = parseInt(params.get(k)||"", 10); return isFinite(v) && v > 0 ? v : null; };
@@ -1404,6 +1423,7 @@ function readSearchState(params){
   s.type = (params.get("type")||"").split(",").filter(t => TYPE_OPTS.some(o => o[0]===t));
   const known = new Set(stationsInData().map(x => x.name));
   s.st = (params.get("st")||"").split(",").map(x => x.trim()).filter(x => known.has(x));
+  s.am = (params.get("am")||"").split(",").map(x => x.trim()).filter(k => AMENITY_OPTS.some(o => o[0]===k));
   const so = params.get("sort"); if(SEARCH_SORTS.some(o => o[0]===so)) s.sort = so;
   return s;
 }
@@ -1415,10 +1435,11 @@ function searchQS(s){
   ["pmin","pmax","smin","smax","walk"].forEach(k => { if(s[k]) p.set(k, String(s[k])); });
   if(s.type.length) p.set("type", s.type.join(","));
   if(s.st.length) p.set("st", s.st.join(","));
+  if(s.am && s.am.length) p.set("am", s.am.join(","));
   if(s.sort && s.sort !== "rec") p.set("sort", s.sort);
   return p.toString();
 }
-function filterCount(s){ return (s.pmin||s.pmax?1:0) + (s.smin||s.smax?1:0) + (s.walk?1:0) + (s.type.length?1:0) + (s.st.length?1:0); }
+function filterCount(s){ return (s.pmin||s.pmax?1:0) + (s.smin||s.smax?1:0) + (s.walk?1:0) + (s.type.length?1:0) + (s.st.length?1:0) + ((s.am&&s.am.length)?1:0); }
 function typeKeys(l){
   const t = listingType(l), out = [];
   if(/สตูดิโอ|studio/i.test(t)) out.push("studio");
@@ -1443,6 +1464,7 @@ function searchFilter(s){
     if(s.walk && !(l.walk!=null && l.walk <= s.walk)) return false;
     if(s.type.length){ const k = typeKeys(l); if(!s.type.some(t => k.includes(t))) return false; }
     if(s.st.length && !s.st.includes(l.transit)) return false;
+    if(s.am && s.am.length && !s.am.every(k => listingHasAmenity(l, k))) return false;
     return true;
   });
 }
@@ -1494,6 +1516,10 @@ function filterFormHTML(s){
     <fieldset class="ff-block"><legend class="ff-label">แบบห้อง</legend>
       <div class="chip-select">${TYPE_OPTS.map(([v,label]) => chip("type", v, label, s.type.includes(v))).join("")}</div>
     </fieldset>
+    <fieldset class="ff-block"><legend class="ff-label">สิ่งอำนวยความสะดวก</legend>
+      <div class="chip-select">${amenitiesInData().map(x => chip("am", x.key, escapeHtml(x.th), (s.am||[]).includes(x.key), ` <span class="ff-n">${x.n}</span>`)).join("")}</div>
+      <p class="ff-note">แสดงเฉพาะห้องที่มีข้อมูลระบุไว้</p>
+    </fieldset>
     <fieldset class="ff-block"><legend class="ff-label">สถานีรถไฟฟ้า BTS/MRT</legend>
       ${stGroup("BTS")}${stGroup("MRT")}
     </fieldset>
@@ -1510,6 +1536,7 @@ function readFilterForm(form){
   if(s.smin && s.smax && s.smin > s.smax){ const t = s.smin; s.smin = s.smax; s.smax = t; }
   s.type = [...form.querySelectorAll('[data-ff="type"].on')].map(b => b.dataset.val);
   s.st = [...form.querySelectorAll('[data-ff="st"].on')].map(b => b.dataset.val);
+  s.am = [...form.querySelectorAll('[data-ff="am"].on')].map(b => b.dataset.val);
   s.sort = v("sort") || "rec";
   s.walk = (typeof SEARCH_STATE !== "undefined" && SEARCH_STATE && SEARCH_STATE.walk) || null;
   if(typeof SEARCH_STATE !== "undefined" && SEARCH_STATE && location.hash.indexOf("#/search") === 0){
@@ -1598,6 +1625,7 @@ function activeChipsHTML(s){
   if(s.walk) x("walk", "", `เดินถึงสถานีไม่เกิน ${s.walk} นาที`);
   s.type.forEach(t => x("type", t, (TYPE_OPTS.find(o => o[0]===t)||[])[1]));
   s.st.forEach(t => x("st", t, escapeHtml(t)));
+  (s.am||[]).forEach(k => { const o = AMENITY_OPTS.find(a => a[0]===k); if(o) x("am", k, escapeHtml(o[1])); });
   if(!chips.length) return "";
   return `<div class="act-chips">${chips.join("")}<button type="button" class="act-clear" data-ff-clear>ล้างทั้งหมด</button></div>`;
 }
@@ -1606,7 +1634,7 @@ function searchResultsInner(s){
   const k = filterCount(s);
   const body = rows.length ? pagedGrid(rows, l => cardHTML(l)) : searchEmptyHTML();
   return `<div class="search-bar">
-      <div><h1 class="search-h">${s.project ? escapeHtml(s.project) : "ผลการค้นหา"}</h1><p class="search-count" role="status">พบ ${rows.length} ห้อง</p>${searchStationHubHTML(s)}</div>
+      <div><h1 class="search-h">${s.project ? escapeHtml(s.project) : "ผลการค้นหา"}</h1><div class="mc-search-meta-row"><p class="search-count" role="status">พบ ${rows.length} ห้อง</p><button type="button" class="mc-sv-search-btn${(window.MoveCondoSavedSearches && window.MoveCondoSavedSearches.isSavedQS(searchQS(s))) ? " on" : ""}" data-save-search aria-pressed="${(window.MoveCondoSavedSearches && window.MoveCondoSavedSearches.isSavedQS(searchQS(s))) ? "true" : "false"}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M6.5 3.5h11v17l-5.5-3.8-5.5 3.8z"/></svg><span class="mc-sv-lbl">${(window.MoveCondoSavedSearches && window.MoveCondoSavedSearches.isSavedQS(searchQS(s))) ? "บันทึกการค้นหาแล้ว" : "บันทึกการค้นหา"}</span></button></div>${searchStationHubHTML(s)}</div>
       <div class="search-tools">
         <button type="button" class="btn-filter" data-open-filters aria-haspopup="dialog">${ICON_SLIDERS}<span>ตัวกรอง</span>${k ? `<b class="btn-filter-n">${k}</b>` : ""}</button>
         <label class="sort-wrap"><span>เรียงตาม</span><select class="ff-select sort-select" data-sort aria-label="เรียงตาม">${SEARCH_SORTS.map(([v,l]) => `<option value="${v}"${s.sort===v?" selected":""}>${l}</option>`).join("")}</select></label>
@@ -1691,10 +1719,10 @@ function bindSearchV2(){
     const un = t.closest("[data-unset]");
     if(un){
       e.preventDefault();
-      const s = Object.assign({}, SEARCH_STATE, { type: SEARCH_STATE.type.slice(), st: SEARCH_STATE.st.slice() });
+      const s = Object.assign({}, SEARCH_STATE, { type: SEARCH_STATE.type.slice(), st: SEARCH_STATE.st.slice(), am: (SEARCH_STATE.am||[]).slice() });
       const k = un.dataset.unset, v = un.dataset.val;
       if(k==="project") s.project = ""; else if(k==="searcharea") s.searcharea = ""; else if(k==="q") s.q = ""; else if(k==="price"){ s.pmin = s.pmax = null; } else if(k==="size"){ s.smin = s.smax = null; } else if(k==="walk"){ s.walk = null; }
-      else if(k==="type") s.type = s.type.filter(x => x!==v); else if(k==="st") s.st = s.st.filter(x => x!==v);
+      else if(k==="type") s.type = s.type.filter(x => x!==v); else if(k==="st") s.st = s.st.filter(x => x!==v); else if(k==="am") s.am = s.am.filter(x => x!==v);
       goSearch(s, "chip"); return;
     }
     const stBtn = t.closest("[data-search-station]");
@@ -3525,8 +3553,28 @@ document.addEventListener("keydown", (e)=>{
 (function(){
   if (document.querySelector('script[src*="desktop-g.js"]')) return;
   var s = document.createElement("script");
-  s.src = (typeof SITE_BASE !== "undefined" ? SITE_BASE : "/") + "assets/desktop-g.js?v=20270101m13";
+  s.src = (typeof SITE_BASE !== "undefined" ? SITE_BASE : "/") + "assets/desktop-g.js?v=20270101m14";
   s.defer = true;
   s.onerror = function(){ if (window.__mcDgShow) window.__mcDgShow(); };
+  document.head.appendChild(s);
+})();
+
+// Expose search API for saved searches & features
+window.MoveCondoSearch = {
+  AMENITY_OPTS: AMENITY_OPTS,
+  TYPE_OPTS: TYPE_OPTS,
+  emptySearchState: emptySearchState,
+  readSearchState: readSearchState,
+  searchQS: searchQS,
+  searchFilter: searchFilter,
+  getState: function(){ return SEARCH_STATE; }
+};
+
+// MoveCondo Features loader (m14)
+(function(){
+  if (document.querySelector('script[src*="features.js"]')) return;
+  var s = document.createElement("script");
+  s.src = (typeof SITE_BASE !== "undefined" ? SITE_BASE : "/") + "assets/features.js?v=20270101m14";
+  s.defer = true;
   document.head.appendChild(s);
 })();
