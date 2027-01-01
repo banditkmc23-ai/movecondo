@@ -198,19 +198,26 @@
     var useDeferred = !isDesktop && idx >= 4;
     var imgAttr = (useDeferred ? ('data-src="' + imgUrl + '"') : ('src="' + imgUrl + '"')) + (imgUrl !== fullUrl ? (' data-full="' + fullUrl + '" onerror="if(this.dataset.full&&this.src!==this.dataset.full){this.src=this.dataset.full;}"') : '');
     var eagerCut = isDesktop ? 4 : 2;
-    return '<article class="dg-slide" data-dg-id="' + l.id + '" data-dg-idx="' + idx + '">' +
+    var photoActions = isDesktop ?
+      '<div class="dg-photo-acts">' +
+      '<button type="button" class="dg-act like" data-dg-like="' + l.id + '" aria-pressed="false"><i>' + SVG.heart + '</i><span><span class="t-th">ถูกใจ</span><span class="t-en">Like</span></span></button>' +
+      '<button type="button" class="dg-act save" data-dg-save="' + l.id + '" aria-pressed="false"><i>' + SVG.book + '</i><span class="lbl-off"><span class="t-th">บันทึก</span><span class="t-en">Save</span></span><span class="lbl-on"><span class="t-th">บันทึกแล้ว</span><span class="t-en">Saved</span></span></button>' +
+      '</div>' : '';
+    return '<article class="dg-slide' + (isDesktop ? ' dg-photo-card' : '') + '" data-dg-id="' + l.id + '" data-dg-idx="' + idx + '">' +
       '<a class="dg-ph" href="' + rHref(l.id) + '">' +
         '<img ' + imgAttr + ' alt="' + l.project + '" loading="' + (idx < eagerCut ? 'eager' : 'lazy') + '" decoding="async">' +
         '<span class="dg-dots">' + (idx + 1) + ' / ' + total + '</span>' +
       '</a>' +
+      photoActions +
       '<div class="dg-meta">' +
         '<div class="dg-row">' + badgeHTML(l) + checkedHTML(l) + '</div>' +
         '<h2><a href="' + rHref(l.id) + '">' + l.project + '</a></h2>' +
         '<div class="dg-price">' + fmtPrice(l.price) + ' <small><span class="t-th">บาท/เดือน</span><span class="t-en">THB/month</span></small></div>' +
         '<div class="dg-sub">' + subHTML(l) + '</div>' +
         '<div class="dg-acts">' +
-          '<button type="button" class="dg-act like" data-dg-like="' + l.id + '" aria-pressed="false"><i>' + SVG.heart + '</i><span><span class="t-th">ถูกใจ</span><span class="t-en">Like</span></span></button>' +
-          '<button type="button" class="dg-act save" data-dg-save="' + l.id + '" aria-pressed="false"><i>' + SVG.book + '</i><span class="lbl-off"><span class="t-th">บันทึก</span><span class="t-en">Save</span></span><span class="lbl-on"><span class="t-th">บันทึกแล้ว</span><span class="t-en">Saved</span></span></button>' +
+          (isDesktop ? '' :
+            '<button type="button" class="dg-act like" data-dg-like="' + l.id + '" aria-pressed="false"><i>' + SVG.heart + '</i><span><span class="t-th">ถูกใจ</span><span class="t-en">Like</span></span></button>' +
+            '<button type="button" class="dg-act save" data-dg-save="' + l.id + '" aria-pressed="false"><i>' + SVG.book + '</i><span class="lbl-off"><span class="t-th">บันทึก</span><span class="t-en">Save</span></span><span class="lbl-on"><span class="t-th">บันทึกแล้ว</span><span class="t-en">Saved</span></span></button>') +
           '<a class="dg-act line" href="' + LINE + '" target="_blank" rel="noopener noreferrer"><i>' + SVG.line + '</i><span>LINE</span></a>' +
           '<a class="dg-act det" href="' + rHref(l.id) + '"><span><span class="t-th">ดูห้องนี้</span><span class="t-en">View room</span></span></a>' +
         '</div>' +
@@ -1554,6 +1561,16 @@
     placeMobileMap();
     syncButtons();
   }
+
+  // Keep photo actions separate from the room link and carousel controls.
+  ['click','dblclick','auxclick'].forEach(function(type){
+    document.addEventListener(type,function(e){
+      var b=e.target.closest && e.target.closest('.dg-photo-acts');
+      if(!b)return;
+      e.preventDefault();
+      if(type!=='click')e.stopPropagation();
+    },true);
+  });
 
   // Click delegation
   document.addEventListener('click', function(e){
