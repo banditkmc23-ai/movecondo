@@ -192,6 +192,11 @@
     return { picked: picked, totalAvail: avail.length };
   }
 
+  function desktopPhotoLineHTML(){
+    var label = mobileCardEnglish() ? 'Contact on LINE' : 'ติดต่อทาง LINE';
+    return '<a class="dg-act line dg-photo-line" href="' + LINE + '" target="_blank" rel="noopener noreferrer" data-i18n-skip aria-label="' + label + '" title="' + label + '"><i>' + SVG.line + '</i></a>';
+  }
+
   function feedSlideHTML(l, idx, total){
     var fullUrl = rImg(l.id);
     var imgUrl = fullUrl;
@@ -202,6 +207,7 @@
       '<div class="dg-photo-acts">' +
       '<button type="button" class="dg-act like" data-dg-like="' + l.id + '" aria-pressed="false"><i>' + SVG.heart + '</i><span><span class="t-th">ถูกใจ</span><span class="t-en">Like</span></span></button>' +
       '<button type="button" class="dg-act save" data-dg-save="' + l.id + '" aria-pressed="false"><i>' + SVG.book + '</i><span class="lbl-off"><span class="t-th">บันทึก</span><span class="t-en">Save</span></span><span class="lbl-on"><span class="t-th">บันทึกแล้ว</span><span class="t-en">Saved</span></span></button>' +
+      desktopPhotoLineHTML() +
       '</div>' : '';
     return '<article class="dg-slide' + (isDesktop ? ' dg-photo-card' : '') + '" data-dg-id="' + l.id + '" data-dg-idx="' + idx + '">' +
       '<a class="dg-ph" href="' + rHref(l.id) + '">' +
@@ -214,13 +220,14 @@
         '<h2><a href="' + rHref(l.id) + '">' + l.project + '</a></h2>' +
         '<div class="dg-price">' + fmtPrice(l.price) + ' <small><span class="t-th">บาท/เดือน</span><span class="t-en">THB/month</span></small></div>' +
         '<div class="dg-sub">' + subHTML(l) + '</div>' +
-        '<div class="dg-acts">' +
-          (isDesktop ? '' :
-            '<button type="button" class="dg-act like" data-dg-like="' + l.id + '" aria-pressed="false"><i>' + SVG.heart + '</i><span><span class="t-th">ถูกใจ</span><span class="t-en">Like</span></span></button>' +
-            '<button type="button" class="dg-act save" data-dg-save="' + l.id + '" aria-pressed="false"><i>' + SVG.book + '</i><span class="lbl-off"><span class="t-th">บันทึก</span><span class="t-en">Save</span></span><span class="lbl-on"><span class="t-th">บันทึกแล้ว</span><span class="t-en">Saved</span></span></button>') +
-          '<a class="dg-act line" href="' + LINE + '" target="_blank" rel="noopener noreferrer"><i>' + SVG.line + '</i><span>LINE</span></a>' +
-          '<a class="dg-act det" href="' + rHref(l.id) + '"><span><span class="t-th">ดูห้องนี้</span><span class="t-en">View room</span></span></a>' +
-        '</div>' +
+        (isDesktop ? '' :
+          '<div class="dg-acts">' +
+            (isDesktop ? '' :
+              '<button type="button" class="dg-act like" data-dg-like="' + l.id + '" aria-pressed="false"><i>' + SVG.heart + '</i><span><span class="t-th">ถูกใจ</span><span class="t-en">Like</span></span></button>' +
+              '<button type="button" class="dg-act save" data-dg-save="' + l.id + '" aria-pressed="false"><i>' + SVG.book + '</i><span class="lbl-off"><span class="t-th">บันทึก</span><span class="t-en">Save</span></span><span class="lbl-on"><span class="t-th">บันทึกแล้ว</span><span class="t-en">Saved</span></span></button>') +
+            '<a class="dg-act line" href="' + LINE + '" target="_blank" rel="noopener noreferrer"><i>' + SVG.line + '</i><span>LINE</span></a>' +
+            '<a class="dg-act det" href="' + rHref(l.id) + '"><span><span class="t-th">ดูห้องนี้</span><span class="t-en">View room</span></span></a>' +
+          '</div>' ) +
       '</div>' +
     '</article>';
   }
@@ -695,7 +702,8 @@
       mini.className = 'dg-mini';
       mini.innerHTML =
         '<button type="button" class="m like" data-dg-like="' + id + '" aria-pressed="false" aria-label="ถูกใจ">' + SVG.heart + '</button>' +
-        '<button type="button" class="m save" data-dg-save="' + id + '" aria-pressed="false" aria-label="บันทึก">' + SVG.book + '</button>';
+        '<button type="button" class="m save" data-dg-save="' + id + '" aria-pressed="false" aria-label="บันทึก">' + SVG.book + '</button>' +
+        (isDesktop ? desktopPhotoLineHTML() : '');
       host.appendChild(mini);
     });
     enhanceMobileGridCards(root);
@@ -1567,9 +1575,15 @@
     document.addEventListener(type,function(e){
       var b=e.target.closest && e.target.closest('.dg-photo-acts');
       if(!b)return;
+      if(e.target.closest('.dg-photo-line'))return;
       e.preventDefault();
       if(type!=='click')e.stopPropagation();
     },true);
+  });
+  ['click','dblclick','auxclick'].forEach(function(type){
+    document.addEventListener(type,function(e){
+      if(e.target.closest && e.target.closest('.dg-photo-line'))e.stopPropagation();
+    });
   });
 
   // Click delegation

@@ -7762,26 +7762,42 @@ html.mcps-open, html.mcps-open body { overflow: hidden !important; overscroll-be
     outline: 2px solid #B9532F;
     outline-offset: 2px;
   }
-  html body article.dg-photo-card .dg-meta > .dg-acts {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 8px;
-    width: 100%;
-  }
-  html body article.dg-photo-card .dg-meta > .dg-acts > .dg-act {
+  html body article.dg-slide.dg-photo-card {
+    align-self: stretch;
     box-sizing: border-box;
-    width: 100%;
-    min-width: 0;
-    min-height: 44px;
-    flex-direction: row;
-    gap: 7px;
-    padding: 8px 12px;
-    font-size: 14px;
-    white-space: nowrap;
+    padding-bottom: 0;
   }
-  html body article.dg-photo-card .dg-meta > .dg-acts > .dg-act svg {
-    width: 18px;
-    height: 18px;
+  html body #dgTrack,
+  html body .dg-keep-grid,
+  html body #dgGuideRooms {
+    align-items: stretch;
+  }
+  html body article.dg-photo-card > .dg-meta {
+    flex: 1 1 auto;
+    box-sizing: border-box;
+    padding: 12px 2px 16px;
+    margin-bottom: 0;
+  }
+  html body article.dg-photo-card > .dg-meta > .dg-sub {
+    flex: 0 0 auto;
+    min-height: 0;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+  html body article.dg-photo-card .dg-photo-acts .dg-act.line.dg-photo-line {
+    background: #06C755;
+    color: #fff;
+    text-decoration: none;
+  }
+  html body article.dg-photo-card .dg-photo-acts .dg-act.line.dg-photo-line:hover {
+    background: #05B34C;
+    color: #fff;
+  }
+  html body article.dg-photo-card .dg-photo-acts .dg-photo-line svg {
+    width: 26px;
+    height: 26px;
+    color: #fff;
+    fill: #fff;
   }
 
   /* Existing desktop room cards on search, project and area pages. */
@@ -7805,4 +7821,51 @@ html.mcps-open, html.mcps-open body { overflow: hidden !important; overscroll-be
   html body article.card .dg-mini .save svg { color: #B9532F; }
   html body article.card .dg-mini .like.on svg { color: #E0245E; fill: #E0245E; stroke: #E0245E; }
   html body article.card .dg-mini .save.on svg { color: #B9532F; fill: #B9532F; stroke: #B9532F; }
+  html body article.card .dg-mini .dg-photo-line,
+  html body article.card .dg-mini .dg-photo-line:hover {
+    display: grid;
+    place-items: center;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    width: 34px;
+    min-width: 34px;
+    height: 34px;
+    min-height: 34px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 50% !important;
+    background: #06C755;
+    color: #fff;
+    box-shadow: 0 1px 4px rgba(0,0,0,.16);
+    text-decoration: none;
+    cursor: pointer;
+  }
+  html body article.card .dg-mini .dg-photo-line:hover {
+    background: #05B34C;
+    transform: scale(1.06);
+  }
+  html body article.card .dg-mini .dg-photo-line i {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    margin: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+  html body article.card .dg-mini .dg-photo-line svg {
+    display: block;
+    width: 21px;
+    height: 21px;
+    margin: 0;
+    color: #fff;
+    fill: #fff;
+  }
+  html body article.card .dg-mini .dg-photo-line:focus-visible {
+    outline: 2px solid #B9532F;
+    outline-offset: 2px;
+  }
 }
