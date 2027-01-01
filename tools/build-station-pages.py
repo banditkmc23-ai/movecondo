@@ -552,7 +552,7 @@ def build_hub_page(h, cards, template_head_foot):
   <link rel="icon" href="../../favicon.ico" sizes="32x32" />
   <link rel="apple-touch-icon" href="../../apple-touch-icon.png" />
   <link rel="manifest" href="../../site.webmanifest" />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../../assets/styles.css?v={STYLES_V}" />
   <link rel="stylesheet" href="../../assets/i18n.css?v=20261112i1" />
   <script type="application/ld+json" id="ld-station">

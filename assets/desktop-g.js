@@ -7,14 +7,7 @@
   var EXCLUDED_IDS = { 'MC-080': 1, 'MC-372': 1 };
   var KEY = { saved: 'mc_g_saved', liked: 'mc_g_liked' };
 
-  // Inject editorial Google Fonts on desktop only (mobile never loads this file)
-  if (!document.getElementById('dg-fonts')) {
-    var fl = document.createElement('link');
-    fl.id = 'dg-fonts';
-    fl.rel = 'stylesheet';
-    fl.href = isDesktop ? 'https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&family=Trirong:wght@400;500;600&display=swap' : 'https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap';
-    document.head.appendChild(fl);
-  }
+  // Site font stack lives in styles.css (system fonts, Noto Sans Thai fallback).
 
   var SVG = {
     heart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>',
@@ -2044,11 +2037,6 @@
       savedY=window.scrollY;
       session++;limit=PAGE;
       build();
-      if(isDesktop && !document.getElementById('mcps-font')){
-        var f=document.createElement('link');f.id='mcps-font';f.rel='stylesheet';
-        f.href='https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600&display=swap';
-        document.head.appendChild(f);
-      }
       var ph=t('ค้นหาด้วยชื่อโครงการ ทำเล หรือสถานีรถไฟฟ้า','Search by project, area or BTS/MRT station');
       overlay=document.createElement('div');
       overlay.id='mcProjectSearch';

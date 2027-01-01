@@ -7877,3 +7877,69 @@ html.mcps-open, html.mcps-open body { overflow: hidden !important; overscroll-be
     display: none !important;
   }
 }
+
+/* m13: one desktop container edge for the header and page content. */
+@media (min-width: 1024px) {
+  html body header.app .app-inner {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  /* Home hero: text starts on the content-grid edge.
+     Where the viewport leaves room, the card extends 48px left of that edge. */
+  html body .dg-feed > .dghs.dghs-home {
+    width: min(1376px, calc(100% - 40px));
+    margin-left: auto;
+    margin-right: auto;
+  }
+  html body .dghs-home > .dghs-content {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: none;
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: clamp(4px, calc((100vw - 1280px) / 2 - 20px), 48px);
+    padding-right: 48px;
+  }
+  html body .dghs-home .dghs-bar {
+    left: clamp(4px, calc((100vw - 1280px) / 2 - 20px), 48px);
+  }
+}
+
+/* Search placeholder sits next to the magnifier instead of being centered. */
+.hero-search-placeholder {
+  justify-content: flex-start;
+  text-align: left;
+  padding-left: 46px;
+}
+@media (min-width: 1024px) {
+  .hero-search-placeholder {
+    justify-content: flex-start;
+    padding-left: 46px;
+  }
+}
+
+/* Apple-style system font everywhere. Noto Sans Thai is the fallback for devices without Thai system fonts. */
+:root {
+  --mc-font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", "Noto Sans Thai", sans-serif;
+  --dg-f: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", "Noto Sans Thai", sans-serif;
+  --dg-fh: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", "Noto Sans Thai", sans-serif;
+}
+html, body, button, input, select, textarea,
+body.dg-page, body.dg-page h1, body.dg-page h2, body.dg-page h3,
+h1, h2, h3, h4, h5, h6,
+.brand-text b, .page-intro h1, .section h2, .cat-titles h3, .room-head h1, .book-card .price,
+.card .price, .dg-meta h2, .dg-price, .dg-guide h3,
+.dghs .dghs-title, .dghs .dghs-title em,
+#mcProjectSearch, #mcProjectSearch *, #mcProjectSearch .mcps-head h2, #mcProjectSearch .mcps-section h3, #mcProjectSearch .mcps-secondary h3 {
+  font-family: var(--mc-font) !important;
+}
+html body, html body * {
+  letter-spacing: 0 !important;
+}
+html body {
+  line-height: 1.6;
+}
+html body h1, html body h2, html body h3, html body .dghs-title, html body .brand-text b {
+  line-height: 1.35;
+}

@@ -595,7 +595,7 @@ def page_shell(rel, title, desc, path, body_class, main, extra_head="", og_image
   <link rel="manifest" href="{rel}site.webmanifest" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="{rel}assets/styles.css?v={ASSET_V}" />
   <link rel="stylesheet" href="{rel}assets/i18n.css?v={I18N_CSS_V}" />
   <script>(function(){{try{{var q=new URLSearchParams(location.search).get("lang"),l=(q==="en"||q==="th")?q:localStorage.getItem("mc-lang");if(l==="en"){{var d=document.documentElement;d.lang="en";d.className+=" mc-en mc-i18n-wait";setTimeout(function(){{d.classList.remove("mc-i18n-wait")}},2500)}}}}catch(e){{}}}})();</script>
