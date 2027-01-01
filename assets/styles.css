@@ -7632,3 +7632,46 @@ html.mcps-open, html.mcps-open body { overflow: hidden !important; overscroll-be
   #mcProjectSearch .mcps-search input::placeholder { font-size: 14px; }
   #mcProjectSearch .mcps-row:hover, #mcProjectSearch .mcps-action:hover { background: #FFFAF6; }
 }
+
+/* Mobile search results: compact single-line controls */
+@media (max-width: 1023px) {
+  .search-results .search-tools {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    max-width: 100%;
+  }
+  .search-results .search-tools .btn-filter {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    gap: 5px;
+    width: auto;
+    height: 40px;
+    min-height: 40px;
+    padding: 0 12px;
+    border: 1px solid #F0E2D8;
+    border-radius: 999px;
+    background: #FFF6EF;
+    color: #3A302B;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1;
+    white-space: nowrap;
+  }
+  .search-results .search-tools .btn-filter span { white-space: nowrap; }
+  .search-results .search-tools .btn-filter svg { width: 16px; height: 16px; flex: none; }
+  .search-results .search-tools .btn-filter .btn-filter-n {
+    min-width: 18px; height: 18px; padding: 0 4px; border-radius: 999px; font-size: 11px;
+  }
+  .search-results .search-tools .sort-select {
+    height: 40px; min-height: 40px;
+  }
+  .search-results .search-bar .dg-map-inline {
+    height: 40px; min-height: 40px; flex: none; white-space: nowrap; font-size: 13px; padding: 0 12px;
+  }
+  #mcProjectSearch .mcps-chip { min-height: 40px; white-space: nowrap; }
+  #mcProjectSearch .mcps-more { min-height: 40px; padding-top: 8px; padding-bottom: 8px; }
+}
