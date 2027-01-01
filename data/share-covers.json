@@ -1604,8 +1604,8 @@
 "key": "images/rooms/mc-420/1.webp|images/rooms/mc-420/2.webp|images/rooms/mc-420/3.webp|images/rooms/mc-420/4.webp|images/rooms/mc-420/5.webp|images/rooms/mc-420/6.webp|images/rooms/mc-420/7.webp|1797532145"
 },
 "MC-421": {
-"photo": "images/rooms/mc-421/3.webp",
-"key": "images/rooms/mc-421/1.webp|images/rooms/mc-421/2.webp|images/rooms/mc-421/3.webp|images/rooms/mc-421/4.webp|images/rooms/mc-421/5.webp|images/rooms/mc-421/6.webp|1797532143"
+"photo": "images/rooms/mc-421/1.webp",
+"key": "images/rooms/mc-421/1.webp|images/rooms/mc-421/2.webp|images/rooms/mc-421/3.webp|images/rooms/mc-421/4.webp|images/rooms/mc-421/5.webp|images/rooms/mc-421/6.webp|images/rooms/mc-421/7.webp|images/rooms/mc-421/8.webp|images/rooms/mc-421/9.webp|images/rooms/mc-421/10.webp|images/rooms/mc-421/11.webp|images/rooms/mc-421/12.webp|images/rooms/mc-421/13.webp|images/rooms/mc-421/14.webp|images/rooms/mc-421/15.webp|images/rooms/mc-421/16.webp|1798828091"
 },
 "MC-422": {
 "photo": "images/rooms/mc-422/2.webp",
@@ -1758,6 +1758,22 @@
 "MC-459": {
 "photo": "images/rooms/mc-459/3.webp",
 "key": "images/rooms/mc-459/1.webp|images/rooms/mc-459/2.webp|images/rooms/mc-459/3.webp|images/rooms/mc-459/4.webp|images/rooms/mc-459/5.webp|images/rooms/mc-459/6.webp|images/rooms/mc-459/7.webp|images/rooms/mc-459/8.webp|1798745216"
+},
+"MC-460": {
+"photo": "images/rooms/mc-460/3.webp",
+"key": "images/rooms/mc-460/1.webp|images/rooms/mc-460/2.webp|images/rooms/mc-460/3.webp|images/rooms/mc-460/4.webp|images/rooms/mc-460/5.webp|images/rooms/mc-460/6.webp|images/rooms/mc-460/7.webp|1798828038"
+},
+"MC-461": {
+"photo": "images/rooms/mc-461/1.webp",
+"key": "images/rooms/mc-461/1.webp|images/rooms/mc-461/2.webp|images/rooms/mc-461/3.webp|images/rooms/mc-461/4.webp|images/rooms/mc-461/5.webp|images/rooms/mc-461/6.webp|images/rooms/mc-461/7.webp|1798828040"
+},
+"MC-462": {
+"photo": "images/rooms/mc-462/7.webp",
+"key": "images/rooms/mc-462/1.webp|images/rooms/mc-462/2.webp|images/rooms/mc-462/3.webp|images/rooms/mc-462/4.webp|images/rooms/mc-462/5.webp|images/rooms/mc-462/6.webp|images/rooms/mc-462/7.webp|images/rooms/mc-462/8.webp|images/rooms/mc-462/9.webp|images/rooms/mc-462/10.webp|images/rooms/mc-462/11.webp|images/rooms/mc-462/12.webp|images/rooms/mc-462/13.webp|images/rooms/mc-462/14.webp|images/rooms/mc-462/15.webp|images/rooms/mc-462/16.webp|images/rooms/mc-462/17.webp|images/rooms/mc-462/18.webp|1798828041"
+},
+"MC-463": {
+"photo": "images/rooms/mc-463/1.webp",
+"key": "images/rooms/mc-463/1.webp|images/rooms/mc-463/2.webp|images/rooms/mc-463/3.webp|images/rooms/mc-463/4.webp|images/rooms/mc-463/5.webp|images/rooms/mc-463/6.webp|images/rooms/mc-463/7.webp|images/rooms/mc-463/8.webp|images/rooms/mc-463/9.webp|images/rooms/mc-463/10.webp|images/rooms/mc-463/11.webp|images/rooms/mc-463/12.webp|images/rooms/mc-463/13.webp|1798828045"
 },
 "sale:address-sukhumvit-61-1-bed": {
 "photo": "images/sale/address-sukhumvit-61-1-bed/1.webp",
