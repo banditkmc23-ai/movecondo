@@ -7915,3 +7915,64 @@ body.mc-cmp-open { overflow: hidden; }
 html:not(.mc-en) .mc-qq .t-en, html:not(.mc-en) .mc-psm .t-en, html:not(.mc-en) .mc-fac-sec .t-en, html:not(.mc-en) .mc-rent-stats .t-en, html:not(.mc-en) .mc-bed-bar .t-en { display: none !important; }
 html.mc-en .mc-qq .t-th, html.mc-en .mc-psm .t-th, html.mc-en .mc-fac-sec .t-th, html.mc-en .mc-rent-stats .t-th, html.mc-en .mc-bed-bar .t-th { display: none !important; }
 /* === END FAZWAZ FEATURES (m14) === */
+
+/* === Room card photo ratio: 4 / 3 === */
+html body article.card > .cover,
+html body article.card > .card-slider,
+html body article.card.mc-rel-card > .cover,
+html body article.mcc > .dg-ph,
+html body article.dg-slide.dg-photo-card > .dg-ph,
+html body .dg-keep-grid article.dg-slide > .dg-ph,
+html body.dg-page article.dg-si > .dg-si-img {
+  position: relative !important;
+  display: block;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  width: 100%;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  aspect-ratio: 4 / 3 !important;
+  overflow: hidden;
+}
+
+@media (min-width: 1024px) {
+  html body.dg-page article.dg-si > .dg-si-img {
+    flex: 0 0 216px;
+    width: 216px;
+    align-self: flex-start;
+  }
+}
+
+html body article.card > .cover > a,
+html body article.card .card-track {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+html body article.card .card-track { display: flex; }
+html body article.card .card-slide { height: 100%; }
+
+html body article.card > .cover img,
+html body article.card > .card-slider img,
+html body article.mcc > .dg-ph img,
+html body article.dg-slide.dg-photo-card > .dg-ph img,
+html body .dg-keep-grid article.dg-slide > .dg-ph img,
+html body.dg-page article.dg-si > .dg-si-img img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover !important;
+}
+
+html body :is(.grid, .cat-track, .mcc-grid) > article.card:not([hidden]):not(.soon-out),
+html body article.dg-slide.dg-photo-card,
+html body .dg-keep-grid article.dg-slide,
+html body.dg-page article.dg-si {
+  align-self: stretch;
+}
+/* === End room card photo ratio === */
