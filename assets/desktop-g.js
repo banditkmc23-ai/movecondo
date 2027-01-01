@@ -699,48 +699,223 @@
   function mobileCardEnglish(){
     return document.documentElement.classList.contains('mc-en') || !!(window.MC_I18N && window.MC_I18N.lang === 'en');
   }
-  function mobileCardMeta(el, text){
-    var en = mobileCardEnglish();
-    if (!text) return;
-    if (en && window.MC_I18N) text = window.MC_I18N.t(text);
-    var frag = document.createDocumentFragment();
-    var parts = String(text).split(/\s*·\s*/).filter(Boolean);
-    function add(s, together){
-      if (together) {
-        var sp = document.createElement('span');
-        sp.className = 'mcc-nw';
-        sp.textContent = s.replace(/\s+/g, '\u00a0');
-        frag.appendChild(sp);
-      } else frag.appendChild(document.createTextNode(s));
-    }
+  var mccMetaQueue = [], mccMetaFrame = 0, mccMeasure = null, mccObserver = null;
+  function mobileCardTokens(parts){
+    var tokens = [];
     parts.forEach(function(part, i){
-      part = part.trim();
-      var end = i < parts.length - 1 ? '\u00a0·' : '';
-      // Keep each measurement together, while allowing a break between separate phrases.
       var chunks = part.match(/ชั้น\s*\S+|Fl\.\s*\S+|\d[\d.,]*\s*(?:ตร\.ม\.|sq\.m\.|ห้องนอน|bedrooms?|BR|นาที|minutes?|mins?|min|m\b)|\([^)]*\)|\S+/gi) || [part];
       var cursor = 0;
       chunks.forEach(function(w, j){
         var at = part.indexOf(w, cursor);
-        if (j > 0 && at > cursor) add(' ', false);
+        var space = i > 0 || j > 0;
+        if (j > 0) space = at > cursor;
         if (at >= 0) cursor = at + w.length;
-        if (w.length > 28 && !/^\(/.test(w)) add(w + (j === chunks.length - 1 ? end : ''), false);
-        else add(w + (j === chunks.length - 1 ? end : ''), true);
+        tokens.push({ text: w.replace(/\s+/g, '\u00a0'), space: space,
+          sep: j === chunks.length - 1 && i < parts.length - 1 });
       });
-      if (i < parts.length - 1) add(' ', false);
     });
-    el.setAttribute('data-i18n-skip', '');
+    return tokens;
+  }
+  var mccCompactMeta = false;
+  function mobileCardTokenText(t){
+    return t.text + (t.sep && !t.endLine ? (mccCompactMeta ? '\u202f·\u202f' : '\u00a0·') : '');
+  }
+  function mobileCardRenderMeta(el, parts, layout){
+    var frag = document.createDocumentFragment();
+    function append(target, tokens){
+      tokens.forEach(function(t, i){
+        if (t.space && (!layout || i > 0) && !(mccCompactMeta && i > 0 && tokens[i - 1].sep)) target.appendChild(document.createTextNode(' '));
+        var text = mobileCardTokenText(t);
+        if (t.text.length > 28 && t.text.charAt(0) !== '(') target.appendChild(document.createTextNode(text));
+        else {
+          var sp = document.createElement('span');
+          sp.className = 'mcc-nw';
+          sp.textContent = text;
+          target.appendChild(sp);
+        }
+      });
+    }
+    if (layout) {
+      layout.forEach(function(line){
+        var div = document.createElement('span');
+        div.className = 'mcc-line';
+        append(div, line);
+        frag.appendChild(div);
+      });
+    } else append(frag, mobileCardTokens(parts));
     el.textContent = '';
     el.appendChild(frag);
+  }
+  function mobileCardSecondary(part){
+    return /นาที|BTS|MRT|shuttle|ใกล้|^เดิน|\bmin\b|\bminutes?\b|\bwalk|\bnear\b/i.test(part);
+  }
+  function mobileCardLayout(parts, width, ctx){
+    var lines = [[]], x = 0, space = ctx.measureText(' ').width;
+    mobileCardTokens(parts).forEach(function(t){
+      var w = ctx.measureText(mobileCardTokenText(t)).width;
+      var prevLine = lines[lines.length - 1];
+      var gap = t.space && x > 0 ? space : 0;
+      if (mccCompactMeta && prevLine.length && prevLine[prevLine.length - 1].sep) gap = 0;
+      if (x > 0 && x + gap + w > width) {
+        var line = lines[lines.length - 1];
+        if (line.length) line[line.length - 1].endLine = true;
+        lines.push([]);
+        x = w;
+      } else x += gap + w;
+      lines[lines.length - 1].push(t);
+      if (x > width && w > width) {
+        // Very long unbroken text: let the browser wrap it within the available width.
+        lines.push([]);
+        x = 0;
+      }
+    });
+    if (lines.length > 1 && !lines[lines.length - 1].length) lines.pop();
+    return lines;
+  }
+  function mobileCardMetaLines(parts, width, ctx){
+    return mobileCardLayout(parts, width, ctx).length;
+  }
+  function mobileCardFindOrder(parts, width, ctx){
+    if (parts.length > 5) return null;
+    var best = null, bestScore = Infinity;
+    function visit(chosen, rest){
+      if (rest.length) {
+        for (var i = 0; i < rest.length; i++) {
+          var next = rest.slice();
+          var item = next.splice(i, 1)[0];
+          chosen.push(item);
+          visit(chosen, next);
+          chosen.pop();
+        }
+        return;
+      }
+      // Prefer keeping the neighbourhood on the first line.
+      var layout = mobileCardLayout(chosen, width, ctx);
+      if (layout.length > 2) return;
+      var score = chosen.indexOf(parts[0]);
+      chosen.forEach(function(v, i){ score += Math.abs(parts.indexOf(v) - i) * .1; });
+      if (score < bestScore) { bestScore = score; best = chosen.slice(); }
+    }
+    visit([], parts.slice());
+    return best;
+  }
+  function fitMobileCardMeta(){
+    mccMetaFrame = 0;
+    var queue = mccMetaQueue;
+    mccMetaQueue = [];
+    if (isDesktop || !window.matchMedia('(max-width: 1023px)').matches) return;
+    if (!mccMeasure) mccMeasure = document.createElement('canvas').getContext('2d');
+    // Read layout first, then write, to avoid repeated layout passes.
+    var sizes = [];
+    queue.forEach(function(el){
+      if (!el.isConnected || !el.__mccParts) return;
+      var width = el.clientWidth;
+      if (!width) {
+        if (mccObserver) mccObserver.observe(el);
+        return;
+      }
+      sizes.push({ el: el, width: width });
+    });
+    var font = '';
+    if (sizes.length) {
+      var cs = getComputedStyle(sizes[0].el);
+      font = cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily;
+    }
+    if (!mccMeasure) return;
+    mccMeasure.font = font;
+    sizes.forEach(function(item){
+      var el = item.el, parts = el.__mccParts.slice();
+      var width = Math.max(1, item.width - 2);
+      // Remove secondary travel information before touching core room details.
+      while (mobileCardMetaLines(parts, width, mccMeasure) > 2) {
+        var drop = -1;
+        for (var i = parts.length - 1; i >= 0; i--) {
+          if (mobileCardSecondary(parts[i])) { drop = i; break; }
+        }
+        if (drop < 0) break;
+        parts.splice(drop, 1);
+      }
+      if (mobileCardMetaLines(parts, width, mccMeasure) > 2) {
+        parts = mobileCardFindOrder(parts, width, mccMeasure) || parts;
+      }
+      mccCompactMeta = false;
+      if (mobileCardMetaLines(parts, width, mccMeasure) > 2) {
+        mccCompactMeta = true;
+        if (mobileCardMetaLines(parts, width, mccMeasure) > 2) {
+          var compactOrder = mobileCardFindOrder(parts, width, mccMeasure);
+          if (compactOrder) parts = compactOrder;
+          else mccCompactMeta = false;
+        }
+      }
+      var layout = mobileCardLayout(parts, width, mccMeasure);
+      var compact = mccCompactMeta;
+      var key = (compact ? 'c:' : '') + layout.map(function(line){
+        return line.map(mobileCardTokenText).join(' ');
+      }).join('\n');
+      if (el.__mccShown !== key) {
+        mccCompactMeta = compact;
+        mobileCardRenderMeta(el, parts, layout);
+        el.__mccShown = key;
+      }
+      mccCompactMeta = false;
+      el.classList.toggle('mcc-meta-full', layout.length > 2);
+    });
+  }
+  function queueMobileCardMeta(el){
+    if (mccMetaQueue.indexOf(el) < 0) mccMetaQueue.push(el);
+    if (!mccMetaFrame) mccMetaFrame = requestAnimationFrame(fitMobileCardMeta);
+  }
+  if (!isDesktop && typeof IntersectionObserver !== 'undefined') {
+    mccObserver = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting) {
+          mccObserver.unobserve(entry.target);
+          queueMobileCardMeta(entry.target);
+        }
+      });
+    });
+  }
+  function refitMobileCardMeta(){
+    document.querySelectorAll('article.mcc .dg-sub, article.mcc .card-body .meta').forEach(function(el){
+      if (el.__mccParts) queueMobileCardMeta(el);
+    });
+  }
+  if (!isDesktop) {
+    var mccLastWidth = window.innerWidth;
+    window.addEventListener('resize', function(){
+      if (window.innerWidth === mccLastWidth) return;
+      mccLastWidth = window.innerWidth;
+      refitMobileCardMeta();
+    });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(refitMobileCardMeta);
+    if (document.fonts && document.fonts.addEventListener) {
+      document.fonts.addEventListener('loadingdone', refitMobileCardMeta);
+    }
+  }
+  function mobileCardMeta(el, text){
+    var en = mobileCardEnglish();
+    if (!text) return;
+    if (en && window.MC_I18N) text = window.MC_I18N.t(text);
+    var parts = String(text).split(/\s*·\s*/).map(function(x){ return x.trim(); }).filter(Boolean);
+    el.setAttribute('data-i18n-skip', '');
+    el.__mccParts = parts;
+    el.__mccShown = parts.join(' · ');
+    mobileCardRenderMeta(el, parts);
+    queueMobileCardMeta(el);
+  }
+  function mobileCardThaiDate(iso){
+    var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(iso || ''));
+    if (!m || typeof TH_MON_SHORT === 'undefined') return String(iso || '');
+    return Number(m[3]) + ' ' + TH_MON_SHORT[Number(m[2]) - 1];
   }
   function mobileCardEnglishDate(iso){
     var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(iso || ''));
     if (!m) return String(iso || '');
     var months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-    var yearNow = new Date(Date.now() + 7*3600e3).getUTCFullYear();
-    return Number(m[3]) + ' ' + months[Number(m[2])-1] + (Number(m[1]) === yearNow ? '' : ' ’' + m[1].slice(2));
+    return Number(m[3]) + ' ' + months[Number(m[2])-1];
   }
   function mobileCardEnglishChecked(el, iso){
-    el.innerHTML = '<svg class="mcc-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span class="mcc-sr">Checked </span>' + mobileCardEnglishDate(iso);
+    el.innerHTML = '<svg class="mcc-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span class="mcc-sr">Checked</span> ' + mobileCardEnglishDate(iso);
   }
   function mobileCardPrice(card){
     var en = mobileCardEnglish();
@@ -774,14 +949,16 @@
     scope.querySelectorAll('.dg-keep-grid > .dg-slide:not(.mcc)').forEach(function(card){
       card.classList.add('mcc');
       card.parentElement.classList.add('mcc-grid');
+      // This pill is the list item index, not a photo counter.
+      card.querySelectorAll('.dg-ph > .dg-dots').forEach(function(counter){ counter.remove(); });
       var chk = card.querySelector('.dg-chk');
       var l = findRoom(card.getAttribute('data-dg-id'));
       if (chk && l && l.lastVerified) {
-        var d = typeof thDateShort === 'function' ? thDateShort(l.lastVerified) : l.lastVerified;
+        var d = mobileCardThaiDate(l.lastVerified);
         chk.setAttribute('data-i18n-skip', '');
         if (en) mobileCardEnglishChecked(chk, l.lastVerified);
         else chk.textContent = 'ตรวจ ' + d;
-        chk.title = en ? 'Checked ' + l.lastVerified : 'ตรวจล่าสุด ' + d;
+        chk.title = en ? 'Checked ' + l.lastVerified : 'ตรวจล่าสุด ' + (typeof thDateShort === 'function' ? thDateShort(l.lastVerified) : d);
       }
       var price = card.querySelector('.dg-price small');
       if (price) {
@@ -826,16 +1003,28 @@
         var date = document.createElement('span');
         date.className = 'dg-chk';
         date.setAttribute('data-i18n-skip', '');
-        var ds = typeof thDateShort === 'function' ? thDateShort(verified) : verified;
+        var ds = mobileCardThaiDate(verified);
         if (en) mobileCardEnglishChecked(date, verified);
         else date.textContent = 'ตรวจ ' + ds;
-        date.title = en ? 'Checked ' + verified : 'ตรวจล่าสุด ' + ds;
+        date.title = en ? 'Checked ' + verified : 'ตรวจล่าสุด ' + (typeof thDateShort === 'function' ? thDateShort(verified) : ds);
         row.appendChild(date);
       }
       body.insertBefore(row, body.firstChild);
 
       var meta = body.querySelector(':scope > .meta');
-      if (meta) mobileCardMeta(meta, meta.textContent.trim());
+      if (meta) {
+        var metaText = meta.textContent.trim();
+        // Show the same room details on every mobile card, including the floor.
+        if (l.floor && !(en ? /Fl\.?\s*\S+/i.test(metaText) : /ชั้น\s*\S+/.test(metaText))) {
+          if (en && window.MC_I18N) metaText = window.MC_I18N.t(metaText);
+          var metaParts = metaText.split(/\s*·\s*/).filter(Boolean);
+          var floorText = en ? 'Fl. ' + l.floor : 'ชั้น ' + l.floor;
+          var pos = metaParts.findIndex(function(part){ return /ตร\.ม\.|sq\.?m/i.test(part); });
+          metaParts.splice(pos >= 0 ? pos + 1 : Math.min(2, metaParts.length), 0, floorText);
+          metaText = metaParts.join(' · ');
+        }
+        mobileCardMeta(meta, metaText);
+      }
       mobileCardPrice(card);
 
       var acts = document.createElement('div');
@@ -850,7 +1039,7 @@
       line.href = LINE;
       line.target = '_blank';
       line.rel = 'noopener noreferrer';
-      line.innerHTML = '<i>' + SVG.line + '</i>';
+      line.innerHTML = '<i>' + SVG.line + '</i><span>LINE</span>';
       acts.appendChild(line);
       card.appendChild(acts);
       mobileCardLabels(card);

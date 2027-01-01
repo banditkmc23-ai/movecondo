@@ -7239,3 +7239,336 @@ body.dg-page [hidden] { display: none !important; }
   html.mc-en body article.mcc .dg-row .badge-vacant { gap: 3px; padding-left: 3px; padding-right: 3px; }
   html.mc-en body article.mcc .dg-row .dg-chk { gap: 2px; }
 }
+
+
+/* Mobile cards: natural content flow and refined spacing */
+@media (max-width: 1023px) {
+  html body .mcc-grid { row-gap: 14px !important; }
+
+  html body article.mcc:not([hidden]):not(.soon-out) {
+    border: 1px solid #EAE1D9;
+    border-radius: 20px !important;
+    overflow: hidden;
+    isolation: isolate;
+    background: #FFFFFF;
+    box-shadow: 0 1px 2px rgba(58, 48, 43, .04), 0 2px 6px rgba(58, 48, 43, .04) !important;
+  }
+  html body article.mcc > .dg-ph,
+  html body article.mcc > .cover,
+  html body article.mcc > .card-slider {
+    border-radius: 19px 19px 0 0 !important;
+    overflow: hidden;
+    isolation: isolate;
+    clip-path: inset(0 round 19px 19px 0 0);
+    margin: 0;
+  }
+  html body article.mcc > .dg-ph img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  html body article.mcc .dg-dots { display: none !important; }
+  html body article.mcc .card-map[data-ok] {
+    right: 8px;
+    bottom: 8px;
+    width: 30px;
+    height: 30px;
+    background: rgba(255,255,255,.94);
+    color: #4D4641;
+  }
+  html body article.mcc > .cover > .badge-sale-rent,
+  html body article.mcc > .card-slider > .badge-sale-rent {
+    top: 8px;
+    left: 8px;
+    padding: 3px 8px;
+    font-size: 11px;
+  }
+  html body article.mcc .card-dots {
+    left: 8px;
+    right: auto;
+    bottom: 6px;
+    justify-content: flex-start;
+    gap: 0;
+    background: rgba(42,35,32,.42);
+    border-radius: 999px;
+    padding: 0 2px;
+    max-width: calc(100% - 16px);
+  }
+  html body article.mcc .card-dot {
+    flex: 0 1 22px;
+    width: 22px;
+    min-width: 0;
+    height: 20px;
+    min-height: 20px;
+  }
+
+  html body article.mcc .dg-meta,
+  html body article.mcc .card-body {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 12px 10px 10px;
+  }
+  html body article.mcc .card-body { padding-bottom: 0; }
+
+  html body article.mcc .dg-row {
+    height: 20px;
+    min-height: 0;
+    gap: 6px;
+    margin: 0 0 6px;
+  }
+  html body article.mcc .dg-row .dg-badge,
+  html body article.mcc .dg-row .badge-vacant {
+    gap: 5px;
+    padding: 0;
+    background: transparent;
+    color: #287A4B;
+    font-size: 11.5px;
+    font-weight: 600;
+    line-height: 20px;
+  }
+  html body article.mcc .dg-row .dg-badge::before,
+  html body article.mcc .dg-row .badge-vacant::before {
+    flex-basis: 6px;
+    width: 6px;
+    height: 6px;
+  }
+  html body article.mcc .dg-row .dg-badge.soon,
+  html body article.mcc .dg-row .badge-vacant.badge-soon { background: transparent; color: #98431F; }
+  html body article.mcc .dg-row .dg-badge.reserved,
+  html body article.mcc .dg-row .badge-vacant.badge-reserved { background: transparent; color: #5D554F; }
+  html body article.mcc .dg-row .dg-badge.badge-rented,
+  html body article.mcc .dg-row .badge-vacant.badge-rented,
+  html body article.mcc .dg-row .badge-vacant.badge-sold { color: #5D554F; }
+
+  html body article.mcc .dg-row .dg-chk,
+  html.mc-en body article.mcc .dg-row .dg-chk {
+    display: block;
+    margin-left: 0;
+    color: #6F6761;
+    font-size: 11px;
+    line-height: 20px;
+    white-space: nowrap;
+  }
+
+  html body article.mcc .dg-meta h2,
+  html body article.mcc .card-body h3 {
+    height: auto;
+    min-height: 0;
+    max-height: 44px;
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 22px;
+    letter-spacing: -.1px;
+    overflow-wrap: break-word;
+    color: #2A2320;
+  }
+  html body article.mcc .dg-price,
+  html body article.mcc .card-body .price {
+    margin: 3px 0 0;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 28px;
+    letter-spacing: -.3px;
+    color: #B9532F;
+  }
+  html body article.mcc .dg-price small,
+  html body article.mcc .mcc-unit {
+    margin-left: 2px;
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 0;
+    color: #756C65;
+  }
+  html body article.mcc .dg-sub,
+  html body article.mcc .card-body .meta {
+    height: auto;
+    min-height: 0;
+    margin: 3px 0 0;
+    font-size: 13px;
+    line-height: 19px;
+    color: #756C65;
+  }
+  html body article.mcc .dg-sub.mcc-meta-full,
+  html body article.mcc .card-body .meta.mcc-meta-full {
+    display: block !important;
+    -webkit-line-clamp: unset;
+    line-clamp: none;
+    overflow: visible;
+  }
+  html body article.mcc .match-meta {
+    margin-top: 6px;
+    font-size: 11.5px;
+  }
+  html body article.mcc > .dual-cross {
+    margin: 6px 0 0;
+    padding: 0 10px;
+    font-size: 12px;
+    line-height: 18px;
+  }
+
+  html body article.mcc .dg-acts {
+    justify-content: space-between;
+    align-items: center;
+    gap: 6px;
+    margin: auto 0 0;
+    padding: 12px 0 0;
+  }
+  html body article.mcc > .dg-acts {
+    padding: 12px 10px 10px;
+  }
+  html body article.mcc .dg-acts .dg-act:is(.like, .save) {
+    flex: 0 0 34px;
+    width: 34px;
+    min-width: 34px;
+    max-width: 34px;
+    height: 34px;
+    min-height: 34px;
+    max-height: 34px;
+    background: #F6F1EC;
+  }
+  html body article.mcc .dg-acts .dg-act.line {
+    display: inline-flex !important;
+    flex: 1 1 auto;
+    flex-direction: row;
+    gap: 4px;
+    width: auto;
+    min-width: 0;
+    max-width: none;
+    height: 34px;
+    min-height: 34px;
+    max-height: 34px;
+    margin: 0;
+    padding: 0 8px !important;
+    border-radius: 999px !important;
+    background: #E3F4E8;
+    color: #145C32;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1;
+    white-space: nowrap;
+  }
+  html body article.mcc .dg-acts .dg-act.line > span {
+    display: inline !important;
+    font-size: inherit;
+    line-height: inherit;
+  }
+  html body article.mcc .dg-acts .dg-act.line svg {
+    width: 15px;
+    height: 15px;
+  }
+  html body article.mcc .dg-acts .dg-act.like.on { background: #FBE5ED; color: #C2255C; }
+  html body article.mcc .dg-acts .dg-act.save.on { background: #F6DDD3; color: #983B1C; }
+}
+
+@media (max-width: 359px) {
+  html body article.mcc .dg-meta,
+  html body article.mcc .card-body { padding: 10px 8px 8px; }
+  html body article.mcc .card-body { padding-bottom: 0; }
+  html body article.mcc > .dg-acts { padding: 10px 8px 8px; }
+  html body article.mcc > .dual-cross { padding-left: 8px; padding-right: 8px; }
+  html body article.mcc .dg-acts { gap: 4px; }
+  html body article.mcc .dg-acts .dg-act:is(.like, .save) {
+    flex-basis: 30px;
+    width: 30px;
+    min-width: 30px;
+    max-width: 30px;
+    height: 32px;
+    min-height: 32px;
+    max-height: 32px;
+    border-radius: 999px !important;
+  }
+  html body article.mcc .dg-acts .dg-act.line {
+    height: 32px;
+    min-height: 32px;
+    max-height: 32px;
+    gap: 3px;
+    padding: 0 4px !important;
+    font-size: 11px;
+  }
+  html body article.mcc .dg-price,
+  html body article.mcc .card-body .price { font-size: 20px; }
+  html body article.mcc .dg-row { gap: 3px; }
+  html body article.mcc .dg-row .dg-badge,
+  html body article.mcc .dg-row .badge-vacant { padding: 0; gap: 3px; font-size: 10.5px; }
+  html body article.mcc .dg-row .dg-chk { font-size: 10.5px; }
+}
+
+@media (max-width: 1023px) {
+  html body article.mcc,
+  html body article.mcc :is(.dg-meta, .card-body, .dg-acts),
+  html body article.mcc .dg-meta *,
+  html body article.mcc .card-body *,
+  html body article.mcc .dg-acts .dg-act,
+  html body article.mcc > .dual-cross {
+    font-family: "Prompt", "Noto Sans Thai", sans-serif;
+  }
+  html body article.mcc .dg-sub,
+  html body article.mcc .card-body .meta {
+    font-weight: 400;
+    color: #6F6761;
+  }
+  html body article.mcc .dg-row .dg-chk { font-weight: 400; }
+  html body article.mcc .mcc-line {
+    display: block;
+    white-space: nowrap;
+  }
+  html body article.mcc .mcc-meta-full .mcc-line { white-space: normal; }
+  html body article.mcc .dg-meta h2,
+  html body article.mcc .card-body h3 { text-wrap: pretty; }
+
+  html body article.mcc .card-dots {
+    left: 0;
+    right: 0;
+    bottom: 4px;
+    justify-content: center;
+    gap: 0;
+    padding: 0;
+    background: transparent;
+    max-width: none;
+  }
+  html body article.mcc .card-dot {
+    flex: 0 1 14px;
+    width: 14px;
+    min-width: 0;
+    height: 20px;
+    min-height: 20px;
+  }
+  html body article.mcc .card-dot::before {
+    width: 5px;
+    height: 5px;
+    box-shadow: 0 0 0 1px rgba(0,0,0,.25);
+  }
+}
+
+@media (max-width: 1023px) {
+  html body article.mcc .card-dots .card-dot,
+  html body article.mcc .card-dots .card-dot.on {
+    background: transparent !important;
+    box-shadow: none !important;
+    transform: none !important;
+  }
+  html body article.mcc .card-dots .card-dot::before {
+    width: 5px;
+    height: 5px;
+    background: rgba(255,255,255,.65);
+    box-shadow: 0 0 0 1px rgba(0,0,0,.28), 0 1px 2px rgba(0,0,0,.2);
+  }
+  html body article.mcc .card-dots .card-dot.on::before {
+    background: #fff;
+    transform: translate(-50%,-50%) scale(1.25);
+  }
+}
+
+@media (max-width: 1023px) {
+  html.mc-en body article.mcc .dg-row .dg-chk {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    white-space: nowrap;
+  }
+}
