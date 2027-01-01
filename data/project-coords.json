@@ -22,6 +22,39 @@
    "lng": 100.581736,
    "source": "OpenStreetMap: 59 Heritage, ซอยสุขุมวิท 59, แขวงคลองตันเหนือ, เขตวัฒนา (Nominatim way 324275312)"
   },
+  "Address Sukhumvit 61": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://www.homenayoo.com/the-address-sukhumvit-61/",
+    "https://www.ennxo.com/condo/for-sale/project/the-address-sukhumvit-61"
+   ],
+   "kind": "project",
+   "lat": 13.723542,
+   "lng": 100.583339,
+   "source": "PropertyScout: https://propertyscout.co.th/en/bangkok/condo/address-sukhumvit-61/"
+  },
+  "Aestiq Thonglor": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/aestiq-thonglor/",
+    "https://kellerhenson.com/project/aestiq-thonglor"
+   ],
+   "kind": "project",
+   "lat": 13.738118,
+   "lng": 100.584166,
+   "source": "Google Maps: https://www.google.com/maps/place/AESTIQ+Thonglor/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29f0288840039:0xb9d6f3b36ee35c37!8m2!3d13.7381181!4d100.584166!16s%2Fg%2F11gjw1kpm3"
+  },
+  "Artemis Sukhumvit 77": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/artemis-sukhumvit-77/",
+    "https://www.openstreetmap.org/way/520437366"
+   ],
+   "kind": "project",
+   "lat": 13.711189,
+   "lng": 100.604488,
+   "source": "Google Maps: https://www.google.com/maps/place/Artemis+Sukhumvit+77/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29fc331bd8e07:0x3ee18b800144f2!8m2!3d13.7111891!4d100.6044882!16s%2Fg%2F11bwqm_yt4"
+  },
   "Ashton Asoke-Rama 9": {
    "added": "2026-11-28",
    "kind": "project",
@@ -57,6 +90,17 @@
    "lng": 100.589226,
    "source": "thinkofliving.com project review (Google Maps pin), Rama 4 Rd, Phra Khanong"
   },
+  "BaanSiri 24": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/baan-siri-24/",
+    "https://www.openstreetmap.org/way/330253737"
+   ],
+   "kind": "project",
+   "lat": 13.726194,
+   "lng": 100.567941,
+   "source": "Google Maps: https://www.google.com/maps/place/Baan+Siri+Twenty+Four/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29f0416e68361:0x7e8ccbe131da2852!8m2!3d13.7261936!4d100.5679414!16s%2Fg%2F1ptzn3nzd"
+  },
   "Bangkok Feliz Sukhumvit 69-2": {
    "added": "2026-11-28",
    "kind": "project",
@@ -71,6 +115,16 @@
    "lng": 100.57545,
    "source": "OpenStreetMap: BEATNIQ, Soi Sukhumvit 32, Khlong Tan Subdistrict, Khlong Toei District, Bangkok"
   },
+  "Belle Grand Rama 9": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/belle-grand-rama-9/"
+   ],
+   "kind": "project",
+   "lat": 13.760449,
+   "lng": 100.568936,
+   "source": "Google Maps: https://www.google.com/maps/place/Belle+Grand+Rama+9/data=!4m7!3m6!1s0x30e29e8b89948df9:0xb209ddbd1f7910d0!8m2!3d13.7604493!4d100.5689358!16s%2Fg%2F1vn_wf50!19sChIJ-Y2UiYue4jAR0BB5H73dCbI"
+  },
   "Blocs 77": {
    "added": "2026-11-28",
    "kind": "project",
@@ -78,12 +132,33 @@
    "lng": 100.60155,
    "source": "MoveCondo listing data (OpenStreetMap geocoding)"
   },
+  "C Ekkamai": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/c-ekkamai/"
+   ],
+   "kind": "project",
+   "lat": 13.740021,
+   "lng": 100.589708,
+   "source": "Google Maps: https://www.google.com/maps/place/C+Ekkamai+Condominium/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29f591f865c5f:0x3302bb955086e3c2!8m2!3d13.7400215!4d100.5897075!16s%2Fg%2F11gxjtz6xg"
+  },
   "Ceil By Sansiri": {
    "added": "2026-11-28",
    "kind": "project",
    "lat": 13.730557,
    "lng": 100.587795,
    "source": "MoveCondo listing data (OpenStreetMap geocoding)"
+  },
+  "Chalermnit Art De Maison": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/chalermnit-art-de-maison/",
+    "https://kellerhenson.com/project/chalermnit-art-de-maison"
+   ],
+   "kind": "project",
+   "lat": 13.729495,
+   "lng": 100.578393,
+   "source": "Google Maps: https://www.google.com/maps/place/Chalermnit+Art+De+Maison/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29faba71a7879:0xe72eaec73e1af8fd!8m2!3d13.7294949!4d100.5783926!16s%2Fg%2F11hb8wkvt6"
   },
   "Chapter Thonglor 25": {
    "added": "2026-11-28",
@@ -112,6 +187,17 @@
    "lat": 13.730681,
    "lng": 100.53234,
    "source": "OpenStreetMap: Culture Chula, 888, Soi Pratuchai, Si Phraya Subdistrict, Bang Rak District, Ban"
+  },
+  "Culture Thonglor": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/culture-thonglor/",
+    "https://kellerhenson.com/project/culture-thonglor"
+   ],
+   "kind": "project",
+   "lat": 13.723592,
+   "lng": 100.581449,
+   "source": "Google Maps: https://www.google.com/maps/place/Culture+Thonglor/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29f5b407dac9f:0x80f683d560d97c71!8m2!3d13.7235924!4d100.5814494!16s%2Fg%2F11fn4cz3xy"
   },
   "DLV Thonglor 20": {
    "added": "2026-11-28",
@@ -190,12 +276,64 @@
    "lng": 100.605517,
    "source": "OpenStreetMap: Ideo Sukhumvit 93, 2331, Sukhumvit Road, Phra Khanong Subdistrict, Phra Khanong "
   },
+  "IDEO Sukhumvit Rama 4": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/ideo-sukhumvit-rama-4/",
+    "https://kellerhenson.com/project/ideo-sukhumvit-rama-4"
+   ],
+   "kind": "project",
+   "lat": 13.713122,
+   "lng": 100.589886,
+   "source": "Google Maps: https://www.google.com/maps/place/IdeO+SUKHUMVIT+RAMA+4/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29f7d7bb3a37d:0x922598ef23f79f9a!8m2!3d13.7131216!4d100.5898864!16s%2Fg%2F11hz5v0wqt"
+  },
+  "Ideo Mix Sukhumvit 103": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/ideo-mix-sukhumvit-103/"
+   ],
+   "kind": "project",
+   "lat": 13.680725,
+   "lng": 100.610373,
+   "source": "Google Maps: https://www.google.com/maps/place/Ideo+Mix+Sukhumvit+103/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e2a004839c6203:0x46048de096351075!8m2!3d13.6807252!4d100.6103728!16s%2Fg%2F1tgdff6q"
+  },
+  "Ideo Mobi Asoke": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/ideo-mobi-asoke/",
+    "https://www.openstreetmap.org/way/783792728"
+   ],
+   "kind": "project",
+   "lat": 13.748491,
+   "lng": 100.565902,
+   "source": "Google Maps: https://www.google.com/maps/place/Ideo+Mobi+Asoke/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29e5a23e80cc1:0x5fb773672728a5a!8m2!3d13.748491!4d100.5659019!16s%2Fg%2F11fxb3q07l"
+  },
   "Ideo Morph 38": {
    "added": "2026-11-28",
    "kind": "project",
    "lat": 13.720922,
    "lng": 100.578835,
    "source": "OpenStreetMap: Ideo Morph, Soi Sukhumvit 38, Phra Khanong Subdistrict, Khlong Toei District, Ba"
+  },
+  "Ideo Q36 Thonglor": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/ideo-q-sukhumvit-36/"
+   ],
+   "kind": "project",
+   "lat": 13.720876,
+   "lng": 100.576305,
+   "source": "Google Maps: https://www.google.com/maps/place/Ideo+Q+Sukhumvit+36/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29fa7c347affb:0x7713f6a6af648971!8m2!3d13.7208764!4d100.5763047!16s%2Fg%2F11f4v02x2c"
+  },
+  "Ideo S93": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/ideo-sukhumvit-93/"
+   ],
+   "kind": "project",
+   "lat": 13.698545,
+   "lng": 100.604777,
+   "source": "Google Maps: https://www.google.com/maps/place/Ideo+Sukhumvit+93/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29fee380d9321:0xea66405fd4433976!8m2!3d13.6985445!4d100.6047769!16s%2Fg%2F11g8w897vb"
   },
   "Kawa Haus": {
    "added": "2026-11-28",
@@ -204,12 +342,54 @@
    "lng": 100.605264,
    "source": "MoveCondo listing data (OpenStreetMap geocoding)"
   },
+  "Keyne by Sansiri": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/keyne-by-sansiri/",
+    "https://www.openstreetmap.org/way/303716619"
+   ],
+   "kind": "project",
+   "lat": 13.724881,
+   "lng": 100.576875,
+   "source": "Google Maps: https://www.google.com/maps/place/Keyne+by+Sansiri/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29fa9a6072c1b:0x709e3a67f3324d1!8m2!3d13.7248808!4d100.576875!16s%2Fg%2F1pp2t_8vz"
+  },
   "Khun by Yoo": {
    "added": "2026-11-28",
    "kind": "project",
    "lat": 13.732757,
    "lng": 100.582696,
    "source": "OpenStreetMap: Khun by Yoo, Soi Thong Lo 12, Khlong Tan Nuea Subdistrict, Vadhana District, Ban"
+  },
+  "Knightsbridge Prime Onnut": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/knightsbridge-prime-onnut/",
+    "https://www.openstreetmap.org/way/113135449"
+   ],
+   "kind": "project",
+   "lat": 13.710242,
+   "lng": 100.602069,
+   "source": "Google Maps: https://www.google.com/maps/place/KnightsBridge+Prime+Onnut/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e2a0516f1f4cdf:0xd7d7654cf6f2d6e7!8m2!3d13.7102415!4d100.6020686!16s%2Fg%2F11gb3ty6pj"
+  },
+  "Knightsbridge Space Sukhumvit-Rama 4": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://kellerhenson.com/project/knightsbridge-space-sukhumvit-rama-4"
+   ],
+   "kind": "project",
+   "lat": 13.712985,
+   "lng": 100.591273,
+   "source": "Google Maps: https://www.google.com/maps/place/KnightsBridge+Space+Sukhumvit-Rama+4/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29fbb9c539193:0x14867c93b2769a81!8m2!3d13.7129849!4d100.5912734!16s%2Fg%2F11jmprfcrh"
+  },
+  "Laviq Thonglor Sukhumvit 57": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/laviq-sukhumvit-57/"
+   ],
+   "kind": "project",
+   "lat": 13.724462,
+   "lng": 100.580376,
+   "source": "Google Maps: https://www.google.com/maps/place/LAVIQ+Sukhumvit+57/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29f32e108e879:0xfabb7338157c9ee5!8m2!3d13.7244622!4d100.5803761!16s%2Fg%2F11h3bnmkmr"
   },
   "Le Luk Condominium": {
    "added": "2026-11-28",
@@ -232,6 +412,16 @@
    "lng": 100.562801,
    "source": "OpenStreetMap: Life Asoke Hype, Chaturathit Road, Makkasan Subdistrict, Ratchathewi District, B"
   },
+  "Life One Wireless": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/life-one-wireless/"
+   ],
+   "kind": "project",
+   "lat": 13.748018,
+   "lng": 100.549117,
+   "source": "Google Maps: https://www.google.com/maps/place/Life+One+Wireless/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29ec308e1dea9:0xef5118648497f3da!8m2!3d13.748018!4d100.5491171!16s%2Fg%2F11fylj01fn"
+  },
   "Life Rama 4 - Asoke": {
    "added": "2026-11-28",
    "kind": "project",
@@ -252,6 +442,47 @@
    "lat": 13.694936,
    "lng": 100.603556,
    "source": "propholic.com project page GPS (https://propholic.com/prop-verdict/life-sukhumvit-62/); checked ~290 m from BTS บางจาก (walk 2 min)"
+  },
+  "Life Sukhumvit 65": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/life-sukhumvit-65/"
+   ],
+   "kind": "project",
+   "lat": 13.717303,
+   "lng": 100.589212,
+   "source": "Google Maps: https://www.google.com/maps/place/Life+@+Sukhumvit+65/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29fbba5f41f47:0xa5a38be6ccc10ea1!8m2!3d13.7173028!4d100.5892117!16s%2Fg%2F1ptymq_6n"
+  },
+  "Liv@49": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/liv-49/"
+   ],
+   "kind": "project",
+   "lat": 13.728567,
+   "lng": 100.575525,
+   "source": "Google Maps: https://www.google.com/maps/place/LIV@49/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29faa6c5de657:0xf38274051fc705b2!8m2!3d13.7285674!4d100.5755248!16s%2Fg%2F11bvvz_53p"
+  },
+  "MARU Ekkamai 2": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/maru-ekkamai-2/"
+   ],
+   "kind": "project",
+   "lat": 13.724416,
+   "lng": 100.585262,
+   "source": "Google Maps: https://www.google.com/maps/place/MARU+Ekkamai+2/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29fae3a26a8b1:0x639d39fe6f7ab5ff!8m2!3d13.7244159!4d100.5852624!16s%2Fg%2F11g9w4hyd4"
+  },
+  "MODE Sukhumvit 61": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/mode-sukhumvit-61/",
+    "https://www.openstreetmap.org/relation/7172337"
+   ],
+   "kind": "project",
+   "lat": 13.722668,
+   "lng": 100.58298,
+   "source": "Google Maps: https://www.google.com/maps/place/Mode+Sukhumvit+61/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29faf0be8dc3d:0x8d85c0e565aa4781!8m2!3d13.7226679!4d100.5829799!16s%2Fg%2F11b5phr9hm"
   },
   "Mayfair Place Sukhumvit 50": {
    "added": "2026-11-28",
@@ -315,6 +546,17 @@
    "lat": 13.735509,
    "lng": 100.567272,
    "source": "OpenStreetMap: Noble BE33, Soi Sukhumvit 33, Khlong Tan Nuea Subdistrict, Vadhana District, Ban"
+  },
+  "Noble Form Thonglor": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/noble-form-thonglor/",
+    "https://kellerhenson.com/project/noble-form-thonglor"
+   ],
+   "kind": "project",
+   "lat": 13.735376,
+   "lng": 100.583537,
+   "source": "Google Maps: https://www.google.com/maps/place/Noble+Form+Thonglor/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29f6e0626d9a1:0xf17630b72e4a9ff1!8m2!3d13.7353762!4d100.5835374!16s%2Fg%2F11lrl1hp5n"
   },
   "Noble Ora": {
    "added": "2026-11-28",
@@ -407,6 +649,17 @@
    "lng": 100.565654,
    "source": "OpenStreetMap: Park Origin Phrom Phong, Khlong Tan Subdistrict, Khlong Toei District, Bangkok, "
   },
+  "Park Origin Thonglor": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/park-origin-thonglor/",
+    "https://kellerhenson.com/project/park-origin-thonglor"
+   ],
+   "kind": "project",
+   "lat": 13.732244,
+   "lng": 100.584238,
+   "source": "Google Maps: https://www.google.com/maps/place/Park%E2%80%8B+Origin%E2%80%8B+Thonglor/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29fa97f137c4b:0x7b98d4c73047cca2!8m2!3d13.7322436!4d100.5842376!16s%2Fg%2F11mw5hvj1h"
+  },
   "Q House Sukhumvit 79": {
    "added": "2026-11-28",
    "kind": "project",
@@ -434,6 +687,27 @@
    "lat": 13.713632,
    "lng": 100.59059,
    "source": "OpenStreetMap: Qube Sukhumvit Soi 46, Soi Phum Chit, Phum Chit Community, Phra Khanong Subdistr"
+  },
+  "Quintara Mhy'zen Phromphong": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://kellerhenson.com/project/quintara-mhyzen-phrom-pong"
+   ],
+   "kind": "project",
+   "lat": 13.744095,
+   "lng": 100.57423,
+   "source": "Google Maps: https://www.google.com/maps/place/QUINTARA+MHy'ZEN+PHROM+PHONG/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29f7d92e4fddd:0x8deebcb41e9626a1!8m2!3d13.7440951!4d100.5742305!16s%2Fg%2F11sjvvk9j6"
+  },
+  "Ramada Plaza by Wyndham Bangkok Sukhumvit 48": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://www.openstreetmap.org/node/12813803601",
+    "https://www.openstreetmap.org/way/1383969350"
+   ],
+   "kind": "project",
+   "lat": 13.70915,
+   "lng": 100.598947,
+   "source": "Google Maps: https://www.google.com/maps/place/Ramada+Plaza+by+Wyndham+Bangkok+Sukhumvit+48/@13.73,100.58,12z/data=!4m9!3m8!1s0x30e29ff2d432636f:0x8c88b0d0a9c8e86a!5m2!4m1!1i2!8m2!3d13.7091495!4d100.598947!16s%2Fg%2F11t7p6ydxv"
   },
   "Ramada by Wyndham (Siamese) Sukhumvit 87": {
    "added": "2026-11-28",
@@ -463,6 +737,17 @@
    "lng": 100.584232,
    "source": "MoveCondo listing data (OpenStreetMap geocoding)"
   },
+  "Rhythm Ekkamai Estate": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/rhythm-ekkamai-estate/",
+    "https://kellerhenson.com/project/rhythm-ekkamai-estate"
+   ],
+   "kind": "project",
+   "lat": 13.729452,
+   "lng": 100.585812,
+   "source": "Google Maps: https://www.google.com/maps/place/Rhythm+Ekkamai+Estate/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29ffc3363cc8d:0x656160dc3a0b7d2a!8m2!3d13.7294518!4d100.5858116!16s%2Fg%2F11h07kd2g8"
+  },
   "Rhythm Sukhumvit 42": {
    "added": "2026-11-28",
    "kind": "project",
@@ -477,12 +762,54 @@
    "lng": 100.59047,
    "source": "OpenStreetMap: Rhythm Sukhumvit 44/1, Soi Sukhumvit 44/1, Phum Chit Community, Phra Khanong Sub"
   },
+  "Rhythm Sukhumvit 50": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/rhythm-sukhumvit-50/"
+   ],
+   "kind": "project",
+   "lat": 13.706518,
+   "lng": 100.599505,
+   "source": "Google Maps: https://www.google.com/maps/place/Rhythm+Sukhumvit+50/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29fea59f10d99:0xc56c6b743bbb53e7!8m2!3d13.7065175!4d100.5995047!16s%2Fg%2F1w6r5qt3"
+  },
+  "Sense Sukhumvit": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://www.homenayoo.com/sense-sukhumvit/"
+   ],
+   "kind": "project",
+   "lat": 13.678124,
+   "lng": 100.606726,
+   "source": "Google Maps: https://www.google.com/maps/place/The+Sense+Sukhumvit/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e2a01aba130b5d:0xb121f6a0cbf4bc8!8m2!3d13.6781242!4d100.606726!16s%2Fg%2F1yg4fd2y0"
+  },
   "Siamese 39": {
    "added": "2026-12-19",
    "kind": "project",
    "lat": 13.73938,
    "lng": 100.57379,
    "source": "osm"
+  },
+  "Siamese Exclusive Sukhumvit 42": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/siamese-exclusive-42/",
+    "https://www.openstreetmap.org/way/331962475"
+   ],
+   "kind": "project",
+   "lat": 13.716665,
+   "lng": 100.584817,
+   "source": "Google Maps: https://www.google.com/maps/place/Siamese+Exclusive+Sukhumvit+42/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29f75831cdf7d:0xc577452ed7636521!8m2!3d13.7166653!4d100.5848167!16s%2Fg%2F11jz9lyt4f"
+  },
+  "Siamese Sukhumvit 48": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/siamese-sukhumvit-48/",
+    "https://www.openstreetmap.org/way/610210255"
+   ],
+   "kind": "project",
+   "lat": 13.708956,
+   "lng": 100.598542,
+   "source": "Google Maps: https://www.google.com/maps/place/Siamese+Sukhumvit+48+%E0%B9%84%E0%B8%8B%E0%B8%A1%E0%B8%B4%E0%B8%AA+%E0%B8%AA%E0%B8%B8%E0%B8%82%E0%B8%B8%E0%B8%A1%E0%B8%A7%E0%B8%B4%E0%B8%97+48/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29ffecce17237:0x1820d8ee16646053!8m2!3d13.7089559!4d100.5985424!16s%2Fg%2F11jx5d55t6"
   },
   "Siri At Sukhumvit": {
    "added": "2026-11-28",
@@ -491,6 +818,16 @@
    "lng": 100.579982,
    "source": "OpenStreetMap: Siri at Sukhumvit, 902, Sukhumvit Road, Phra Khanong Subdistrict, Khlong Toei Di"
   },
+  "Sky Walk Residences": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertysights.com/projects/sky-walk-condominium"
+   ],
+   "kind": "project",
+   "lat": 13.714489,
+   "lng": 100.593537,
+   "source": "Google Maps: https://www.google.com/maps/place/Sky+Walk+Residences/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29fbecfadd831:0xeeaac2fea7f09168!8m2!3d13.7144886!4d100.5935367!16s%2Fg%2F1tjs2cxf"
+  },
   "Skyrise Sukhumvit 64": {
    "added": "2026-11-28",
    "kind": "project",
@@ -498,12 +835,53 @@
    "lng": 100.607438,
    "source": "OpenStreetMap: Skyrise Avenue Sukhumvit 64, Phra Khanong Tai Subdistrict, Phra Khanong District"
   },
+  "Supalai Oriental Sukhumvit 39": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/supalai-oriental-sukhumvit-39/"
+   ],
+   "kind": "project",
+   "lat": 13.74492,
+   "lng": 100.572878,
+   "source": "Google Maps: https://www.google.com/maps/place/Supalai+Oriental+Sukhumvit+39/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29ef79228cf89:0x9ba89f9ef82841fe!8m2!3d13.7449202!4d100.5728776!16s%2Fg%2F11c57dfwsr"
+  },
   "Supalai Premier @ Asoke": {
    "added": "2026-12-10",
    "kind": "project",
    "lat": 13.747859,
    "lng": 100.565308,
    "source": "OpenStreetMap: Supalai Premier Asoke, ซอยเพชรบุรี 38, แขวงบางกะปิ, เขตห้วยขวาง (Nominatim way 340722261)"
+  },
+  "Taka Haus": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://www.homenayoo.com/taka-haus/"
+   ],
+   "kind": "project",
+   "lat": 13.729067,
+   "lng": 100.591725,
+   "source": "Google Maps: https://www.google.com/maps/place/TAKA+HAUS/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29fb480f16137:0x9f9caf25b5c2365!8m2!3d13.7290671!4d100.5917246!16s%2Fg%2F11f04cmpvh"
+  },
+  "The ACE Ekamai": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://www.ennxo.com/condo/for-sale/project/the-ace-ekamai"
+   ],
+   "kind": "project",
+   "lat": 13.729172,
+   "lng": 100.593485,
+   "source": "Google Maps: https://www.google.com/maps/place/THE+ACE+EKAMAI/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29fb4f7c80ad9:0xb106c324ddc5d9b1!8m2!3d13.7291724!4d100.5934854!16s%2Fg%2F11gbks6_yp"
+  },
+  "The Address Sukhumvit 42": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/the-address-sukhumvit-42/",
+    "https://www.openstreetmap.org/way/331962436"
+   ],
+   "kind": "project",
+   "lat": 13.716986,
+   "lng": 100.585361,
+   "source": "Google Maps: https://www.google.com/maps/place/The+Address+Sukhumvit+42/data=!4m7!3m6!1s0x30e29fa4cf44c0c3:0x6eb54beed803b90d!8m2!3d13.7169862!4d100.5853607!16s%2Fg%2F11cs2h3lpd!19sChIJw8BEz6Sf4jARDbkD2O5LtW4"
   },
   "The Alcove Thonglor 10": {
    "added": "2026-11-28",
@@ -526,6 +904,16 @@
    "lng": 100.600112,
    "source": "MoveCondo listing data (OpenStreetMap geocoding)"
   },
+  "The Base Petchburi-Thonglor": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/the-base-phetchaburi-thonglor/"
+   ],
+   "kind": "project",
+   "lat": 13.744705,
+   "lng": 100.582001,
+   "source": "Google Maps: https://www.google.com/maps/place/THE+BASE+Phetchaburi-Thonglor+%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0+%E0%B9%80%E0%B8%9A%E0%B8%AA+%E0%B9%80%E0%B8%9E%E0%B8%8A%E0%B8%A3%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5+-+%E0%B8%97%E0%B8%AD%E0%B8%87%E0%B8%AB%E0%B8%A5%E0%B9%88%E0%B8%AD/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29f935fb394c3:0xd4a603581a1409a0!8m2!3d13.7447054!4d100.5820009!16s%2Fg%2F11hzsrl398"
+  },
   "The Base Sukhumvit 50": {
    "added": "2026-11-28",
    "kind": "project",
@@ -539,6 +927,16 @@
    "lat": 13.710999,
    "lng": 100.602507,
    "source": "OpenStreetMap: The Base Sukhumvit 77, 289, On Nut Road, Phra Khanong Nuea Subdistrict, Vadhana "
+  },
+  "The Clover Thonglor 18": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://www.openstreetmap.org/way/319264598"
+   ],
+   "kind": "project",
+   "lat": 13.734771,
+   "lng": 100.584274,
+   "source": "Google Maps: https://www.google.com/maps/place/The+Clover+Thonglor+Residence/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29f2baa0d02a9:0x728ee74b3302ee29!8m2!3d13.7347711!4d100.584274!16s%2Fg%2F1hc4340f6"
   },
   "The Crest Sukhumvit 34": {
    "added": "2026-11-28",
@@ -575,12 +973,64 @@
    "lng": 100.590931,
    "source": "OpenStreetMap: The Excel Hideaway Sukhumvit 50, Phra Khanong (Nominatim way 718889434)"
   },
+  "The Fine Bangkok Thonglor-Ekamai": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/the-fine-bangkok-thonglor-ekamai/",
+    "https://kellerhenson.com/project/the-fine-bangkok"
+   ],
+   "kind": "project",
+   "lat": 13.730617,
+   "lng": 100.587354,
+   "source": "Google Maps: https://www.google.com/maps/place/The+Fine+Bangkok/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29fb2e9458ce7:0xff7aff130a13a8ae!8m2!3d13.7306175!4d100.5873542!16s%2Fg%2F11ghf6yq_4"
+  },
+  "The Hyde Sukhumvit 13": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://www.homenayoo.com/hyde-sukhumvit-13/",
+    "https://propertysights.com/projects/hyde-sukhumvit-13"
+   ],
+   "kind": "project",
+   "lat": 13.740437,
+   "lng": 100.557273,
+   "source": "Google Maps: https://www.google.com/maps/place/Hyde+Sukhumvit+13/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29fd0aeecc1e1:0x1fba8b5cfe423bb8!8m2!3d13.7404373!4d100.5572729!16s%2Fg%2F11t46gph8d"
+  },
+  "The Icon III Thonglor": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://www.openstreetmap.org/way/323690982"
+   ],
+   "kind": "project",
+   "lat": 13.737102,
+   "lng": 100.584677,
+   "source": "Google Maps: https://www.google.com/maps/place/The+Icon+3+Thonglor/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29fa547a2dc5f:0xc2d71973fd7b15f7!8m2!3d13.737102!4d100.584677!16s%2Fg%2F11r8btljq"
+  },
+  "The Line Sukhumvit 101": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://www.ennxo.com/condo/for-sale/project/the-line-sukhumvit-101"
+   ],
+   "kind": "project",
+   "lat": 13.691995,
+   "lng": 100.608228,
+   "source": "Google Maps: https://www.google.com/maps/place/THE+LINE+Sukhumvit+101+%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C+%E0%B8%AA%E0%B8%B8%E0%B8%82%E0%B8%B8%E0%B8%A1%E0%B8%A7%E0%B8%B4%E0%B8%97+101/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29ff0af61bff3:0x4b86014c48651133!8m2!3d13.6919948!4d100.6082276!16s%2Fg%2F11c55v707p"
+  },
   "The Line Sukhumvit 71": {
    "added": "2026-11-28",
    "kind": "project",
    "lat": 13.715418,
    "lng": 100.594208,
    "source": "MoveCondo listing data (OpenStreetMap geocoding)"
+  },
+  "The Lofts Asoke": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/the-lofts-asoke/"
+   ],
+   "kind": "project",
+   "lat": 13.746711,
+   "lng": 100.56265,
+   "source": "Google Maps: https://www.google.com/maps/place/The+Lofts+Asoke/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29eefda93b7b5:0x215b2109ba96838c!8m2!3d13.7467105!4d100.5626498!16s%2Fg%2F11bwyxvgmt"
   },
   "The Lumpini 24": {
    "added": "2026-11-28",
@@ -645,6 +1095,26 @@
    "lng": 100.561318,
    "source": "MoveCondo listing data (OpenStreetMap geocoding)"
   },
+  "The Room Sukhumvit 38": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/the-room-sukhumvit-38/"
+   ],
+   "kind": "project",
+   "lat": 13.716981,
+   "lng": 100.579988,
+   "source": "Google Maps: https://www.google.com/maps/place/The+Room+Sukhumvit+38/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29f34a1218005:0xb30cb6ef68cb3ed3!8m2!3d13.716981!4d100.5799881!16s%2Fg%2F11ghnfmw5t"
+  },
+  "The Room Sukhumvit 62": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/the-room-sukhumvit-62/"
+   ],
+   "kind": "project",
+   "lat": 13.690081,
+   "lng": 100.607867,
+   "source": "Google Maps: https://www.google.com/maps/place/The+Room+Sukhumvit+62/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29f0009fb709d:0x95fac80354153e7f!8m2!3d13.6900811!4d100.6078672!16s%2Fg%2F11zcvxp5wj"
+  },
   "The Room Sukhumvit 79": {
    "added": "2026-11-28",
    "kind": "project",
@@ -680,6 +1150,50 @@
    "lng": 100.575633,
    "source": "OpenStreetMap: The Tempo Ratchada, Pracharat Bamphen 3/1, Huai Khwang Subdistrict, Huai Khwang "
   },
+  "The Tree Onnut Station": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://www.homenayoo.com/the-tree-onnut-station/",
+    "https://www.ennxo.com/condo/for-sale/project/the-tree-onnut-station",
+    "https://propertyscout.co.th/en/bangkok/condo/the-tree-on-nut-station/"
+   ],
+   "kind": "project",
+   "lat": 13.701763,
+   "lng": 100.600273,
+   "source": "Google Maps: https://www.google.com/maps/place/The+Tree+On+Nut+Station/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29fec5e176921:0x740711395fdc8ee0!8m2!3d13.701763!4d100.6002727!16s%2Fg%2F11c2p_ljyq"
+  },
+  "The Tree Pattanakarn-Ekkamai": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/the-tree-pattanakarn-ekkamai/",
+    "https://kellerhenson.com/project/the-tree-pattanakarn-ekkamai"
+   ],
+   "kind": "project",
+   "lat": 13.740417,
+   "lng": 100.602119,
+   "source": "Google Maps: https://www.google.com/maps/place/The+Tree+Pattanakarn-Ekkamai/@13.73,100.58,12z/data=!4m6!3m5!1s0x311d61b3ea336b8d:0x3ac73515dd06afc7!8m2!3d13.7404168!4d100.6021185!16s%2Fg%2F11hyr2v1wm"
+  },
+  "The Tree Sukhumvit 64": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/the-tree-sukhumvit-64/"
+   ],
+   "kind": "project",
+   "lat": 13.686908,
+   "lng": 100.606809,
+   "source": "Google Maps: https://www.google.com/maps/place/The+Tree+Sukhumvit+64/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29ff7bf0e4135:0x6b2fe3d8c18a92d2!8m2!3d13.6869077!4d100.606809!16s%2Fg%2F11c209jtx9"
+  },
+  "The Tree Sukhumvit 71": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://www.homenayoo.com/the-tree-sukhumvit-71/",
+    "https://propertyscout.co.th/en/bangkok/condo/the-tree-sukhumvit-71-ekamai/"
+   ],
+   "kind": "project",
+   "lat": 13.740609,
+   "lng": 100.599949,
+   "source": "Google Maps: https://www.google.com/maps/place/The+Tree+Sukhumvit+71-Ekamai/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29e3706d078d3:0xab2b77af757a34af!8m2!3d13.7406089!4d100.5999489!16s%2Fg%2F11c311lzb5"
+  },
   "The XXXIX Sukhumvit 39": {
    "added": "2026-11-28",
    "kind": "project",
@@ -693,6 +1207,28 @@
    "lat": 13.723138,
    "lng": 100.583109,
    "source": "Google Maps place: Via 61, Khlong Tan Nuea, Watthana (plus code 7P52PHFM+765)"
+  },
+  "VTARA 36": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/vtara-36/"
+   ],
+   "kind": "project",
+   "lat": 13.717368,
+   "lng": 100.576286,
+   "source": "Google Maps: https://www.google.com/maps/place/Vtara+Sukhumvit+36/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29fc2440d84a9:0x3f01bae8e321548f!8m2!3d13.7173676!4d100.5762858!16s%2Fg%2F11jgzbtj0j"
+  },
+  "Valles Haus": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/valles-haus/",
+    "https://kellerhenson.com/project/valles-haus",
+    "https://www.openstreetmap.org/way/1498369535"
+   ],
+   "kind": "project",
+   "lat": 13.715894,
+   "lng": 100.602899,
+   "source": "Google Maps: https://www.google.com/maps/place/valles+HAUS/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29f000e99cf49:0xb25fc6ad5682945e!8m2!3d13.7158936!4d100.6028988!16s%2Fg%2F11xkd6wzhl"
   },
   "Waterford Diamond Sukhumvit 30/1": {
    "added": "2026-11-28",
@@ -722,6 +1258,17 @@
    "lng": 100.612091,
    "source": "OpenStreetMap: Whizdom Inspire Sukhumvit, Soi Sukhumvit 101/1, Bang Chak Subdistrict, Phra Khan"
   },
+  "Wind Sukhumvit 23": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://propertyscout.co.th/en/bangkok/condo/wind-sukhumvit-23/",
+    "https://www.openstreetmap.org/way/223087317"
+   ],
+   "kind": "project",
+   "lat": 13.739798,
+   "lng": 100.564429,
+   "source": "Google Maps: https://www.google.com/maps/place/Wind+Sukhumvit+23/@13.73,100.58,12z/data=!4m6!3m5!1s0x30e29efb4490e633:0x5687d4e3fa7bb873!8m2!3d13.7397985!4d100.5644289!16s%2Fg%2F1pztc4j04"
+  },
   "Wyne By Sansiri": {
    "added": "2026-11-28",
    "kind": "project",
@@ -735,6 +1282,17 @@
    "lat": 13.734015,
    "lng": 100.586611,
    "source": "OpenStreetMap: XT Ekkamai, Khlong Tan Nuea Subdistrict, Vadhana District, Bangkok, Thailand"
+  },
+  "XT Huaikhwang": {
+   "added": "2027-01-01",
+   "crosschecks": [
+    "https://www.homenayoo.com/xt-huaikhwang/",
+    "https://www.ennxo.com/condo/for-sale/project/xt-huaikhwang"
+   ],
+   "kind": "project",
+   "lat": 13.780087,
+   "lng": 100.573892,
+   "source": "PropertyScout: https://propertyscout.co.th/en/bangkok/condo/xt-huaikhwang/"
   }
  }
 }

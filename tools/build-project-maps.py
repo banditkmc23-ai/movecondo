@@ -6,6 +6,8 @@ What it does (idempotent; safe to run every night, never runs gen.py):
     New coordinates are taken from data/listings.json (already geocoded from OpenStreetMap)
     and merged into the store; entries already in the store are never dropped, so hand-verified
     coordinates survive nightly rebuilds.  Add more with tools/geocode-projects.py (real sources only).
+  - applies data/project-coords-overrides.json on every build; verified overrides win over
+    coordinates from listings synced from D1.
   - writes data/project-coords-missing.json: live projects that still have NO verified coordinates.
   - inserts a compact map section on every live project page (condo/<slug>/) and live room page
     (rooms/mc-xxx/): a project pin only + a button that opens Google Maps by coordinates.
@@ -25,6 +27,7 @@ os.chdir(ROOT)
 BASE = "https://banditkmc23-ai.github.io/movecondo/"
 STORE = "data/project-coords.json"
 MISSING = "data/project-coords-missing.json"
+OVERRIDES = "data/project-coords-overrides.json"
 START, END = "<!-- pmap:start -->", "<!-- pmap:end -->"
 SEC_RE = re.compile(r"\n?[ \t]*" + re.escape(START) + r".*?" + re.escape(END) + r"[ \t]*\n?", re.S)
 BAN = re.compile(r"MC-\d{3}")
@@ -60,6 +63,14 @@ def load_all():
 
 def merge_store(L, store):
     added = 0
+    # Verified repo-side overrides survive every nightly sync and win over listing data.
+    overrides = json.load(open(OVERRIDES, encoding="utf-8")) if os.path.exists(OVERRIDES) else {}
+    for p, c in overrides.get("projects", {}).items():
+        if not valid_bkk(c.get("lat"), c.get("lng")):
+            raise ValueError(f"Invalid coordinates for {p} in {OVERRIDES}")
+        if p not in store["projects"]:
+            added += 1
+        store["projects"][p] = dict(c)
     for r in L:
         p = r["project"]
         if p in store["projects"]:
@@ -259,8 +270,11 @@ def main():
     added = merge_store(L, store)
     live = [p["name"] for p in projects]
     missing = [n for n in live if n not in store["projects"]]
-    write(MISSING, json.dumps({"generated": date.today().isoformat(), "count": len(missing),
-                               "projects": missing}, ensure_ascii=False, indent=1) + "\n")
+    missing_data = {"generated": date.today().isoformat(), "count": len(missing), "projects": missing}
+    if os.path.exists(OVERRIDES):
+        reasons = json.load(open(OVERRIDES, encoding="utf-8")).get("unverified", {})
+        missing_data["reasons"] = {n: reasons[n] for n in missing if n in reasons}
+    write(MISSING, json.dumps(missing_data, ensure_ascii=False, indent=1) + "\n")
     pm, ps = patch_project_pages(projects, store, {})
     rm, rs, rk = patch_room_pages(by_id, store, projects)
     sm = patch_station_pages(by_id, store, projects, stations)
