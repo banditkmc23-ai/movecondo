@@ -808,113 +808,45 @@
   function enhanceMobileGridCards(root){
     if (isDesktop || !window.matchMedia('(max-width: 1023px)').matches) return;
     var scope = root || document, en = mobileCardEnglish();
-    scope.querySelectorAll('.dg-keep-grid > .dg-slide:not(.mcc)').forEach(function(card){
-      card.classList.add('mcc');
-      card.parentElement.classList.add('mcc-grid');
-      // This pill is the list item index, not a photo counter.
-      card.querySelectorAll('.dg-ph > .dg-dots').forEach(function(counter){ counter.remove(); });
-      var chk = card.querySelector('.dg-chk');
-      var l = findRoom(card.getAttribute('data-dg-id'));
-      if (chk && l && l.lastVerified) {
-        var d = mobileCardThaiDate(l.lastVerified);
-        chk.setAttribute('data-i18n-skip', '');
-        if (en) mobileCardEnglishChecked(chk, l.lastVerified);
-        else chk.textContent = 'ตรวจ ' + d;
-        chk.title = en ? 'Checked ' + l.lastVerified : 'ตรวจล่าสุด ' + (typeof thDateShort === 'function' ? thDateShort(l.lastVerified) : d);
+    scope.querySelectorAll('.dg-keep-grid > .dg-slide:not(.mc-pc-card)').forEach(function(card){
+      var ph = card.querySelector(':scope > .dg-ph');
+      var meta = card.querySelector(':scope > .dg-meta');
+      if (!ph || !meta) return;
+      card.classList.add('mc-pc-card');
+      card.parentElement.classList.add('mc-pc-grid');
+      var acts = document.createElement('span');
+      acts.className = 'dg-mini';
+      var id = card.getAttribute('data-dg-id');
+      if (!EXCLUDED_IDS[id]) {
+        acts.innerHTML =
+          '<button type="button" class="m like" data-dg-like="' + id + '" aria-pressed="false" aria-label="ถูกใจ">' + SVG.heart + '</button>' +
+          '<button type="button" class="m save" data-dg-save="' + id + '" aria-pressed="false" aria-label="บันทึก">' + SVG.book + '</button>' +
+          desktopPhotoLineHTML();
       }
-      var price = card.querySelector('.dg-price small');
-      if (price) {
-        price.setAttribute('data-i18n-skip', '');
-        price.textContent = en ? '/month' : '/เดือน';
-      }
-      var sub = card.querySelector('.dg-sub');
-      if (sub) {
-        var lang = sub.querySelector(en ? '.t-en' : '.t-th');
-        mobileCardMeta(sub, (lang || sub).textContent.trim());
-      }
-      mobileCardLabels(card);
+      ph.appendChild(acts);
+      meta.querySelectorAll('.dg-acts').forEach(function(e){ e.remove(); });
+      card.querySelectorAll('[data-dg-like]').forEach(function(e){ e.setAttribute('aria-label', en ? 'Like' : 'ถูกใจ'); });
+      card.querySelectorAll('[data-dg-save]').forEach(function(e){ e.setAttribute('aria-label', en ? 'Save' : 'บันทึก'); });
     });
 
     scope.querySelectorAll('article.card').forEach(function(card){
-      if (card.classList.contains('mcc')) { mobileCardPrice(card); return; }
+      if (card.classList.contains('mc-pc-card')) return;
       var host = card.querySelector(':scope > .card-slider, :scope > .cover');
       var body = card.querySelector(':scope > .card-body');
+      if (!host || !body || !findRoom(host.getAttribute('data-listing'))) return;
+      card.classList.add('mc-pc-card');
+      if (card.parentElement) card.parentElement.classList.add('mc-pc-grid');
       var mini = card.querySelector('.dg-mini');
-      if (!host || !body) return;
-      var id = host.getAttribute('data-listing');
-      var l = findRoom(id);
-      if (!l) return;
-      if (!mini) {
-        if (!EXCLUDED_IDS[id]) return;
-        mini = document.createElement('span'); // Preserve the existing exclusion of Like/Save controls.
-      }
-      card.classList.add('mcc');
-      var parent = card.parentElement;
-      if (parent) parent.classList.add('mcc-grid');
-
-      var status = host.querySelector(':scope > .badge-vacant:not(.badge-sale-rent)');
-      var row = document.createElement('div');
-      row.className = 'dg-row mcc-status';
-      if (status) row.appendChild(status);
-      else row.innerHTML = badgeHTML(l);
-      var st = row.querySelector('.badge-vacant, .dg-badge');
-      var inactive = st && (st.classList.contains('badge-reserved') || st.classList.contains('badge-soon') ||
-        st.classList.contains('badge-rented') || st.classList.contains('badge-sold'));
-      var verified = l.lastVerified || (st && st.getAttribute('data-last-verified'));
-      if (!inactive && l.status === 'AVAILABLE' && verified) {
-        var date = document.createElement('span');
-        date.className = 'dg-chk';
-        date.setAttribute('data-i18n-skip', '');
-        var ds = mobileCardThaiDate(verified);
-        if (en) mobileCardEnglishChecked(date, verified);
-        else date.textContent = 'ตรวจ ' + ds;
-        date.title = en ? 'Checked ' + verified : 'ตรวจล่าสุด ' + (typeof thDateShort === 'function' ? thDateShort(verified) : ds);
-        row.appendChild(date);
-      }
-      body.insertBefore(row, body.firstChild);
-
-      var meta = body.querySelector(':scope > .meta');
-      if (meta) {
-        var metaText = meta.textContent.trim();
-        // Show the same room details on every mobile card, including the floor.
-        if (l.floor && !(en ? /Fl\.?\s*\S+/i.test(metaText) : /ชั้น\s*\S+/.test(metaText))) {
-          if (en && window.MC_I18N) metaText = window.MC_I18N.t(metaText);
-          var metaParts = metaText.split(/\s*·\s*/).filter(Boolean);
-          var floorText = en ? 'Fl. ' + l.floor : 'ชั้น ' + l.floor;
-          var pos = metaParts.findIndex(function(part){ return /ตร\.ม\.|sq\.?m/i.test(part); });
-          metaParts.splice(pos >= 0 ? pos + 1 : Math.min(2, metaParts.length), 0, floorText);
-          metaText = metaParts.join(' · ');
-        }
-        mobileCardMeta(meta, metaText);
-      }
-      mobileCardPrice(card);
-
-      var acts = document.createElement('div');
-      acts.className = 'dg-acts';
-      mini.querySelectorAll('.m').forEach(function(b){
-        b.className = 'dg-act ' + (b.classList.contains('save') ? 'save' : 'like') + (b.classList.contains('on') ? ' on' : '');
-        acts.appendChild(b);
-      });
-      mini.remove();
-      var line = document.createElement('a');
-      line.className = 'dg-act line';
-      line.href = LINE;
-      line.target = '_blank';
-      line.rel = 'noopener noreferrer';
-      line.innerHTML = '<i>' + SVG.line + '</i><span>LINE</span>';
-      acts.appendChild(line);
-      card.appendChild(acts);
-      mobileCardLabels(card);
+      if (mini && !mini.querySelector('.dg-photo-line')) mini.insertAdjacentHTML('beforeend', desktopPhotoLineHTML());
     });
   }
   document.addEventListener('click', function(e){
     if (isDesktop || !window.matchMedia('(max-width: 1023px)').matches || e.defaultPrevented) return;
     var t = e.target;
     if (!t || !t.closest) return;
-    var card = t.closest('article.mcc');
+    var card = t.closest('article.mc-pc-card');
     if (!card || t.closest('a,button,input,select,textarea,label,[role="button"]')) return;
-    var selection = window.getSelection && window.getSelection();
-    if (selection && String(selection).length) return;
+    if (window.getSelection && String(window.getSelection()).length) return;
     var link = card.querySelector(':scope > .card-body, .dg-meta h2 a');
     if (link) link.click();
   });

@@ -7976,3 +7976,251 @@ html body.dg-page article.dg-si {
   align-self: stretch;
 }
 /* === End room card photo ratio === */
+
+/* Mobile room cards: desktop card design */
+@media (max-width: 1023px) {
+  html body .mc-pc-grid {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 16px !important;
+    align-items: stretch !important;
+  }
+  html body .cat-track.mc-pc-grid {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    gap: 12px !important;
+    margin-inline: 0 !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    scroll-padding-inline: 0 !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    scroll-snap-type: x mandatory;
+  }
+  html body article.mc-pc-card:not([hidden]):not(.soon-out) {
+    position: relative;
+    display: flex !important;
+    flex-direction: column;
+    align-self: stretch;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: #fff;
+    color: #161311;
+    border: 1px solid var(--dg-line, #E6E0D9);
+    border-radius: 20px !important;
+    box-shadow: 0 1px 2px rgba(22,19,17,.04), 0 6px 18px rgba(22,19,17,.06) !important;
+    transform: none;
+    cursor: pointer;
+  }
+  html body .cat-track.mc-pc-grid > article.mc-pc-card {
+    flex: 0 0 86% !important;
+    width: 86% !important;
+    max-width: 86% !important;
+    scroll-snap-align: start;
+  }
+  html body article.mc-pc-card > .cover,
+  html body article.mc-pc-card > .card-slider,
+  html body article.mc-pc-card > .dg-ph {
+    position: relative !important;
+    display: block;
+    flex: 0 0 auto;
+    width: 100%;
+    height: auto !important;
+    min-height: 0 !important;
+    aspect-ratio: 4 / 3 !important;
+    overflow: hidden;
+    border: 0;
+    border-radius: 19px 19px 0 0 !important;
+    background: #F5EFEA;
+  }
+  html body article.mc-pc-card > .cover img,
+  html body article.mc-pc-card > .card-slider img,
+  html body article.mc-pc-card > .dg-ph img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 0 !important;
+  }
+  html body article.mc-pc-card > .card-body,
+  html body article.mc-pc-card > .dg-meta {
+    position: static;
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+    margin: 0;
+    padding: 16px 16px 18px;
+    background: transparent;
+    color: #161311;
+    text-decoration: none;
+  }
+  html body article.mc-pc-card .card-body h3,
+  html body article.mc-pc-card .dg-meta h2,
+  html body article.mc-pc-card .dg-meta h2 a {
+    display: block;
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    margin: 0;
+    font-size: 17px !important;
+    font-weight: 600 !important;
+    line-height: 1.35 !important;
+    color: #161311;
+    overflow: visible;
+    overflow-wrap: break-word;
+  }
+  html body article.mc-pc-card .card-body .price,
+  html body article.mc-pc-card .dg-meta .dg-price {
+    display: block;
+    height: auto;
+    min-height: 0;
+    margin: 0;
+    font-size: 16px !important;
+    font-weight: 500 !important;
+    line-height: 1.6;
+    color: #B9532F;
+    overflow-wrap: anywhere;
+  }
+  html body article.mc-pc-card .dg-meta .dg-price small,
+  html body article.mc-pc-card .dg-meta .dg-price small span {
+    margin: 0;
+    font-size: 16px !important;
+    font-weight: 500;
+    line-height: inherit;
+    color: inherit;
+  }
+  html body article.mc-pc-card .card-body .mc-psm-card {
+    display: inline-block;
+    margin-left: 6px;
+    padding: 1px 7px;
+    font-size: 12px;
+    font-weight: 500;
+  }
+  html body article.mc-pc-card .card-body .meta,
+  html body article.mc-pc-card .dg-meta .dg-sub,
+  html body article.mc-pc-card .dg-meta .dg-sub span {
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    margin: 0;
+    font-size: 13px !important;
+    font-weight: 400;
+    line-height: 1.45;
+    color: #5C534C;
+    white-space: normal;
+    overflow: visible;
+  }
+  html body article.mc-pc-card .dg-meta .dg-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    height: auto;
+    min-height: 0;
+    margin: 0;
+  }
+  html body article.mc-pc-card .dg-meta .dg-row .dg-badge { font-size: 12px !important; }
+  html body article.mc-pc-card .dg-meta .dg-row .dg-chk,
+  html body article.mc-pc-card .dg-meta .dg-row .dg-chk span { font-size: 12px !important; }
+
+  html body article.mc-pc-card > .dg-ph > .dg-dots {
+    display: block !important;
+    position: absolute;
+    top: 12px;
+    bottom: auto;
+    left: 12px;
+    right: auto;
+    height: 26px;
+    padding: 3px 9px;
+    box-sizing: border-box;
+    z-index: 5;
+    border-radius: 999px !important;
+    background: rgba(255,250,245,.94);
+    color: #3A302B;
+    font-size: 12px;
+    line-height: 19.2px;
+  }
+
+  html body article.mc-pc-card .dg-mini {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    left: auto;
+    bottom: auto;
+    z-index: 7;
+    display: flex;
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+  }
+  html body article.mc-pc-card .dg-mini > .m,
+  html body article.mc-pc-card .dg-mini > .dg-photo-line {
+    display: grid !important;
+    place-items: center;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    flex: 0 0 34px;
+    width: 34px !important;
+    min-width: 34px !important;
+    max-width: 34px !important;
+    height: 34px !important;
+    min-height: 34px !important;
+    max-height: 34px !important;
+    margin: 0;
+    padding: 0 !important;
+    border: 0 !important;
+    border-radius: 50% !important;
+    background: #fff !important;
+    box-shadow: 0 1px 4px rgba(0,0,0,.16);
+    cursor: pointer;
+    text-decoration: none;
+  }
+  html body article.mc-pc-card .dg-mini > .dg-photo-line,
+  html body article.mc-pc-card .dg-mini > .dg-photo-line i {
+    background: #06C755 !important;
+    color: #fff !important;
+  }
+  html body article.mc-pc-card .dg-mini > .dg-photo-line i {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    border-radius: 50%;
+    box-shadow: none;
+  }
+  html body article.mc-pc-card .dg-mini svg {
+    display: block;
+    width: 17px !important;
+    height: 17px !important;
+    margin: 0;
+  }
+  html body article.mc-pc-card .dg-mini .like svg { color: #C2255C; }
+  html body article.mc-pc-card .dg-mini .save svg { color: #B9532F; }
+  html body article.mc-pc-card .dg-mini .like.on svg { color: #E0245E; fill: #E0245E; stroke: #E0245E; }
+  html body article.mc-pc-card .dg-mini .save.on svg { color: #B9532F; fill: #B9532F; stroke: #B9532F; }
+  html body article.mc-pc-card .dg-mini .dg-photo-line svg {
+    width: 21px !important;
+    height: 21px !important;
+    color: #fff !important;
+    fill: #fff !important;
+  }
+  html body article.mc-pc-card .card-map {
+    right: 12px;
+    bottom: 12px;
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+  }
+}
