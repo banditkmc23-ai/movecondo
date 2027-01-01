@@ -25,9 +25,9 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 os.chdir(ROOT)
 
 BASE = "https://banditkmc23-ai.github.io/movecondo/"
-ASSET_V = "20270101m14"
-STYLES_V = "20270101m14"
-I18N_JS_V = "20270101m14"
+ASSET_V = "20270101m15"
+STYLES_V = "20270101m15"
+I18N_JS_V = "20270101m15"
 TODAY = date.today()
 TH_MON = ["ม.ค.", "ก.พ.", "มี.ค.", "เม.ย.", "พ.ค.", "มิ.ย.",
           "ก.ค.", "ส.ค.", "ก.ย.", "ต.ค.", "พ.ย.", "ธ.ค."]
