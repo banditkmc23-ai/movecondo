@@ -284,33 +284,32 @@
 
   function blogTeaserHTML(){
     var guides = [
-      { th:'ทองหล่อ', en:'Thonglor', img: BASE + 'images/rooms/mc-429/6.webp' },
-      { th:'เอกมัย', en:'Ekkamai', img: BASE + 'images/rooms/mc-155/1.webp' },
-      { th:'อ่อนนุช', en:'On Nut', img: BASE + 'images/rooms/mc-447/1.webp' },
-      { th:'พระโขนง', en:'Phra Khanong', img: BASE + 'images/rooms/mc-281/1.webp' }
+      { th:'ทองหล่อ', en:'Thonglor', slug:'thonglor', img: BASE + 'images/rooms/mc-429/6.webp' },
+      { th:'เอกมัย', en:'Ekkamai', slug:'ekkamai', img: BASE + 'images/rooms/mc-155/1.webp' },
+      { th:'อ่อนนุช', en:'On Nut', slug:'on-nut', img: BASE + 'images/rooms/mc-447/1.webp' },
+      { th:'พระโขนง', en:'Phra Khanong', slug:'phra-khanong', img: BASE + 'images/rooms/mc-281/1.webp' }
     ];
     var arts = [
-      { catTh:'คู่มือเช่า', catEn:'Renting guide', th:'เช็กอะไรบ้างก่อนเซ็นสัญญาเช่าคอนโด', en:'What to check before signing a condo lease', img: BASE + 'images/rooms/mc-429/4.webp' },
-      { catTh:'คู่มือซื้อ', catEn:'Buying guide', th:'ซื้อขาด ขายดาวน์ ขายใบจอง ต่างกันอย่างไร', en:'Outright resale, down-payment & reservation sales explained', img: BASE + 'images/sale/noble-state-39-1-bed/1.webp' },
-      { catTh:'คู่มือย้ายเข้า', catEn:'Moving guide', th:'เตรียมตัวย้ายเข้าคอนโดในกรุงเทพฯ สำหรับชาวต่างชาติ', en:'Moving into a Bangkok condo: a checklist for newcomers', img: BASE + 'images/rooms/mc-155/1.webp' },
-      { catTh:'คู่มือเช่า', catEn:'Renting guide', th:'เงินประกัน ค่าเช่าล่วงหน้า และสัญญา 1 ปี หมายถึงอะไร', en:'Deposit, advance rent and a 1-year contract explained', img: BASE + 'images/rooms/mc-442/1.webp' }
+      { slug:'before-signing-condo-lease',  catTh:'คู่มือเช่า', catEn:'Renting guide', th:'เช็กอะไรบ้างก่อนเซ็นสัญญาเช่าคอนโด', en:'What to check before signing a condo lease', img: BASE + 'images/rooms/mc-429/4.webp' },
+      { slug:'condo-outright-down-payment-booking-sale',  catTh:'คู่มือซื้อ', catEn:'Buying guide', th:'ซื้อขาด ขายดาวน์ ขายใบจอง ต่างกันอย่างไร', en:'Outright resale, down-payment & reservation sales explained', img: BASE + 'images/sale/noble-state-39-1-bed/1.webp' },
+      { slug:'moving-into-bangkok-condo-foreigners',  catTh:'คู่มือย้ายเข้า', catEn:'Moving guide', th:'เตรียมตัวย้ายเข้าคอนโดในกรุงเทพฯ สำหรับชาวต่างชาติ', en:'Moving into a Bangkok condo: a checklist for newcomers', img: BASE + 'images/rooms/mc-155/1.webp' },
+      { slug:'deposit-advance-rent-one-year-contract',  catTh:'คู่มือเช่า', catEn:'Renting guide', th:'เงินประกัน ค่าเช่าล่วงหน้า และสัญญา 1 ปี หมายถึงอะไร', en:'Deposit, advance rent and a 1-year contract explained', img: BASE + 'images/rooms/mc-442/1.webp' }
     ];
-    var ex = '<span class="dg-exlbl"><span class="t-th">บทความตัวอย่าง</span><span class="t-en">Example article</span></span>';
     return '<section class="dg-blog" id="dg-blog"><div class="dg-wrap">' +
       '<div class="dg-sec-h"><div><h2><span class="t-th">บทความและคู่มือใช้ชีวิต</span><span class="t-en">Guides &amp; neighbourhood life</span></h2>' +
-      '<p><span class="t-th">เคล็ดลับการเช่าและซื้อ พร้อมหมวดร้านอาหาร ห้าง ฟิตเนส และสปาใกล้แต่ละสถานี (เนื้อหาตัวอย่าง)</span><span class="t-en">Renting and buying tips, plus lifestyle categories near each station (example content).</span></p></div>' +
+      '<p><span class="t-th">เคล็ดลับการเช่าและซื้อ พร้อมคู่มือร้านอาหาร ห้าง ฟิตเนส และสปาใกล้แต่ละสถานี</span><span class="t-en">Renting and buying tips, plus guides to food, malls, fitness and spas near each station.</span></p></div>' +
       '<a class="dg-more" href="' + BASE + 'guides/"><span class="t-th">ดูทั้งหมด</span><span class="t-en">All guides</span></a></div>' +
       '<div class="dg-guides">' + guides.map(function(g){
         if (!isDesktop) {
-          return '<a class="dg-guide dg-guide-chip" href="' + BASE + 'guides/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/></svg><h3><span class="t-th">ใช้ชีวิตย่าน' + g.th + '</span><span class="t-en">Living in ' + g.en + '</span></h3></a>';
+          return '<a class="dg-guide dg-guide-chip" href="' + BASE + 'guides/' + g.slug + '/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/></svg><h3><span class="t-th">ใช้ชีวิตย่าน' + g.th + '</span><span class="t-en">Living in ' + g.en + '</span></h3></a>';
         }
-        return '<a class="dg-guide" href="' + BASE + 'guides/"><img src="' + thumbUrl(g.img) + '" alt="" loading="lazy" decoding="async"><div class="g">' + ex +
+        return '<a class="dg-guide" href="' + BASE + 'guides/' + g.slug + '/"><img src="' + thumbUrl(g.img) + '" alt="" loading="lazy" decoding="async"><div class="g">' +
           '<div class="k"><span class="t-th">คู่มือใช้ชีวิตย่าน</span><span class="t-en">Neighbourhood guide</span></div>' +
           '<h3><span class="t-th">ใช้ชีวิตย่าน' + g.th + '</span><span class="t-en">Living in ' + g.en + '</span></h3>' +
           '<span><span class="t-th">ร้านอาหาร · ห้าง · ฟิตเนส · สปา</span><span class="t-en">Food · malls · fitness · spa</span></span></div></a>';
       }).join('') + '</div>' +
       '<div class="dg-arts">' + arts.map(function(a){
-        return '<a class="dg-art" href="' + BASE + 'guides/"><img src="' + thumbUrl(a.img) + '" alt="" loading="lazy" decoding="async"><div>' + ex +
+        return '<a class="dg-art" href="' + BASE + 'guides/' + a.slug + '/"><img src="' + thumbUrl(a.img) + '" alt="" loading="lazy" decoding="async"><div>' +
           '<div class="k"><span class="t-th">' + a.catTh + '</span><span class="t-en">' + a.catEn + '</span></div>' +
           '<h3><span class="t-th">' + a.th + '</span><span class="t-en">' + a.en + '</span></h3></div></a>';
       }).join('') + '</div>' +
@@ -1090,13 +1089,26 @@
     }
     var mainCol = document.querySelector('.detail-grid > div:first-child');
     if (mainCol && !mainCol.querySelector('.dg-nearby-guide')) {
+      var room = findRoom(m[1].toUpperCase()) || {};
+      var areaGuides = [{"th": "ทองหล่อ", "en": "Thonglor", "slug": "thonglor", "st": "bts-thong-lo", "img": "images/rooms/mc-429/6.webp"}, {"th": "เอกมัย", "en": "Ekkamai", "slug": "ekkamai", "st": "bts-ekkamai", "img": "images/rooms/mc-155/1.webp"}, {"th": "อ่อนนุช", "en": "On Nut", "slug": "on-nut", "st": "bts-on-nut", "img": "images/rooms/mc-447/1.webp"}, {"th": "พระโขนง", "en": "Phra Khanong", "slug": "phra-khanong", "st": "bts-phra-khanong", "img": "images/rooms/mc-281/1.webp"}, {"th": "พร้อมพงษ์", "en": "Phrom Phong", "slug": "phrom-phong", "st": "bts-phrom-phong", "img": "images/rooms/mc-021/2.webp"}, {"th": "อโศก", "en": "Asoke", "slug": "asoke", "st": "bts-asok", "img": "images/rooms/mc-020/2.webp"}, {"th": "พระราม 9", "en": "Rama 9", "slug": "rama-9", "st": "mrt-phra-ram-9", "img": "images/rooms/mc-030/2.webp"}];
+      var nearby = null, k;
+      for (k = 0; k < areaGuides.length && !nearby; k++) {
+        var stInfo = STATION_ORDER.filter(function(st){ return st.slug === areaGuides[k].st; })[0];
+        if (stInfo && room.transit === stInfo.key) nearby = areaGuides[k];
+      }
+      for (k = 0; k < areaGuides.length && !nearby; k++) {
+        if (room.area === areaGuides[k].th) nearby = areaGuides[k];
+      }
+      var guideHref = BASE + 'guides/' + (nearby ? nearby.slug + '/' : '');
+      var guideImg = nearby ? nearby.img : areaGuides[0].img;
       var sec = document.createElement('section');
       sec.className = 'dg-nearby-guide';
       sec.innerHTML = '<h2><span class="t-th">ใช้ชีวิตแถวนี้</span><span class="t-en">Living nearby</span></h2>' +
-        '<a class="dg-art" href="' + BASE + 'guides/"><img src="' + thumbUrl(BASE + 'images/rooms/mc-429/6.webp') + '" alt="" loading="lazy" decoding="async"><div>' +
-          '<span class="dg-exlbl"><span class="t-th">บทความตัวอย่าง</span><span class="t-en">Example article</span></span>' +
+        '<a class="dg-art" href="' + guideHref + '"><img src="' + thumbUrl(BASE + guideImg) + '" alt="" loading="lazy" decoding="async"><div>' +
           '<div class="k"><span class="t-th">คู่มือใช้ชีวิตย่าน</span><span class="t-en">Neighbourhood guide</span></div>' +
-          '<h3><span class="t-th">ใช้ชีวิตย่านทองหล่อ: ร้านอาหาร ห้าง ฟิตเนส และสปา</span><span class="t-en">Living in Thonglor: food, malls, fitness and spa</span></h3>' +
+          (nearby ?
+            '<h3><span class="t-th">ใช้ชีวิตย่าน' + nearby.th + ': ร้านอาหาร ห้าง ฟิตเนส และสปา</span><span class="t-en">Living in ' + nearby.en + ': food, malls, fitness and spa</span></h3>' :
+            '<h3><span class="t-th">บทความและคู่มือใช้ชีวิต</span><span class="t-en">Guides &amp; neighbourhood life</span></h3>') +
         '</div></a>';
       mainCol.appendChild(sec);
     }

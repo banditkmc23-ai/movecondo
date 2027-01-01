@@ -454,6 +454,8 @@ entries = [url_entry("", "1.0", TODAY)] + [url_entry(f"areas/{a['slug']}/", "0.8
         + [url_entry("buy/", "0.7", TODAY)] \
         + [url_entry(f"buy/{l['slug']}/", "0.8", TODAY) for l in SALE] \
         + [url_entry(f"type/{t}/", "0.5", TODAY) for t in SALE_TYPES]
+guide_pages = (["guides/index.html"] if os.path.exists("guides/index.html") else []) + sorted(glob.glob("guides/*/index.html"))
+entries += [url_entry(os.path.dirname(p).replace(os.sep, "/") + "/", "0.7", TODAY) for p in guide_pages if 'content="noindex' not in read(p)]
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(entries) + "\n</urlset>\n")
 
 bots = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "Google-Extended", "Googlebot", "Bingbot", "PerplexityBot", "Perplexity-User",
