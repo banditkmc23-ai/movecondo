@@ -301,6 +301,9 @@
       '<p><span class="t-th">เคล็ดลับการเช่าและซื้อ พร้อมหมวดร้านอาหาร ห้าง ฟิตเนส และสปาใกล้แต่ละสถานี (เนื้อหาตัวอย่าง)</span><span class="t-en">Renting and buying tips, plus lifestyle categories near each station (example content).</span></p></div>' +
       '<a class="dg-more" href="' + BASE + 'guides/"><span class="t-th">ดูทั้งหมด</span><span class="t-en">All guides</span></a></div>' +
       '<div class="dg-guides">' + guides.map(function(g){
+        if (!isDesktop) {
+          return '<a class="dg-guide dg-guide-chip" href="' + BASE + 'guides/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/></svg><h3><span class="t-th">ใช้ชีวิตย่าน' + g.th + '</span><span class="t-en">Living in ' + g.en + '</span></h3></a>';
+        }
         return '<a class="dg-guide" href="' + BASE + 'guides/"><img src="' + thumbUrl(g.img) + '" alt="" loading="lazy" decoding="async"><div class="g">' + ex +
           '<div class="k"><span class="t-th">คู่มือใช้ชีวิตย่าน</span><span class="t-en">Neighbourhood guide</span></div>' +
           '<h3><span class="t-th">ใช้ชีวิตย่าน' + g.th + '</span><span class="t-en">Living in ' + g.en + '</span></h3>' +
