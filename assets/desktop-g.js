@@ -2087,6 +2087,11 @@
       }
       return '';
     }
+    function isDuplexRoom(l){
+      var text = [l.beds, l.type, Array.isArray(l.amenities) ? l.amenities.join(' ') : '', l.blurb]
+        .filter(function(v){ return v != null && v !== ''; }).join(' ');
+      return /duplex|ดูเพล็กซ์|ดูเพลกซ์|ดูเพล็ก|ดูเพลซ์/i.test(text);
+    }
     function areaEnName(ar){
       var map = {
         'ทองหล่อ':'Thonglor','เอกมัย':'Ekkamai','อ่อนนุช':'On Nut','พระโขนง':'Phra Khanong',
@@ -2169,7 +2174,7 @@
         if (st.area && l.area !== st.area) return false;
         if (st.pmin && Number(l.price || 0) < Number(st.pmin)) return false;
         if (st.pmax && Number(l.price || 0) > Number(st.pmax)) return false;
-        if (st.beds && bedNum(l) !== st.beds) return false;
+        if (st.beds && (st.beds === 'duplex' ? !isDuplexRoom(l) : bedNum(l) !== st.beds)) return false;
         if (st.smin && Number(l.size || 0) < Number(st.smin)) return false;
         if (st.smax && Number(l.size || 0) > Number(st.smax)) return false;
         if (st.walk5 && !(typeof l.walk === 'number' && l.walk > 0 && l.walk <= 5)) return false;
@@ -2437,11 +2442,15 @@
           '<div class="mc-fsheet-body">' +
             '<div class="mc-fgrp">' +
               '<label class="mc-flbl"><span class="t-th">ช่วงราคา (บาท/เดือน)</span><span class="t-en">Monthly Rent (THB)</span></label>' +
-              '<div class="mc-fchips" data-fchip-group="price">' +
-                '<button type="button" class="mc-fchip" data-pmin="" data-pmax="15000"><span class="t-th">ไม่เกิน 15,000</span><span class="t-en">Under 15k</span></button>' +
-                '<button type="button" class="mc-fchip" data-pmin="15000" data-pmax="25000">15,000–25,000</button>' +
-                '<button type="button" class="mc-fchip" data-pmin="25000" data-pmax="40000">25,000–40,000</button>' +
-                '<button type="button" class="mc-fchip" data-pmin="40000" data-pmax=""><span class="t-th">40,000+</span><span class="t-en">40k+</span></button>' +
+              '<div class="mc-fchips mc-fgrid-price" data-fchip-group="price">' +
+                '<button type="button" class="mc-fchip" data-pmin="" data-pmax=""><span class="t-th">ทั้งหมด</span><span class="t-en">Any</span></button>' +
+                '<button type="button" class="mc-fchip" data-pmin="" data-pmax="15000"><span class="t-th">ไม่เกิน 15,000</span><span class="t-en">Up to 15,000</span></button>' +
+                '<button type="button" class="mc-fchip" data-pmin="15000" data-pmax="20000">15,000–20,000</button>' +
+                '<button type="button" class="mc-fchip" data-pmin="20000" data-pmax="25000">20,000–25,000</button>' +
+                '<button type="button" class="mc-fchip" data-pmin="25000" data-pmax="30000">25,000–30,000</button>' +
+                '<button type="button" class="mc-fchip" data-pmin="30000" data-pmax="40000">30,000–40,000</button>' +
+                '<button type="button" class="mc-fchip" data-pmin="40000" data-pmax="60000">40,000–60,000</button>' +
+                '<button type="button" class="mc-fchip" data-pmin="60000" data-pmax="">60,000+</button>' +
               '</div>' +
               '<div class="mc-frange">' +
                 '<input type="number" id="mcFsPmin" inputmode="numeric" placeholder="' + L('ต่ำสุด เช่น 12000', 'Min e.g. 12000') + '">' +
@@ -2458,17 +2467,28 @@
                 '<button type="button" class="mc-fchip" data-beds="1"><span class="t-th">1 ห้องนอน</span><span class="t-en">1 BR</span></button>' +
                 '<button type="button" class="mc-fchip" data-beds="2"><span class="t-th">2 ห้องนอน</span><span class="t-en">2 BR</span></button>' +
                 '<button type="button" class="mc-fchip" data-beds="3"><span class="t-th">3+ ห้องนอน</span><span class="t-en">3+ BR</span></button>' +
+                '<button type="button" class="mc-fchip" data-beds="duplex">ดูเพล็กซ์ / Duplex</button>' +
               '</div>' +
             '</div>' +
 
             '<div class="mc-fgrp">' +
               '<label class="mc-flbl"><span class="t-th">ขนาดห้อง (ตร.ม.)</span><span class="t-en">Room Size (sq.m.)</span></label>' +
-              '<div class="mc-fchips" data-fchip-group="size">' +
+              '<div class="mc-fchips mc-fgrid-size" data-fchip-group="size">' +
                 '<button type="button" class="mc-fchip" data-smin="" data-smax=""><span class="t-th">ทั้งหมด</span><span class="t-en">Any</span></button>' +
-                '<button type="button" class="mc-fchip" data-smin="" data-smax="30"><span class="t-th">ไม่เกิน 30</span><span class="t-en">&lt; 30</span></button>' +
-                '<button type="button" class="mc-fchip" data-smin="30" data-smax="45">30–45</button>' +
-                '<button type="button" class="mc-fchip" data-smin="45" data-smax="65">45–65</button>' +
-                '<button type="button" class="mc-fchip" data-smin="65" data-smax="">65+</button>' +
+                '<button type="button" class="mc-fchip" data-smin="" data-smax="30"><span class="t-th">ไม่เกิน 30</span><span class="t-en">Up to 30</span></button>' +
+                '<button type="button" class="mc-fchip" data-smin="30" data-smax="35">30–35</button>' +
+                '<button type="button" class="mc-fchip" data-smin="35" data-smax="40">35–40</button>' +
+                '<button type="button" class="mc-fchip" data-smin="40" data-smax="45">40–45</button>' +
+                '<button type="button" class="mc-fchip" data-smin="45" data-smax="50">45–50</button>' +
+                '<button type="button" class="mc-fchip" data-smin="50" data-smax="60">50–60</button>' +
+                '<button type="button" class="mc-fchip" data-smin="60" data-smax="80">60–80</button>' +
+                '<button type="button" class="mc-fchip" data-smin="80" data-smax="120">80–120</button>' +
+                '<button type="button" class="mc-fchip" data-smin="120" data-smax="">120+</button>' +
+              '</div>' +
+              '<div class="mc-frange">' +
+                '<input type="number" id="mcFsSmin" min="0" step="any" inputmode="decimal" placeholder="' + L('ต่ำสุด เช่น 30', 'Min e.g. 30') + '" aria-label="' + L('ขนาดห้องต่ำสุด (ตร.ม.)', 'Minimum room size (sq.m.)') + '">' +
+                '<span>–</span>' +
+                '<input type="number" id="mcFsSmax" min="0" step="any" inputmode="decimal" placeholder="' + L('สูงสุด เช่น 80', 'Max e.g. 80') + '" aria-label="' + L('ขนาดห้องสูงสุด (ตร.ม.)', 'Maximum room size (sq.m.)') + '">' +
               '</div>' +
             '</div>' +
 
@@ -2497,8 +2517,8 @@
           pmin: (document.getElementById('mcFsPmin').value || '').trim(),
           pmax: (document.getElementById('mcFsPmax').value || '').trim(),
           beds: (el.querySelector('[data-fchip-group="beds"] .mc-fchip.on') || {}).dataset ? (el.querySelector('[data-fchip-group="beds"] .mc-fchip.on').dataset.beds || '') : '',
-          smin: (el.querySelector('[data-fchip-group="size"] .mc-fchip.on') || {}).dataset ? (el.querySelector('[data-fchip-group="size"] .mc-fchip.on').dataset.smin || '') : '',
-          smax: (el.querySelector('[data-fchip-group="size"] .mc-fchip.on') || {}).dataset ? (el.querySelector('[data-fchip-group="size"] .mc-fchip.on').dataset.smax || '') : '',
+          smin: (document.getElementById('mcFsSmin').value || '').trim(),
+          smax: (document.getElementById('mcFsSmax').value || '').trim(),
           station: document.getElementById('mcFsStation').value || '',
           walk5: document.getElementById('mcFsWalk5').checked,
           furn: document.getElementById('mcFsFurn').checked,
@@ -2506,10 +2526,24 @@
           sort: hrState.sort
         };
       }
+      function syncRangeChips(){
+        [['price','p','P'],['size','s','S']].forEach(function(r){
+          var lo=(document.getElementById('mcFs'+r[2]+'min').value || '').trim();
+          var hi=(document.getElementById('mcFs'+r[2]+'max').value || '').trim();
+          function same(a,b){ return a === b || (a !== '' && b !== '' && Number(a) === Number(b)); }
+          el.querySelectorAll('[data-fchip-group="'+r[0]+'"] .mc-fchip').forEach(function(c){
+            var on=same(c.dataset[r[1]+'min'] || '',lo) && same(c.dataset[r[1]+'max'] || '',hi);
+            c.classList.toggle('on',on);
+            c.setAttribute('aria-pressed',on ? 'true' : 'false');
+          });
+        });
+      }
       function updateApplyPreview(){
+        syncRangeChips();
         var n = filterRooms(draftFromSheet()).length;
         var b = document.getElementById('mcFsApply');
-        if (b) b.innerHTML = '<span class="t-th">ดู ' + n + ' ห้องว่าง</span><span class="t-en">Show ' + n + ' rooms</span>';
+        var html = '<span class="t-th">ดู ' + n + ' ห้องว่าง</span><span class="t-en">Show ' + n + ' rooms</span>';
+        if (b && b.innerHTML !== html) b.innerHTML = html;
       }
 
       el.addEventListener('click', function(e){
@@ -2518,17 +2552,14 @@
         var grp = chip.closest('[data-fchip-group]');
         if (!grp) return;
         var name = grp.getAttribute('data-fchip-group');
-        if (name === 'price') {
+        if (name === 'price' || name === 'size') {
+          var key = name === 'price' ? 'p' : 's';
+          var id = name === 'price' ? 'P' : 'S';
           var wasOn = chip.classList.contains('on');
-          grp.querySelectorAll('.mc-fchip').forEach(function(c){ c.classList.remove('on'); });
-          if (!wasOn) {
-            chip.classList.add('on');
-            document.getElementById('mcFsPmin').value = chip.dataset.pmin || '';
-            document.getElementById('mcFsPmax').value = chip.dataset.pmax || '';
-          } else {
-            document.getElementById('mcFsPmin').value = '';
-            document.getElementById('mcFsPmax').value = '';
-          }
+          var lo = wasOn ? '' : (chip.dataset[key+'min'] || '');
+          var hi = wasOn ? '' : (chip.dataset[key+'max'] || '');
+          document.getElementById('mcFs'+id+'min').value = lo;
+          document.getElementById('mcFs'+id+'max').value = hi;
         } else {
           grp.querySelectorAll('.mc-fchip').forEach(function(c){ c.classList.remove('on'); });
           chip.classList.add('on');
@@ -2541,6 +2572,8 @@
       document.getElementById('mcFsReset').addEventListener('click', function(){
         document.getElementById('mcFsPmin').value = '';
         document.getElementById('mcFsPmax').value = '';
+        document.getElementById('mcFsSmin').value = '';
+        document.getElementById('mcFsSmax').value = '';
         document.getElementById('mcFsStation').value = '';
         document.getElementById('mcFsWalk5').checked = false;
         document.getElementById('mcFsFurn').checked = false;
@@ -2572,6 +2605,8 @@
       el.__syncFromState = function(){
         document.getElementById('mcFsPmin').value = hrState.pmin || '';
         document.getElementById('mcFsPmax').value = hrState.pmax || '';
+        document.getElementById('mcFsSmin').value = hrState.smin || '';
+        document.getElementById('mcFsSmax').value = hrState.smax || '';
         document.getElementById('mcFsStation').value = hrState.station || '';
         document.getElementById('mcFsWalk5').checked = !!hrState.walk5;
         document.getElementById('mcFsFurn').checked = !!hrState.furn;
@@ -2663,7 +2698,7 @@
       if (hrState.station) activeChips.push({ k: 'station', lbl: isEn() ? stationEnName(hrState.station) : hrState.station });
       if (hrState.area) activeChips.push({ k: 'area', lbl: isEn() ? areaEnName(hrState.area) : hrState.area });
       if (hrState.pmin || hrState.pmax) activeChips.push({ k: 'price', lbl: (hrState.pmin ? fmtPrice(hrState.pmin) : '0') + '–' + (hrState.pmax ? fmtPrice(hrState.pmax) : '∞') + ' ฿' });
-      if (hrState.beds) activeChips.push({ k: 'beds', lbl: hrState.beds === 'studio' ? L('สตูดิโอ','Studio') : (hrState.beds + (hrState.beds === '3' ? '+ ' : ' ') + L('ห้องนอน','BR')) });
+      if (hrState.beds) activeChips.push({ k: 'beds', lbl: hrState.beds === 'duplex' ? 'ดูเพล็กซ์ / Duplex' : hrState.beds === 'studio' ? L('สตูดิโอ','Studio') : (hrState.beds + (hrState.beds === '3' ? '+ ' : ' ') + L('ห้องนอน','BR')) });
       if (hrState.smin || hrState.smax) activeChips.push({ k: 'size', lbl: (hrState.smin || '0') + '–' + (hrState.smax || '∞') + ' ' + L('ตร.ม.','sq.m.') });
       if (hrState.walk5) activeChips.push({ k: 'walk5', lbl: L('เดิน ≤ 5 นาที','≤ 5 min walk') });
       if (hrState.furn) activeChips.push({ k: 'furn', lbl: L('เฟอร์นิเจอร์ครบ','Furnished') });

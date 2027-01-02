@@ -9916,3 +9916,18 @@ footer.site {
   #view-home #dg-feed.dg-feed { padding-bottom: 0; }
   #view-home #dg-feed + .hero { padding-top: 2px; }
 }
+
+/* Filter sheet: equal-width price and room-size presets */
+#mcFilterSheet .mc-fgrid-price { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+#mcFilterSheet .mc-fgrid-size { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+#mcFilterSheet .mc-fgrid-price .mc-fchip,
+#mcFilterSheet .mc-fgrid-size .mc-fchip {
+  width: 100%; min-width: 0; min-height: 40px; box-sizing: border-box;
+  display: flex; align-items: center; justify-content: center;
+  padding: 4px 6px; text-align: center; white-space: nowrap; font-family: inherit;
+}
+@media (max-width: 340px) {
+  #mcFilterSheet .mc-fgrid-price .mc-fchip,
+  #mcFilterSheet .mc-fgrid-size .mc-fchip { font-size: 13px; padding-left: 2px; padding-right: 2px; }
+  #mcFilterSheet .mc-frange input { padding-left: 8px; padding-right: 8px; font-size: 13px; }
+}
