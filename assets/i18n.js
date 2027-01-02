@@ -11,7 +11,11 @@
   var KEY = "mc-lang";
   var TH_RE = /[\u0E00-\u0E7F]/;
 
+  function isEnPath() {
+    try { return /(?:^|\/)en(?:\/|$)/.test(location.pathname); } catch (e) { return false; }
+  }
   function readLang() {
+    if (isEnPath()) return "en";
     var q = null;
     try { q = new URLSearchParams(location.search).get("lang"); } catch (e) {}
     if (q === "en" || q === "th") { try { localStorage.setItem(KEY, q); } catch (e) {} return q; }
@@ -343,6 +347,28 @@
     "ดูคอนโดเช่าทั้งหมด": "See all rental condos"
   };
 
+  Object.assign(NAMES, {
+    "บางจาก": "Bang Chak", "ปุณณวิถี": "Punnawithi", "เพลินจิต": "Phloen Chit",
+    "ราชดำริ": "Ratchadamri", "ศาลาแดง": "Sala Daeng", "สุรศักดิ์": "Surasak",
+    "คลองเตย": "Khlong Toei", "ลุมพินี": "Lumphini",
+    "รถไฟฟ้าสายสีเหลือง": "Yellow Line", "สายสีเหลือง": "Yellow Line",
+    "สายสีชมพู": "Pink Line", "สายสีม่วง": "Purple Line"
+  });
+  Object.assign(EXACT, {
+    "สถานะ": "Status",
+    "ใกล้": "Near",
+    "มีรถ shuttle": "Shuttle service available",
+    "มีรถรับส่ง": "Shuttle service available",
+    "· คอนโดให้เช่าตามแนว BTS สายสุขุมวิท · ติดต่อผ่าน": "· Condos for rent along the BTS Sukhumvit Line · Contact only via",
+    "เท่านั้น เว็บไม่แสดงข้อมูลเจ้าของห้อง": "· This website does not display property owners' personal information.",
+    "ค้นหาคอนโด ย่าน หรือ BTS...": "Search condos, areas or BTS...",
+    "ค้นหาคอนโด ย่าน หรือ BTS…": "Search condos, areas or BTS…",
+    "นัดดูห้องผ่าน LINE": "Book a viewing on LINE",
+    "ทุกช่วงราคา / Any": "Any price",
+    "ทุกสถานี / Any": "Any station",
+    "ทุกแบบ / Any": "Any type"
+  });
+
   /* Context-specific overrides: [css selector, thai, english] */
   var CTX = [
     [".match-form, .sel-chip, .match-breakdown, .match-tags, .tag-ok, .tag-no", "สวน", "Garden"],
@@ -378,6 +404,18 @@
   }
 
   var RULES = [
+    [/^· ([^·]+)$/, function (m) { var t = tr(m[1]); return TH_RE.test(t) ? null : "· " + t; }],
+    [/^ประมาณ (\d+(?:\.\d+)?) นาทีถึง$/, function (m) { return "about " + m[1] + " min to"; }],
+    [/^เดินประมาณ (\d+(?:\.\d+)?) นาทีถึง$/, function (m) { return "about " + m[1] + " min walk to"; }],
+    [/^(\d+(?:\.\d+)?) นาทีถึง$/, function (m) { return m[1] + " min to"; }],
+    [/^(\d+(?:\+\d+)?) (?:ห้องนอน|BR) \(ดูเพล็กซ์\)$/, function (m) { return m[1] + "-bedroom duplex"; }],
+    [/^฿([\d,.]+)\/ตร\.ม\.$/, function (m) { return "฿" + m[1] + "/sq.m."; }],
+    [/^ขณะนี้มีคอนโดให้เช่าว่างจริง (\d+) ห้องใกล้ (.+?) อยู่บน (.+?) ราคา ([\d,–-]+) บาท\/เดือน (?:รวมห้องที่จะเข้าอยู่ได้ภายใน (\d+) วัน (\d+) ห้อง )?เรียงจากห้องที่เดินถึงสถานีใกล้ที่สุดก่อน และแสดงเวลาเดินเฉพาะห้องที่มีข้อมูลจริง$/, function (m) {
+      var out = "There " + (m[1] === "1" ? "is currently 1 verified available condo" : "are currently " + m[1] + " verified available condos") +
+        " for rent near " + name(m[2]) + " on the " + name(m[3]) + ", priced at " + m[4] + " THB/month";
+      if (m[5]) out += ", including " + m[6] + (m[6] === "1" ? " room" : " rooms") + " available within " + m[5] + " days";
+      return out + ". Sorted by walking distance to the station, with walking times shown only where actual data is available.";
+    }],
     [/^(\d+) ประกาศขาย$/, function (m) { return m[1] + plural(m[1], " sale listing", " sale listings"); }],
     [/^พบ (\d+) ประกาศขาย$/, function (m) { return m[1] + plural(m[1], " sale listing found", " sale listings found"); }],
     [/^([\d,]+) ม\. ถึง (.+)$/, function (m) { return m[1] + " m to " + name(m[2]); }],
@@ -414,7 +452,7 @@
       if (m[4]) out += " · checked " + thDate(m[4], m[5], m[6]);
       return out;
     }],
-    [/^คอนโดให้เช่าใกล้ (.+) – ว่างจริง (\d+) ห้อง$/, function (m) { return "Condos for rent near " + m[1] + " – " + m[2] + (m[2]==="1" ? " verified available room" : " verified available rooms"); }],
+    [/^คอนโดให้เช่าใกล้ (.+) – ว่างจริง (\d+) ห้อง$/, function (m) { return "Condos for rent near " + name(m[1]) + " – " + m[2] + (m[2]==="1" ? " verified available room" : " verified available rooms"); }],
     [/^ว่างจริง (\d+) ห้อง · เรียงตามเวลาเดินถึงสถานี$/, function (m) { return m[1] + " verified available · sorted by walk time to the station"; }],
     [/^ว่างจริง (\d+) ห้อง$/, function (m) { return m[1] + " verified available"; }],
     [/^สถานีใกล้ย่านนี้ ได้แก่ (.+)$/, function (m) { return "Stations near this area: " + m[1].split(" และ ").map(name).join(" and "); }],
@@ -492,6 +530,21 @@
   }
 
   var CACHE = Object.create(null);
+  function finishEnglish(out) {
+    if (!out || !/[ก-ฺเ-๛]/.test(out)) return out;
+    // Preserve photographer credits exactly as published.
+    if (out.indexOf("กสิณธร ราชโอรส") !== -1) return out;
+    var s = out;
+    s = s.replace(/ประมาณ (\d+(?:\.\d+)?) นาทีถึง/g, "about $1 min to");
+    s = s.replace(/(\d+(?:\+\d+)?) ห้องนอน \(ดูเพล็กซ์\)/g, "$1-bedroom duplex");
+    s = s.replace(/(\d+|\d+\+) BR \(ดูเพล็กซ์\)/g, "$1 BR (duplex)");
+    s = s.replace(/\(ดูเพล็กซ์\)/g, "(duplex)");
+    s = s.replace(/฿([\d,.]+)\/ตร\.ม\./g, "฿$1/sq.m.");
+    s = s.replace(/(^|· )ใกล้(?= |$)/g, "$1Near");
+    s = replaceNames(s);
+    return s;
+  }
+
   function tr(src, el) {
     if (src == null) return src;
     var s = String(src).replace(/\s+/g, " ").trim();
@@ -503,6 +556,13 @@
     }
     if (s in CACHE) return CACHE[s];
     var out = translate(s);
+    if (/[ก-ฺเ-๛]/.test(out) && s.indexOf(" · ") !== -1) {
+      var parts = s.split(" · ").map(function (p) { return tr(p); });
+      var joined = parts.filter(function (p) { return p !== ""; }).join(" · ");
+      var count = function (v) { return (v.match(/[ก-ฺเ-๛]/g) || []).length; };
+      if (count(joined) < count(out)) out = joined;
+    }
+    out = finishEnglish(out);
     CACHE[s] = out;
     return out;
   }
@@ -571,6 +631,38 @@
       else attrs(n);
     }
   }
+  /* Static English pages also translate dynamically rendered cards and bilingual containers
+     that the Thai pages mark as self-managed. Keep the bilingual lease and language toggle intact. */
+  var STATIC_EN_SKIP = "script, style, noscript, textarea, .lang-toggle, .t-th, #lease-contract";
+  function finishStaticEnglish(root) {
+    if (!root || !isEnPath()) return;
+    var el = root.nodeType === 3 ? root.parentElement : root;
+    if (!el || !el.closest || el.closest(STATIC_EN_SKIP)) return;
+    var nodes = [];
+    if (root.nodeType === 3) nodes.push(root);
+    else {
+      nodes.push(root);
+      var tw = document.createTreeWalker(root, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, null, false);
+      var n;
+      while ((n = tw.nextNode())) nodes.push(n);
+    }
+    nodes.forEach(function (n) {
+      if (n.nodeType === 3) {
+        var parent = n.parentElement, v = n.nodeValue;
+        if (!parent || !v || !/[ก-ฺเ-๛]/.test(v) || parent.closest(STATIC_EN_SKIP)) return;
+        var core = v.replace(/\s+/g, " ").trim();
+        var t = tr(core, parent);
+        if (t !== core) n.nodeValue = (/^\s/.test(v) ? " " : "") + t + (/\s$/.test(v) ? " " : "");
+      } else if (n.nodeType === 1 && !n.closest(STATIC_EN_SKIP)) {
+        var ph = n.getAttribute("placeholder");
+        if (ph && /[ก-ฺเ-๛]/.test(ph)) {
+          var translated = tr(ph, n);
+          if (translated !== ph) n.setAttribute("placeholder", translated);
+        }
+      }
+    });
+  }
+
   function head() {
     var t = tr(document.title);
     if (t !== document.title) document.title = t;
@@ -580,7 +672,7 @@
     });
     var loc = document.querySelector('meta[property="og:locale"]'); if (loc) loc.setAttribute("content", "en_US");
     var can = document.querySelector('link[rel="canonical"]');
-    if (can) { var h = can.getAttribute("href") || ""; if (!/[?&]lang=en/.test(h)) can.setAttribute("href", h.split("#")[0] + (h.indexOf("?") === -1 ? "?" : "&") + "lang=en"); }
+    if (can && !isEnPath()) { var h = can.getAttribute("href") || ""; if (!/[?&]lang=en/.test(h)) can.setAttribute("href", h.split("#")[0] + (h.indexOf("?") === -1 ? "?" : "&") + "lang=en"); }
   }
 
   /* Translate data that area-illo.js measures before drawing, so its overlap-free layout uses English widths. */
@@ -599,8 +691,27 @@
   /* ---------- Toggle ---------- */
   function urlFor(lang) {
     var u = new URL(location.href);
-    if (lang === "en") u.searchParams.set("lang", "en"); else u.searchParams.delete("lang");
-    return u.pathname + (u.searchParams.toString() ? "?" + u.searchParams.toString() : "") + u.hash;
+    u.searchParams.delete("lang");
+    if (lang === "en") {
+      if (isEnPath()) return u.pathname + (u.searchParams.toString() ? "?" + u.searchParams.toString() : "") + u.hash;
+      var altEn = document.querySelector('link[rel="alternate"][hreflang="en"]');
+      if (altEn && /\/en\//.test(altEn.getAttribute("href") || "")) {
+        try {
+          var au = new URL(altEn.getAttribute("href"));
+          var p = au.pathname;
+          if (!/\/movecondo(\/|$)/.test(location.pathname) && p.indexOf("/movecondo/") === 0) p = p.slice("/movecondo".length);
+          return p + u.hash;
+        } catch (e) {}
+      }
+      u.searchParams.set("lang", "en");
+      return u.pathname + "?" + u.searchParams.toString() + u.hash;
+    } else {
+      if (isEnPath()) {
+        var pTh = u.pathname.replace(/\/en(\/|$)/, "/");
+        return pTh + (u.searchParams.toString() ? "?" + u.searchParams.toString() : "") + u.hash;
+      }
+      return u.pathname + (u.searchParams.toString() ? "?" + u.searchParams.toString() : "") + u.hash;
+    }
   }
   function paintToggle() {
     document.querySelectorAll(".lang-toggle [data-lang]").forEach(function (a) {
@@ -630,12 +741,24 @@
     document.documentElement.classList.add("mc-en");
     head();
     walk(document.body);
+    finishStaticEnglish(document.body);
     var obs = new MutationObserver(function (list) {
       for (var i = 0; i < list.length; i++) {
         var r = list[i];
-        if (r.type === "characterData") textNode(r.target);
-        else if (r.type === "attributes") { if (r.target.nodeType === 1) attrs(r.target); }
-        else for (var j = 0; j < r.addedNodes.length; j++) walk(r.addedNodes[j]);
+        if (r.type === "characterData") { textNode(r.target); finishStaticEnglish(r.target); }
+        else if (r.type === "attributes") {
+          if (r.target.nodeType === 1) {
+            attrs(r.target);
+            if (isEnPath() && r.attributeName === "placeholder" && !r.target.closest(STATIC_EN_SKIP)) {
+              var ph = r.target.getAttribute("placeholder");
+              if (ph && TH_RE.test(ph)) {
+                var translated = tr(ph, r.target);
+                if (translated !== ph) r.target.setAttribute("placeholder", translated);
+              }
+            }
+          }
+        }
+        else for (var j = 0; j < r.addedNodes.length; j++) { walk(r.addedNodes[j]); finishStaticEnglish(r.addedNodes[j]); }
       }
       if (document.title && TH_RE.test(document.title)) document.title = tr(document.title);
     });

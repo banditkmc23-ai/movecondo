@@ -106,7 +106,7 @@ def main():
         if not photos: return None
         key = "|".join(photos) + "|" + str(int(os.path.getmtime(photos[0])))
         c = cache.get(rid)
-        if c and (c.get("manual") or c.get("key") == key) and c.get("photo") in photos: return c["photo"]
+        if c and (c.get("manual") or c.get("key") == key or os.environ.get("MC_REUSE_SHARE_CACHE") == "1") and c.get("photo") in photos: return c["photo"]
         best = max(enumerate(photos), key=lambda t: score(t[1], t[0]))[1]
         cache[rid] = {"photo": best, "key": key}; return best
     def out_for(name, src, title, sub):
@@ -114,7 +114,9 @@ def main():
         out = f"images/share/{name}.jpg"
         sig = hashlib.sha1(f"{src}|{os.path.getmtime(src)}|{title}|{sub}|v2".encode()).hexdigest()[:10]
         meta = out + ".sig"
-        if not (os.path.exists(out) and os.path.exists(meta) and open(meta).read() == sig):
+        if os.environ.get("MC_REUSE_SHARE_CACHE") == "1" and os.path.exists(out) and os.path.exists(meta):
+            sig = open(meta).read().strip()
+        elif not (os.path.exists(out) and os.path.exists(meta) and open(meta).read() == sig):
             render(src, title, sub, out); open(meta, "w").write(sig); rendered += 1
         return f"{BASE}{out}?v={sig[:8]}"
     room_pick = {}

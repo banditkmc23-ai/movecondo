@@ -5,6 +5,9 @@
   "en": "Read-only MoveCondo listings feed (rent and sale) for AI assistants. Refreshed nightly."
  },
  "generated": "2027-01-02",
+ "generated_at": "2027-01-02T13:45:35+07:00",
+ "mcp_endpoint": "https://movecondo-mcp.vercel.app/mcp",
+ "mcp_guide": "https://banditkmc23-ai.github.io/movecondo/mcp/",
  "currency": "THB",
  "home": "https://banditkmc23-ai.github.io/movecondo/",
  "home_en": "https://banditkmc23-ai.github.io/movecondo/?lang=en",
@@ -35,8 +38,8 @@
   }
  },
  "counts": {
-  "total": 411,
-  "rent": 401,
+  "total": 410,
+  "rent": 400,
   "sale": 58,
   "sale_and_rent": 48,
   "coming_soon_within_30_days": 7,
@@ -119,7 +122,7 @@
    "th": "อ่อนนุช",
    "en": "On Nut",
    "url": "https://banditkmc23-ai.github.io/movecondo/areas/on-nut/",
-   "rent_listings": 92,
+   "rent_listings": 91,
    "sale_listings": 10
   },
   {
@@ -391,7 +394,7 @@
   {
    "name": "IDEO Mobi Sukhumvit 81",
    "area_th": "อ่อนนุช",
-   "rent_listings": 3,
+   "rent_listings": 2,
    "sale_listings": 0
   },
   {
@@ -1170,7 +1173,7 @@
     "th": "ชั้น 4",
     "en": "Floor 4"
    },
-   "rent_thb_per_month": 22000,
+   "rent_thb_per_month": 21000,
    "sale_price_thb": null,
    "badge": {
     "th": "ว่าง",
@@ -19148,7 +19151,7 @@
    "bedrooms": 2,
    "room_type": {
     "th": "2 ห้องนอน (ดูเพล็กซ์)",
-    "en": "2 ห้องนอน (ดูเพล็กซ์)"
+    "en": "2-bedroom duplex"
    },
    "size_sqm": 63,
    "floor": {
@@ -20110,52 +20113,6 @@
    "last_verified": "2026-12-03"
   },
   {
-   "id": "mc-372",
-   "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-372/",
-   "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-372/?lang=en",
-   "offers": [
-    "rent"
-   ],
-   "project": "IDEO Mobi Sukhumvit 81",
-   "area": {
-    "th": "อ่อนนุช",
-    "en": "On Nut",
-    "slug": "on-nut"
-   },
-   "nearest_station": {
-    "th": "BTS อ่อนนุช",
-    "en": "BTS On Nut"
-   },
-   "walk_minutes_to_station": 2,
-   "station_distance_m": null,
-   "shuttle_to_station": false,
-   "bedrooms": 0,
-   "room_type": {
-    "th": "สตูดิโอ",
-    "en": "Studio"
-   },
-   "size_sqm": 22,
-   "floor": {
-    "th": "ชั้น 7",
-    "en": "Floor 7"
-   },
-   "rent_thb_per_month": 14000,
-   "sale_price_thb": null,
-   "badge": {
-    "th": "ว่าง",
-    "en": "Available"
-   },
-   "availability": "available_now",
-   "available_from": null,
-   "photos": [
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-372/1.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-372/2.webp",
-    "https://banditkmc23-ai.github.io/movecondo/images/rooms/mc-372/3.webp"
-   ],
-   "rent_terms": null,
-   "last_verified": "2026-11-30"
-  },
-  {
    "id": "mc-374",
    "url": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-374/",
    "url_en": "https://banditkmc23-ai.github.io/movecondo/rooms/mc-374/?lang=en",
@@ -20779,7 +20736,7 @@
    "bedrooms": 2,
    "room_type": {
     "th": "2 ห้องนอน (ดูเพล็กซ์)",
-    "en": "2 ห้องนอน (ดูเพล็กซ์)"
+    "en": "2-bedroom duplex"
    },
    "size_sqm": 110.0,
    "floor": {
@@ -25028,7 +24985,7 @@
    },
    "nearest_station": {
     "th": "รถไฟฟ้าสายสีเหลือง",
-    "en": "รถไฟฟ้าสายสีเหลือง"
+    "en": "Yellow Line"
    },
    "walk_minutes_to_station": null,
    "station_distance_m": null,

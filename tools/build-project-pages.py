@@ -76,7 +76,7 @@ def page(p):
         {"@type": "ListItem", "position": 3, "name": p["name"], "item": url}]}
     addr = {"@type": "PostalAddress", "addressLocality": p["area"], "addressRegion": "กรุงเทพมหานคร", "addressCountry": "TH"}
     complex_ = {"@context": "https://schema.org", "@type": "ApartmentComplex", "@id": url + "#complex", "name": p["name"], "url": url,
-                "description": desc, "address": addr, "image": og, "petsAllowed": False,
+                "description": desc, "address": addr, "image": og,
                 "numberOfAvailableAccommodationUnits": {"@type": "QuantitativeValue", "value": p["count"]},
                 "containsPlace": [{"@id": f"{BASE}rooms/{l['id'].lower()}/#apartment"} for l in p["rooms"]]}
     lj = listings_json.get(p["rooms"][0]["id"], {})
@@ -87,7 +87,7 @@ def page(p):
                                   "name": " · ".join(x for x in [p["name"], l.get("type"), (l.get("sizeLabel") or (f"{l['size']:g} ตร.ม." if l.get("size") else None)), f"{money(l['price'])} บาท/เดือน"] if x)}
                                  for i, l in enumerate(p["rooms"])]}
     ld = "".join(f'<script type="application/ld+json">\n{json.dumps(x, ensure_ascii=False, indent=2)}\n</script>\n' for x in (crumbs, complex_, items))
-    head = re.sub(r'\s*<script type="application/ld\+json">.*?</script>', "", HEAD_KEEP, flags=re.S)
+    head = re.sub(r'\s*<script[^>]*type="application/ld\+json"[^>]*>.*?</script>', "", HEAD_KEEP, flags=re.S)
     head = re.sub(r"<title>.*?</title>", f"<title>{esc(title)}</title>", head)
     head = re.sub(r'(<meta (?:name="description"|property="og:description"|name="twitter:description") content=")[^"]*"', lambda m: m.group(1) + esc(desc) + '"', head)
     head = re.sub(r'(<meta (?:property="og:title"|name="twitter:title") content=")[^"]*"', lambda m: m.group(1) + esc(title) + '"', head)

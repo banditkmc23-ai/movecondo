@@ -20,7 +20,7 @@ BASE = "https://banditkmc23-ai.github.io/movecondo/"
 import urllib.parse
 LINE_URL = "https://line.me/R/ti/p/%40576yhgtz"
 LINE_OA_MSG = "https://line.me/R/oaMessage/%40576yhgtz/?"
-ASSET_V = "20270102p2"
+ASSET_V = "20270102m21"
 I18N_CSS_V = "20261112i1"
 CAROUSEL_V = "20261118r4"
 ADS_V = "20261118r4"
@@ -161,8 +161,6 @@ def scan_forbidden(text, where):
     for rx in FORBIDDEN:
         for m in rx.finditer(text):
             ctx = text[max(0, m.start()-30):m.end()+10]
-            if "petsAllowed" in ctx:
-                continue
             bad.append((where, rx.pattern, ctx))
     return bad
 
@@ -550,7 +548,7 @@ def type_cats_nav(rel, intent="rent", current=None):
         items.append(f'<a class="type-cat{on}" href="{href}" data-type="{tid}"><span class="type-cat-icon">{TYPE_ICONS[tid]}</span><span class="type-cat-label"><span class="t-th">{TYPE_TH[tid]}</span><span class="t-en">{TYPE_EN[tid]}</span></span></a>')
     return f'<nav class="type-cats" aria-label="ประเภทอสังหาริมทรัพย์">{"".join(items)}</nav>'
 
-def page_shell(rel, title, desc, path, body_class, main, extra_head="", og_image=None, scripts=None, jsonld=None):
+def page_shell(rel, title, desc, path, body_class, main, extra_head="", og_image=None, scripts=None, jsonld=None, robots="index,follow"):
     url = BASE + path
     og = og_image or (BASE + "images/og-view.jpg")
     default_og_meta = ""
@@ -578,7 +576,7 @@ def page_shell(rel, title, desc, path, body_class, main, extra_head="", og_image
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>{esc(title)}</title>
   <meta name="description" content="{esc(desc)}" />
-  <meta name="robots" content="index,follow" />
+  <meta name="robots" content="{robots}" />
   <meta name="theme-color" content="#B9532F" />
   <link rel="canonical" href="{url}" />
   <link rel="alternate" href="{url}" hreflang="th" />
@@ -807,7 +805,7 @@ def filter_script():
     })();
     </script>'''
 
-def listings_section(listings, rel, eyebrow_th, eyebrow_en, h2_th, h2_en, empty_html, filters_html=""):
+def listings_section(listings, rel, eyebrow_th, eyebrow_en, h2_th, h2_en, empty_html, filters_html="", heading_tag="h2"):
     if not listings:
         return empty_html
     cards = "\n".join(card_html(l, rel) for l in listings)
@@ -816,7 +814,7 @@ def listings_section(listings, rel, eyebrow_th, eyebrow_en, h2_th, h2_en, empty_
       <div class="section-head">
         <div>
           <div class="eyebrow"><span class="t-th">{esc(eyebrow_th)}</span><span class="t-en">{esc(eyebrow_en)}</span></div>
-          <h2><span class="t-th">{esc(h2_th)}</span><span class="t-en">{esc(h2_en)}</span></h2>
+          <{heading_tag}><span class="t-th">{esc(h2_th)}</span><span class="t-en">{esc(h2_en)}</span></{heading_tag}>
           <p data-sale-count data-q="">{n} <span class="t-th">ประกาศขาย</span><span class="t-en">sale listing{"s" if n != 1 else ""}</span></p>
         </div>
       </div>
@@ -903,8 +901,12 @@ def type_page(kind, listings):
     path = f"type/{kind}/"
     th, en = TYPE_TH[kind], TYPE_EN[kind]
     rows = [l for l in listings if l["propertyType"] == kind]
-    title = f"{th} | MoveCondo"
-    desc = f"ประกาศ{th}บน MoveCondo" if rows else f"ตอนนี้ MoveCondo ยังไม่มีประกาศ{th} มีเฉพาะคอนโดให้เช่า"
+    if rows:
+        title = f"{th}ขายและให้เช่าในกรุงเทพฯ ใกล้ BTS / MRT | MoveCondo"
+        desc = f"รวมประกาศ{th}ขายและให้เช่าในกรุงเทพฯ ใกล้ BTS / MRT พร้อมรูปจริง รายละเอียดและราคาชัดเจน ทัก LINE เพื่อนัดชมได้ทันที"
+    else:
+        title = f"ประกาศ{th}ในกรุงเทพฯ | MoveCondo"
+        desc = f"หมวดประกาศ{th}บน MoveCondo — ขณะนี้มีคอนโดและบ้านให้เช่าและขายใกล้ BTS / MRT ในกรุงเทพฯ สอบถามหรือลงประกาศผ่าน LINE ได้เลย"
     crumbs = f'''    <nav class="crumbs" aria-label="เส้นทาง"><a href="{rel}"><span class="t-th">หน้าแรก</span><span class="t-en">Home</span></a> <span aria-hidden="true">/</span> <span><span class="t-th">{th}</span><span class="t-en">{en}</span></span></nav>'''
     cats = type_cats_nav(rel, intent="rent", current=kind)
     empty = empty_block(
@@ -929,7 +931,7 @@ def type_page(kind, listings):
     # simpler: always include both rent and buy type cats? Keep as-is; setHomeIntent isn't on this page.
     # Fix condo buy href: I'll output buy-aware hrefs when we add a data-intent-buy-href.
     body = crumbs + "\n    " + cats + "\n" + listings_section(
-        rows, rel, th, en, f"{th}ขาย", f"{en}s for sale" if kind != "other" else "Other properties for sale", empty
+        rows, rel, th, en, f"{th}ขาย", f"{en}s for sale" if kind != "other" else "Other properties for sale", empty, heading_tag="h1"
     )
     # The intent_js for category row: add data-buy-href
     # I'll bake buy hrefs as data-buy-href in type_cats_nav instead — skip extra JS for now.
@@ -941,7 +943,7 @@ def type_page(kind, listings):
         "description": desc,
         "numberOfItems": len(rows),
     }
-    write(f"type/{kind}/index.html", page_shell(rel, title, desc, path, "sale-page empty-page", body, jsonld=jsonld))
+    write(f"type/{kind}/index.html", page_shell(rel, title, desc, path, "sale-page empty-page", body, jsonld=jsonld, robots=("index,follow" if rows else "noindex,follow")))
 
 def offer_ld(l):
     url = BASE + "buy/" + l["slug"] + "/"

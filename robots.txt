@@ -1,6 +1,7 @@
 # MoveCondo welcomes search engines and AI assistants.
 # Room list for AI agents: https://banditkmc23-ai.github.io/movecondo/llms.txt · JSON: https://banditkmc23-ai.github.io/movecondo/rooms.json
 # Combined AI data feed (rent + sale): https://banditkmc23-ai.github.io/movecondo/api/listings.json
+# Public MCP server (Streamable HTTP, read-only): https://movecondo-mcp.vercel.app/mcp (guide: https://banditkmc23-ai.github.io/movecondo/mcp/)
 
 User-agent: *
 Allow: /

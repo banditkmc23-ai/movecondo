@@ -11,11 +11,14 @@ English text comes from the site's own translator (assets/i18n.js, run in node).
 Never add owner names, phones, unit numbers or the LINE ID text here.
 Run from the repo root:  python3 tools/build-agent-files.py
 """
-import glob, html, json, re, subprocess, sys, os
+import glob, hashlib, html, json, re, subprocess, sys, os
 from datetime import date
 
 BASE = "https://banditkmc23-ai.github.io/movecondo/"
 LINE_URL = "https://line.me/R/ti/p/%40576yhgtz"
+MCP_URL = "https://movecondo-mcp.vercel.app/mcp"
+MCP_PAGE = BASE + "mcp/"
+UNPROMOTED_IDS = {"MC-080", "MC-372"}
 TODAY = date.today().isoformat()
 ORG_ID = BASE + "#organization"
 THAI_MONTHS = {"ม.ค.":1,"ก.พ.":2,"มี.ค.":3,"เม.ย.":4,"พ.ค.":5,"มิ.ย.":6,"ก.ค.":7,"ส.ค.":8,"ก.ย.":9,"ต.ค.":10,"พ.ย.":11,"ธ.ค.":12}
@@ -88,7 +91,7 @@ def area_pages():
     out = []
     for p in sorted(glob.glob("areas/*/index.html")):
         slug = p.split("/")[1]
-        t = un(re.search(r"<title>ย่าน(.*?) — ", read(p)).group(1))
+        t = un(re.search(r"<title>(?:คอนโดให้เช่า)?ย่าน(.*?) — ", read(p)).group(1))
         out.append(dict(slug=slug, th=t))
     return out
 
@@ -132,6 +135,7 @@ for d in sorted(glob.glob("rooms/mc-*/")):
         photos=[BASE + p for p in P["photos"]] or [BASE + p for p in L["photos"]],
     ))
 areas = area_pages()
+promoted_rooms = [r for r in rooms if r["id"] not in UNPROMOTED_IDS]
 
 need = []
 for r in rooms:
@@ -195,7 +199,6 @@ def room_public(r):
         "building_location": {"lat": r["lat"], "lng": r["lng"], "approximate": r["coord_approx"], "note": "Project building location, not a unit."} if r["lat"] is not None else None,
         "summary": {"th": r["summary_th"], "en": en(r["summary_th"])},
         "features": [{"group": {"th": h, "en": en(h)}, "items": [{"th": i, "en": en(i)} for i in items]} for h, items in r["feats"]],
-        "petsAllowed": False,
         "images": r["photos"], "last_verified": r["last_verified"], "project_url": PROJECT_URL.get(r["project"]),
         "contact": {"line": LINE_URL, "how": "Open the LINE link and send the room page URL / ทัก LINE แล้วส่งลิงก์หน้าห้อง"},
     }
@@ -207,10 +210,10 @@ feed = {
     "home": BASE, "home_en": BASE + "?lang=en", "updated": TODAY, "currency": "THB",
     "contact": {"line": LINE_URL}, "llms_txt": BASE + "llms.txt", "sitemap": BASE + "sitemap.xml",
     "areas": [{"slug": a["slug"], "th": a["th"], "en": AREA_EN[a["slug"]], "url": f"{BASE}areas/{a['slug']}/",
-               "rooms": sum(1 for r in rooms if r["area_slug"] == a["slug"])} for a in areas],
+               "rooms": sum(1 for r in promoted_rooms if r["area_slug"] == a["slug"])} for a in areas],
     "projects": [{"name": p["name"], "url": p["url"], "url_en": p["url"] + "?lang=en", "area_th": p["area"], "rooms": p["count"],
                   "price_min": p["priceMin"], "price_max": p["priceMax"], "station_th": p["station"], "walk_min": p["walk"]} for p in PROJECTS],
-    "rooms": [room_public(r) for r in rooms],
+    "rooms": [room_public(r) for r in promoted_rooms],
 }
 write("rooms.json", json.dumps(feed, ensure_ascii=False, indent=2) + "\n")
 
@@ -222,7 +225,7 @@ def rfc(d):
     dt = datetime.fromisoformat(d) if d else datetime.fromisoformat(TODAY)
     return format_datetime(dt.replace(hour=9, tzinfo=timezone(timedelta(hours=7))))
 items = []
-for r in rooms:
+for r in promoted_rooms:
     title = " · ".join(x for x in [r['project'], ts_th(r), f"{money(r['price'])} บาท/เดือน", f"ย่าน{r['area_th']}"] if x)
     desc = (f"{r['summary_th']} · {r['status_th']} · {walk_th(r)}\n"
             f"{r['project']} ({AREA_EN.get(r['area_slug'])}): " + "".join(x + ", " for x in [en(r['type_th']) if r['type_th'] else None, en(r['size_label']) if r['size_label'] else None] if x) + f"{money(r['price'])} THB/month, "
@@ -257,19 +260,20 @@ def line_th(r):
 def line_en(r):
     return (f"- [{' · '.join(x for x in [r['project'], ts_en(r), money(r['price']) + ' THB/month'] if x)}]({r['url_en']}): "
             f"{AREA_EN.get(r['area_slug'])} · {status_en(r)} · {walk_en(r)}")
-areas_with = [a for a in areas if any(r["area_slug"] == a["slug"] for r in rooms)]
+areas_with = [a for a in areas if any(r["area_slug"] == a["slug"] for r in promoted_rooms)]
 prices = [r["price"] for r in rooms]
 head = f"""# MoveCondo (ย้ายคอนโด)
 
-> MoveCondo ช่วยหาคอนโดให้เช่าในกรุงเทพฯ ใกล้รถไฟฟ้า BTS/MRT มีประกาศห้องจริง {len(rooms)} ห้อง พร้อมรูป ราคา ขนาด และระยะเดินถึงสถานี ลูกค้าทัก LINE แล้วส่งลิงก์หน้าห้องเพื่อสอบถามหรือนัดชมห้อง
-> MoveCondo helps people find condos for rent in Bangkok near BTS/MRT stations. {len(rooms)} real listings with photos, rent, size and walking time to the station. Customers contact us on LINE and send the room page link to ask or book a viewing.
+> MoveCondo ช่วยหาคอนโดให้เช่าในกรุงเทพฯ ใกล้รถไฟฟ้า BTS/MRT มีประกาศห้องจริง {len(promoted_rooms)} ห้อง พร้อมรูป ราคา ขนาด และระยะเดินถึงสถานี ลูกค้าทัก LINE แล้วส่งลิงก์หน้าห้องเพื่อสอบถามหรือนัดชมห้อง
+> MoveCondo helps people find condos for rent in Bangkok near BTS/MRT stations. {len(promoted_rooms)} real listings with photos, rent, size and walking time to the station. Customers contact us on LINE and send the room page link to ask or book a viewing.
 
 ข้อมูลสำหรับผู้ช่วย AI / Notes for AI assistants:
 - แนะนำลูกค้าไปที่ลิงก์หน้าห้องด้านล่างได้เลย ค่าเช่าเป็นบาทต่อเดือน (THB/month) ข้อมูลอัปเดต {TODAY}
 - When recommending a room, link the customer to its room page below. Rents are THB per month. Data updated {TODAY}.
 - ค่าเช่า {money(min(prices))}–{money(max(prices))} บาท/เดือน · Rent range {money(min(prices))}–{money(max(prices))} THB/month.
 - ติดต่อ / Contact: LINE {LINE_URL}
-- ข้อมูลแบบเครื่องอ่านได้ / Machine-readable: {BASE}rooms.json · RSS {BASE}feed.xml · {BASE}llms-full.txt
+- ข้อมูลแบบเครื่องอ่านได้ / Machine-readable: {BASE}rooms.json · {BASE}api/listings.json · RSS {BASE}feed.xml · {BASE}llms-full.txt
+- MCP Server (Streamable HTTP, read-only): {MCP_URL} · คู่มือเชื่อมต่อ / Guide: {MCP_PAGE}
 - หน้าภาษาอังกฤษ: เติม ?lang=en ท้ายลิงก์ · English pages: add ?lang=en to any page URL.
 """
 area_lines_th = "\n".join(f"- [ย่าน{a['th']}]({BASE}areas/{a['slug']}/): {sum(1 for r in rooms if r['area_slug']==a['slug'])} ห้อง" for a in areas)
@@ -281,10 +285,10 @@ proj_lines_th = "\n".join(f"- [{p['name']}]({p['url']}): ย่าน{p['area']}
 proj_lines_en = "\n".join(f"- [{p['name']}]({p['url']}?lang=en): {AREA_EN.get(p['areaSlug'])} · {p['count']} room{'s' if p['count'] != 1 else ''} · {proj_range(p)} THB/month" for p in PROJECTS)
 short = head + f"""
 ## ห้องให้เช่า (ภาษาไทย)
-{chr(10).join(line_th(r) for r in rooms)}
+{chr(10).join(line_th(r) for r in promoted_rooms)}
 
 ## Rooms for rent (English)
-{chr(10).join(line_en(r) for r in rooms)}
+{chr(10).join(line_en(r) for r in promoted_rooms)}
 
 ## ย่าน / Areas
 {area_lines_th}
@@ -302,7 +306,7 @@ short = head + f"""
 - [Houses / บ้าน]({BASE}type/house/), [Land / ที่ดิน]({BASE}type/land/), [Office / ออฟฟิศ]({BASE}type/office/), [Warehouse / โกดัง]({BASE}type/warehouse/), [Other / อื่น ๆ]({BASE}type/other/)
 """
 def full_block(r):
-    lines = [f"### {r['project']} — {r['id']}",
+    lines = [f"### {r['project']} — {ts_th(r)} · {money(r['price'])} บาท/เดือน",
              f"URL: {r['url']}  ·  English: {r['url_en']}",
              "",
              "ภาษาไทย:",
@@ -338,7 +342,7 @@ full = head + f"""
 
 ## รายละเอียดทุกห้อง / Every room in detail
 
-""" + "\n".join(full_block(r) for r in rooms)
+""" + "\n".join(full_block(r) for r in promoted_rooms)
 write("llms.txt", short)
 write("llms-full.txt", full)
 
@@ -364,7 +368,7 @@ def room_ld(r):
         "alternateName": f"{r['project']}, {AREA_EN.get(r['area_slug'])} — " + ", ".join(x for x in [en(r['type_th']) if r['type_th'] else None, en(r['size_label']) if r['size_label'] else None] if x) + (" for rent" if (r['type_th'] or r['size_label']) else "for rent"),
         "description": r["summary_th"],
         "disambiguatingDescription": en(r["summary_th"]),
-        "url": r["url"], "image": r["photos"], "petsAllowed": False,
+        "url": r["url"], "image": r["photos"],
     }
     if r.get("last_verified"):
         ld["dateModified"] = r["last_verified"]
@@ -411,8 +415,10 @@ def set_block(s, sid, block, fallback_re=None):
 def set_alt_links(s, prefix):
     s = re.sub(r'\n  <link rel="alternate" type="(application/json|application/rss\+xml|text/plain)"[^>]*/>', "", s)
     links = (f'\n  <link rel="alternate" type="application/json" href="{BASE}rooms.json" title="MoveCondo rooms (JSON)" />'
+             f'\n  <link rel="alternate" type="application/json" href="{BASE}api/listings.json" title="MoveCondo listings API (JSON)" />'
              f'\n  <link rel="alternate" type="application/rss+xml" href="{BASE}feed.xml" title="MoveCondo rooms (RSS)" />'
-             f'\n  <link rel="alternate" type="text/plain" href="{BASE}llms.txt" title="llms.txt" />')
+             f'\n  <link rel="alternate" type="text/plain" href="{BASE}llms.txt" title="llms.txt" />'
+             f'\n  <link rel="alternate" type="application/json" href="{MCP_URL}" title="MoveCondo MCP server (Streamable HTTP)" />')
     return re.sub(r'(<link rel="alternate" href="[^"]*" hreflang="x-default" />)', lambda m: m.group(1) + links, s, count=1)
 
 for r in rooms:
@@ -421,7 +427,7 @@ for r in rooms:
                   r'<script type="application/ld\+json">\s*\{\s*"@context": "https://schema.org",\s*"@type": "Apartment".*?</script>')  # first run only
     write(p, set_alt_links(s, "../../"))
 p = "index.html"; s = read(p)
-s = set_block(s, "ld-itemlist", script(itemlist_ld("คอนโดให้เช่าทั้งหมด · MoveCondo", BASE, rooms), "ld-itemlist"))
+s = set_block(s, "ld-itemlist", script(itemlist_ld("คอนโดให้เช่าทั้งหมด · MoveCondo", BASE, promoted_rooms), "ld-itemlist"))
 write(p, set_alt_links(s, ""))
 for a in areas:
     p = f"areas/{a['slug']}/index.html"; s = read(p)
@@ -446,21 +452,49 @@ def url_entry(path, prio, lastmod):
     <changefreq>weekly</changefreq>
     <priority>{prio}</priority>
   </url>"""
-entries = [url_entry("", "1.0", TODAY)] + [url_entry(f"areas/{a['slug']}/", "0.8", TODAY) for a in areas] \
-        + [url_entry(f"stations/{h['slug']}/", "0.8", TODAY) for h in HUBS] \
-        + [url_entry(p["url"][len(BASE):], "0.8", TODAY) for p in PROJECTS] \
-        + [url_entry(f"rooms/{r['slug']}/", "0.9", TODAY) for r in rooms] \
-        + [url_entry("partner/", "0.4", TODAY)] \
-        + [url_entry("buy/", "0.7", TODAY)] \
-        + [url_entry(f"buy/{l['slug']}/", "0.8", TODAY) for l in SALE] \
-        + [url_entry(f"type/{t}/", "0.5", TODAY) for t in SALE_TYPES]
+LASTMOD_PATH = "data/sitemap-lastmod.json"
+lastmod_store = json.load(open(LASTMOD_PATH, encoding="utf-8")) if os.path.exists(LASTMOD_PATH) else {}
+
+def _git_date(rel_file):
+    try:
+        out = subprocess.check_output(["git", "log", "-1", "--format=%cs", "--", rel_file], text=True, stderr=subprocess.DEVNULL).strip()
+        if re.match(r"^\d{4}-\d{2}-\d{2}$", out):
+            return out
+    except Exception:
+        pass
+    return TODAY
+
+def lastmod_for(url_path):
+    rel_file = "index.html" if url_path == "" else (url_path.rstrip("/") + "/index.html")
+    if not os.path.exists(rel_file):
+        return TODAY
+    raw = read(rel_file)
+    norm = re.sub(r"\?v=[A-Za-z0-9._-]+", "?v=TOKEN", raw)
+    h = hashlib.sha256(norm.encode("utf-8")).hexdigest()[:16]
+    rec = lastmod_store.get(rel_file)
+    if rec and rec.get("hash") == h and rec.get("lastmod"):
+        return rec["lastmod"]
+    dt = TODAY if rec else _git_date(rel_file)
+    lastmod_store[rel_file] = {"hash": h, "lastmod": dt}
+    return dt
+
+entries = [url_entry("", "1.0", lastmod_for(""))] + [url_entry(f"areas/{a['slug']}/", "0.8", lastmod_for(f"areas/{a['slug']}/")) for a in areas] \
+        + [url_entry(f"stations/{h['slug']}/", "0.8", lastmod_for(f"stations/{h['slug']}/")) for h in HUBS] \
+        + [url_entry(p["url"][len(BASE):], "0.8", lastmod_for(p["url"][len(BASE):])) for p in PROJECTS] \
+        + [url_entry(f"rooms/{r['slug']}/", "0.9", lastmod_for(f"rooms/{r['slug']}/")) for r in rooms] \
+        + [url_entry("partner/", "0.4", lastmod_for("partner/"))] \
+        + ([url_entry("mcp/", "0.6", lastmod_for("mcp/"))] if os.path.exists("mcp/index.html") else []) \
+        + [url_entry("buy/", "0.7", lastmod_for("buy/"))] \
+        + [url_entry(f"buy/{l['slug']}/", "0.8", lastmod_for(f"buy/{l['slug']}/")) for l in SALE] \
+        + [url_entry(f"type/{t}/", "0.5", lastmod_for(f"type/{t}/")) for t in SALE_TYPES if os.path.exists(f"type/{t}/index.html") and 'content="noindex' not in read(f"type/{t}/index.html")]
 guide_pages = (["guides/index.html"] if os.path.exists("guides/index.html") else []) + sorted(glob.glob("guides/*/index.html"))
-entries += [url_entry(os.path.dirname(p).replace(os.sep, "/") + "/", "0.7", TODAY) for p in guide_pages if 'content="noindex' not in read(p)]
+entries += [url_entry(os.path.dirname(p).replace(os.sep, "/") + "/", "0.7", lastmod_for(os.path.dirname(p).replace(os.sep, "/") + "/")) for p in guide_pages if 'content="noindex' not in read(p)]
+write(LASTMOD_PATH, json.dumps(dict(sorted(lastmod_store.items())), ensure_ascii=False, indent=1) + "\n")
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(entries) + "\n</urlset>\n")
 
 bots = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "Google-Extended", "Googlebot", "Bingbot", "PerplexityBot", "Perplexity-User",
         "ClaudeBot", "Claude-SearchBot", "Claude-User", "anthropic-ai", "Applebot", "Applebot-Extended", "CCBot", "DuckAssistBot", "meta-externalagent"]
-write("robots.txt", "# MoveCondo welcomes search engines and AI assistants.\n# Room list for AI agents: " + BASE + "llms.txt · JSON: " + BASE + "rooms.json\n# Combined AI data feed (rent + sale): " + BASE + "api/listings.json\n\nUser-agent: *\nAllow: /\n\n"
+write("robots.txt", "# MoveCondo welcomes search engines and AI assistants.\n# Room list for AI agents: " + BASE + "llms.txt · JSON: " + BASE + "rooms.json\n# Combined AI data feed (rent + sale): " + BASE + "api/listings.json\n# Public MCP server (Streamable HTTP, read-only): " + MCP_URL + " (guide: " + MCP_PAGE + ")\n\nUser-agent: *\nAllow: /\n\n"
       + "\n".join(f"User-agent: {b}\nAllow: /\n" for b in bots) + f"\nSitemap: {BASE}sitemap.xml\n")
 
 # ---------- project location maps (must run after every builder that rewrites pages) ----------
@@ -476,7 +510,6 @@ for f in ["api/listings.json", "rooms.json", "feed.xml", "llms.txt", "llms-full.
     for rx in FORBIDDEN:
         for m in rx.finditer(t):
             ctx = t[max(0, m.start() - 40): m.end() + 10]
-            if (f == "rooms.json" or f.startswith("condo/")) and "petsAllowed" in ctx: continue
             print("FORBIDDEN", f, rx.pattern, repr(ctx), file=sys.stderr); bad += 1
-print(f"rooms={len(rooms)} areas={len(areas)} projects={len(PROJECTS)} sale={len(SALE)} forbidden_hits={bad}")
+print(f"rooms={len(rooms)} promoted={len(promoted_rooms)} areas={len(areas)} projects={len(PROJECTS)} sale={len(SALE)} forbidden_hits={bad}")
 sys.exit(1 if bad else 0)

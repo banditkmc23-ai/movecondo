@@ -30,3 +30,27 @@ room-page JSON-LD (`<script id="ld-room">`) and the home/area ItemList JSON-LD
 
 It only replaces those JSON-LD blocks and feed `<link rel="alternate">` hints; it never
 touches page layout. Re-run it after editing any room's facts or price.
+
+## Home page stylesheet
+
+assets/styles.min.css combines assets/styles.css and assets/i18n.css and is used
+by both index.html and en/index.html. Edit the source stylesheets, then run:
+
+    python3 tools/build-css.py
+    python3 tools/build-en-pages.py
+
+When merging or rebasing branches that change either source stylesheet, rebuild the
+minified file after combining the changes, before releasing. The command also updates
+the stylesheet cache tokens and preserves the Google Search Console verification tag.
+To check whether the generated file is current, run:
+
+    python3 tools/build-css.py --check
+
+## Static English pages
+
+Regenerate the English pages under en/ after changing source pages or translations:
+
+    python3 tools/build-en-pages.py
+
+Run this after tools/build-agent-files.py in the nightly sync so the English pages and
+their sitemap entries stay current.

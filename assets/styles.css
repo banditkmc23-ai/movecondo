@@ -69,7 +69,7 @@
     }
     html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 16px); scroll-padding-bottom: 96px; }
     body {
-      font-family: "Prompt", "Noto Sans Thai", "Sarabun", sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Sukhumvit Set", "Thonburi", "Noto Sans Thai", system-ui, sans-serif;
       font-size: 16px;
       line-height: 1.65;
       min-height: 100vh;
@@ -2991,8 +2991,8 @@ body.room-sold main {
     --dg-line: #E6E0D9;
     --dg-tc: #B9532F;
     --dg-green: #06C755;
-    --dg-fh: "Trirong", "Noto Serif Thai", Georgia, serif;
-    --dg-f: "Sarabun", "Noto Sans Thai", system-ui, sans-serif;
+    --dg-fh: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Sukhumvit Set", "Thonburi", "Noto Sans Thai", system-ui, sans-serif;
+    --dg-f: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Sukhumvit Set", "Thonburi", "Noto Sans Thai", system-ui, sans-serif;
   }
 
   body {
@@ -3522,8 +3522,8 @@ body.room-sold main {
 }
 
 /* Scoped styles ONLY for the two brand-new pages (saved/ and guides/) */
-body.dg-page { background: #fff; color: #161311; font-family: "Sarabun", "Noto Sans Thai", system-ui, sans-serif; }
-body.dg-page h1, body.dg-page h2, body.dg-page h3 { font-family: "Trirong", "Noto Serif Thai", Georgia, serif; font-weight: 500; }
+body.dg-page { background: #fff; color: #161311; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Sukhumvit Set", "Thonburi", "Noto Sans Thai", system-ui, sans-serif; }
+body.dg-page h1, body.dg-page h2, body.dg-page h3 { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Sukhumvit Set", "Thonburi", "Noto Sans Thai", system-ui, sans-serif; font-weight: 500; }
 body.dg-page .dg-wrap { max-width: 1240px; margin: 0 auto; padding: 0 32px; }
 body.dg-page .dg-shead { padding: 34px 0 12px; }
 body.dg-page .dg-shead h1 { font-size: 36px; margin: 8px 0 6px; }
@@ -4196,8 +4196,8 @@ body.dg-page [hidden] { display: none !important; }
     --dg-line: #E6E0D9;
     --dg-tc: #B9532F;
     --dg-green: #06C755;
-    --dg-fh: "Trirong", "Noto Serif Thai", Georgia, serif;
-    --dg-f: "Sarabun", "Noto Sans Thai", system-ui, sans-serif;
+    --dg-fh: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Sukhumvit Set", "Thonburi", "Noto Sans Thai", system-ui, sans-serif;
+    --dg-f: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Sukhumvit Set", "Thonburi", "Noto Sans Thai", system-ui, sans-serif;
   }
 
   body {

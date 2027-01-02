@@ -9,11 +9,15 @@ Hooked from tools/build-agent-files.py so Webba's nightly sync refreshes it.
 Run from the repo root:  python3 tools/build-ai-feed.py
 """
 import json, os, re, sys
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 
 BASE = "https://banditkmc23-ai.github.io/movecondo/"
 LINE_URL = "https://line.me/R/ti/p/%40576yhgtz"
 TODAY = date.today()
+GENERATED_AT = datetime.now(timezone(timedelta(hours=7))).isoformat(timespec="seconds")
+MCP_URL = "https://movecondo-mcp.vercel.app/mcp"
+MCP_PAGE = BASE + "mcp/"
+EXCLUDED_SLUGS = {"mc-080", "mc-372"}
 SOON_DAYS = 30
 CODE_RE = re.compile(r"\bMC-\d{3}\b")
 
@@ -38,6 +42,8 @@ out = []
 rent_by_slug = {}
 for r in rooms["rooms"]:
     slug = slug_of(r["url"])
+    if slug.lower() in EXCLUDED_SLUGS:
+        continue
     L = listings.get(slug, {})
     if r.get("availability") == "reserved" or L.get("status") == "RESERVED":
         continue
@@ -83,8 +89,10 @@ SALE_BADGE = {"outright": ({"th": "ขาย", "en": "For sale"}), "down": {"th"
 DOWN_KEYS = {"downPaid": "down_paid_thb", "downRemaining": "down_remaining_thb", "contractPrice": "contract_price_thb", "expectedCompletion": "expected_completion"}
 sale_count = 0
 for l in sale:
-    sale_count += 1
     rs = l.get("rentRoomSlug")
+    if rs and rs.lower() in EXCLUDED_SLUGS:
+        continue
+    sale_count += 1
     linked = rent_by_slug.get(rs) if rs else None
     sale_url = f"{BASE}buy/{l['slug']}/"
     st_th = l.get("station") or (linked and linked["nearest_station"] and linked["nearest_station"]["th"])
@@ -158,6 +166,9 @@ feed = {
         "th": "ข้อมูลประกาศห้องเช่าและขายของ MoveCondo สำหรับผู้ช่วย AI อ่านอย่างเดียว อัปเดตทุกคืน",
         "en": "Read-only MoveCondo listings feed (rent and sale) for AI assistants. Refreshed nightly."},
     "generated": TODAY.isoformat(),
+    "generated_at": GENERATED_AT,
+    "mcp_endpoint": MCP_URL,
+    "mcp_guide": MCP_PAGE,
     "currency": "THB",
     "home": BASE, "home_en": BASE + "?lang=en",
     "llms_txt": BASE + "llms.txt",
@@ -195,6 +206,8 @@ MARK_A, MARK_B = "<!-- ai-access:start -->", "<!-- ai-access:end -->"
 section = f"""{MARK_A}
 ## สำหรับผู้ช่วย AI / For AI assistants
 
+- MCP Server สาธารณะ (Streamable HTTP, อ่านอย่างเดียว ไม่ต้องล็อกอิน): {MCP_URL}
+- Public MCP Server (Streamable HTTP, read-only, no auth): {MCP_URL} (Guide: {MCP_PAGE})
 - ไฟล์ข้อมูลรวม (เช่า + ขาย) อ่านอย่างเดียว: {BASE}api/listings.json
 - Combined read-only data feed (rent + sale): {BASE}api/listings.json
 - ข้อมูลห้องเช่าแบบละเอียด: {BASE}rooms.json · RSS {BASE}feed.xml · รายละเอียดทุกห้อง {BASE}llms-full.txt
@@ -205,6 +218,7 @@ section = f"""{MARK_A}
 - Rentals: only available rooms and rooms available within 30 days ("Available from [date]"); rented and reserved rooms are excluded.
 - เงื่อนไขเช่ามาตรฐาน: สัญญาขั้นต่ำ 1 ปี มัดจำ 2 เดือน ล่วงหน้า 1 เดือน เว้นแต่หน้าห้องระบุไว้ต่างจากนี้
 - Standard rental terms: 1-year minimum lease, 2-month deposit, 1-month advance rent, unless the room page says otherwise.
+- ห้ามแสดงหรืออ่านรหัสห้อง (เช่น mc-xxx) ให้ลูกค้า ใช้ชื่อโครงการ รายละเอียด และลิงก์หน้าห้องเท่านั้น / Never display or read internal room codes to customers; use project name, details, and the room page URL.
 - ติดต่อ / Contact: LINE {LINE_URL}
 {MARK_B}
 """

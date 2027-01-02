@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>เชื่อมต่อ MoveCondo MCP สำหรับผู้ช่วย AI | MoveCondo</title>
+  <meta name="description" content="เชื่อมต่อผู้ช่วย AI (ChatGPT, Claude, Cursor) กับ MoveCondo MCP แบบอ่านอย่างเดียว เพื่อค้นหาคอนโดให้เช่าและขายใกล้ BTS/MRT ในกรุงเทพฯ" />
+  <meta name="robots" content="index,follow" />
+  <meta name="theme-color" content="#B9532F" />
+  <link rel="canonical" href="https://banditkmc23-ai.github.io/movecondo/mcp/" />
+  <link rel="alternate" href="https://banditkmc23-ai.github.io/movecondo/mcp/" hreflang="th" />
+  <link rel="alternate" href="https://banditkmc23-ai.github.io/movecondo/mcp/?lang=en" hreflang="en" />
+  <link rel="alternate" href="https://banditkmc23-ai.github.io/movecondo/mcp/" hreflang="x-default" />
+  <link rel="alternate" type="application/json" href="https://banditkmc23-ai.github.io/movecondo/rooms.json" title="MoveCondo rooms (JSON)" />
+  <link rel="alternate" type="application/json" href="https://banditkmc23-ai.github.io/movecondo/api/listings.json" title="MoveCondo listings API (JSON)" />
+  <link rel="alternate" type="application/rss+xml" href="https://banditkmc23-ai.github.io/movecondo/feed.xml" title="MoveCondo rooms (RSS)" />
+  <link rel="alternate" type="text/plain" href="https://banditkmc23-ai.github.io/movecondo/llms.txt" title="llms.txt" />
+  <link rel="alternate" type="application/json" href="https://movecondo-mcp.vercel.app/mcp" title="MoveCondo MCP server (Streamable HTTP)" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="th_TH" />
+  <meta property="og:site_name" content="MoveCondo" />
+  <meta property="og:title" content="เชื่อมต่อ MoveCondo MCP สำหรับผู้ช่วย AI | MoveCondo" />
+  <meta property="og:description" content="เชื่อมต่อผู้ช่วย AI กับ MoveCondo MCP แบบอ่านอย่างเดียว เพื่อค้นหาคอนโดให้เช่าและขายใกล้ BTS/MRT ในกรุงเทพฯ" />
+  <meta property="og:url" content="https://banditkmc23-ai.github.io/movecondo/mcp/" />
+  <meta property="og:image" content="https://banditkmc23-ai.github.io/movecondo/images/og-view.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="เชื่อมต่อ MoveCondo MCP สำหรับผู้ช่วย AI | MoveCondo" />
+  <meta name="twitter:description" content="เชื่อมต่อผู้ช่วย AI กับ MoveCondo MCP แบบอ่านอย่างเดียว เพื่อค้นหาคอนโดให้เช่าและขายใกล้ BTS/MRT ในกรุงเทพฯ" />
+  <meta name="twitter:image" content="https://banditkmc23-ai.github.io/movecondo/images/og-view.jpg" />
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="../favicon.ico" sizes="32x32" />
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+  <script>(function(){try{var q=new URLSearchParams(location.search).get("lang"),l=(q==="en"||q==="th")?q:localStorage.getItem("mc-lang");if(l==="en"){var d=document.documentElement;d.lang="en";d.className+=" mc-en";}}catch(e){}})();</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "หน้าแรก", "item": "https://banditkmc23-ai.github.io/movecondo/" },
+    { "@type": "ListItem", "position": 2, "name": "MoveCondo MCP", "item": "https://banditkmc23-ai.github.io/movecondo/mcp/" }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "MoveCondo MCP — AI Assistant Connection Guide",
+  "url": "https://banditkmc23-ai.github.io/movecondo/mcp/",
+  "inLanguage": ["th", "en"],
+  "isPartOf": { "@id": "https://banditkmc23-ai.github.io/movecondo/#website" },
+  "publisher": { "@id": "https://banditkmc23-ai.github.io/movecondo/#organization" }
+}
+  </script>
+  <link rel="stylesheet" href="../assets/styles.css?v=20270102m19" />
+  <link rel="stylesheet" href="../assets/i18n.css?v=20261112i1" />
+  <style>
+    main.mcp-main { --accent:#B9532F; --accent-dark:#963F21; --ink:#1c1816; --muted:#5c534e; --line:#e8e2dc; --soft:#faf8f6; }
+    main.mcp-main a { color:var(--accent); text-decoration:none; }
+    main.mcp-main a:hover { text-decoration:underline; }
+    main.mcp-main { max-width:920px; margin:0 auto; padding:32px 20px 64px; }
+    main.mcp-main .crumbs { font-size:13px; color:var(--muted); margin-bottom:16px; }
+    main.mcp-main .crumbs a { color:var(--muted); }
+    main.mcp-main h1 { font-size:clamp(26px, 4vw, 36px); line-height:1.25; margin:0 0 10px; letter-spacing:-0.01em; }
+    main.mcp-main .lead { font-size:16px; color:var(--muted); margin:0 0 24px; max-width:68ch; }
+    main.mcp-main .card { border:1px solid var(--line); border-radius:14px; padding:20px; margin-bottom:18px; background:#fff; }
+    main.mcp-main .card.soft { background:var(--soft); }
+    main.mcp-main .card h2 { font-size:18px; margin:0 0 10px; }
+    main.mcp-main .endpoint-row { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin:10px 0 4px; }
+    main.mcp-main code, main.mcp-main pre { font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size:13.5px; }
+    main.mcp-main .endpoint { background:#fff; border:1px solid var(--line); border-radius:10px; padding:10px 14px; flex:1 1 260px; word-break:normal; overflow-wrap:anywhere; font-size:12px; color:var(--ink); }
+    main.mcp-main .btn { display:inline-flex; align-items:center; justify-content:center; gap:6px; padding:10px 16px; border-radius:10px; font-weight:600; font-size:14px; border:none; cursor:pointer; background:var(--accent); color:#fff; }
+    main.mcp-main .btn:hover { background:var(--accent-dark); text-decoration:none; }
+    main.mcp-main .btn-ghost { background:#fff; color:var(--ink); border:1px solid var(--line); }
+    main.mcp-main .btn-ghost:hover { background:var(--soft); }
+    main.mcp-main pre { background:#181513; color:#f8f5f2; padding:14px 16px; border-radius:10px; overflow-x:auto; margin:10px 0 0; line-height:1.5; }
+    main.mcp-main .tools { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:12px; margin-top:12px; }
+    main.mcp-main .tool { border:1px solid var(--line); border-radius:10px; padding:14px; background:var(--soft); }
+    main.mcp-main .tool strong { display:block; font-size:14px; color:var(--ink); margin-bottom:4px; }
+    main.mcp-main .tool p { margin:0; font-size:13.5px; color:var(--muted); }
+    main.mcp-main ul.links { margin:8px 0 0; padding-left:18px; }
+    main.mcp-main ul.links li { margin:6px 0; }
+    html.mc-en main.mcp-main .t-th, html:not(.mc-en) main.mcp-main .t-en { display:none; }
+  </style>
+</head>
+<body class="dg-page mc-gd">
+  <header class="app">
+    <div class="app-inner">
+      <a class="brand" href="../">
+        <div class="logo" aria-hidden="true">M</div>
+        <div class="brand-text"><b>MoveCondo</b><span>ย้ายคอนโด · หาคอนโดเช่าที่ใช่</span></div>
+      </a>
+      <nav class="main" aria-label="หลัก">
+        <a href="../" data-nav="home">หน้าแรก</a>
+        <a href="../#/match" data-nav="match">จับคู่ห้อง</a>
+        <a href="../#areas" data-nav="areas">สำรวจย่าน</a>
+        <a href="../partner/" data-nav="partner">Partner</a>
+      </nav>
+      <div class="header-cta">
+        <div class="lang-toggle" role="group" aria-label="ภาษา / Language" data-i18n-skip><a href="?lang=th" data-lang="th" lang="th" class="on" aria-current="true">TH</a><a href="?lang=en" data-lang="en" lang="en">EN</a></div>
+        <a class="btn btn-sm btn-line-text" href="https://line.me/R/ti/p/%40576yhgtz" target="_blank" rel="noopener noreferrer">LINE</a>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="mcp-main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../"><span class="t-th" data-i18n-skip>หน้าแรก</span><span class="t-en">Home</span></a> / <span>MoveCondo MCP</span>
+    </nav>
+    <h1>
+      <span class="t-th" data-i18n-skip>เชื่อมต่อผู้ช่วย AI กับ MoveCondo MCP</span>
+      <span class="t-en">Connect AI Assistants to MoveCondo MCP</span>
+    </h1>
+    <p class="lead">
+      <span class="t-th" data-i18n-skip>MoveCondo เปิดบริการ MCP Server แบบสาธารณะ อ่านอย่างเดียว (ไม่ต้องล็อกอิน) ให้ผู้ช่วย AI อย่าง ChatGPT, Claude หรือ Cursor ค้นหาห้องคอนโดว่างจริงใกล้ BTS/MRT ในกรุงเทพฯ ได้ทันที</span>
+      <span class="t-en">MoveCondo provides a public, read-only MCP server (no login required) so AI assistants like ChatGPT, Claude, and Cursor can search real available Bangkok condos near BTS/MRT stations.</span>
+    </p>
+
+    <section class="card soft">
+      <h2><span class="t-th" data-i18n-skip>ที่อยู่ MCP Endpoint (Streamable HTTP)</span><span class="t-en">MCP Endpoint (Streamable HTTP)</span></h2>
+      <div class="endpoint-row">
+        <code class="endpoint" id="mcpUrl">https://movecondo-mcp.vercel.app/mcp</code>
+        <button type="button" class="btn" id="copyBtn"><span class="t-th" data-i18n-skip>คัดลอกลิงก์</span><span class="t-en">Copy URL</span></button>
+      </div>
+      <p style="font-size:13.5px;color:var(--muted);margin:8px 0 0;">
+        <span class="t-th" data-i18n-skip>อ่านอย่างเดียว · ไม่ต้องใช้ API key · อัปเดตจากข้อมูลประกาศทุกคืน</span>
+        <span class="t-en">Read-only · No API key required · Refreshed nightly from live listings</span>
+      </p>
+    </section>
+
+    <section class="card">
+      <h2><span class="t-th" data-i18n-skip>ตัวอย่างการตั้งค่าใน MCP Client</span><span class="t-en">Example MCP Client Config</span></h2>
+      <p style="margin:0;font-size:14px;color:var(--muted);">
+        <span class="t-th" data-i18n-skip>วาง URL ด้านบนในช่อง Remote MCP Server (Streamable HTTP) หรือเพิ่มลงในไฟล์ config:</span>
+        <span class="t-en">Paste the URL above as a Remote MCP Server (Streamable HTTP), or add this snippet to your client config:</span>
+      </p>
+      <pre data-i18n-skip>{
+  "mcpServers": {
+    "movecondo": {
+      "url": "https://movecondo-mcp.vercel.app/mcp"
+    }
+  }
+}</pre>
+    </section>
+
+    <section class="card">
+      <h2><span class="t-th" data-i18n-skip>เครื่องมือที่รองรับ (4 Tools แบบอ่านอย่างเดียว)</span><span class="t-en">Available Read-Only Tools</span></h2>
+      <div class="tools">
+        <div class="tool">
+          <strong>search_rooms</strong>
+          <p><span class="t-th" data-i18n-skip>ค้นหาห้องว่างตามย่าน สถานี BTS/MRT โครงการ งบประมาณ จำนวนห้องนอน และวันเข้าอยู่</span><span class="t-en">Filter available rent/sale listings by area, BTS/MRT station, project, budget, bedrooms, and move-in date.</span></p>
+        </div>
+        <div class="tool">
+          <strong>get_room</strong>
+          <p><span class="t-th" data-i18n-skip>ดูรายละเอียดครบของห้องจากลิงก์หน้าห้อง</span><span class="t-en">Get full public details for one listing using its page URL.</span></p>
+        </div>
+        <div class="tool">
+          <strong>list_areas_and_projects</strong>
+          <p><span class="t-th" data-i18n-skip>ดูรายชื่อย่านและโครงการพร้อมจำนวนห้องว่างและประกาศขาย</span><span class="t-en">List covered Bangkok areas and condo projects with rent and sale counts.</span></p>
+        </div>
+        <div class="tool">
+          <strong>how_to_contact</strong>
+          <p><span class="t-th" data-i18n-skip>รับลิงก์ LINE ทางการของ MoveCondo และเงื่อนไขการเช่ามาตรฐาน</span><span class="t-en">Get the official MoveCondo LINE link and standard rental terms.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2><span class="t-th" data-i18n-skip>ไฟล์ข้อมูลสำหรับ AI ที่ไม่รองรับ MCP</span><span class="t-en">Machine-Readable Feeds (No MCP Needed)</span></h2>
+      <ul class="links">
+        <li><a href="../llms.txt">llms.txt</a> — <span class="t-th" data-i18n-skip>สรุปรายการห้องและคำแนะนำสำหรับ AI</span><span class="t-en">Concise AI overview and listing index</span></li>
+        <li><a href="../llms-full.txt">llms-full.txt</a> — <span class="t-th" data-i18n-skip>รายละเอียดห้องเช่าทั้งหมด</span><span class="t-en">Full details of every rental listing</span></li>
+        <li><a href="../api/listings.json">api/listings.json</a> — <span class="t-th" data-i18n-skip>ข้อมูลรวมห้องเช่าและขาย (JSON)</span><span class="t-en">Combined rent + sale JSON feed</span></li>
+        <li><a href="../feed.xml">feed.xml</a> — <span class="t-th" data-i18n-skip>RSS feed รายการห้องเช่า</span><span class="t-en">Rental listings RSS feed</span></li>
+      </ul>
+    </section>
+
+    <section class="card soft">
+      <h2><span class="t-th" data-i18n-skip>สอบถามหรือนัดชมห้อง</span><span class="t-en">Questions or Viewing Requests</span></h2>
+      <p style="margin:0 0 14px;font-size:14.5px;color:var(--muted);">
+        <span class="t-th" data-i18n-skip>เมื่อได้ลิงก์ห้องที่ถูกใจจากผู้ช่วย AI แล้ว ส่งลิงก์หน้าห้องมาทาง LINE ได้เลย</span>
+        <span class="t-en">Once your AI assistant finds a room you like, send the room page link to us on LINE to ask questions or book a viewing.</span>
+      </p>
+      <a class="btn" href="https://line.me/R/ti/p/%40576yhgtz" target="_blank" rel="noopener"><span class="t-th" data-i18n-skip>ทัก LINE MoveCondo</span><span class="t-en">Message MoveCondo on LINE</span></a>
+      <a class="btn btn-ghost" href="../" style="margin-left:8px;"><span class="t-th" data-i18n-skip>กลับหน้าค้นหาห้อง</span><span class="t-en">Back to listings</span></a>
+    </section>
+  </main>
+  <footer class="site">
+    <div class="site-inner">
+      <p><b>MoveCondo</b> · คอนโดให้เช่าตามแนว BTS สายสุขุมวิท · ติดต่อผ่าน <a href="https://line.me/R/ti/p/%40576yhgtz" target="_blank" rel="noopener noreferrer">LINE</a> เท่านั้น เว็บไม่แสดงข้อมูลเจ้าของห้อง</p>
+    </div>
+  </footer>
+  <script src="../assets/i18n.js?v=beeb0eec5d93" defer></script>
+  <script src="../assets/backend-config.js?v=20261225w1" defer></script><script src="../assets/stats.js?v=20261225w1" defer></script>
+  <script src="../assets/app.js?v=20270102m19" defer></script><script src="../assets/desktop-g.js?v=20270102m19" defer></script>
+  <script>
+    (function(){
+      var cp = document.getElementById('copyBtn');
+      if (cp) cp.addEventListener('click', function(){
+        var u = document.getElementById('mcpUrl').textContent.trim();
+        if (navigator.clipboard) navigator.clipboard.writeText(u);
+        var orig = cp.innerHTML;
+        cp.textContent = document.documentElement.classList.contains('mc-en') ? 'Copied!' : 'คัดลอกแล้ว!';
+        setTimeout(function(){ cp.innerHTML = orig; }, 1600);
+      });
+    })();
+  </script>
+</body>
+</html>
