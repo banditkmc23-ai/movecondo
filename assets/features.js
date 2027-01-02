@@ -182,6 +182,28 @@
       });
     }
 
+    // Keep price per square metre available on mobile, where the heading price is hidden.
+    if (price > 0 && size > 0 && document.body.classList.contains('room-page') &&
+        !document.body.classList.contains('room-rented') && document.querySelector('.room-bar') &&
+        document.querySelector('.room-intro > .room-price')) {
+      var factRows = document.querySelectorAll('#details .room-facts > div');
+      for (var fi = 0; fi < factRows.length; fi++) {
+        var fact = factRows[fi];
+        var factLabel = fact.querySelector(':scope > span');
+        var factValue = fact.querySelector(':scope > b');
+        if (factLabel && factValue && /^(ขนาด|Size)$/.test(factLabel.textContent.trim())) {
+          if (!factValue.querySelector('.mc-mobile-psm')) {
+            var mobilePsm = document.createElement('span');
+            mobilePsm.className = 'mc-mobile-psm';
+            mobilePsm.setAttribute('data-i18n-skip', '');
+            mobilePsm.textContent = ' · ฿' + fmtNum(Math.round(price / size)) + (en ? '/sq.m.' : '/ตร.ม.');
+            factValue.appendChild(mobilePsm);
+          }
+          break;
+        }
+      }
+    }
+
     // Feature 5: Quick-question & Book-a-viewing LINE oaMessage buttons
     var bookCard = document.querySelector('.book-card');
     if (bookCard && !bookCard.querySelector('.mc-qq') && projectName) {
