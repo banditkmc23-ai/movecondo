@@ -16,7 +16,7 @@ from pathlib import Path
 
 ROOT = Path("/workspace/movecondo")
 BASE = "https://banditkmc23-ai.github.io/movecondo/"
-ASSET_V = "20270102m21"
+ASSET_V = "20270102p3"
 RENTED_LABEL = {"rented": "มีผู้เช่าแล้ว", "sold": "ขายแล้ว"}
 RENTED_NOTE = {
     "rented": (
