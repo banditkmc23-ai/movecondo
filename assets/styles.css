@@ -10229,3 +10229,91 @@ html body header.app .brand .logo { font-weight: 500; }
   .mc-res-cnt { font-size: 14px; min-width: 0; }
   .mc-res-sort select { width: 128px; padding-left: 6px; padding-right: 4px; }
 }
+
+/* ---- Preview 2: keyboard search, inline filter, text category pills, terracotta brand ---- */
+html body .mc-hr-search-card .mc-hr-search-inner { padding: 12px; }
+html body #mcHomeSearchForm,
+html body #mcStickySearch #mcStickySearchForm {
+  flex: 1 1 auto; width: 100%; box-sizing: border-box;
+  align-items: center; padding: 3px; gap: 3px;
+}
+html body .mc-hr-input-wrap .mc-hr-input { flex: 1 1 0; width: 0; min-width: 0; }
+html body #view-home .mc-hr-search-card .mc-filter-trigger.mc-inline-filter,
+html body #mcStickySearch .mc-filter-trigger.mc-inline-filter,
+html body #view-home .mc-hr-search-card .mc-filter-trigger.mc-inline-filter.has-active,
+html body #mcStickySearch .mc-filter-trigger.mc-inline-filter.has-active {
+  order: 5; position: relative;
+  display: inline-flex; align-items: center; justify-content: center;
+  flex: none; width: auto; min-width: 40px; height: 38px; min-height: 38px;
+  margin: 0; padding: 0 8px; gap: 3px; box-sizing: border-box;
+  border: 0; border-left: 1px solid var(--mc-border); border-radius: 0 9px 9px 0;
+  background: transparent; color: var(--mc-charcoal); box-shadow: none;
+  font-family: inherit; font-size: 14px; font-weight: 500;
+  text-decoration: none; cursor: pointer;
+}
+html body #view-home .mc-hr-search-card .mc-inline-filter.has-active,
+html body #mcStickySearch .mc-inline-filter.has-active {
+  background: #F5E4DC; color: var(--mc-terracotta-dk);
+}
+.mc-inline-filter svg { width: 20px; height: 20px; flex: none; }
+.mc-inline-filter:focus-visible { outline: 2px solid var(--mc-terracotta); outline-offset: -2px; }
+.mc-filter-count {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 18px; height: 20px; padding: 0 4px; box-sizing: border-box;
+  border-radius: 999px; background: var(--mc-terracotta); color: #fff;
+  font-size: 14px; line-height: 1; font-weight: 500;
+}
+@media (max-width: 359px) {
+  html body .mc-hr-search-card #mcHomeSearchForm .mc-hr-mag,
+  html body #mcStickySearch #mcStickySearchForm .mc-hr-mag { width: 28px; padding: 0; }
+}
+
+body.mc-home-header header.app .header-cta .dg-saved-btn,
+body.mc-home-header header.app .header-cta > .btn-primary { display: none !important; }
+html body.mc-home-header header.app .brand .logo,
+html body.mc-home-header header.app .lang-toggle a.on {
+  background: var(--mc-terracotta) !important;
+  color: #fff !important;
+  box-shadow: none !important;
+}
+
+html body #view-home .type-cats {
+  display: flex; flex-wrap: nowrap; align-items: center;
+  gap: 8px; width: 100%; max-width: 100%; box-sizing: border-box;
+  overflow-x: auto; overflow-y: hidden; -webkit-overflow-scrolling: touch;
+  scrollbar-width: none; padding: 2px 2px 4px 0; margin: 4px 0 10px;
+  text-align: left;
+}
+html body #view-home .type-cats::-webkit-scrollbar { display: none; }
+html body #view-home .type-cats .type-cat,
+html body #view-home .type-cats .type-cat.on {
+  display: inline-flex; flex: 0 0 auto; flex-direction: row;
+  align-items: center; justify-content: center; gap: 0;
+  box-sizing: border-box; min-width: 0; height: 38px; min-height: 38px;
+  padding: 0 14px; border: 1px solid var(--mc-border); border-radius: 999px;
+  background: #fff; color: var(--mc-charcoal);
+  font-size: 14px; font-weight: 400; line-height: 1.25;
+  white-space: nowrap; text-decoration: none; box-shadow: none;
+}
+html body #view-home .type-cats .type-cat .type-cat-icon { display: none; }
+html body #view-home .type-cats .type-cat .type-cat-label,
+html.mc-en body #view-home .type-cats .type-cat .type-cat-label {
+  font-size: 14px; line-height: 1.25; font-weight: inherit; color: inherit;
+  white-space: nowrap; overflow: visible;
+}
+html body #view-home .type-cats .type-cat.on,
+html body #view-home .type-cats .type-cat.on:hover {
+  background: var(--mc-terracotta); border-color: var(--mc-terracotta);
+  color: #fff; font-weight: 500;
+}
+html body #view-home .type-cats .type-cat:focus-visible {
+  outline: 2px solid var(--mc-terracotta); outline-offset: -3px;
+}
+@media (hover: hover) {
+  html body #view-home .type-cats .type-cat:not(.on):hover {
+    border-color: #CFC5B9; background: #fff; color: var(--mc-charcoal);
+  }
+}
+@media (max-width: 1023px) {
+  html body #view-home #dg-feed + .hero .hero-copy { padding-left: 14px; padding-right: 14px; }
+}

@@ -150,7 +150,10 @@
       nav.insertBefore(aGuides, partner || null);
     }
     var cta = document.querySelector('header.app .header-cta');
-    if (cta && !cta.querySelector('.dg-saved-btn')) {
+    if (cta && document.getElementById('view-home')) {
+      document.body.classList.add('mc-home-header');
+      cta.querySelectorAll('.dg-saved-btn').forEach(function(el){ el.remove(); });
+    } else if (cta && !cta.querySelector('.dg-saved-btn')) {
       var link = document.createElement('a');
       link.className = 'dg-saved-btn' + (location.pathname.indexOf('/saved/') >= 0 ? ' on' : '');
       link.href = BASE + 'saved/';
@@ -2681,12 +2684,28 @@
     }
 
     /* ---- 5. Sync Filter Buttons, Inputs, Pills, and Render Homepage Listings ---- */
+    function inlineFilterContent(cnt){
+      return SVG.sliders + (cnt ? '<span class="mc-filter-count" aria-hidden="true">' + cnt + '</span>' : '');
+    }
+    function inlineFilterHTML(){
+      return '<button type="button" class="mc-filter-trigger mc-inline-filter" data-mc-open-filter aria-haspopup="dialog" aria-controls="mcFilterSheet" aria-label="' +
+        L('ตัวกรอง', 'Filters') + '" title="' + L('ตัวกรอง', 'Filters') + '">' + inlineFilterContent(0) + '</button>';
+    }
+
     function syncSearchUI(){
       var cnt = activeFilterCount();
       document.querySelectorAll('.mc-filter-trigger').forEach(function(b){
         b.classList.toggle('has-active', cnt > 0);
-        if (b.classList.contains('mc-more-filters')) {
-          b.innerHTML = '<span><span class="t-th">ตัวกรองเพิ่มเติม' + (cnt ? ' (' + cnt + ')' : '') + '</span><span class="t-en">More filters' + (cnt ? ' (' + cnt + ')' : '') + '</span></span>';
+        if (b.classList.contains('mc-inline-filter')) {
+          var label = L('ตัวกรอง', 'Filters') + (cnt ? L(' (ใช้งานอยู่ ' + cnt + ' รายการ)', ' (' + cnt + ' active)') : '');
+          b.setAttribute('aria-label', label);
+          b.setAttribute('title', label);
+          var content = inlineFilterContent(cnt);
+          if (b.getAttribute('data-filter-count') !== String(cnt)) {
+            b.innerHTML = content;
+            b.setAttribute('data-filter-count', String(cnt));
+            requestAnimationFrame(function(){ window.dispatchEvent(new Event('mc-filter-layout')); });
+          }
           return;
         }
         b.innerHTML = SVG.sliders +
@@ -2866,12 +2885,9 @@
               '<button type="submit" class="mc-hr-mag" aria-label="' + L('ค้นหา', 'Search') + '">' + SVG.search + '</button>' +
               '<input type="search" id="mcHomeSearchInput" class="mc-hr-input" autocomplete="off" enterkeyhint="search" placeholder="' + L('ชื่อโครงการ ทำเล หรือ BTS / MRT', 'Project, area or BTS / MRT') + '" aria-label="' + L('ค้นหาชื่อคอนโด ทำเล หรือสถานี BTS', 'Search condo, area, or BTS station') + '">' +
               '<button type="button" class="mc-hr-clear" aria-label="' + L('ล้างคำค้นหา', 'Clear search') + '" hidden>×</button>' +
+              inlineFilterHTML() +
               '<div class="mc-ac-box" id="mcHomeSuggest" hidden role="listbox"></div>' +
             '</form>' +
-            '<button type="submit" form="mcHomeSearchForm" class="mc-hr-submit"><span class="t-th">ค้นหาคอนโด</span><span class="t-en">Search</span></button>' +
-            '<button type="button" class="mc-filter-trigger mc-more-filters" data-mc-open-filter aria-haspopup="dialog" aria-controls="mcFilterSheet">' +
-              '<span><span class="t-th">ตัวกรองเพิ่มเติม</span><span class="t-en">More filters</span></span>' +
-            '</button>' +
           '</div>' +
         '</div>';
       hero.insertAdjacentElement('afterend', searchCard);
@@ -2933,13 +2949,11 @@
         sticky.innerHTML =
           '<form class="mc-hr-input-wrap" id="mcStickySearchForm" role="search">' +
             '<button type="submit" class="mc-hr-mag" aria-label="' + L('ค้นหา', 'Search') + '">' + SVG.search + '</button>' +
-            '<input type="search" id="mcStickySearchInput" class="mc-hr-input" autocomplete="off" enterkeyhint="search" placeholder="' + L('คอนโด ทำเล หรือ BTS', 'Condo, area or BTS') + '">' +
+            '<input type="search" id="mcStickySearchInput" class="mc-hr-input" autocomplete="off" enterkeyhint="search" placeholder="' + L('คอนโด ทำเล หรือ BTS', 'Condo, area or BTS') + '" aria-label="' + L('ค้นหาชื่อคอนโด ทำเล หรือสถานี BTS', 'Search condo, area, or BTS station') + '">' +
             '<button type="button" class="mc-hr-clear" aria-label="' + L('ล้างคำค้นหา', 'Clear search') + '" hidden>×</button>' +
+            inlineFilterHTML() +
             '<div class="mc-ac-box" id="mcStickySuggest" hidden role="listbox"></div>' +
-          '</form>' +
-          '<button type="button" class="mc-filter-trigger" data-mc-open-filter aria-haspopup="dialog" aria-controls="mcFilterSheet">' +
-            SVG.sliders + '<span><span class="t-th">ตัวกรอง</span><span class="t-en">Filters</span></span>' +
-          '</button>';
+          '</form>';
         document.body.appendChild(sticky);
       }
 
@@ -2970,12 +2984,24 @@
           clearTimeout(hrSuggestTimer);
           hrSuggestTimer = setTimeout(function(){ renderSuggest(sug, inp.value); }, 60);
         });
-        fm.addEventListener('submit', function(e){
-          e.preventDefault();
+        function submitSearch(){
+          clearTimeout(hrSuggestTimer);
           hrState.q = (inp.value || '').trim();
           hrState.shown = HR_PAGE_SIZE;
           hideAllSuggest();
           applyHomeFilters(true, true);
+        }
+        inp.setAttribute('enterkeyhint', 'search');
+        inp.addEventListener('keydown', function(e){
+          if (e.key !== 'Enter') return;
+          if (e.isComposing || e.keyCode === 229) return;
+          e.preventDefault();
+          submitSearch();
+          inp.blur();
+        });
+        fm.addEventListener('submit', function(e){
+          e.preventDefault();
+          submitSearch();
         });
         var clr = fm.querySelector('.mc-hr-clear');
         if (clr) {
@@ -3004,10 +3030,14 @@
         if (!ctx) return;
         ctx.font = cs.fontSize + ' ' + cs.fontFamily;
         var available = mainInput.clientWidth - (parseFloat(cs.paddingLeft) || 0) - (parseFloat(cs.paddingRight) || 0);
-        if (available > 0 && ctx.measureText(full).width > available) mainInput.setAttribute('placeholder', short);
+        if (available > 0 && ctx.measureText(full).width > available) {
+          mainInput.setAttribute('placeholder', short);
+          if (ctx.measureText(short).width > available) mainInput.setAttribute('placeholder', L('ค้นหาคอนโด', 'Search condos'));
+        }
       }
       updateSearchPlaceholder();
       window.addEventListener('resize', updateSearchPlaceholder);
+      window.addEventListener('mc-filter-layout', updateSearchPlaceholder);
       if (document.fonts && document.fonts.ready) document.fonts.ready.then(updateSearchPlaceholder);
 
       // Scroll listener for Sticky Search + Back-to-Top

@@ -1296,7 +1296,7 @@ function typeCatsHTML(){
   return `<nav class="type-cats" aria-label="ประเภทอสังหาริมทรัพย์">` +
     TYPE_CATS.map(c => {
       const on = intent === "rent" && c.id === "condo" ? " on" : "";
-      return `<a class="type-cat${on}" href="${typeCatHref(c.id, intent)}" data-type="${c.id}"><span class="type-cat-icon">${TYPE_ICONS[c.id]}</span><span class="type-cat-label">${c.th}</span></a>`;
+      return `<a class="type-cat${on}" href="${typeCatHref(c.id, intent)}" data-type="${c.id}"><span class="type-cat-label">${c.th}</span></a>`;
     }).join("") +
   `</nav>`;
 }
@@ -3554,7 +3554,7 @@ document.addEventListener("keydown", (e)=>{
 (function(){
   if (document.querySelector('script[src*="desktop-g.js"]')) return;
   var s = document.createElement("script");
-  s.src = (typeof SITE_BASE !== "undefined" ? SITE_BASE : "/") + "assets/desktop-g.js?v=20270103r1";
+  s.src = (typeof SITE_BASE !== "undefined" ? SITE_BASE : "/") + "assets/desktop-g.js?v=20270103h7";
   s.defer = true;
   s.onerror = function(){ if (window.__mcDgShow) window.__mcDgShow(); };
   document.head.appendChild(s);
