@@ -20,9 +20,9 @@ BASE = "https://banditkmc23-ai.github.io/movecondo/"
 import urllib.parse
 LINE_URL = "https://line.me/R/ti/p/%40576yhgtz"
 LINE_OA_MSG = "https://line.me/R/oaMessage/%40576yhgtz/?"
-ASSET_V = "20270103h10"
+ASSET_V = "20270103r2"
 I18N_CSS_V = "20261112i1"
-CAROUSEL_V = "20270103h10"
+CAROUSEL_V = "20270103r2"
 ADS_V = "20261118r4"
 STATS_V = "20261130s1"
 PROPERTY_TYPES = ("condo", "house", "land", "office", "warehouse", "other")

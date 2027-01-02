@@ -140,30 +140,33 @@ def patch(content, x, sale=False, en=False):
 
 def apply_thai():
     changed = 0
-    p = ROOT / "index.html"
-    if p.exists():
-        old = p.read_text(encoding="utf-8")
-        generated = json.loads((ROOT / "data/listings.json").read_text(encoding="utf-8")).get("generated", "")
-        new = re.sub(r'(<meta name="mc-listings-updated" content=")[^"]*(")', lambda m: m.group(1) + html.escape(generated, quote=True) + m.group(2), old)
-        if new != old:
-            p.write_text(new, encoding="utf-8")
-    p = ROOT / "index.html"
-    if p.exists():
-        old = p.read_text(encoding="utf-8")
-        generated = json.loads((ROOT / "data/listings.json").read_text(encoding="utf-8")).get("generated", "")
-        new = re.sub(r'(<meta name="mc-listings-updated" content=")[^"]*(")', lambda m: m.group(1) + html.escape(generated, quote=True) + m.group(2), old)
-        if new != old:
-            p.write_text(new, encoding="utf-8")
+    generated = json.loads((ROOT / "data/listings.json").read_text(encoding="utf-8")).get("generated", "")
+    for rel in ("index.html", "en/index.html"):
+        p = ROOT / rel
+        if p.exists():
+            old = p.read_text(encoding="utf-8")
+            new = re.sub(r'(<meta name="mc-listings-updated" content=")[^"]*(")', lambda m: m.group(1) + html.escape(generated, quote=True) + m.group(2), old)
+            if new != old:
+                p.write_text(new, encoding="utf-8")
     for rel, (x, sale) in load().items():
         p = ROOT / rel
-        if not p.exists():
-            continue
-        old = p.read_text(encoding="utf-8")
-        new = patch(old, x, sale, False)
-        if new != old:
-            p.write_text(new, encoding="utf-8")
-            changed += 1
+        if p.exists():
+            old = p.read_text(encoding="utf-8")
+            new = patch(old, x, sale, False)
+            if new != old:
+                p.write_text(new, encoding="utf-8")
+                changed += 1
+        # Keep existing English inquiries current even when only the nightly station hook runs.
+        p = ROOT / "en" / rel
+        if p.exists():
+            old = p.read_text(encoding="utf-8")
+            if "data-mc-room-line" in old:
+                new = patch(old, x, sale, True)
+                if new != old:
+                    p.write_text(new, encoding="utf-8")
+                    changed += 1
     return changed
+
 
 if __name__ == "__main__":
     print("room LINE pages changed:", apply_thai())
