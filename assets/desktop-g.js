@@ -2802,19 +2802,16 @@
         '</div>';
       hero.insertAdjacentElement('afterend', searchCard);
 
-      // 6c. Upgraded Location Pills with count label, right-edge fade & "ดูทั้งหมด"
+      // 6c. Upgraded Location Pills with right-edge fade & "ดูทั้งหมด"
       var oldBar = feed.querySelector('#dgStationBar');
       if (oldBar) oldBar.remove();
-      var counts = stationCounts();
       var pin = '<svg class="dg-stpin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>';
       var pillsHtml = STATION_ORDER.map(function(st){
-        var n = counts[st.key] || 0;
         var labelTh = (st.slug === 'mrt-phra-ram-9' ? 'MRT ' : '') + st.th;
         var labelEn = (st.slug === 'mrt-phra-ram-9' ? 'MRT ' : '') + st.en;
         return '<button type="button" class="mc-st-pill" data-hr-station="' + escH(st.key) + '" aria-pressed="false">' +
           pin +
           '<span class="mc-st-name"><span class="t-th">' + escH(labelTh) + '</span><span class="t-en">' + escH(labelEn) + '</span></span>' +
-          '<span class="mc-st-cnt"><span class="t-th">· ' + n + ' ห้อง</span><span class="t-en">· ' + n + ' units</span></span>' +
         '</button>';
       }).join('') +
       '<a class="mc-st-pill mc-st-all" href="#areas"><span class="t-th">ดูทั้งหมด →</span><span class="t-en">View all →</span></a>';

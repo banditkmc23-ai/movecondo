@@ -9909,3 +9909,10 @@ footer.site {
   }
   html body #view-home #dg-feed > .dghs.dghs-home .mc-hero-trust { flex: 0 0 auto; white-space: nowrap; }
 }
+
+/* Mobile: consistent spacing between location pills and category shortcuts */
+@media (max-width: 1023px) {
+  #view-home #dg-feed > .mc-stline-wrap { margin-bottom: 0; }
+  #view-home #dg-feed.dg-feed { padding-bottom: 0; }
+  #view-home #dg-feed + .hero { padding-top: 2px; }
+}
