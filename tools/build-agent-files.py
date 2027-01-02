@@ -51,6 +51,8 @@ def shuttle_from_override(room_id, project, inferred):
         return bool(proj["shuttle"])
     return inferred
 
+from transit_overrides import apply_transit_overrides
+apply_transit_overrides()
 listings = {r["id"]: r for r in json.load(open("data/listings.json", encoding="utf-8"))["rooms"]}
 # condo project pages (condo/<slug>/) + data/projects.json are rebuilt first so everything stays in sync
 subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), "build-project-pages.py")], check=True)

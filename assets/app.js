@@ -2248,8 +2248,8 @@ function homeView(){
     </div>
     <div class="hero-visual">
       <img
-        src="images/hero-skyline-sm.webp"
-        srcset="images/hero-skyline-sm.webp 700w, images/hero-skyline.webp 1200w"
+        src="${(/\/en(?:\/|$)/.test(location.pathname) ? SITE_BASE : '')}images/hero-skyline-sm.webp"
+        srcset="${(/\/en(?:\/|$)/.test(location.pathname) ? SITE_BASE : '')}images/hero-skyline-sm.webp 700w, ${(/\/en(?:\/|$)/.test(location.pathname) ? SITE_BASE : '')}images/hero-skyline.webp 1200w"
         sizes="(min-width: 1024px) 50vw, 100vw"
         width="1200"
         height="900"

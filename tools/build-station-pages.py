@@ -731,6 +731,8 @@ def patch_all_pages(listings, by_name, hubs):
                 write(p, stamp_assets(n))
 
 def main():
+    from transit_overrides import apply_transit_overrides
+    apply_transit_overrides()
     by_name, by_id = load_catalog()
     listings = load_listings()
     unknown = sorted({

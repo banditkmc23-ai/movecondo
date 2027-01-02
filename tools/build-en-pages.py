@@ -301,6 +301,21 @@ def convert_to_en(rel, tr, en_set):
     s = re.sub(r'\b(href|src)=(")([^"]*)"', attr_sub, s)
     s = re.sub(r"\b(href|src)=(')([^']*)'", attr_sub, s)
 
+    def srcset_sub(m):
+        attr, val = m.group(1), m.group(2)
+        if val.strip().startswith("data:"):
+            return m.group(0)
+        parts = []
+        for item in val.split(","):
+            bits = item.strip().split(None, 1)
+            if not bits:
+                continue
+            url = rewrite_rel_url(bits[0], th_url, en_rel_dir, en_set)
+            parts.append(url + (" " + bits[1] if len(bits) > 1 else ""))
+        return attr + '="' + ", ".join(parts) + '"'
+
+    s = re.sub(r'\b(srcset|imagesrcset)="([^"]*)"', srcset_sub, s)
+
     # 5. Pre-translate key visible text elements (room-kicker, detail-summary, crumbs, h1) if they have data-en or match i18n.js
     def tr_tag(m):
         open_t, inner, close_t = m.group(1), m.group(2), m.group(3)
