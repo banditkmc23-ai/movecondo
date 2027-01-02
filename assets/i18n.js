@@ -708,7 +708,7 @@
           var au = new URL(altEn.getAttribute("href"));
           var p = au.pathname;
           if (!/\/movecondo(\/|$)/.test(location.pathname) && p.indexOf("/movecondo/") === 0) p = p.slice("/movecondo".length);
-          return p + u.hash;
+          return p + (u.searchParams.toString() ? '?' + u.searchParams.toString() : '') + u.hash;
         } catch (e) {}
       }
       u.searchParams.set("lang", "en");

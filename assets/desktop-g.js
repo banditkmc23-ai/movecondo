@@ -216,7 +216,7 @@
     return '<article class="dg-slide' + (isDesktop ? ' dg-photo-card' : '') + '" data-dg-id="' + l.id + '" data-dg-idx="' + idx + '">' +
       '<a class="dg-ph" href="' + rHref(l.id) + '">' +
         '<img ' + imgAttr + ' alt="' + l.project + '" loading="' + (idx < eagerCut ? 'eager' : 'lazy') + '" decoding="async">' +
-        '<span class="dg-dots">' + (idx + 1) + ' / ' + total + '</span>' +
+        '<span class="dg-dots">1 / ' + ((typeof PHOTOS !== 'undefined' && PHOTOS[l.id]) ? PHOTOS[l.id].length : 1) + '</span>' +
       '</a>' +
       photoActions +
       '<div class="dg-meta">' +
@@ -224,6 +224,7 @@
         '<h2><a href="' + rHref(l.id) + '">' + l.project + '</a></h2>' +
         '<div class="dg-price">' + fmtPrice(l.price) + ' <small><span class="t-th">บาท/เดือน</span><span class="t-en">THB/month</span></small></div>' +
         '<div class="dg-sub">' + subHTML(l) + '</div>' +
+        (isDesktop ? '<div><a class="dg-details" href="' + rHref(l.id) + '"><span class="t-th">ดูรายละเอียด</span><span class="t-en">View details</span></a></div>' : '') +
         (isDesktop ? '' :
           '<div class="dg-acts">' +
             (isDesktop ? '' :
@@ -2015,6 +2016,15 @@
    * ========================================================================= */
   (function(){
     var HR_PAGE_SIZE = 12;
+    var HR_SORTS = [
+      ['verified', 'แนะนำ', 'Recommended'],
+      ['latest', 'อัปเดตล่าสุด', 'Latest updates'],
+      ['price_asc', 'ราคาต่ำไปสูง', 'Price: low to high'],
+      ['price_desc', 'ราคาสูงไปต่ำ', 'Price: high to low'],
+      ['size_desc', 'พื้นที่มากไปน้อย', 'Largest area first'],
+      ['walk', 'ใกล้ BTS/MRT ที่สุด', 'Closest to BTS/MRT']
+    ];
+    function validSort(v){ return HR_SORTS.some(function(o){ return o[0] === v; }); }
     var hrState = {
       q: '',
       station: '',
@@ -2148,13 +2158,14 @@
         if (qs.get('walk5') === '1') hrState.walk5 = true;
         if (qs.get('furn') === '1') hrState.furn = true;
         if (qs.get('ready') === '1') hrState.ready = true;
+        if (validSort(qs.get('sort'))) hrState.sort = qs.get('sort');
       } catch(e){}
     }
 
     function syncUrlState(){
       try {
         var p = new URLSearchParams(location.search);
-        ['q','st','area','pmin','pmax','beds','smin','smax','walk5','furn','ready'].forEach(function(k){ p.delete(k); });
+        ['q','st','area','pmin','pmax','beds','smin','smax','walk5','furn','ready','sort'].forEach(function(k){ p.delete(k); });
         if (hrState.q) p.set('q', hrState.q);
         if (hrState.station) p.set('st', hrState.station);
         if (hrState.area) p.set('area', hrState.area);
@@ -2166,6 +2177,7 @@
         if (hrState.walk5) p.set('walk5', '1');
         if (hrState.furn) p.set('furn', '1');
         if (hrState.ready) p.set('ready', '1');
+        if (hrState.sort && hrState.sort !== 'verified') p.set('sort', hrState.sort);
         var s = p.toString();
         var next = location.pathname + (s ? '?' + s : '') + (location.hash || '');
         if (next !== location.pathname + location.search + (location.hash || '')) {
@@ -2203,6 +2215,17 @@
         if (st.sort === 'price_asc') return (a.price || 0) - (b.price || 0);
         if (st.sort === 'price_desc') return (b.price || 0) - (a.price || 0);
         if (st.sort === 'size_desc') return (b.size || 0) - (a.size || 0);
+        if (st.sort === 'latest') {
+          var dateA = String(a.posted || ''), dateB = String(b.posted || '');
+          if (a.lastVerified && String(a.lastVerified) > dateA) dateA = String(a.lastVerified);
+          if (b.lastVerified && String(b.lastVerified) > dateB) dateB = String(b.lastVerified);
+          return dateB.localeCompare(dateA);
+        }
+        if (st.sort === 'walk') {
+          var walkA = typeof a.walk === 'number' && isFinite(a.walk) && a.walk > 0 ? a.walk : Infinity;
+          var walkB = typeof b.walk === 'number' && isFinite(b.walk) && b.walk > 0 ? b.walk : Infinity;
+          return walkA === walkB ? 0 : (walkA < walkB ? -1 : 1);
+        }
         var avA = (a.status === 'AVAILABLE' && !(typeof soonFrom === 'function' && soonFrom(a))) ? 1 : 0;
         var avB = (b.status === 'AVAILABLE' && !(typeof soonFrom === 'function' && soonFrom(b))) ? 1 : 0;
         if (avA !== avB) return avB - avA;
@@ -2274,8 +2297,11 @@
       var locTh = areaTh;
       var locEn = areaEn;
       if (stTh) {
-        locTh += (locTh ? ' · ' : '') + (walk ? ('เดิน ' + walk + ' นาทีถึง ' + stTh) : ('ใกล้ ' + stTh));
-        locEn += (locEn ? ' · ' : '') + (walk ? (walk + ' min walk to ' + stEn) : ('Near ' + stEn));
+        locTh += (locTh ? ' · ' : '') + (walk ? ('เดิน ' + walk + ' นาทีถึง ' + stTh) : ('ใกล้ ' + stTh + ' (ไม่ระบุเวลาเดิน)'));
+        locEn += (locEn ? ' · ' : '') + (walk ? (walk + ' min walk to ' + stEn) : ('Near ' + stEn + ' (walking time not specified)'));
+      } else {
+        locTh += (locTh ? ' · ' : '') + 'ไม่ระบุสถานีและเวลาเดิน';
+        locEn += (locEn ? ' · ' : '') + 'Station and walking time not specified';
       }
       return '<span class="t-th">' + escH(locTh) + '</span><span class="t-en">' + escH(locEn) + '</span>';
     }
@@ -2284,43 +2310,57 @@
       var bedTh = l.type || l.beds || '';
       var bedEn = bedTh.replace('ห้องนอน', 'BR').replace('สตูดิโอ', 'Studio');
       var sizeTh = l.sizeLabel || (l.size ? l.size + ' ตร.ม.' : '');
-      var sizeEn = l.size ? l.size + ' sq.m.' : '';
+      var sizeEn = l.size ? l.size + ' sq.m.' : (l.sizeLabel ? String(l.sizeLabel).replace('ตร.ม.', 'sq.m.') : '');
       var fl = l.floorRange || l.floor || '';
       var flTh = fl ? ('ชั้น ' + String(fl).replace(/^ชั้น\s*/, '')) : '';
       var flEn = fl ? ('Fl. ' + String(fl).replace(/^ชั้น\s*/, '')) : '';
-      var partsTh = [bedTh, sizeTh, flTh].filter(Boolean).join(' · ');
-      var partsEn = [bedEn, sizeEn, flEn].filter(Boolean).join(' · ');
+      bedEn = bedEn.replace(/ดูเพล็กซ์/g, 'Duplex');
+      var partsTh = [bedTh || 'ไม่ระบุห้องนอน', sizeTh || 'ไม่ระบุขนาด', flTh].filter(Boolean).join(' · ');
+      var partsEn = [bedEn || 'Bedrooms not specified', sizeEn || 'Size not specified', flEn].filter(Boolean).join(' · ');
       return '<span class="t-th">' + escH(partsTh) + '</span><span class="t-en">' + escH(partsEn) + '</span>';
     }
 
     function cardHTML(l, idx, eager){
       var imgUrl = rImg(l.id);
       var href = rHref(l.id);
-      var newTag = isNewRoom(l) ? '<span class="mc-tag-new"><span class="t-th">ห้องใหม่</span><span class="t-en">New</span></span>' : '';
-      var verLine = l.lastVerified ? (
-        '<div class="mc-card-ver"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>' +
-        '<span class="t-th">ยืนยันว่าว่าง ' + escH((typeof thDateShort === 'function') ? thDateShort(l.lastVerified) : l.lastVerified) + '</span>' +
-        '<span class="t-en">Verified ' + escH(l.lastVerified) + '</span></div>'
-      ) : '';
+      var soon = typeof soonFrom === 'function' ? soonFrom(l) : null;
+      var avTh, avEn;
+      if (l.status === 'RESERVED') {
+        avTh = 'ห้องนี้จองแล้ว'; avEn = 'This room is reserved';
+      } else if (soon) {
+        avTh = 'เข้าอยู่ได้ ' + ((typeof thDateShort === 'function') ? thDateShort(soon) : soon);
+        avEn = 'Available from ' + soon;
+      } else if (l.status === 'AVAILABLE') {
+        avTh = l.lastVerified ? ('พร้อมเข้าอยู่ · ยืนยัน ' + ((typeof thDateShort === 'function') ? thDateShort(l.lastVerified) : l.lastVerified)) : 'พร้อมเข้าอยู่';
+        avEn = l.lastVerified ? ('Ready to move in · Verified ' + l.lastVerified) : 'Ready to move in';
+      } else {
+        avTh = l.statusLabel || 'สอบถามวันเข้าอยู่'; avEn = 'Ask about availability';
+      }
+      var verLine = '<div class="mc-card-ver' + (l.status === 'AVAILABLE' ? '' : ' pending') + '">' +
+        '<span><span class="t-th">' + escH(avTh) + '</span><span class="t-en">' + escH(avEn) + '</span></span></div>';
+      var photoCount = (typeof PHOTOS !== 'undefined' && PHOTOS[l.id]) ? PHOTOS[l.id].length : 0;
+      var photoHTML = photoCount ? '<span class="mc-card-photos" aria-label="' + L('รูปที่ 1 จาก ' + photoCount + ' รูป', 'Photo 1 of ' + photoCount) + '">1 / ' + photoCount + '</span>' : '';
       return '<article class="mc-card" data-mc-id="' + escH(l.id) + '">' +
         '<div class="mc-card-media">' +
           '<a class="mc-card-img-link" href="' + href + '" aria-label="' + escH(l.project) + '">' +
             '<img src="' + imgUrl + '" alt="' + escH(l.project + ' ' + (l.area || '')) + '" width="800" height="600" loading="' + (eager ? 'eager' : 'lazy') + '" decoding="async">' +
           '</a>' +
-          '<div class="mc-card-badges">' + badgeHTML(l) + newTag + '</div>' +
+          '<div class="mc-card-badges">' + badgeHTML(l) + '</div>' +
+          photoHTML +
           '<div class="mc-card-acts">' +
             '<button type="button" class="mc-icon-btn like" data-dg-save="' + escH(l.id) + '" aria-pressed="false" aria-label="' + L('บันทึกห้องนี้', 'Save room') + '">' + SVG.heart + '</button>' +
             '<button type="button" class="mc-icon-btn share" data-mc-share="' + escH(l.id) + '" aria-label="' + L('แชร์ห้องนี้', 'Share room') + '">' + SVG.share + '</button>' +
           '</div>' +
         '</div>' +
         '<a class="mc-card-body" href="' + href + '">' +
-          '<h3 class="mc-card-title">' + escH(l.project) + '</h3>' +
           '<div class="mc-card-loc">' + roomMetaLocation(l) + '</div>' +
+          '<h3 class="mc-card-title">' + escH(l.project) + '</h3>' +
           '<div class="mc-card-price">' + fmtPrice(l.price) + ' <small><span class="t-th">บาท/เดือน</span><span class="t-en">THB/mo</span></small></div>' +
           '<div class="mc-card-specs">' + roomSpecsHTML(l) + '</div>' +
           verLine +
         '</a>' +
         '<div class="mc-card-foot">' +
+          '<a class="mc-card-details" href="' + href + '" aria-label="' + escH(L('ดูรายละเอียด ', 'View details: ') + l.project) + '"><span class="t-th">ดูรายละเอียด</span><span class="t-en">View details</span></a>' +
           '<a class="mc-card-line" href="' + roomLineHref(l) + '" target="_blank" rel="noopener noreferrer">' + SVG.line + '<span><span class="t-th">ทักไลน์สอบถามห้องนี้</span><span class="t-en">Ask about this room on LINE</span></span></a>' +
         '</div>' +
       '</article>';
@@ -2645,6 +2685,10 @@
       var cnt = activeFilterCount();
       document.querySelectorAll('.mc-filter-trigger').forEach(function(b){
         b.classList.toggle('has-active', cnt > 0);
+        if (b.classList.contains('mc-more-filters')) {
+          b.innerHTML = '<span><span class="t-th">ตัวกรองเพิ่มเติม' + (cnt ? ' (' + cnt + ')' : '') + '</span><span class="t-en">More filters' + (cnt ? ' (' + cnt + ')' : '') + '</span></span>';
+          return;
+        }
         b.innerHTML = SVG.sliders +
           '<span><span class="t-th">ตัวกรอง' + (cnt ? ' (' + cnt + ')' : '') + '</span><span class="t-en">Filters' + (cnt ? ' (' + cnt + ')' : '') + '</span></span>';
       });
@@ -2683,17 +2727,15 @@
       bar.innerHTML =
         '<div class="mc-res-cnt"><b>' + matches.length + '</b> <span class="t-th">ห้องว่างที่ตรงเงื่อนไข</span><span class="t-en">available rooms</span></div>' +
         '<div class="mc-res-sort"><label class="sr-only" for="mcHomeSort">Sort</label><select id="mcHomeSort" aria-label="' + L('เรียงลำดับ', 'Sort by') + '">' +
-          '<option value="verified"' + (hrState.sort === 'verified' ? ' selected' : '') + '>' + L('แนะนำ · อัปเดตล่าสุด', 'Recommended') + '</option>' +
-          '<option value="price_asc"' + (hrState.sort === 'price_asc' ? ' selected' : '') + '>' + L('ราคา: ต่ำ → สูง', 'Price: Low → High') + '</option>' +
-          '<option value="price_desc"' + (hrState.sort === 'price_desc' ? ' selected' : '') + '>' + L('ราคา: สูง → ต่ำ', 'Price: High → Low') + '</option>' +
-          '<option value="size_desc"' + (hrState.sort === 'size_desc' ? ' selected' : '') + '>' + L('ขนาดใหญ่สุด', 'Largest first') + '</option>' +
+          HR_SORTS.map(function(o){ return '<option value="' + o[0] + '"' + (hrState.sort === o[0] ? ' selected' : '') + '>' + L(o[1], o[2]) + '</option>'; }).join('') +
         '</select></div>';
 
       var sortEl = document.getElementById('mcHomeSort');
       if (sortEl) {
         sortEl.addEventListener('change', function(){
-          hrState.sort = this.value;
+          hrState.sort = validSort(this.value) ? this.value : 'verified';
           hrState.shown = HR_PAGE_SIZE;
+          syncUrlState();
           renderHomeListings(false);
         });
       }
@@ -2795,28 +2837,17 @@
         if (h2) {
           h2.innerHTML =
             '<span class="mc-hero-h"><span class="t-th"><span class="mc-hero-line">ค้นหาคอนโดที่ใช่</span><br class="mc-hero-br"> <span class="mc-hero-line">ในแบบที่คุณต้องการ</span></span><span class="t-en">Find the right condo,<br class="mc-hero-br"> your way</span></span>' +
-            '<span class="mc-hero-sub">' +
-              '<span class="mc-hero-line-ic" aria-hidden="true">' + SVG.line + '</span>' +
-              '<span><span class="mc-sub-desktop"><span class="t-th">ห้องว่างพร้อมเข้าอยู่ อ่อนนุช–อโศก และพระราม 9 · ทักไลน์ได้ทันที</span><span class="t-en">Ready-to-move condos · On Nut–Asoke &amp; Rama 9 · Chat on LINE</span></span><span class="mc-sub-mobile"><span class="t-th">อ่อนนุช–อโศก และพระราม 9 · ทักไลน์</span><span class="t-en">Rent or buy · On Nut–Asoke &amp; Rama 9</span></span></span>' +
-            '</span>';
+            '<span class="mc-hero-sub"><span><span class="t-th">รวมคอนโดทำเล อ่อนนุช · พระโขนง · อโศก · พระราม 9</span><span class="t-en">Condos in On Nut · Phra Khanong · Asoke · Rama 9</span></span></span>';
         }
         if (!content.querySelector('.mc-hero-cta-row')) {
           var ctaRow = document.createElement('div');
           ctaRow.className = 'mc-hero-cta-row';
+          var saleCount = (typeof SALE_LISTINGS !== 'undefined' && Array.isArray(SALE_LISTINGS)) ? SALE_LISTINGS.length : 0;
           ctaRow.innerHTML =
-            '<button type="button" class="mc-hero-cta" id="mcHeroCta"><span class="t-th">ค้นหาคอนโดเลย</span><span class="t-en">Search Condos</span></button>' +
             '<div class="mc-hero-trust">' +
-              '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>' +
-              '<span><span class="t-th">ยืนยันว่าง ' + avail.length + ' ห้อง · ' + projCount + ' โครงการ</span><span class="t-en">' + avail.length + ' verified rooms · ' + projCount + ' projects</span></span>' +
+              '<span><span class="t-th">เช่า: ยืนยันว่าง ' + avail.length + ' ห้อง · ขาย ' + saleCount + ' รายการ</span><span class="t-en">' + avail.length + ' verified rentals · ' + saleCount + ' properties for sale</span></span>' +
             '</div>';
           content.appendChild(ctaRow);
-          ctaRow.querySelector('#mcHeroCta').addEventListener('click', function(){
-            var inp = document.getElementById('mcHomeSearchInput');
-            if (inp) {
-              inp.scrollIntoView({ behavior: 'smooth', block: 'center' });
-              setTimeout(function(){ inp.focus(); }, 300);
-            }
-          });
         }
       }
 
@@ -2833,12 +2864,13 @@
           '<div class="mc-hr-search-row">' +
             '<form class="mc-hr-input-wrap" id="mcHomeSearchForm" role="search">' +
               '<button type="submit" class="mc-hr-mag" aria-label="' + L('ค้นหา', 'Search') + '">' + SVG.search + '</button>' +
-              '<input type="search" id="mcHomeSearchInput" class="mc-hr-input" autocomplete="off" enterkeyhint="search" placeholder="' + (isDesktop ? L('ค้นหาชื่อคอนโด ทำเล หรือสถานี BTS...', 'Search condo, area, or BTS station...') : L('คอนโด ทำเล หรือ BTS', 'Condo, area or BTS')) + '" aria-label="' + L('ค้นหาชื่อคอนโด ทำเล หรือสถานี BTS', 'Search condo, area, or BTS station') + '">' +
+              '<input type="search" id="mcHomeSearchInput" class="mc-hr-input" autocomplete="off" enterkeyhint="search" placeholder="' + L('ชื่อโครงการ ทำเล หรือ BTS / MRT', 'Project, area or BTS / MRT') + '" aria-label="' + L('ค้นหาชื่อคอนโด ทำเล หรือสถานี BTS', 'Search condo, area, or BTS station') + '">' +
               '<button type="button" class="mc-hr-clear" aria-label="' + L('ล้างคำค้นหา', 'Clear search') + '" hidden>×</button>' +
               '<div class="mc-ac-box" id="mcHomeSuggest" hidden role="listbox"></div>' +
             '</form>' +
-            '<button type="button" class="mc-filter-trigger" data-mc-open-filter aria-haspopup="dialog" aria-controls="mcFilterSheet">' +
-              SVG.sliders + '<span><span class="t-th">ตัวกรอง</span><span class="t-en">Filters</span></span>' +
+            '<button type="submit" form="mcHomeSearchForm" class="mc-hr-submit"><span class="t-th">ค้นหาคอนโด</span><span class="t-en">Search</span></button>' +
+            '<button type="button" class="mc-filter-trigger mc-more-filters" data-mc-open-filter aria-haspopup="dialog" aria-controls="mcFilterSheet">' +
+              '<span><span class="t-th">ตัวกรองเพิ่มเติม</span><span class="t-en">More filters</span></span>' +
             '</button>' +
           '</div>' +
         '</div>';
@@ -2869,6 +2901,28 @@
       var hintBar = feed.querySelector('.dg-hint');
       if (trackWrap) trackWrap.classList.add('mc-desktop-only-feed');
       if (hintBar) hintBar.classList.add('mc-desktop-only-feed');
+
+      feed.querySelectorAll('.dg-slide[data-dg-id]').forEach(function(slide){
+        var l = findRoom(slide.getAttribute('data-dg-id'));
+        var sub = slide.querySelector('.dg-sub');
+        if (!l || !sub || slide.querySelector('.dg-card-location')) return;
+        var locationLine = document.createElement('div');
+        locationLine.className = 'dg-sub dg-card-location';
+        locationLine.innerHTML = roomMetaLocation(l);
+        var title = slide.querySelector('.dg-meta h2');
+        if (title) title.insertAdjacentElement('afterend', locationLine);
+        var bedTh = l.type || l.beds || 'ไม่ระบุห้องนอน';
+        var bedEn = (l.type || l.beds || 'Bedrooms not specified').replace('ห้องนอน', 'BR').replace('สตูดิโอ', 'Studio').replace(/ดูเพล็กซ์/g, 'Duplex');
+        var sizeTh = l.sizeLabel || (l.size ? l.size + ' ตร.ม.' : 'ไม่ระบุขนาด');
+        var sizeEn = l.size ? l.size + ' sq.m.' : (l.sizeLabel ? String(l.sizeLabel).replace('ตร.ม.', 'sq.m.') : 'Size not specified');
+        sub.innerHTML = '<span class="t-th">' + escH(bedTh + ' · ' + sizeTh) + '</span><span class="t-en">' + escH(bedEn + ' · ' + sizeEn) + '</span>';
+        var check = slide.querySelector('.dg-row .dg-chk');
+        var availability = document.createElement('span');
+        availability.className = 'dg-chk';
+        availability.innerHTML = '<span class="t-th">พร้อมเข้าอยู่' + (l.lastVerified ? ' · ยืนยัน ' + escH(thDateShort(l.lastVerified)) : '') + '</span><span class="t-en">Ready to move in' + (l.lastVerified ? ' · Verified ' + escH(l.lastVerified) : '') + '</span>';
+        if (check) check.replaceWith(availability);
+        else slide.querySelector('.dg-row').appendChild(availability);
+      });
 
       // 6d. Sticky Mobile Compact Search Bar
       if (!document.getElementById('mcStickySearch')) {
@@ -2938,16 +2992,23 @@
       bindSearchBox('mcHomeSearchForm', 'mcHomeSearchInput', 'mcHomeSuggest');
       bindSearchBox('mcStickySearchForm', 'mcStickySearchInput', 'mcStickySuggest');
 
-      var searchMq = window.matchMedia('(min-width: 1024px)');
       function updateSearchPlaceholder(){
         var mainInput = document.getElementById('mcHomeSearchInput');
-        if (mainInput) mainInput.setAttribute('placeholder', searchMq.matches
-          ? L('ค้นหาชื่อคอนโด ทำเล หรือสถานี BTS...', 'Search condo, area, or BTS station...')
-          : L('คอนโด ทำเล หรือ BTS', 'Condo, area or BTS'));
+        if (!mainInput) return;
+        var full = L('ชื่อโครงการ ทำเล หรือ BTS / MRT', 'Project, area or BTS / MRT');
+        var short = L('โครงการ ทำเล BTS/MRT', 'Project, area, BTS/MRT');
+        mainInput.setAttribute('placeholder', full);
+        var cs = window.getComputedStyle(mainInput);
+        var canvas = document.createElement('canvas');
+        var ctx = canvas.getContext('2d');
+        if (!ctx) return;
+        ctx.font = cs.fontSize + ' ' + cs.fontFamily;
+        var available = mainInput.clientWidth - (parseFloat(cs.paddingLeft) || 0) - (parseFloat(cs.paddingRight) || 0);
+        if (available > 0 && ctx.measureText(full).width > available) mainInput.setAttribute('placeholder', short);
       }
       updateSearchPlaceholder();
-      if (searchMq.addEventListener) searchMq.addEventListener('change', updateSearchPlaceholder);
-      else if (searchMq.addListener) searchMq.addListener(updateSearchPlaceholder);
+      window.addEventListener('resize', updateSearchPlaceholder);
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(updateSearchPlaceholder);
 
       // Scroll listener for Sticky Search + Back-to-Top
       if (!hrInited) {
@@ -2960,7 +3021,7 @@
             var sticky = document.getElementById('mcStickySearch');
             var sc = document.querySelector('.mc-hr-search-card');
             if (sticky && sc && isHomePage() && window.innerWidth < 1024) {
-              var showSticky = sc.getBoundingClientRect().bottom < 56;
+              var showSticky = sc.getBoundingClientRect().bottom < 49;
               sticky.classList.toggle('show', showSticky);
               sticky.setAttribute('aria-hidden', showSticky ? 'false' : 'true');
             } else if (sticky) {
@@ -3099,15 +3160,96 @@
       }
     });
 
+
+    /* ---- 8. Mobile bottom navigation: home and listing collections ---- */
+    function initBottomNav(){
+      var navEl = document.getElementById('mcBottomNav');
+      var prefix = BASE || '/';
+      var rel = location.pathname;
+      if (rel.indexOf(prefix) === 0) rel = rel.slice(prefix.length);
+      var enPath = /^en(\/|$)/.test(rel);
+      if (enPath) rel = rel.replace(/^en\/?/, '');
+      var isRoot = rel === '' || rel === 'index.html';
+      var excluded = /^(rooms)(\/|$)/.test(rel) || /^buy\/.+/.test(rel) || document.body.classList.contains('room-page');
+      var collection = /^(areas|stations|type|condo|buy)(\/|$)/.test(rel) || /^saved(\/|$)/.test(rel);
+      if (excluded || (!isRoot && !collection)) return;
+      var homeHref = prefix + (enPath ? 'en/' : '');
+
+      function visibleInput(list){
+        for (var i = 0; i < list.length; i++) {
+          var e = list[i];
+          if (e.id === 'mcStickySearchInput') continue;
+          if (e.getClientRects().length && getComputedStyle(e).visibility !== 'hidden') return e;
+        }
+        return null;
+      }
+      function focusSearch(){
+        var input = visibleInput(document.querySelectorAll('#mcHomeSearchInput, #view-home .search-page input[type="search"], main input[type="search"]'));
+        if (!input) {
+          if (!isRoot) { location.href = homeHref + '#mc-search'; }
+          return;
+        }
+        var target = input.closest('.mc-hr-search-card') || input;
+        target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        input.focus({ preventScroll: true });
+      }
+      if (!navEl) {
+        navEl = document.createElement('nav');
+        navEl.id = 'mcBottomNav';
+        navEl.className = 'mc-bottom-nav';
+        navEl.setAttribute('aria-label', L('เมนูด้านล่าง', 'Mobile navigation'));
+        navEl.innerHTML =
+          '<a href="' + homeHref + '#mc-search" data-mc-nav-search>' + SVG.search + '<span><span class="t-th">ค้นหา</span><span class="t-en">Search</span></span></a>' +
+          '<a href="' + prefix + 'saved/"><span class="mc-bottom-icon">' + SVG.heart + '<b class="mc-bottom-badge" data-dg-cnt="saved" hidden>0</b></span><span><span class="t-th">รายการโปรด</span><span class="t-en">Favourites</span></span></a>' +
+          '<a href="https://line.me/R/ti/p/%40576yhgtz" target="_blank" rel="noopener noreferrer">' + SVG.line + '<span><span class="t-th">ติดต่อเรา</span><span class="t-en">Contact us</span></span></a>';
+        document.body.appendChild(navEl);
+        navEl.querySelector('[data-mc-nav-search]').addEventListener('click', function(e){
+          if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+          e.preventDefault();
+          hideAllSuggest();
+          focusSearch();
+        });
+        ['view-home','view-match','view-results','view-detail'].forEach(function(id){
+          var v = document.getElementById(id);
+          if (v && window.MutationObserver) new MutationObserver(update).observe(v, { attributes: true, attributeFilter: ['class'] });
+        });
+      }
+      function update(){
+        var active = document.querySelector('#view-match.on, #view-detail.on');
+        var show = !active;
+        navEl.hidden = !show;
+        document.documentElement.classList.toggle('mc-has-bottom-nav', show);
+      }
+      update();
+      syncButtons();
+    }
+    var bottomNavRouted = false;
+    function openNavSearchHash(){
+      if (location.hash !== '#mc-search') return;
+      setTimeout(function(){
+        var input = document.getElementById('mcHomeSearchInput');
+        if (!input) return;
+        history.replaceState(history.state, '', location.pathname + location.search);
+        input.closest('.mc-hr-search-card').scrollIntoView({ block: 'center' });
+        input.focus({ preventScroll: true });
+      }, 100);
+    }
+    window.addEventListener('hashchange', function(){ setTimeout(function(){ initBottomNav(); openNavSearchHash(); }, 60); });
+    window.addEventListener('storage', function(){ syncButtons(); });
+    window.addEventListener('pageshow', function(){ syncButtons(); });
+
     // Hook into runAll and initial load
     var origRunAll = runAll;
     runAll = function(){
       origRunAll();
       initHeaderMenu();
       upgradeHomeUI();
+      initBottomNav();
     };
     initHeaderMenu();
     upgradeHomeUI();
+    initBottomNav();
+    openNavSearchHash();
     window.addEventListener('hashchange', function(){ setTimeout(function(){ initHeaderMenu(); upgradeHomeUI(); }, 40); });
   })();
 

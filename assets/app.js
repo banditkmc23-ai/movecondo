@@ -2090,8 +2090,8 @@ function heroCopyHTML(){
     return `<h1><span class="t-th">ขายคอนโดและบ้าน ใกล้ <span class="hero-transit">BTS / MRT</span></span><span class="t-en">Condos &amp; houses for sale near <span class="hero-transit">BTS / MRT</span></span><br><em class="hero-phrase"><span class="t-th">ขายขาด ขายดาวน์ ขายใบจอง</span><span class="t-en">Resale, down-payment and reservation sales</span></em></h1>
       <p class="lead"><span class="t-th">ประกาศขายคอนโดและบ้านในกรุงเทพฯ ทั้งขายขาด ขายดาวน์ และขายใบจอง บอกค่าโอนชัดเจน ทักไลน์ได้เลย</span><span class="t-en">Condo and house listings in Bangkok: outright resale, down-payment sales and reservation sales, with clear transfer costs.</span></p>`;
   }
-  return `<h1><span class="t-th">คอนโดให้เช่า ใกล้ <span class="hero-transit">BTS / MRT</span></span><span class="t-en">Condos for rent near <span class="hero-transit">BTS / MRT</span></span><br><em class="hero-phrase"><span class="t-th">ห้องว่างจริง พร้อมเข้าอยู่</span><span class="t-en">Verified available, ready to move in</span></em></h1>
-      <p class="lead"><span class="t-th">เช่าคอนโด อ่อนนุช พระโขนง เอกมัย ทองหล่อ ทักไลน์ได้เลย</span><span class="t-en">Rent condos in On Nut, Phra Khanong, Ekkamai, Thong Lo…</span></p>`;
+  return `<h1><span class="t-th">คอนโดสำหรับเช่าและขาย ใกล้ <span class="hero-transit">BTS / MRT</span></span><span class="t-en">Condos for rent and sale near <span class="hero-transit">BTS / MRT</span></span><br><em class="hero-phrase"><span class="t-th">ห้องว่างจริง พร้อมเข้าอยู่</span><span class="t-en">Verified available, ready to move in</span></em></h1>
+      <p class="lead"><span class="t-th">เช่าและซื้อคอนโด อ่อนนุช พระโขนง เอกมัย ทองหล่อ ทักไลน์ได้เลย</span><span class="t-en">Rent or buy condos in On Nut, Phra Khanong, Ekkamai, Thong Lo…</span></p>`;
 }
 function paintHomeIntent(){
   const root = document.getElementById("view-home");
@@ -3554,7 +3554,7 @@ document.addEventListener("keydown", (e)=>{
 (function(){
   if (document.querySelector('script[src*="desktop-g.js"]')) return;
   var s = document.createElement("script");
-  s.src = (typeof SITE_BASE !== "undefined" ? SITE_BASE : "/") + "assets/desktop-g.js?v=20270103h5";
+  s.src = (typeof SITE_BASE !== "undefined" ? SITE_BASE : "/") + "assets/desktop-g.js?v=20270103h6";
   s.defer = true;
   s.onerror = function(){ if (window.__mcDgShow) window.__mcDgShow(); };
   document.head.appendChild(s);
