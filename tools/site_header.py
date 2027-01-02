@@ -5,7 +5,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-TOKEN = "20270103h11"
+TOKEN = "20270103r3"
 HEADER = re.compile(r'<header\b[^>]*\bclass="app"[^>]*>.*?</header>', re.S | re.I)
 ANCHOR = re.compile(r'([ \t]*)<a\b([^>]*)>(.*?)</a>([ \t]*\r?\n)?', re.S | re.I)
 TAGLINE = '<small class="mc-brand-tagline" data-i18n-skip>Premium Condo Finder</small>'

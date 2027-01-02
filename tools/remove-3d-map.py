@@ -7,7 +7,7 @@ and the nearby-place data used by other pages unchanged.
 import glob, os, re, sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-VERSION = "20270103r2"
+VERSION = "20270103r3"
 SECTION = re.compile(r'[ \t]*<section class="section map3d-section" id="map">.*?</section>[ \t]*\n?', re.S)
 ASSETS = [
     re.compile(r'[ \t]*<link\b[^>]*href="[^"]*assets/map3d\.css(?:\?[^"]*)?"[^>]*>[ \t]*\n?'),

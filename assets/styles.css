@@ -10906,6 +10906,16 @@ html body #view-home #mcResultBar .mc-sort-prefix { margin-right:4px !important;
 
 html body #view-home #mcResultBar:has(#mcHomeSortButton[aria-expanded="true"]) { z-index:35 !important; }
 
+/* Homepage mobile: tighter spacing between search, locations, sorting and listings. */
+@media (max-width:1023px) {
+ html body #view-home .mc-hr-search-card .mc-hr-search-inner { padding-bottom:8px !important; }
+ html body #view-home #dg-feed > .mc-stline-wrap { margin-top:6px !important; margin-bottom:7px !important; }
+ html body #view-home #listings:has(> #mcResultBar) { padding-top:0 !important; }
+ html body #view-home #listings > #mcResultBar { padding-top:10px !important; margin-top:0 !important; margin-bottom:11px !important; }
+ html body #view-home #listings > #mcActiveChips { margin-top:0 !important; margin-bottom:11px !important; }
+ html body #view-home #listings > #mcActiveChips:empty { display:none !important; }
+}
+
 /* ---- Preview v5: unified filter sheet ---- */
 html body #mcFilterSheet.mc-fsheet-v5 { --fs-color:#B65C3C; color:#302B27; }
 html body #mcFilterSheet[hidden] { display:none !important; }
