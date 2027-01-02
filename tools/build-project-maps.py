@@ -201,7 +201,11 @@ def patch_room_pages(by_id, store, projects):
         anchor = re.search(r'[ \t]*<section class="nearby-box" id="nearby">', s)
         if not anchor and re.search(r'<body\b[^>]*\bdata-no-side-map\b', s):
             anchor = re.search(r'[ \t]*<section class="section section-related"', s)
-        if anchor:
+        details = re.search(r'<div class="detail-main">\s*<section class="detail-more" id="details">.*?</section>', s, re.S)
+        if details:
+            pos = details.end()
+            s = s[:pos] + "\n      " + sec.rstrip("\n") + s[pos:]
+        elif anchor:
             s = s[:anchor.start()] + sec + s[anchor.start():]
         elif "</main>" in s:
             s = re.sub(r"\n?[ \t]*</main>", lambda _m: "\n    " + sec + "  </main>", s, count=1)

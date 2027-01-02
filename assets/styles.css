@@ -8511,3 +8511,20 @@ html body .room-facts .mc-mobile-psm { display: none; }
     flex: none;
   }
 }
+
+/* Room pages: project map directly below the room details. */
+html body.room-page .detail-main:has(> #details + .project-map) {
+  gap: 20px;
+}
+html body.room-page .detail-main > #details + .project-map {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+}
+@media (min-width: 1024px) {
+  html body.room-page .detail-main:has(> #details + .project-map) {
+    gap: 24px;
+  }
+}
