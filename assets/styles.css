@@ -10317,3 +10317,40 @@ html body #view-home .type-cats .type-cat:focus-visible {
 @media (max-width: 1023px) {
   html body #view-home #dg-feed + .hero .hero-copy { padding-left: 14px; padding-right: 14px; }
 }
+
+/* ---- Preview 2 v2: headline-only hero, 20% taller; no location chip row ---- */
+html body #view-home #dg-feed > .dghs.dghs-home {
+  box-sizing: border-box;
+  height: 213.6px !important;
+  min-height: 213.6px !important;
+  max-height: none !important;
+  align-items: center;
+  justify-content: center;
+  padding-top: 16px !important;
+  padding-bottom: 16px !important;
+}
+html body #view-home #dg-feed > .dghs.dghs-home .dghs-title {
+  margin: 0 !important;
+}
+html body #view-home #dg-feed > .dghs.dghs-home .dg-intro,
+html body #view-home #dg-feed > .dghs.dghs-home .mc-hero-sub,
+html body #view-home #dg-feed > .dghs.dghs-home .mc-hero-cta-row {
+  display: none !important;
+}
+@media (min-width: 1024px) {
+  html body #view-home #dg-feed > .dghs.dghs-home {
+    height: calc(1.2 * (218.742px + 1.22 * clamp(42px, 3.8vw, 60px))) !important;
+    min-height: 0 !important;
+  }
+  html.mc-en body #view-home #dg-feed > .dghs.dghs-home {
+    height: calc(1.2 * (218.742px + 1.22 * clamp(36px, 3.5vw, 54px))) !important;
+  }
+}
+@media (max-width: 1023px) {
+  html body #view-home #dg-feed > .mc-hr-search-card { margin-bottom: 0; }
+  html body #view-home #dg-feed + .hero {
+    padding-top: 12px !important;
+    padding-bottom: 2px !important;
+  }
+  html body #view-home .type-cats { margin: 0 0 8px; }
+}

@@ -481,6 +481,7 @@
   }
 
   function ensureStationBar(){
+    if (document.getElementById('view-home')) return;
     if (isDesktop || document.getElementById('mcStationPills')) return;
     var feed = document.querySelector('#view-home .dg-feed');
     if (!feed || feed.querySelector('#dgStationBar')) return;
@@ -2837,10 +2838,6 @@
       if (!feed || !hero || feed.getAttribute('data-mc-hr') === '1') return;
       feed.setAttribute('data-mc-hr', '1');
 
-      var avail = availableRooms();
-      var projSet = {};
-      avail.forEach(function(r){ if (r.project) projSet[r.project] = 1; });
-      var projCount = Object.keys(projSet).length;
       var enPrefix = isEn() ? 'en/' : '';
 
       // 6a. Hero overlay, copy, LINE subline, CTA & trust signal
@@ -2855,19 +2852,10 @@
         var h2 = content.querySelector('.dghs-title');
         if (h2) {
           h2.innerHTML =
-            '<span class="mc-hero-h"><span class="t-th"><span class="mc-hero-line">ค้นหาคอนโดที่ใช่</span><br class="mc-hero-br"> <span class="mc-hero-line">ในแบบที่คุณต้องการ</span></span><span class="t-en">Find the right condo,<br class="mc-hero-br"> your way</span></span>' +
-            '<span class="mc-hero-sub"><span><span class="t-th">รวมคอนโดทำเล อ่อนนุช · พระโขนง · อโศก · พระราม 9</span><span class="t-en">Condos in On Nut · Phra Khanong · Asoke · Rama 9</span></span></span>';
+            '<span class="mc-hero-h"><span class="t-th"><span class="mc-hero-line">ค้นหาคอนโดที่ใช่</span><br class="mc-hero-br"> <span class="mc-hero-line">ในแบบที่คุณต้องการ</span></span><span class="t-en">Find the right condo,<br class="mc-hero-br"> your way</span></span>';
         }
-        if (!content.querySelector('.mc-hero-cta-row')) {
-          var ctaRow = document.createElement('div');
-          ctaRow.className = 'mc-hero-cta-row';
-          var saleCount = (typeof SALE_LISTINGS !== 'undefined' && Array.isArray(SALE_LISTINGS)) ? SALE_LISTINGS.length : 0;
-          ctaRow.innerHTML =
-            '<div class="mc-hero-trust">' +
-              '<span><span class="t-th">เช่า: ยืนยันว่าง ' + avail.length + ' ห้อง · ขาย ' + saleCount + ' รายการ</span><span class="t-en">' + avail.length + ' verified rentals · ' + saleCount + ' properties for sale</span></span>' +
-            '</div>';
-          content.appendChild(ctaRow);
-        }
+        var intro = content.querySelector('.dg-intro');
+        if (intro) intro.remove();
       }
 
       // 6b. Unified Search Card right under Hero
@@ -2892,24 +2880,9 @@
         '</div>';
       hero.insertAdjacentElement('afterend', searchCard);
 
-      // 6c. Upgraded Location Pills with right-edge fade & "ดูทั้งหมด"
+      // Location filtering remains available through search and the filter sheet.
       var oldBar = feed.querySelector('#dgStationBar');
       if (oldBar) oldBar.remove();
-      var pin = '<svg class="dg-stpin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>';
-      var pillsHtml = STATION_ORDER.map(function(st){
-        var labelTh = (st.slug === 'mrt-phra-ram-9' ? 'MRT ' : '') + st.th;
-        var labelEn = (st.slug === 'mrt-phra-ram-9' ? 'MRT ' : '') + st.en;
-        return '<button type="button" class="mc-st-pill" data-hr-station="' + escH(st.key) + '" aria-pressed="false">' +
-          pin +
-          '<span class="mc-st-name"><span class="t-th">' + escH(labelTh) + '</span><span class="t-en">' + escH(labelEn) + '</span></span>' +
-        '</button>';
-      }).join('') +
-      '<a class="mc-st-pill mc-st-all" href="#areas"><span class="t-th">ดูทั้งหมด →</span><span class="t-en">View all →</span></a>';
-
-      var stWrap = document.createElement('div');
-      stWrap.className = 'mc-stline-wrap dg-wrap';
-      stWrap.innerHTML = '<div class="mc-stline" id="mcStationPills" role="group" aria-label="BTS / MRT">' + pillsHtml + '</div>';
-      searchCard.insertAdjacentElement('afterend', stWrap);
 
       // Hide redundant carousel track on mobile so the clean, filterable 4:3 card grid + Load More shines immediately!
       // Keep desktop carousel coherent; on mobile we hide duplicate .dg-track-wrap & .dg-hint so user goes straight from pills -> result count -> 4:3 cards!
