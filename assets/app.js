@@ -3554,7 +3554,7 @@ document.addEventListener("keydown", (e)=>{
 (function(){
   if (document.querySelector('script[src*="desktop-g.js"]')) return;
   var s = document.createElement("script");
-  s.src = (typeof SITE_BASE !== "undefined" ? SITE_BASE : "/") + "assets/desktop-g.js?v=20270103h6";
+  s.src = (typeof SITE_BASE !== "undefined" ? SITE_BASE : "/") + "assets/desktop-g.js?v=20270103r1";
   s.defer = true;
   s.onerror = function(){ if (window.__mcDgShow) window.__mcDgShow(); };
   document.head.appendChild(s);
@@ -3575,7 +3575,7 @@ window.MoveCondoSearch = {
 (function(){
   if (document.querySelector('script[src*="features.js"]')) return;
   var s = document.createElement("script");
-  s.src = (typeof SITE_BASE !== "undefined" ? SITE_BASE : "/") + "assets/features.js?v=20270102r4";
+  s.src = (typeof SITE_BASE !== "undefined" ? SITE_BASE : "/") + "assets/features.js?v=20270103r1";
   s.defer = true;
   document.head.appendChild(s);
 })();

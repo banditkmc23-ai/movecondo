@@ -2291,11 +2291,11 @@
         "en": "Ready to move in"
       },
       "nearest_station": {
-        "th": "BTS พร้อมพงษ์",
-        "en": "BTS Phrom Phong",
-        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-phrom-phong/"
+        "th": "BTS ทองหล่อ",
+        "en": "BTS Thong Lo",
+        "url": "https://banditkmc23-ai.github.io/movecondo/stations/bts-thong-lo/"
       },
-      "walk_minutes_to_station": 26,
+      "walk_minutes_to_station": null,
       "shuttle_to_station": false,
       "building_location": {
         "lat": 13.7428221,
