@@ -168,6 +168,21 @@ def build_en_meta(rel, th_title, th_desc, tr):
         return GUIDE_EN_META[rel]
     en_t = tr.get(th_title, th_title)
     en_d = tr.get(th_desc, th_desc)
+    # Thai place names can be translated on their own by i18n.js, removing the boundary
+    # between adjacent words. Restore the English phrase using the original title.
+    area = re.fullmatch(r"คอนโดให้เช่าย่าน\s*(.+?)( — .*?)?( \| MoveCondo)?", th_title)
+    if area:
+        translated_area = dict(AREA_EN_MAP).get(area.group(1), tr.get(area.group(1), area.group(1)))
+        en_t = "Condos for Rent in " + translated_area + (area.group(2) or "") + (area.group(3) or "")
+
+    if rel.startswith("stations/"):
+        en_d = re.sub(r"(^| · )ราคา (?=[\d])", r"\1Price ", en_d)
+        en_d = re.sub(
+            r"รวมห้องที่เข้าอยู่ได้ภายใน (\d+) วัน (\d+) ห้อง",
+            lambda m: f"Including {m.group(2)} room" + ("" if m.group(2) == "1" else "s") + f" available within {m.group(1)} days",
+            en_d,
+        )
+        en_d = en_d.replace("ห้องว่างจริงที่ MoveCondo", "Verified available rooms on MoveCondo")
     # Polish common short Thai fragments in room/area/buy titles that i18n.js leaves
     repls = [
         ("คอนโดให้เช่าย่าน", "Condos for Rent in "),
@@ -382,6 +397,247 @@ def apply_body_translations(s, tr):
     out.append(s[pos:])
     return "".join(out)
 
+JSONLD_RE = re.compile(r'(<script\b[^>]*\btype=["\']application/ld\+json["\'][^>]*>)(.*?)(<\/script\s*>)', re.S | re.I)
+
+def norm_text(s):
+    return re.sub(r"\s+", " ", s).strip()
+
+def ld_strings(o):
+    if isinstance(o, dict):
+        for v in o.values():
+            yield from ld_strings(v)
+    elif isinstance(o, list):
+        for v in o:
+            yield from ld_strings(v)
+    elif isinstance(o, str) and THAI_TEXT.search(o):
+        yield o
+
+def english(v):
+    return isinstance(v, str) and bool(v.strip()) and not THAI_TEXT.search(v)
+
+def ld_pair_translations(o, out):
+    if isinstance(o, dict):
+        for key, alt in (("name", "alternateName"), ("description", "disambiguatingDescription")):
+            a, b = o.get(key), o.get(alt)
+            if isinstance(a, str) and THAI_TEXT.search(a) and english(b):
+                out.setdefault(norm_text(a), b)
+        for v in o.values():
+            ld_pair_translations(v, out)
+    elif isinstance(o, list):
+        for v in o:
+            ld_pair_translations(v, out)
+
+def html_text_nodes(s):
+    nodes = []
+    pos = 0
+    def add(raw):
+        nodes.append(norm_text(html.unescape(raw)))
+    for m in HTML_TOKEN.finditer(s):
+        add(s[pos:m.start()])
+        pos = m.end()
+        token = m.group(0)
+        if not re.match(r"<(script|style)\b", token, re.I):
+            for attr in re.finditer(r'\s(alt|aria-label|title|placeholder)="([^"]*)"', token, re.S):
+                nodes.append(norm_text(html.unescape(attr.group(2))))
+    add(s[pos:])
+    return nodes
+
+def page_ld_translations(source, translated):
+    out = {}
+    def add(a, b):
+        a, b = norm_text(a), norm_text(b)
+        if a and THAI_TEXT.search(a) and english(b):
+            out.setdefault(a, b)
+
+    # Prefer the metadata and pairs already written for the English structured data.
+    for pattern in (r"<title>(.*?)</title>", r'<meta name="description" content="([^"]*)"'):
+        a, b = re.search(pattern, source, re.S), re.search(pattern, translated, re.S)
+        if a and b:
+            add(html.unescape(a.group(1)), html.unescape(b.group(1)))
+    for m in JSONLD_RE.finditer(source):
+        ld_pair_translations(json.loads(m.group(2)), out)
+
+    # The English builder preserves element structure, so corresponding text nodes match.
+    a = html_text_nodes(source)
+    b = html_text_nodes(translated)
+    if len(a) == len(b):
+        for x, y in zip(a, b):
+            add(x, y)
+
+    # Some visible translations are supplied as bilingual spans or data-en attributes.
+    if 'class="t-th"' in source or "data-en=" in source:
+        soup = BeautifulSoup(source, "html.parser")
+        for el in soup.select(".t-th"):
+            sib = el.find_next_sibling(class_="t-en")
+            if sib:
+                add(el.get_text(" "), sib.get_text(" "))
+        for el in soup.select("[data-en]"):
+            add(el.get_text(" "), el["data-en"])
+
+    # Some structured-data names match the page title without the site suffix.
+    for a_title, b_title in list(out.items()):
+        if a_title.endswith(" | MoveCondo") and b_title.endswith(" | MoveCondo"):
+            add(a_title[:-len(" | MoveCondo")], b_title[:-len(" | MoveCondo")])
+    return out
+
+LD_EXTRA = {
+    "BTS กรุงธนบุรี": "BTS Krung Thon Buri",
+    "กรุงเทพมหานคร": "Bangkok",
+    "ย้ายคอนโด": "Find a condo that fits",
+    "MoveCondo (ย้ายคอนโด) ช่วยหาคอนโดเช่าที่ใช่ในกรุงเทพฯ ทัก LINE": "MoveCondo helps you find the right condo to rent in Bangkok. Chat on LINE.",
+    "MoveCondo (ย้ายคอนโด) เช่าคอนโดและขายคอนโดมือสองใกล้ BTS / MRT ในกรุงเทพฯ ทักไลน์ได้เลย": "MoveCondo offers condo rentals and resale condos near BTS / MRT in Bangkok. Chat on LINE.",
+    "คอนโดให้เช่าทั้งหมด · MoveCondo": "All condos for rent · MoveCondo",
+    "บทความและคู่มือย่าน": "Neighbourhood articles and guides",
+    "บทความและคู่มือใช้ชีวิต": "Living articles and guides",
+    "เดินถึงสถานีโดยประมาณ (นาที)": "Approximate walk to station (minutes)",
+    "รถรับส่งไปสถานี": "Shuttle to station",
+    "มี": "Yes",
+    "เดือน": "month",
+    "ห้องนอน / bedrooms": "bedrooms",
+    "ห้องนอน + ห้องนั่งเล่น / bedrooms + living rooms": "bedrooms + living rooms",
+    "ห้อง": "room",
+    "ห้องนอน": "bedrooms",
+    "สตูดิโอ": "Studio",
+    "ดูเพล็กซ์": "Duplex",
+    "ราคา": "Price",
+    "ห้องว่างจริงที่ MoveCondo": "Verified available rooms on MoveCondo",
+    "มีคอนโดเช่าจริงให้ดูแล้วที่ MoveCondo": "Real rental condos are now listed on MoveCondo",
+    "MoveCondo กำลังเพิ่มห้องจริงเร็ว ๆ นี้": "MoveCondo is adding real rooms soon",
+    "บรรยากาศ การเดินทาง ร้านดังใกล้สถานี และการเดินทาง": "Atmosphere, transit and popular spots near the station",
+}
+
+def translate_ld_text(value, local, global_map, tr, depth=0):
+    if not isinstance(value, str) or not THAI_TEXT.search(value):
+        return value
+    n = norm_text(value)
+    if n in local:
+        return local[n]
+    direct = tr.get(value, tr.get(n))
+    if value in tr and english(direct):
+        return direct
+    if n in tr and english(tr[n]):
+        return tr[n]
+    if n in global_map:
+        return global_map[n]
+    if n in LD_EXTRA:
+        return LD_EXTRA[n]
+    if depth > 3:
+        return value
+
+    def sub(x):
+        return translate_ld_text(x, local, global_map, tr, depth + 1)
+
+    # Translate each part of a delimited name or description separately.
+    for sep in (" — ", " · ", "\n", " | "):
+        if sep in n or (sep == "\n" and "\n" in value):
+            parts = (value if sep == "\n" else n).split(sep)
+            translated = [sub(p.strip()) for p in parts]
+            if not any(THAI_TEXT.search(p) for p in translated):
+                return sep.join(translated)
+
+
+    m = re.fullmatch(r"ให้เช่า (.+?) ([\d,]+(?:[–-][\d,]+)?) บาท/เดือน", n)
+    if m:
+        return f"{sub(m.group(1))} for rent, {m.group(2)} THB/month"
+    m = re.fullmatch(r"ห้องว่างใน (.+)", n)
+    if m:
+        return f"Available rooms at {sub(m.group(1))}"
+    m = re.fullmatch(r"คอนโดให้เช่าย่าน\s*(.+)", n)
+    if m:
+        return f"Condos for Rent in {sub(m.group(1))}"
+    m = re.fullmatch(r"คอนโดให้เช่าใกล้\s+(.+)", n)
+    if m:
+        return f"Condos for Rent Near {sub(m.group(1))}"
+    m = re.fullmatch(r"สำรวจย่าน\s*(.+?)(?: ใกล้ (.+))?", n)
+    if m:
+        return f"Explore {sub(m.group(1))}" + (f" near {sub(m.group(2))}" if m.group(2) else "")
+    m = re.fullmatch(r"ย่าน\s*(.+)", n)
+    if m:
+        return sub(m.group(1))
+    m = re.fullmatch(r"([\d,–-]+) บาท/เดือน", n)
+    if m:
+        return f"{m.group(1)} THB/month"
+    m = re.fullmatch(r"ราคา (.+)", n)
+    if m:
+        return f"Price {sub(m.group(1))}"
+    m = re.fullmatch(r"([\d,.]+) ตร\.ม\.", n)
+    if m:
+        return f"{m.group(1)} sq.m."
+    m = re.fullmatch(r"(\d+) ห้องนอน", n)
+    if m:
+        return f"{m.group(1)} bedroom" + ("" if m.group(1) == "1" else "s")
+    m = re.fullmatch(r"(\d+) ห้อง", n)
+    if m:
+        return f"{m.group(1)} room" + ("" if m.group(1) == "1" else "s")
+    m = re.fullmatch(r"(BTS|MRT)\s+(.+)", n)
+    if m:
+        return f"{m.group(1)} {sub(m.group(2))}"
+
+    # Room names combine a project name, area, room type and size.
+    m = re.fullmatch(r"(.+?) ย่าน(.+)", n)
+    if m:
+        rest = m.group(2)
+        areas = sorted(dict(AREA_EN_MAP), key=len, reverse=True)
+        for area in areas:
+            if rest == area or rest.startswith(area + " "):
+                tail = rest[len(area):].strip()
+                # Translate the room type and size separately.
+                if tail:
+                    pm = re.fullmatch(r"(.*?)\s*([\d,.]+\s*ตร\.ม\.)", tail)
+                    if pm:
+                        typ = pm.group(1).strip()
+                        tail_en = " ".join(x for x in (sub(typ) if typ else "", sub(pm.group(2))) if x)
+                    else:
+                        tail_en = sub(tail)
+                else:
+                    tail_en = ""
+                area_en = sub(area)
+                candidate = ", ".join(x for x in (sub(m.group(1)), area_en) if x)
+                if tail_en:
+                    candidate += " — " + tail_en
+                if not THAI_TEXT.search(candidate):
+                    return candidate
+    return value
+
+def localize_jsonld(content, local, global_map, tr):
+    missing = []
+    cache = {}
+    def walk(o):
+        if isinstance(o, dict):
+            result = {k: walk(v) for k, v in o.items()}
+            # Use the English counterpart generated alongside each bilingual object.
+            for key, alt in (("name", "alternateName"), ("description", "disambiguatingDescription")):
+                a, b = o.get(key), o.get(alt)
+                if isinstance(a, str) and THAI_TEXT.search(a) and english(b):
+                    result[key] = b
+            return result
+        if isinstance(o, list):
+            return [walk(v) for v in o]
+        if isinstance(o, str) and THAI_TEXT.search(o):
+            if o not in cache:
+                cache[o] = translate_ld_text(o, local, global_map, tr)
+            v = cache[o]
+            if THAI_TEXT.search(v):
+                missing.append(o)
+            return v
+        return o
+
+    def replace(m):
+        raw = m.group(2)
+        obj = json.loads(raw)
+        if not any(True for _ in ld_strings(obj)):
+            return m.group(0)
+        obj = walk(obj)
+        pretty = "\n" in raw.strip()
+        encoded = json.dumps(obj, ensure_ascii=False, indent=2) if pretty else json.dumps(obj, ensure_ascii=False)
+        encoded = encoded.replace("<", "\\u003c")
+        lead = raw[:len(raw) - len(raw.lstrip())]
+        trail = raw[len(raw.rstrip()):]
+        return m.group(1) + lead + encoded + trail + m.group(3)
+
+    result = JSONLD_RE.sub(replace, content)
+    return result, missing
+
 def update_sitemap(en_pages):
     sm_path = ROOT / "sitemap.xml"
     lastmod_store = json.loads(LASTMOD_PATH.read_text(encoding="utf-8")) if LASTMOD_PATH.exists() else {}
@@ -477,10 +733,42 @@ def main():
     body_tr = translate_batch(core for content in converted.values()
                               for _, _, core, _ in body_text_segments(content))
     i18n_version = hashlib.sha256((ROOT / "assets/i18n.js").read_bytes()).hexdigest()[:12]
+    translations = {}
+    global_translations = {}
+    ld_need = set(dict(AREA_EN_MAP))
     for rel, content in converted.items():
-        en_rel = "en/" + rel
         content = apply_body_translations(content, body_tr)
         content = re.sub(r"(assets/i18n\.js)\?v=[^\"']+", lambda m: m.group(1) + "?v=" + i18n_version, content)
+        converted[rel] = content
+        source = read(rel)
+        translations[rel] = page_ld_translations(source, content)
+        for key, value in translations[rel].items():
+            global_translations.setdefault(key, value)
+        for m in JSONLD_RE.finditer(content):
+            for value in ld_strings(json.loads(m.group(2))):
+                ld_need.add(value)
+                ld_need.add(norm_text(value))
+                for sep in (" — ", " · ", "\n", " | ", " ย่าน"):
+                    for part in value.split(sep):
+                        part = part.strip()
+                        if THAI_TEXT.search(part):
+                            ld_need.add(part)
+
+    ld_tr = translate_batch(ld_need)
+    untranslated = {}
+    for rel, content in converted.items():
+        content, missing = localize_jsonld(content, translations[rel], global_translations, ld_tr)
+        if missing:
+            untranslated[rel] = missing
+        converted[rel] = content
+
+    if untranslated:
+        for rel, values in list(untranslated.items())[:20]:
+            print(f"build-en-pages: untranslated JSON-LD in en/{rel}: {values[:5]}", file=sys.stderr)
+        raise SystemExit(f"build-en-pages: Thai JSON-LD remains on {len(untranslated)} English pages")
+
+    for rel, content in converted.items():
+        en_rel = "en/" + rel
         write(en_rel, content)
         expected_en_files.add(en_rel)
 
