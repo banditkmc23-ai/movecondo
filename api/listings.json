@@ -5,7 +5,7 @@
   "en": "Read-only MoveCondo listings feed (rent and sale) for AI assistants. Refreshed nightly."
  },
  "generated": "2027-01-02",
- "generated_at": "2027-01-02T15:39:35+07:00",
+ "generated_at": "2027-01-02T17:32:02+07:00",
  "mcp_endpoint": "https://movecondo-mcp.vercel.app/mcp",
  "mcp_guide": "https://banditkmc23-ai.github.io/movecondo/mcp/",
  "currency": "THB",
