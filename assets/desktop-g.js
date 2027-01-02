@@ -481,7 +481,6 @@
   }
 
   function ensureStationBar(){
-    if (document.getElementById('view-home')) return;
     if (isDesktop || document.getElementById('mcStationPills')) return;
     var feed = document.querySelector('#view-home .dg-feed');
     if (!feed || feed.querySelector('#dgStationBar')) return;
@@ -2128,8 +2127,10 @@
       return map[st] || st || '';
     }
 
+    var fsPropertyType = 'condo';
     function activeFilterCount(){
       var n = 0;
+      if (fsPropertyType !== 'condo') n++;
       if (hrState.pmin || hrState.pmax) n++;
       if (hrState.beds) n++;
       if (hrState.smin || hrState.smax) n++;
@@ -2479,6 +2480,14 @@
         }
       });
 
+      var propertyTypes = [
+        ['condo','คอนโด','Condo'], ['house','บ้าน','House'], ['land','ที่ดิน','Land'],
+        ['office','ออฟฟิศ','Office'], ['warehouse','โกดัง','Warehouse'], ['other','อื่น ๆ','Other']
+      ];
+      var typeOptions = propertyTypes.map(function(t){
+        var on = t[0] === 'condo';
+        return '<button type="button" class="mc-fchip' + (on ? ' on' : '') + '" data-ptype="' + t[0] + '" aria-pressed="' + (on ? 'true' : 'false') + '"><span class="t-th">' + t[1] + '</span><span class="t-en">' + t[2] + '</span></button>';
+      }).join('');
       var el = document.createElement('div');
       el.id = 'mcFilterSheet';
       el.className = 'mc-fsheet';
@@ -2492,6 +2501,14 @@
             '<button type="button" class="mc-fsheet-x" data-mc-fs-close aria-label="' + L('ปิด', 'Close') + '">×</button>' +
           '</div>' +
           '<div class="mc-fsheet-body">' +
+            '<div class="mc-fgrp" role="group" aria-labelledby="mcFsTypeLabel">' +
+              '<div class="mc-flbl" id="mcFsTypeLabel"><span class="t-th">ประเภททรัพย์</span><span class="t-en">Property Type</span></div>' +
+              '<div class="mc-fchips mc-fgrid-type" data-fchip-group="ptype">' +
+                typeOptions +
+              '</div>' +
+              '<p class="mc-ftype-note" id="mcFsTypeNote" hidden><span class="t-th">กดปุ่มด้านล่างเพื่อเปิดหน้าประกาศของประเภททรัพย์นี้</span><span class="t-en">Use the button below to open the listings page for this property type.</span></p>' +
+            '</div>' +
+
             '<div class="mc-fgrp">' +
               '<label class="mc-flbl"><span class="t-th">ช่วงราคา (บาท/เดือน)</span><span class="t-en">Monthly Rent (THB)</span></label>' +
               '<div class="mc-fchips mc-fgrid-price" data-fchip-group="price">' +
@@ -2589,10 +2606,27 @@
           });
         });
       }
+      function setPropertyType(type){
+        fsPropertyType = type || 'condo';
+        el.querySelectorAll('[data-fchip-group="ptype"] .mc-fchip').forEach(function(c){
+          var on = c.dataset.ptype === fsPropertyType;
+          c.classList.toggle('on', on);
+          c.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        syncSearchUI();
+      }
       function updateApplyPreview(){
         syncRangeChips();
         var n = filterRooms(draftFromSheet()).length;
         var b = document.getElementById('mcFsApply');
+        var otherType = fsPropertyType !== 'condo';
+        document.getElementById('mcFsTypeNote').hidden = !otherType;
+        if (otherType) {
+          var selectedType = propertyTypes.filter(function(t){ return t[0] === fsPropertyType; })[0];
+          var otherHtml = '<span class="t-th">ดูประกาศ' + selectedType[1] + '</span><span class="t-en">View ' + selectedType[2].toLowerCase() + ' listings</span>';
+          if (b && b.innerHTML !== otherHtml) b.innerHTML = otherHtml;
+          return;
+        }
         var html = '<span class="t-th">ดู ' + n + ' ห้องว่าง</span><span class="t-en">Show ' + n + ' rooms</span>';
         if (b && b.innerHTML !== html) b.innerHTML = html;
       }
@@ -2603,7 +2637,9 @@
         var grp = chip.closest('[data-fchip-group]');
         if (!grp) return;
         var name = grp.getAttribute('data-fchip-group');
-        if (name === 'price' || name === 'size') {
+        if (name === 'ptype') {
+          setPropertyType(chip.dataset.ptype);
+        } else if (name === 'price' || name === 'size') {
           var key = name === 'price' ? 'p' : 's';
           var id = name === 'price' ? 'P' : 'S';
           var wasOn = chip.classList.contains('on');
@@ -2634,10 +2670,17 @@
         if (bAny) bAny.classList.add('on');
         var sAny = el.querySelector('[data-fchip-group="size"] [data-smin=""][data-smax=""]');
         if (sAny) sAny.classList.add('on');
+        setPropertyType('condo');
         updateApplyPreview();
       });
 
       document.getElementById('mcFsApply').addEventListener('click', function(){
+        if (fsPropertyType !== 'condo') {
+          var categoryUrl = BASE + 'type/' + fsPropertyType + '/';
+          if (isEn()) categoryUrl += '?lang=en';
+          location.assign(categoryUrl);
+          return;
+        }
         var d = draftFromSheet();
         hrState.pmin = d.pmin;
         hrState.pmax = d.pmax;
@@ -2654,6 +2697,7 @@
       });
 
       el.__syncFromState = function(){
+        setPropertyType('condo');
         document.getElementById('mcFsPmin').value = hrState.pmin || '';
         document.getElementById('mcFsPmax').value = hrState.pmax || '';
         document.getElementById('mcFsSmin').value = hrState.smin || '';
@@ -2681,8 +2725,22 @@
       if (!el) return;
       if (open && el.__syncFromState) el.__syncFromState();
       el.hidden = !open;
+      if (!open && fsPropertyType !== 'condo') {
+        fsPropertyType = 'condo';
+        syncSearchUI();
+      }
       document.documentElement.classList.toggle('mc-modal-open', open);
     }
+
+    window.addEventListener('pageshow', function(e){
+      if (e.persisted && fsPropertyType !== 'condo') {
+        fsPropertyType = 'condo';
+        var sheet = document.getElementById('mcFilterSheet');
+        if (sheet) sheet.hidden = true;
+        document.documentElement.classList.remove('mc-modal-open');
+        syncSearchUI();
+      }
+    });
 
     /* ---- 5. Sync Filter Buttons, Inputs, Pills, and Render Homepage Listings ---- */
     function inlineFilterContent(cnt){
@@ -2880,9 +2938,24 @@
         '</div>';
       hero.insertAdjacentElement('afterend', searchCard);
 
-      // Location filtering remains available through search and the filter sheet.
+      // 6c. Upgraded Location Pills with right-edge fade & "ดูทั้งหมด"
       var oldBar = feed.querySelector('#dgStationBar');
       if (oldBar) oldBar.remove();
+      var pin = '<svg class="dg-stpin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>';
+      var pillsHtml = STATION_ORDER.map(function(st){
+        var labelTh = (st.slug === 'mrt-phra-ram-9' ? 'MRT ' : '') + st.th;
+        var labelEn = (st.slug === 'mrt-phra-ram-9' ? 'MRT ' : '') + st.en;
+        return '<button type="button" class="mc-st-pill" data-hr-station="' + escH(st.key) + '" aria-pressed="false">' +
+          pin +
+          '<span class="mc-st-name"><span class="t-th">' + escH(labelTh) + '</span><span class="t-en">' + escH(labelEn) + '</span></span>' +
+        '</button>';
+      }).join('') +
+      '<a class="mc-st-pill mc-st-all" href="#areas"><span class="t-th">ดูทั้งหมด →</span><span class="t-en">View all →</span></a>';
+
+      var stWrap = document.createElement('div');
+      stWrap.className = 'mc-stline-wrap dg-wrap';
+      stWrap.innerHTML = '<div class="mc-stline" id="mcStationPills" role="group" aria-label="BTS / MRT">' + pillsHtml + '</div>';
+      searchCard.insertAdjacentElement('afterend', stWrap);
 
       // Hide redundant carousel track on mobile so the clean, filterable 4:3 card grid + Load More shines immediately!
       // Keep desktop carousel coherent; on mobile we hide duplicate .dg-track-wrap & .dg-hint so user goes straight from pills -> result count -> 4:3 cards!

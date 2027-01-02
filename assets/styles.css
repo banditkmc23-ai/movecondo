@@ -10354,3 +10354,49 @@ html body #view-home #dg-feed > .dghs.dghs-home .mc-hero-cta-row {
   }
   html body #view-home .type-cats { margin: 0 0 8px; }
 }
+
+/* ---- Preview 2 v3: anchor the headline at the bottom-left of the hero ---- */
+html body #view-home #dg-feed > .dghs.dghs-home {
+  justify-content: flex-end !important;
+  padding-top: 40px !important;
+  padding-bottom: 22px !important;
+}
+html body #view-home #dg-feed > .dghs.dghs-home .dghs-content,
+html body #view-home #dg-feed > .dghs.dghs-home .dghs-title {
+  text-align: left !important;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+@media (min-width: 1024px) {
+  html body #view-home #dg-feed > .dghs.dghs-home {
+    padding-bottom: 32px !important;
+  }
+}
+
+/* ---- Preview 2 v3: location chips replace the category row ---- */
+#mcFilterSheet .mc-fgrid-type {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+#mcFilterSheet .mc-fgrid-type .mc-fchip {
+  min-width: 0;
+  min-height: 40px;
+  padding: 4px 6px;
+  font-family: inherit;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+#mcFilterSheet .mc-fgrid-type .mc-fchip.on {
+  background: var(--mc-terracotta);
+  border-color: var(--mc-terracotta);
+  color: #fff;
+}
+.mc-ftype-note { margin: 0; font-size: 14px; color: #59544E; line-height: 1.4; }
+.mc-ftype-note[hidden] { display: none; }
+@media (max-width: 1023px) {
+  html body #view-home #dg-feed > .mc-stline-wrap { margin-bottom: 12px; }
+  html body #view-home #dg-feed + .hero { display: none !important; }
+}
+@media (max-width: 1023px) {
+  html body #view-home #dg-feed > .mc-stline-wrap { margin-top: 12px; }
+}
