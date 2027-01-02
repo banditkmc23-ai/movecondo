@@ -2253,7 +2253,7 @@ function homeView(){
         width="1200"
         height="900"
         alt="วิวเมืองกรุงเทพฯ จากคอนโดแนวรถไฟฟ้า BTS สุขุมวิท"
-        decoding="async"
+        loading="lazy" decoding="async" fetchpriority="low"
       />
     </div>
   </div>
@@ -3554,7 +3554,7 @@ document.addEventListener("keydown", (e)=>{
 (function(){
   if (document.querySelector('script[src*="desktop-g.js"]')) return;
   var s = document.createElement("script");
-  s.src = (typeof SITE_BASE !== "undefined" ? SITE_BASE : "/") + "assets/desktop-g.js?v=20270103r2";
+  s.src = (typeof SITE_BASE !== "undefined" ? SITE_BASE : "/") + "assets/desktop-g.js?v=20270103h11";
   s.defer = true;
   s.onerror = function(){ if (window.__mcDgShow) window.__mcDgShow(); };
   document.head.appendChild(s);

@@ -20,7 +20,7 @@ BASE = "https://banditkmc23-ai.github.io/movecondo/"
 import urllib.parse
 LINE_URL = "https://line.me/R/ti/p/%40576yhgtz"
 LINE_OA_MSG = "https://line.me/R/oaMessage/%40576yhgtz/?"
-ASSET_V = "20270103r2"
+ASSET_V = "20270103h11"
 I18N_CSS_V = "20261112i1"
 CAROUSEL_V = "20270103r2"
 ADS_V = "20261118r4"
@@ -616,6 +616,7 @@ def page_shell(rel, title, desc, path, body_class, main, extra_head="", og_image
         <div class="brand-text">
           <b>MoveCondo</b>
           <span>ย้ายคอนโด · หาคอนโดเช่าที่ใช่</span>
+          <small class="mc-brand-tagline" data-i18n-skip>Premium Condo Finder</small>
         </div>
       </a>
       <nav class="main" aria-label="หลัก">
@@ -626,8 +627,6 @@ def page_shell(rel, title, desc, path, body_class, main, extra_head="", og_image
       </nav>
       <div class="header-cta">
         <div class="lang-toggle" role="group" aria-label="ภาษา / Language" data-i18n-skip><a href="?lang=th" data-lang="th" lang="th" class="on" aria-current="true">TH</a><a href="?lang=en" data-lang="en" lang="en">EN</a></div>
-        <a class="btn btn-sm btn-line-text" href="{LINE_URL}" target="_blank" rel="noopener noreferrer">{LINE_SVG} LINE</a>
-        <a class="btn btn-sm btn-primary" href="{rel}#/match">เริ่มจับคู่ห้อง</a>
       </div>
     </div>
   </header>

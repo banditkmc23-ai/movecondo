@@ -139,6 +139,8 @@ def patch(content, x, sale=False, en=False):
     return result
 
 def apply_thai():
+    from site_header import apply_all as apply_headers
+    apply_headers()
     changed = 0
     generated = json.loads((ROOT / "data/listings.json").read_text(encoding="utf-8")).get("generated", "")
     for rel in ("index.html", "en/index.html"):

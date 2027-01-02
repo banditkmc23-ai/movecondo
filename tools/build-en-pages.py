@@ -789,6 +789,8 @@ def main():
         if str(rel) in room_line_entries:
             room, is_sale = room_line_entries[str(rel)]
             content = patch_room_line(content, room, is_sale, True)
+        from site_header import normalize as normalize_header
+        content = normalize_header(content)
         en_rel = "en/" + rel
         write(en_rel, content)
         expected_en_files.add(en_rel)

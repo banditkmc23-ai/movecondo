@@ -283,6 +283,8 @@ def main():
     rm, rs, rk = patch_room_pages(by_id, store, projects)
     sm = patch_station_pages(by_id, store, projects, stations)
     patch_index()
+    from site_header import apply_all as apply_headers
+    apply_headers()
     print(f"project maps: store={len(store['projects'])} (+{added} new) live projects={len(live)} "
           f"with map={len(live) - len(missing)} search-only={len(missing)}; "
           f"project pages map/search={pm}/{ps}; room pages map/search/skipped={rm}/{rs}/{rk}; station hub maps={sm}")
