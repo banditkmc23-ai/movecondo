@@ -8224,3 +8224,80 @@ html body.dg-page article.dg-si {
     border-radius: 10px;
   }
 }
+
+/* Room detail pages: Like and Save sit on the gallery photo. */
+html body.room-page #galleryStage > .dg-room-photo-acts {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  left: auto;
+  bottom: auto;
+  z-index: 7;
+  display: flex;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  pointer-events: auto;
+}
+html body.room-page #galleryStage > .dg-room-photo-acts > .m {
+  display: grid !important;
+  place-items: center;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  flex: 0 0 34px;
+  width: 34px !important;
+  min-width: 34px !important;
+  max-width: 34px !important;
+  height: 34px !important;
+  min-height: 34px !important;
+  max-height: 34px !important;
+  margin: 0;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 50% !important;
+  background: #fff !important;
+  box-shadow: 0 1px 4px rgba(0,0,0,.16);
+  cursor: pointer;
+}
+@media (min-width: 1024px) {
+  html body.room-page #galleryStage > .dg-room-photo-acts > .m:hover {
+    background: #FFFAF6 !important;
+    transform: scale(1.06);
+  }
+}
+html body.room-page #galleryStage > .dg-room-photo-acts > .m:focus-visible {
+  outline: 2px solid #B9532F;
+  outline-offset: 2px;
+}
+html body.room-page #galleryStage > .dg-room-photo-acts svg {
+  display: block;
+  width: 17px !important;
+  height: 17px !important;
+  margin: 0;
+}
+html body.room-page #galleryStage > .dg-room-photo-acts .like svg { color: #C2255C; }
+html body.room-page #galleryStage > .dg-room-photo-acts .save svg { color: #B9532F; }
+html body.room-page #galleryStage > .dg-room-photo-acts .like.on svg { color: #E0245E; fill: #E0245E; stroke: #E0245E; }
+html body.room-page #galleryStage > .dg-room-photo-acts .save.on svg { color: #B9532F; fill: #B9532F; stroke: #B9532F; }
+@media (max-width: 1023px) {
+  html body.room-page .gallery-hero {
+    margin-bottom: 0;
+  }
+  html body.room-page main > .detail {
+    margin-top: 12px !important; /* Overrides the generated room template's inline margin. */
+    padding-top: 0;
+  }
+  html body.room-page .detail-main > #details:first-child {
+    margin-top: 0;
+    padding-top: 16px;
+  }
+}
+@media (min-width: 1024px) {
+  html body.room-page .detail-side .book-card > .price {
+    margin-bottom: 12px;
+  }
+  html body.room-page .detail-main > #details:first-child {
+    padding-top: 16px;
+  }
+}

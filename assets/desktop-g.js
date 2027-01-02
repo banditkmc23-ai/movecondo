@@ -855,31 +855,16 @@
     var m = /\/rooms\/(mc-\d+)/i.exec(location.pathname);
     if (!m) return;
     var id = m[1].toUpperCase();
-    var bc = document.querySelector('.detail-side .book-card');
-    if (bc && !bc.querySelector('.dg-room-acts')) {
-      var box = document.createElement('div');
-      box.className = 'dg-room-acts';
-      box.innerHTML =
-        '<button type="button" class="dg-act like" data-dg-like="' + id + '" aria-pressed="false"><i>' + SVG.heart + '</i><span><span class="t-th">ถูกใจ</span><span class="t-en">Like</span></span></button>' +
-        '<button type="button" class="dg-act save" data-dg-save="' + id + '" aria-pressed="false"><i>' + SVG.book + '</i><span class="lbl-off"><span class="t-th">บันทึก</span><span class="t-en">Save</span></span><span class="lbl-on"><span class="t-th">บันทึกแล้ว</span><span class="t-en">Saved</span></span></button>';
-      var lineBtn = bc.querySelector('.btn-line');
-      bc.insertBefore(box, lineBtn || null);
-      var sv = document.createElement('a');
-      sv.className = 'dg-side-saved';
-      sv.href = BASE + 'saved/';
-      sv.innerHTML = '<span class="t-th">ดูห้องที่บันทึกไว้</span><span class="t-en">See saved rooms</span>';
-      bc.appendChild(sv);
-    }
-    if (!isDesktop) {
-      var host = document.querySelector('.detail-main') || document.querySelector('.detail');
-      if (host && !document.querySelector('.dg-room-acts-m')) {
-        var mbox = document.createElement('div');
-        mbox.className = 'dg-room-acts dg-room-acts-m';
-        mbox.innerHTML =
-          '<button type="button" class="dg-act like" data-dg-like="' + id + '" aria-pressed="false"><i>' + SVG.heart + '</i><span><span class="t-th">ถูกใจ</span><span class="t-en">Like</span></span></button>' +
-          '<button type="button" class="dg-act save" data-dg-save="' + id + '" aria-pressed="false"><i>' + SVG.book + '</i><span class="lbl-off"><span class="t-th">บันทึก</span><span class="t-en">Save</span></span><span class="lbl-on"><span class="t-th">บันทึกแล้ว</span><span class="t-en">Saved</span></span></button>' +
-          '<a class="dg-side-saved" href="' + BASE + 'saved/"><span class="t-th">ดูห้องที่บันทึกไว้</span><span class="t-en">See saved rooms</span></a>';
-        host.insertBefore(mbox, host.firstChild);
+    var stage = document.querySelector('.gallery-hero #galleryStage') || document.getElementById('galleryStage');
+    if (stage) {
+      if (!stage.querySelector('.dg-room-photo-acts')) {
+        var roomActs = document.createElement('span');
+        roomActs.className = 'dg-mini dg-room-photo-acts';
+        var roomEn = mobileCardEnglish();
+        roomActs.innerHTML =
+          '<button type="button" class="m like" data-dg-like="' + id + '" aria-pressed="false" aria-label="' + (roomEn ? 'Like' : 'ถูกใจ') + '">' + SVG.heart + '</button>' +
+          '<button type="button" class="m save" data-dg-save="' + id + '" aria-pressed="false" aria-label="' + (roomEn ? 'Save' : 'บันทึก') + '">' + SVG.book + '</button>';
+        stage.appendChild(roomActs);
       }
     }
     var mainCol = document.querySelector('.detail-grid > div:first-child');
