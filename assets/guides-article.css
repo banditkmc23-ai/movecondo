@@ -85,3 +85,9 @@
   .mc-gd .gd-card img { width: 112px; height: 86px; }
   .mc-gd .gd-wrap, .mc-gd .gd-wide { padding: 0 16px; }
 }
+
+/* Station guide photo credits (Wikimedia Commons attribution) */
+.mc-gd .gd-photo-credits { margin: 0 0 28px; font-size: 12.5px; color: #6F6761; }
+.mc-gd .gd-photo-credits summary { cursor: pointer; }
+.mc-gd .gd-photo-credits ul { margin: 8px 0 0; padding-left: 18px; line-height: 1.7; }
+.mc-gd .gd-photo-credits a, .mc-gd .gd-cover figcaption a { color: inherit; text-decoration: underline; }

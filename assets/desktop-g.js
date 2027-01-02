@@ -291,10 +291,10 @@
 
   function blogTeaserHTML(){
     var guides = [
-      { th:'ทองหล่อ', en:'Thonglor', slug:'thonglor', img: BASE + 'images/rooms/mc-429/6.webp' },
-      { th:'เอกมัย', en:'Ekkamai', slug:'ekkamai', img: BASE + 'images/rooms/mc-155/1.webp' },
-      { th:'อ่อนนุช', en:'On Nut', slug:'on-nut', img: BASE + 'images/rooms/mc-447/1.webp' },
-      { th:'พระโขนง', en:'Phra Khanong', slug:'phra-khanong', img: BASE + 'images/rooms/mc-281/1.webp' }
+      { th:'ทองหล่อ', en:'Thonglor', slug:'thonglor', img: BASE + 'images/guides/thonglor.webp' },
+      { th:'เอกมัย', en:'Ekkamai', slug:'ekkamai', img: BASE + 'images/guides/ekkamai.webp' },
+      { th:'อ่อนนุช', en:'On Nut', slug:'on-nut', img: BASE + 'images/guides/on-nut.webp' },
+      { th:'พระโขนง', en:'Phra Khanong', slug:'phra-khanong', img: BASE + 'images/guides/phra-khanong.webp' }
     ];
     var arts = [
       { slug:'before-signing-condo-lease',  catTh:'คู่มือเช่า', catEn:'Renting guide', th:'เช็กอะไรบ้างก่อนเซ็นสัญญาเช่าคอนโด', en:'What to check before signing a condo lease', img: BASE + 'images/rooms/mc-429/4.webp' },
@@ -870,7 +870,7 @@
     var mainCol = document.querySelector('.detail-grid > div:first-child');
     if (mainCol && !mainCol.querySelector('.dg-nearby-guide')) {
       var room = findRoom(m[1].toUpperCase()) || {};
-      var areaGuides = [{"th": "ทองหล่อ", "en": "Thonglor", "slug": "thonglor", "st": "bts-thong-lo", "img": "images/rooms/mc-429/6.webp"}, {"th": "เอกมัย", "en": "Ekkamai", "slug": "ekkamai", "st": "bts-ekkamai", "img": "images/rooms/mc-155/1.webp"}, {"th": "อ่อนนุช", "en": "On Nut", "slug": "on-nut", "st": "bts-on-nut", "img": "images/rooms/mc-447/1.webp"}, {"th": "พระโขนง", "en": "Phra Khanong", "slug": "phra-khanong", "st": "bts-phra-khanong", "img": "images/rooms/mc-281/1.webp"}, {"th": "พร้อมพงษ์", "en": "Phrom Phong", "slug": "phrom-phong", "st": "bts-phrom-phong", "img": "images/rooms/mc-021/2.webp"}, {"th": "อโศก", "en": "Asoke", "slug": "asoke", "st": "bts-asok", "img": "images/rooms/mc-020/2.webp"}, {"th": "พระราม 9", "en": "Rama 9", "slug": "rama-9", "st": "mrt-phra-ram-9", "img": "images/rooms/mc-030/2.webp"}];
+      var areaGuides = [{"th": "ทองหล่อ", "en": "Thonglor", "slug": "thonglor", "st": "bts-thong-lo", "img": "images/guides/thonglor.webp"}, {"th": "เอกมัย", "en": "Ekkamai", "slug": "ekkamai", "st": "bts-ekkamai", "img": "images/guides/ekkamai.webp"}, {"th": "อ่อนนุช", "en": "On Nut", "slug": "on-nut", "st": "bts-on-nut", "img": "images/guides/on-nut.webp"}, {"th": "พระโขนง", "en": "Phra Khanong", "slug": "phra-khanong", "st": "bts-phra-khanong", "img": "images/guides/phra-khanong.webp"}, {"th": "พร้อมพงษ์", "en": "Phrom Phong", "slug": "phrom-phong", "st": "bts-phrom-phong", "img": "images/guides/phrom-phong.webp"}, {"th": "อโศก", "en": "Asoke", "slug": "asoke", "st": "bts-asok", "img": "images/guides/asoke.webp"}, {"th": "พระราม 9", "en": "Rama 9", "slug": "rama-9", "st": "mrt-phra-ram-9", "img": "images/guides/rama-9.webp"}];
       var nearby = null, k;
       for (k = 0; k < areaGuides.length && !nearby; k++) {
         var stInfo = STATION_ORDER.filter(function(st){ return st.slug === areaGuides[k].st; })[0];

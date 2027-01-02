@@ -1,0 +1,96 @@
+{
+ "note": "Photos for the station neighbourhood guide cards and guide page covers. All from Wikimedia Commons under licences that allow commercial use with attribution. Cropped, resized and converted to WebP.",
+ "photos": [
+  {
+   "area": "Thonglor",
+   "place": "R-Haan restaurant, Thonglor",
+   "card": "images/guides/thonglor.webp",
+   "cover": "images/guides/thonglor-cover.webp",
+   "source": "Wikimedia Commons",
+   "commonsTitle": "File:R-Haan.jpg",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:R-Haan.jpg",
+   "author": "Vano111ru",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "changes": "Cropped to 4:3 (card) and 16:9 (cover), resized, converted to WebP"
+  },
+  {
+   "area": "On Nut",
+   "place": "BTS On Nut station",
+   "card": "images/guides/on-nut.webp",
+   "cover": "images/guides/on-nut-cover.webp",
+   "source": "Wikimedia Commons",
+   "commonsTitle": "File:BTS On Nut Station 20151107.jpg",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:BTS_On_Nut_Station_20151107.jpg",
+   "author": "Rsa",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "changes": "Cropped to 4:3 (card) and 16:9 (cover), resized, converted to WebP; visible vehicle licence plates blurred"
+  },
+  {
+   "area": "Ekkamai",
+   "place": "Gateway Ekamai",
+   "card": "images/guides/ekkamai.webp",
+   "cover": "images/guides/ekkamai-cover.webp",
+   "source": "Wikimedia Commons",
+   "commonsTitle": "File:Gateway Mall Bangkok Ekkamai BTS.jpg",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gateway_Mall_Bangkok_Ekkamai_BTS.jpg",
+   "author": "Amin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "changes": "Cropped to 4:3 (card) and 16:9 (cover), resized, converted to WebP"
+  },
+  {
+   "area": "Phra Khanong",
+   "place": "Phra Khanong canal",
+   "card": "images/guides/phra-khanong.webp",
+   "cover": "images/guides/phra-khanong-cover.webp",
+   "source": "Wikimedia Commons",
+   "commonsTitle": "File:Phra Khanong Canal.jpg",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phra_Khanong_Canal.jpg",
+   "author": "takato marui",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "changes": "Cropped to 4:3 (card) and 16:9 (cover), resized, converted to WebP"
+  },
+  {
+   "area": "Phrom Phong",
+   "place": "Benchasiri Park seen from EmQuartier",
+   "card": "images/guides/phrom-phong.webp",
+   "cover": "images/guides/phrom-phong-cover.webp",
+   "source": "Wikimedia Commons",
+   "commonsTitle": "File:Benchasiri Park from EmQuartier SkyGarden.jpg",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Benchasiri_Park_from_EmQuartier_SkyGarden.jpg",
+   "author": "Slyronit",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "changes": "Cropped to 4:3 (card) and 16:9 (cover), resized, converted to WebP"
+  },
+  {
+   "area": "Asoke",
+   "place": "Terminal 21 Asok",
+   "card": "images/guides/asoke.webp",
+   "cover": "images/guides/asoke-cover.webp",
+   "source": "Wikimedia Commons",
+   "commonsTitle": "File:Terminal 21.JPG",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Terminal_21.JPG",
+   "author": "Sry85",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "changes": "Cropped to 4:3 (card) and 16:9 (cover), resized, converted to WebP"
+  },
+  {
+   "area": "Rama 9",
+   "place": "Central Rama 9",
+   "card": "images/guides/rama-9.webp",
+   "cover": "images/guides/rama-9-cover.webp",
+   "source": "Wikimedia Commons",
+   "commonsTitle": "File:CentralPlaza Grand Rama IX - Entrance.jpg",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:CentralPlaza_Grand_Rama_IX_-_Entrance.jpg",
+   "author": "Magnamonkun",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "changes": "Cropped to 4:3 (card) and 16:9 (cover), resized, converted to WebP"
+  }
+ ]
+}

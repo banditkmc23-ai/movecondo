@@ -8497,3 +8497,17 @@ html body .room-facts .mc-mobile-psm { display: none; }
     display: none !important;
   }
 }
+
+/* Preview: centre the bookmark icon in the round header Saved button on mobile/tablet.
+   Below 1024px the label is hidden, but the flex button still aligns to the start,
+   which left the icon about 9px left of centre. The count badge is absolutely positioned. */
+@media (max-width: 1023px) {
+  header.app .dg-saved-btn {
+    justify-content: center;
+    align-items: center;
+  }
+  header.app .dg-saved-btn > svg {
+    display: block;
+    flex: none;
+  }
+}
