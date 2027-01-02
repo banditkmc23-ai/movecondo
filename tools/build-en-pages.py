@@ -720,6 +720,9 @@ def update_sitemap(en_pages):
     return len(out_entries)
 
 def main():
+    from room_line import apply_thai as apply_room_line, load as load_room_line, patch as patch_room_line
+    apply_room_line()
+    room_line_entries = load_room_line()
     pages = collect_source_pages()
     en_set = set(pages)
 
@@ -783,6 +786,9 @@ def main():
         raise SystemExit(f"build-en-pages: Thai JSON-LD remains on {len(untranslated)} English pages")
 
     for rel, content in converted.items():
+        if str(rel) in room_line_entries:
+            room, is_sale = room_line_entries[str(rel)]
+            content = patch_room_line(content, room, is_sale, True)
         en_rel = "en/" + rel
         write(en_rel, content)
         expected_en_files.add(en_rel)

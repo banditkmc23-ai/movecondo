@@ -25,8 +25,8 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 os.chdir(ROOT)
 
 BASE = "https://banditkmc23-ai.github.io/movecondo/"
-ASSET_V = "20270103r1"
-STYLES_V = "20270103r1"
+ASSET_V = "20270103h10"
+STYLES_V = "20270103h10"
 I18N_JS_V = "20270103r1"
 TODAY = date.today()
 TH_MON = ["ม.ค.", "ก.พ.", "มี.ค.", "เม.ย.", "พ.ค.", "มิ.ย.",
@@ -755,6 +755,8 @@ def main():
     public_hubs_json(hubs)
     inject_station_slugs(hubs)
     patch_sitemap(hubs)
+    from room_line import apply_thai as apply_room_line
+    apply_room_line()
     print(f"station hubs: {len(written)} live, {len(stubs)} noindex stubs")
     for h in hubs:
         print(f"  {h['slug']}: {h['count']} rooms · {h['name_th']}")

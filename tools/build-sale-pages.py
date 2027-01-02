@@ -20,7 +20,7 @@ BASE = "https://banditkmc23-ai.github.io/movecondo/"
 import urllib.parse
 LINE_URL = "https://line.me/R/ti/p/%40576yhgtz"
 LINE_OA_MSG = "https://line.me/R/oaMessage/%40576yhgtz/?"
-ASSET_V = "20270103r1"
+ASSET_V = "20270103h10"
 I18N_CSS_V = "20261112i1"
 CAROUSEL_V = "20261118r4"
 ADS_V = "20261118r4"
@@ -1309,6 +1309,8 @@ def main():
     cleanup_slugs(keep)
     update_app_js(listings)
     rooms_changed, dual_n = sync_room_duals(listings)
+    from room_line import apply_thai as apply_room_line
+    apply_room_line()
     print(f"sale_listings={len(listings)} buy_pages={len(listings)} type_pages=5 dual={dual_n} rooms_patched={rooms_changed}")
 
 if __name__ == "__main__":

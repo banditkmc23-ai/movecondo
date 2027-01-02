@@ -199,10 +199,7 @@
     var msg = 'สนใจเช่าคอนโด ' + parts.join(' · ') + ' ขอสอบถามห้องว่างและนัดชมห้องครับ';
     return 'https://line.me/R/oaMessage/%40576yhgtz/?' + encodeURIComponent(msg);
   }
-  function desktopPhotoLineHTML(l){
-    var label = mobileCardEnglish() ? 'Contact on LINE' : 'ติดต่อทาง LINE';
-    return '<a class="dg-act line dg-photo-line" href="' + roomLineHref(l) + '" target="_blank" rel="noopener noreferrer" data-i18n-skip aria-label="' + label + '" title="' + label + '"><i>' + SVG.line + '</i></a>';
-  }
+  function desktopPhotoLineHTML(l){ return ''; }
 
   function feedSlideHTML(l, idx, total){
     var fullUrl = rImg(l.id);
@@ -227,14 +224,12 @@
         '<h2><a href="' + rHref(l.id) + '">' + l.project + '</a></h2>' +
         '<div class="dg-price">' + fmtPrice(l.price) + ' <small><span class="t-th">บาท/เดือน</span><span class="t-en">THB/month</span></small></div>' +
         '<div class="dg-sub">' + subHTML(l) + '</div>' +
-        (isDesktop ? '<div><a class="dg-details" href="' + rHref(l.id) + '"><span class="t-th">ดูรายละเอียด</span><span class="t-en">View details</span></a></div>' : '') +
         (isDesktop ? '' :
           '<div class="dg-acts">' +
             (isDesktop ? '' :
               '<button type="button" class="dg-act like" data-dg-like="' + l.id + '" aria-pressed="false"><i>' + SVG.heart + '</i><span><span class="t-th">ถูกใจ</span><span class="t-en">Like</span></span></button>' +
               '<button type="button" class="dg-act save" data-dg-save="' + l.id + '" aria-pressed="false"><i>' + SVG.book + '</i><span class="lbl-off"><span class="t-th">บันทึก</span><span class="t-en">Save</span></span><span class="lbl-on"><span class="t-th">บันทึกแล้ว</span><span class="t-en">Saved</span></span></button>') +
-            '<a class="dg-act line" href="' + roomLineHref(l) + '" target="_blank" rel="noopener noreferrer"><i>' + SVG.line + '</i><span>LINE</span></a>' +
-            '<a class="dg-act det" href="' + rHref(l.id) + '"><span><span class="t-th">ดูห้องนี้</span><span class="t-en">View room</span></span></a>' +
+            '' +
           '</div>' ) +
       '</div>' +
     '</article>';
@@ -946,7 +941,7 @@
               '<h3><a href="' + rHref(r.id) + '">' + r.project + '</a></h3>' +
               '<div class="dg-price">' + fmtPrice(r.price) + ' <small><span class="t-th">บาท/เดือน</span><span class="t-en">THB/month</span></small></div>' +
               '<div class="dg-sub">' + subHTML(r) + '</div>' + checkedHTML(r) +
-              '<div class="dg-si-acts"><a class="dg-line-sm" href="' + LINE + '" target="_blank" rel="noopener noreferrer"><span class="t-th">ถามทาง LINE</span><span class="t-en">Ask on LINE</span></a>' + sv + rm + '</div>' +
+              '<div class="dg-si-acts">' + sv + rm + '</div>' +
             '</div></article>';
         }).join('');
       }
@@ -1247,7 +1242,9 @@
     var feed = document.querySelector('#view-home .dg-feed');
     if (feed && !feed.querySelector('.dghs') && !feed.hasAttribute('data-hero-init')) {
       feed.setAttribute('data-hero-init','1');
-      var slides = heroRentalSlides(HERO_ROOMS);
+      var slides = heroRentalSlides([{ id:'MC-096', file:'3.webp', pos:'50% 62%' }].concat(HERO_ROOMS));
+      // Homepage starts with the sunset view; retain the existing skyline later in the slideshow.
+      if (slides.length > 1) slides.push(slides.shift());
       if (slides.length) {
         var hero = document.createElement('section');
         hero.className = 'dghs dghs-home';
@@ -2364,11 +2361,7 @@
           '<div class="mc-card-specs">' + roomSpecsHTML(l) + '</div>' +
           verLine +
         '</a>' +
-        '<div class="mc-card-foot">' +
-          '<a class="mc-card-details" href="' + href + '" aria-label="' + escH(L('ดูรายละเอียด ', 'View details: ') + l.project) + '"><span class="t-th">ดูรายละเอียด</span><span class="t-en">View details</span></a>' +
-          '<a class="mc-card-line" href="' + roomLineHref(l) + '" target="_blank" rel="noopener noreferrer">' + SVG.line + '<span><span class="t-th">ทักไลน์สอบถามห้องนี้</span><span class="t-en">Ask about this room on LINE</span></span></a>' +
-        '</div>' +
-      '</article>';
+              '</article>';
     }
 
     function skeletonHTML(count){
@@ -2910,7 +2903,33 @@
         var h2 = content.querySelector('.dghs-title');
         if (h2) {
           h2.innerHTML =
-            '<span class="mc-hero-h"><span class="t-th"><span class="mc-hero-line">ค้นหาคอนโดที่ใช่</span><br class="mc-hero-br"> <span class="mc-hero-line">ในแบบที่คุณต้องการ</span></span><span class="t-en">Find the right condo,<br class="mc-hero-br"> your way</span></span>';
+            '<span class="mc-hero-h"><span class="t-th"><span class="mc-hero-line">ค้นหา<span class="mc-hero-em">คอนโดที่ใช่</span></span><br class="mc-hero-br"> <span class="mc-hero-line mc-hero-second">ในแบบที่คุณต้องการ</span></span><span class="t-en mc-hero-en"><span class="mc-hero-line">Find the <span class="mc-hero-em">right condo,</span></span><br class="mc-hero-br"> <span class="mc-hero-line mc-hero-second">your way</span></span></span>';
+          var eyebrow = document.createElement('div');
+          eyebrow.className = 'mc-hero-eyebrow';
+          eyebrow.innerHTML = '<span class="mc-hero-eyebrow-dot" aria-hidden="true"></span><span class="t-th">ยืนยันห้องว่างจริง · อัปเดตทุกวัน</span><span class="t-en">Verified availability · Updated daily</span>';
+          h2.insertAdjacentElement('beforebegin', eyebrow);
+
+          var heroRooms = availableRooms().filter(function(r){ return !EXCLUDED_IDS[r.id] && r.status !== 'RENTED'; });
+          var heroProjects = {};
+          heroRooms.forEach(function(r){ if (r.project) heroProjects[r.project] = 1; });
+          var heroCount = heroRooms.length;
+          var heroProjectCount = Object.keys(heroProjects).length;
+          var updateMeta = document.querySelector('meta[name="mc-listings-updated"]');
+          var updated = updateMeta ? (updateMeta.getAttribute('content') || '').slice(0,10) : '';
+          if (!updated) {
+            updated = getListings().reduce(function(max,r){ var d=String(r.lastVerified||'').slice(0,10); return d>max?d:max; }, '');
+          }
+          var today = typeof todayISO === 'function' ? todayISO() : new Date(Date.now()+7*3600e3).toISOString().slice(0,10);
+          var upTh = updated === today ? 'อัปเดตวันนี้' : (updated && typeof thDateShort === 'function' ? 'อัปเดต ' + thDateShort(updated) : '');
+          var upEn = '';
+          if (updated === today) upEn = 'Updated today';
+          else if (updated) upEn = 'Updated ' + new Date(updated+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:'UTC'});
+          var trust = document.createElement('div');
+          trust.className = 'mc-hero-live';
+          trust.innerHTML =
+            '<span class="t-th">' + escH(heroCount.toLocaleString('th-TH') + ' ห้องพร้อมอยู่ · ' + heroProjectCount.toLocaleString('th-TH') + ' โครงการ' + (upTh ? ' · ' + upTh : '')) + '</span>' +
+            '<span class="t-en">' + escH(heroCount.toLocaleString('en-US') + ' rooms available · ' + heroProjectCount.toLocaleString('en-US') + ' projects' + (upEn ? ' · ' + upEn : '')) + '</span>';
+          h2.insertAdjacentElement('afterend', trust);
         }
         var intro = content.querySelector('.dg-intro');
         if (intro) intro.remove();
@@ -2935,6 +2954,7 @@
               '<div class="mc-ac-box" id="mcHomeSuggest" hidden role="listbox"></div>' +
             '</form>' +
           '</div>' +
+          '<p class="mc-search-note"><span class="t-th"><span>✓ ยืนยันห้องว่างแล้ว ·</span> <span>✓ ทักไลน์ได้ทันที</span></span><span class="t-en"><span>✓ Availability verified ·</span> <span>✓ Chat on LINE now</span></span></p>' +
         '</div>';
       hero.insertAdjacentElement('afterend', searchCard);
 
@@ -3329,4 +3349,306 @@
     window.addEventListener('hashchange', function(){ setTimeout(function(){ initHeaderMenu(); upgradeHomeUI(); }, 40); });
   })();
 
+})();
+
+
+
+/* Preview v4: manual photo carousels and whole-card links on all listing pages. */
+(function(){
+  'use strict';
+  var base = typeof SITE_BASE !== 'undefined' ? SITE_BASE : '/';
+  var cardSelector = 'article.mc-card, article.dg-slide, article.card, article.dg-si';
+  var controls = 'a,button,input,select,textarea,label,summary,[role="button"],[contenteditable="true"]';
+  function en(){ return document.documentElement.lang === 'en' || document.documentElement.classList.contains('mc-en'); }
+  function detailLink(card){
+    var links = card.querySelectorAll('a[href]');
+    for (var i=0;i<links.length;i++){
+      var u;
+      try { u = new URL(links[i].getAttribute('href'), location.href); } catch(e){ continue; }
+      if (u.origin === location.origin && /\/(?:rooms\/mc-\d+|buy\/[^/?#]+)\/(?:index\.html)?$/i.test(u.pathname)) return links[i];
+    }
+    return null;
+  }
+  function photosFor(card, link){
+    if (!link) return [];
+    var path = new URL(link.getAttribute('href'), location.href).pathname;
+    var rent = /\/rooms\/(mc-\d+)\//i.exec(path);
+    if (rent && typeof PHOTOS !== 'undefined') {
+      var id = rent[1].toUpperCase();
+      return (PHOTOS[id] || []).map(function(p){
+        var f = typeof p === 'string' ? p : p.file;
+        return base + 'images/rooms/' + rent[1].toLowerCase() + '/' + f;
+      });
+    }
+    var sale = /\/buy\/([^/]+)\//.exec(path);
+    if (sale && typeof SALE_LISTINGS !== 'undefined') {
+      var item = SALE_LISTINGS.find(function(x){ return x.slug === sale[1]; });
+      return item && item.photos ? item.photos.map(function(p){ return base + p; }) : [];
+    }
+    return [];
+  }
+  function removeCardActions(card){
+    card.querySelectorAll('.mc-card-foot,.dg-details,.dg-photo-line,.dg-acts .line,.dg-acts .det,.dg-si-acts .dg-line-sm').forEach(function(e){ e.remove(); });
+  }
+  function make(tag, cls){
+    var e=document.createElement(tag); e.className=cls; return e;
+  }
+  function mount(card){
+    removeCardActions(card);
+    var link=detailLink(card);
+    if(!link)return;
+    card.classList.add('mcv-card');
+    var host=card.querySelector(':scope > .mc-card-media,:scope > .dg-ph,:scope > .card-slider,:scope > a.cover,:scope > .dg-si-img');
+    if(!host || host.__mcv)return;
+    var first=host.querySelector('img');
+    if(!first)return;
+    var photos=photosFor(card,link);
+    var track=host.matches('.card-slider') ? host.querySelector(':scope > .card-track') : null;
+    if(photos.length<=1 && track){
+      photos=[...track.querySelectorAll('img')].map(function(im){return im.getAttribute('src')||im.getAttribute('data-mc-src')||im.getAttribute('data-src')||'';});
+    }
+    if(photos.length<=1)return;
+    host.__mcv=true;
+    host.classList.add('mcv-host');
+    var slides=[];
+    if(track){
+      slides=[...track.querySelectorAll(':scope > .card-slide')];
+    }else{
+      var parent=first.parentElement;
+      track=make('span','mcv-track');
+      parent.insertBefore(track,first);
+      var slide=make('span','mcv-photo');
+      slide.appendChild(first);
+      track.appendChild(slide);
+      slides=[slide];
+    }
+    track.classList.add('mcv-scroller');
+    track.setAttribute('draggable','false');
+    for(var i=slides.length;i<photos.length;i++){
+      var sl=make(track.matches('.card-track')?'figure':'span',track.matches('.card-track')?'card-slide':'mcv-photo');
+      var im=document.createElement('img');
+      if(first.className)im.className=first.className;
+      im.alt=(first.getAttribute('alt')||'').replace(/\s+(?:ภาพที่|photo)\s*\d+\s*$/i,'')+' — '+(i+1);
+      im.width=800;im.height=600;
+      sl.appendChild(im);track.appendChild(sl);slides.push(sl);
+    }
+    slides.forEach(function(sl,i){
+      sl.classList.add('mcv-slide');
+      var im=sl.querySelector('img');
+      if(!im)return;
+      im.draggable=false;
+      im.classList.add('mcv-image');
+      if(i===0)return;
+      var src=photos[i]||im.getAttribute('src')||im.getAttribute('data-mc-src')||im.getAttribute('data-src');
+      im.setAttribute('data-v4-src',src||'');
+      im.removeAttribute('src');
+      im.removeAttribute('data-src');
+      im.removeAttribute('data-mc-src');
+      im.removeAttribute('srcset');
+      im.setAttribute('loading','lazy');
+      im.setAttribute('decoding','async');
+    });
+
+    // Put controls outside linked photo containers where the photo host itself is a link.
+    var controlHost=host;
+    if(host.matches('a')){
+      card.classList.add('mcv-linked-host');
+      controlHost=make('span','mcv-controls');
+      host.insertAdjacentElement('afterend',controlHost);
+    }else{
+      controlHost=make('span','mcv-controls');
+      host.appendChild(controlHost);
+    }
+    var counter=make('span','mcv-counter');
+    counter.setAttribute('data-i18n-skip','');
+    controlHost.appendChild(counter);
+    host.querySelectorAll('.mc-card-photos,.dg-dots,.card-dots').forEach(function(e){e.classList.add('mcv-old-indicator');});
+
+    var idx=0,raf=0;
+    function load(i){
+      if(i<0||i>=slides.length)return;
+      var im=slides[i].querySelector('img');
+      if(!im)return;
+      var src=im.getAttribute('data-v4-src');
+      if(src&&!im.getAttribute('src'))im.setAttribute('src',src);
+      if(i===0&&!im.getAttribute('src')){
+        var firstSrc=im.getAttribute('data-src')||im.getAttribute('data-mc-src');
+        if(firstSrc)im.setAttribute('src',firstSrc);
+      }
+    }
+    function update(){
+      var w=track.clientWidth;
+      if(w)idx=Math.max(0,Math.min(slides.length-1,Math.round(track.scrollLeft/w)));
+      var text=(idx+1)+' / '+slides.length;
+      if(counter.textContent!==text)counter.textContent=text;
+      counter.setAttribute('aria-label',en()?('Photo '+(idx+1)+' of '+slides.length):('รูปที่ '+(idx+1)+' จาก '+slides.length));
+      prev.disabled=idx===0;
+      next.disabled=idx===slides.length-1;
+    }
+    function preload(){load(idx-1);load(idx);load(idx+1);}
+    function go(i){
+      i=Math.max(0,Math.min(slides.length-1,i));
+      load(i);load(i-1);load(i+1);
+      var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      track.scrollTo({left:i*track.clientWidth,behavior:reduced?'auto':'smooth'});
+    }
+    function arrow(dir){
+      var b=make('button','mcv-arrow '+(dir<0?'mcv-prev':'mcv-next'));
+      b.type='button';
+      b.setAttribute('aria-label',dir<0?(en()?'Previous photo':'รูปก่อนหน้า'):(en()?'Next photo':'รูปถัดไป'));
+      b.innerHTML=dir<0?
+        '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>':
+        '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>';
+      b.addEventListener('click',function(e){
+        e.preventDefault();e.stopPropagation();
+        go(idx+dir);
+      });
+      controlHost.appendChild(b);
+      return b;
+    }
+    var prev=arrow(-1),next=arrow(1);
+    update();
+
+    function alignControls(){
+      if(!host.matches('a'))return;
+      var hr=host.getBoundingClientRect(),cr=card.getBoundingClientRect();
+      if(!hr.width)return;
+      controlHost.style.left=(hr.left-cr.left-card.clientLeft)+'px';
+      controlHost.style.top=(hr.top-cr.top-card.clientTop)+'px';
+      controlHost.style.width=hr.width+'px';
+      controlHost.style.height=hr.height+'px';
+    }
+    if(host.matches('a')&&typeof ResizeObserver!=='undefined'){
+      var ro=new ResizeObserver(alignControls);
+      ro.observe(host);ro.observe(card);
+    }
+    alignControls();
+
+    track.addEventListener('scroll',function(){
+      if(raf)return;
+      raf=requestAnimationFrame(function(){raf=0;update();preload();});
+    },{passive:true});
+    card.addEventListener('touchstart',preload,{passive:true});
+    card.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse')preload();});
+    card.addEventListener('focusin',preload);
+    track.addEventListener('dragstart',function(e){e.preventDefault();});
+
+    var down=false,moved=false,x0=0,left0=0;
+    track.addEventListener('pointerdown',function(e){
+      if(e.pointerType!=='mouse'||e.button!==0)return;
+      if(e.target.closest('button,[role="button"]'))return;
+      down=true;moved=false;x0=e.clientX;left0=track.scrollLeft;
+      preload();
+    });
+    window.addEventListener('pointermove',function(e){
+      if(!down)return;
+      var dx=e.clientX-x0;
+      if(Math.abs(dx)>6){
+        moved=true;
+        track.style.scrollSnapType='none';
+      }
+      if(moved){e.preventDefault();track.scrollLeft=left0-dx;preload();}
+    });
+    function endMouse(){
+      if(!down)return;
+      down=false;
+      if(moved){
+        var w=track.clientWidth||1;
+        var start=Math.round(left0/w);
+        var delta=track.scrollLeft-left0;
+        var target=Math.round(track.scrollLeft/w);
+        if(Math.abs(delta)>w*.15 && target===start)target=start+(delta>0?1:-1);
+        track.style.scrollSnapType='';
+        go(target);
+      }
+    }
+    window.addEventListener('pointerup',endMouse);
+    window.addEventListener('pointercancel',endMouse);
+  }
+
+  function syncLine(){
+    var english=en();
+    document.querySelectorAll('a[data-mc-room-line]').forEach(function(a){
+      var href=a.getAttribute(english?'data-line-en':'data-line-th');
+      if(href&&a.getAttribute('href')!==href)a.setAttribute('href',href);
+      var label=a.querySelector('.mc-room-line-label');
+      var text=english?'Ask about this room on LINE':'ทักไลน์สอบถามห้องนี้';
+      if(label&&label.textContent!==text)label.textContent=text;
+    });
+  }
+  function scan(){
+    document.querySelectorAll(cardSelector).forEach(mount);
+    syncLine();
+  }
+  var queued=false;
+  function queue(){
+    if(queued)return;
+    queued=true;
+    requestAnimationFrame(function(){queued=false;scan();});
+  }
+
+  var start=null,suppressedUntil=0;
+  function begin(e){
+    var p=e.touches?e.touches[0]:e;
+    var card=e.target.closest&&e.target.closest(cardSelector+'.mcv-card,article.mcv-card');
+    if(!card)card=e.target.closest&&e.target.closest('article.mcv-card');
+    suppressedUntil=0;
+    start=card?{card:card,x:p.clientX,y:p.clientY,moved:false}:null;
+  }
+  function move(e){
+    if(!start)return;
+    var p=e.touches?e.touches[0]:e;
+    if(!p)return;
+    if(Math.abs(p.clientX-start.x)>10 || Math.abs(p.clientY-start.y)>14)start.moved=true;
+  }
+  function end(){
+    if(start&&start.moved)suppressedUntil=Date.now()+700;
+  }
+  document.addEventListener('pointerdown',begin,true);
+  document.addEventListener('pointermove',move,{capture:true,passive:true});
+  document.addEventListener('pointerup',end,true);
+  document.addEventListener('pointercancel',end,true);
+  document.addEventListener('touchstart',begin,{capture:true,passive:true});
+  document.addEventListener('touchmove',move,{capture:true,passive:true});
+  document.addEventListener('touchend',end,{capture:true,passive:true});
+  document.addEventListener('touchcancel',end,{capture:true,passive:true});
+
+  window.addEventListener('click',function(e){
+    var card=e.target.closest&&e.target.closest('article.mcv-card');
+    if(!card||e.detail===0)return;
+    if(Date.now()<suppressedUntil || (start&&start.card===card&&start.moved)){
+      e.preventDefault();e.stopImmediatePropagation();
+      suppressedUntil=0;
+      if(start)start.moved=false;
+    }
+  },true);
+
+  document.addEventListener('click',function(e){
+    if(e.defaultPrevented||e.button!==0)return;
+    var card=e.target.closest&&e.target.closest('article.mcv-card');
+    if(!card||e.target.closest(controls))return;
+    if(window.getSelection&&String(window.getSelection()).length)return;
+    var link=detailLink(card);
+    if(!link)return;
+    if(e.ctrlKey||e.metaKey){window.open(link.href,'_blank','noopener');return;}
+    location.assign(link.href);
+  });
+
+  function init(){
+    scan();
+    if(typeof MutationObserver!=='undefined'){
+      new MutationObserver(function(muts){
+        for(var i=0;i<muts.length;i++){
+          if(muts[i].type==='attributes'){queue();return;}
+          for(var j=0;j<muts[i].addedNodes.length;j++){
+            var n=muts[i].addedNodes[j];
+            if(n.nodeType===1&&(n.matches(cardSelector)||n.querySelector(cardSelector)||n.matches('.dg-photo-line,.mc-card-foot'))){queue();return;}
+          }
+        }
+      }).observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:['lang']});
+    }
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);
+  else init();
+  window.addEventListener('load',scan);
 })();

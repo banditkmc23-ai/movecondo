@@ -216,7 +216,7 @@
         url: roomUrlAbs(roomId)
       };
       var mainLine = bookCard.querySelector('a.btn-line');
-      if (mainLine) mainLine.href = oaHref(buildRentLineMsg(info, 'avail'));
+      if (mainLine && !mainLine.hasAttribute('data-mc-room-line')) mainLine.href = oaHref(buildRentLineMsg(info, 'avail'));
       var qq = document.createElement('div');
       qq.className = 'mc-qq';
       qq.setAttribute('data-i18n-skip', '');

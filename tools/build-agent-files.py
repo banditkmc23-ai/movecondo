@@ -499,6 +499,10 @@ bots = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "Google-Extended", "Googlebot
 write("robots.txt", "# MoveCondo welcomes search engines and AI assistants.\n# Room list for AI agents: " + BASE + "llms.txt · JSON: " + BASE + "rooms.json\n# Combined AI data feed (rent + sale): " + BASE + "api/listings.json\n# Public MCP server (Streamable HTTP, read-only): " + MCP_URL + " (guide: " + MCP_PAGE + ")\n\nUser-agent: *\nAllow: /\n\n"
       + "\n".join(f"User-agent: {b}\nAllow: /\n" for b in bots) + f"\nSitemap: {BASE}sitemap.xml\n")
 
+# Room-specific LINE inquiries, regenerated from current listing data after every sync.
+from room_line import apply_thai as apply_room_line
+apply_room_line()
+
 # ---------- project location maps (must run after every builder that rewrites pages) ----------
 subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), "build-project-maps.py")], check=True)
 

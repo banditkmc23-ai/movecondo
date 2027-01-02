@@ -261,7 +261,7 @@
     const n = slides.length;
     if (n <= 1) return null;
     let idx = 0, timer = null, inView = false;
-    const canAuto = !reduce();
+    const canAuto = false; // Listing card photos move only when the visitor swipes or clicks.
 
     function width() { return track.clientWidth || root.clientWidth || 1; }
     function go(i, smooth) {

@@ -3473,7 +3473,7 @@ document.addEventListener("keydown", (e)=>{
 (function(){
   function hydrate(t){
     var sl = t && t.closest ? t.closest("[data-card-slider]") : null;
-    if (!sl || sl.__mcHydrated) return;
+    if (!sl || sl.__mcHydrated || sl.classList.contains('mcv-host')) return;
     sl.__mcHydrated = true;
     sl.querySelectorAll("img[data-src]").forEach(function(im){
       im.src = im.getAttribute("data-src");
@@ -3492,6 +3492,7 @@ document.addEventListener("keydown", (e)=>{
   var CAP = 12, LOAD_VP = 1, DROP_VP = 2, queued = false;
   function managed(im){
     if (im.closest('.dg-ph, .dghs-media, .gallery-stage, .gallery-track, .thumbs')) return false;
+    if (im.hasAttribute('data-v4-src')) return false;
     var s = im.getAttribute('src') || im.getAttribute('data-mc-src') || '';
     return /images\/(rooms|sale|places)\//.test(s);
   }
@@ -3553,7 +3554,7 @@ document.addEventListener("keydown", (e)=>{
 (function(){
   if (document.querySelector('script[src*="desktop-g.js"]')) return;
   var s = document.createElement("script");
-  s.src = (typeof SITE_BASE !== "undefined" ? SITE_BASE : "/") + "assets/desktop-g.js?v=20270103h9";
+  s.src = (typeof SITE_BASE !== "undefined" ? SITE_BASE : "/") + "assets/desktop-g.js?v=20270103h10";
   s.defer = true;
   s.onerror = function(){ if (window.__mcDgShow) window.__mcDgShow(); };
   document.head.appendChild(s);
@@ -3574,7 +3575,7 @@ window.MoveCondoSearch = {
 (function(){
   if (document.querySelector('script[src*="features.js"]')) return;
   var s = document.createElement("script");
-  s.src = (typeof SITE_BASE !== "undefined" ? SITE_BASE : "/") + "assets/features.js?v=20270103r1";
+  s.src = (typeof SITE_BASE !== "undefined" ? SITE_BASE : "/") + "assets/features.js?v=20270103h10";
   s.defer = true;
   document.head.appendChild(s);
 })();
