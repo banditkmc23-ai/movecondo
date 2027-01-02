@@ -1298,10 +1298,6 @@
       wrapHeroHeader(document.querySelector('#main > header.page-intro'), 'dghs-sale', heroSaleSlides());
     } else if (rel === 'guides/' || rel === 'guides' || rel === 'guides/index.html') {
       wrapHeroHeader(document.querySelector('.dg-bhero'), 'dghs-blog', heroRentalSlides(HERO_THONGLOR));
-    } else if (rel === 'saved/' || rel === 'saved' || rel === 'saved/index.html') {
-      var ss = heroRentalSlides(HERO_ROOMS);
-      if (ss.length > 1) ss = ss.slice(1).concat(ss.slice(0,1));
-      wrapHeroHeader(document.querySelector('.dg-shead'), 'dghs-saved', ss);
     }
   }
 

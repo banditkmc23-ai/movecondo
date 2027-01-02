@@ -594,6 +594,21 @@
       savedList.parentNode.insertBefore(bar, savedList);
     }
 
+    if (!document.getElementById('dgSavedToolbar')) {
+      var shareBox = document.getElementById('dgShareBox');
+      var compareBar = document.getElementById('mcCmpBar');
+      if (shareBox && compareBar) {
+        var toolbar = document.createElement('div');
+        toolbar.id = 'dgSavedToolbar';
+        toolbar.className = 'dg-saved-toolbar';
+        toolbar.setAttribute('role', 'group');
+        toolbar.setAttribute('aria-label', T('จัดการรายการห้อง', 'Manage your rooms'));
+        shareBox.parentNode.insertBefore(toolbar, shareBox);
+        toolbar.appendChild(shareBox);
+        toolbar.appendChild(compareBar);
+      }
+    }
+
     var obs = new MutationObserver(function(){ decorateSavedCardsForCompare(); });
     obs.observe(savedList, { childList: true });
     obs.observe(likedList, { childList: true });
@@ -723,10 +738,8 @@
       '</div>' +
       '<div class="mc-cmp-bar-acts">' +
         (selN > 0 ? '<button type="button" class="dg-sv-btn" data-cmp-clear>' + esc(T('ล้างที่เลือก', 'Clear')) + '</button>' : '') +
-        '<button type="button" class="btn btn-sm btn-primary" data-cmp-open>' +
-          esc(selN >= 2
-            ? T('เปรียบเทียบ ' + selN + ' ห้อง', 'Compare ' + selN + ' rooms')
-            : T('เปรียบเทียบ ' + quickN + ' ห้อง', 'Compare ' + quickN + ' rooms')) +
+        '<button type="button" class="btn btn-sm btn-primary" data-cmp-open aria-label="' + esc(T('เปรียบเทียบ ' + (selN >= 2 ? selN : quickN) + ' ห้อง', 'Compare ' + (selN >= 2 ? selN : quickN) + ' rooms')) + '" title="' + esc(selN >= 2 ? T('เปรียบเทียบห้องที่เลือก', 'Compare selected rooms') : T('เลือกห้องที่ต้องการ หรือเทียบห้องแรก ๆ ทันที', 'Pick rooms or compare the first rooms instantly')) + '">' +
+          esc(T('เปรียบเทียบ (' + (selN >= 2 ? selN : quickN) + ')', 'Compare (' + (selN >= 2 ? selN : quickN) + ')')) +
         '</button>' +
       '</div>';
   }

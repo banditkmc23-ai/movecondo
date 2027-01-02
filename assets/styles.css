@@ -8301,3 +8301,111 @@ html body.room-page #galleryStage > .dg-room-photo-acts .save.on svg { color: #B
     padding-top: 16px;
   }
 }
+
+
+/* Compact saved page */
+html body.dg-saved-page {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", "Noto Sans Thai", sans-serif;
+}
+html body.dg-saved-page #main { padding-top: 0 !important; padding-bottom: 32px; }
+html body.dg-saved-page #main .dg-shead {
+  display: block !important; box-sizing: border-box; width: auto !important; max-width: none !important;
+  min-height: 0 !important; margin: 0 !important; padding: 16px 0 0 !important;
+  background: transparent !important; border: 0 !important; box-shadow: none !important; overflow: visible !important;
+}
+html body.dg-saved-page #main .dg-shead > .dg-wrap { box-sizing: border-box; width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 16px; }
+html body.dg-saved-page #main .dg-shead .dg-kicker { display: none; }
+html body.dg-saved-page #main .dg-shead h1 {
+  margin: 0 0 2px !important; font-size: 22px !important; line-height: 1.3 !important;
+  font-weight: 600; letter-spacing: -.01em; color: #2A2320;
+}
+html body.dg-saved-page #main .dg-shead p { margin: 0 !important; font-size: 12.5px !important; line-height: 1.45 !important; color: #6F6761; }
+html body.dg-saved-page #main .dg-stabs {
+  display: flex; flex-wrap: nowrap; box-sizing: border-box; width: 100%; gap: 2px;
+  margin: 12px 0 0; padding: 3px; border: 1px solid #EADFD5; border-radius: 12px; background: #F3ECE5;
+}
+html body.dg-saved-page #main .dg-stabs .dg-stab,
+html body.dg-saved-page #main .dg-stabs .dg-stab:hover {
+  display: flex; flex: 1 1 auto; align-items: center; justify-content: center; gap: 4px;
+  box-sizing: border-box; min-width: 0; min-height: 36px; height: 36px; margin: 0; padding: 4px 5px;
+  border: 0; border-radius: 9px !important; background: transparent; color: #5C534C;
+  font-size: 13px; font-weight: 500; line-height: 1.2; white-space: nowrap; box-shadow: none;
+}
+html body.dg-saved-page #main .dg-stabs .dg-stab.on,
+html body.dg-saved-page #main .dg-stabs .dg-stab.on:hover {
+  background: #fff; color: #983B1C; font-weight: 600; box-shadow: 0 1px 3px rgba(42,35,32,.14);
+}
+html body.dg-saved-page #main .dg-stabs .dg-stab svg { display: none; }
+html body.dg-saved-page #main .dg-stabs .dg-stab > span { white-space: nowrap; word-break: keep-all; overflow-wrap: normal; line-height: 1.2; }
+html body.dg-saved-page #main .dg-stabs .dg-cnt:not([hidden]) {
+  display: inline-flex; flex: 0 0 auto; align-items: center; justify-content: center; box-sizing: border-box;
+  width: auto; min-width: 17px; height: 17px; margin: 0; padding: 0 4px; border-radius: 999px;
+  background: #F6DDD3; color: #983B1C; font-size: 11px; line-height: 1;
+}
+html body.dg-saved-page #main .dg-saved-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 6px; margin: 12px 0; padding: 0; }
+html body.dg-saved-page #main .dg-saved-toolbar:not(:has(> :not([hidden]))) { display: none; }
+html body.dg-saved-page #main :is(.dg-share-box, .mc-cmp-bar, .dg-slist, .mc-sv-search-list)[hidden],
+html body.dg-saved-page #main .dg-stabs .dg-cnt[hidden] { display: none !important; }
+html body.dg-saved-page #main .dg-saved-toolbar > .dg-share-box:not([hidden]),
+html body.dg-saved-page #main .dg-saved-toolbar .dg-share-acts,
+html body.dg-saved-page #main .dg-saved-toolbar > .mc-cmp-bar:not([hidden]),
+html body.dg-saved-page #main .dg-saved-toolbar .mc-cmp-bar-acts { display: contents; }
+html body.dg-saved-page #main .dg-saved-toolbar .dg-share-box > div:first-child,
+html body.dg-saved-page #main .dg-saved-toolbar .mc-cmp-bar-txt { display: none; }
+html body.dg-saved-page #main .dg-saved-toolbar :is(#dgShareLine, #dgCopyList, [data-cmp-open], [data-cmp-clear]) {
+  display: inline-flex !important; flex: 1 1 auto; align-items: center; justify-content: center; gap: 4px;
+  box-sizing: border-box; width: auto; min-width: 0; height: 36px; min-height: 36px; margin: 0; padding: 4px 8px;
+  border: 1px solid #EADFD5; border-radius: 999px !important; background: #fff; color: #3A302B;
+  font-size: 12.5px; font-weight: 500; line-height: 1.2; white-space: nowrap;
+  text-decoration: none; box-shadow: none; cursor: pointer;
+}
+html body.dg-saved-page #main .dg-saved-toolbar #dgShareLine { order: 1; background: #E5F7EB; border-color: #CDE9D6; color: #176B3A; }
+html body.dg-saved-page #main .dg-saved-toolbar #dgCopyList { order: 2; }
+html body.dg-saved-page #main .dg-saved-toolbar [data-cmp-open] { order: 3; background: #FBEDE7; border-color: #E8C3B4; color: #983B1C; }
+html body.dg-saved-page #main .dg-saved-toolbar [data-cmp-clear] { order: 4; }
+html body.dg-saved-page #main .dg-saved-toolbar .dg-share-box .dg-note {
+  order: 5; flex: 0 0 100%; width: 100%; margin: 0 !important; padding: 0;
+  color: #6F6761; font-size: 11.5px; line-height: 1.4; white-space: nowrap;
+}
+html body.dg-saved-page #main :is(.dg-stab, .dg-saved-toolbar a, .dg-saved-toolbar button):focus-visible { outline: 2px solid #B9532F; outline-offset: 1px; }
+html body.dg-saved-page #main .dg-slist { gap: 12px; padding-bottom: 0; margin: 0; }
+html body.dg-saved-page #main .dg-sec-h { margin: 24px 0 12px; }
+html body.dg-saved-page #main .dg-sec-h h2 { font-size: 19px; line-height: 1.3; }
+@media (max-width: 1023px) {
+  html body.dg-saved-page #main article.dg-si {
+    display: flex; flex-direction: column; gap: 0; min-width: 0; padding: 0; overflow: hidden;
+    border: 1px solid #E6E0D9; border-radius: 20px !important; background: #fff;
+    box-shadow: 0 1px 2px rgba(22,19,17,.04), 0 6px 18px rgba(22,19,17,.06);
+  }
+  html body.dg-saved-page #main article.dg-si > .dg-si-img { flex: 0 0 auto; width: 100%; border-radius: 19px 19px 0 0 !important; aspect-ratio: 4 / 3 !important; }
+  html body.dg-saved-page #main article.dg-si > .dg-si-img img { border-radius: 0 !important; }
+  html body.dg-saved-page #main article.dg-si .dg-si-b { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px 14px; }
+  html body.dg-saved-page #main article.dg-si .dg-si-b > * { margin-top: 0; margin-bottom: 0; }
+  html body.dg-saved-page #main article.dg-si .dg-si-b h3 { font-size: 17px; line-height: 1.35; font-weight: 600; }
+  html body.dg-saved-page #main article.dg-si .dg-price { font-size: 18px; line-height: 1.4; font-weight: 600; color: #B9532F; }
+  html body.dg-saved-page #main article.dg-si .dg-price small { font-size: 13px; font-weight: 400; }
+  html body.dg-saved-page #main article.dg-si .dg-sub { font-size: 13px; line-height: 1.45; }
+  html body.dg-saved-page #main article.dg-si .dg-chk { font-size: 12px; line-height: 1.4; }
+  html body.dg-saved-page #main article.dg-si .dg-si-acts { gap: 6px; margin-top: 6px; }
+  html body.dg-saved-page #main .dg-empty { padding: 24px 16px; }
+}
+@media (max-width: 350px) {
+  html body.dg-saved-page #main .dg-stabs .dg-stab { font-size: 11.5px; padding: 3px 2px; gap: 3px; }
+  html body.dg-saved-page #main .dg-saved-toolbar { gap: 5px 4px; }
+  html body.dg-saved-page #main .dg-saved-toolbar :is(#dgShareLine, #dgCopyList, [data-cmp-open], [data-cmp-clear]) { font-size: 11.5px; padding: 4px 4px; }
+  html body.dg-saved-page #main .dg-saved-toolbar .dg-share-box .dg-note { font-size: 11px; }
+}
+@media (min-width: 1024px) {
+  html body.dg-saved-page #main .dg-shead { padding-top: 28px !important; }
+  html body.dg-saved-page #main .dg-shead > .dg-wrap { padding: 0 32px; }
+  html body.dg-saved-page #main .dg-shead h1 { font-size: 28px !important; margin-bottom: 4px !important; }
+  html body.dg-saved-page #main .dg-shead p { font-size: 14px !important; }
+  html body.dg-saved-page #main .dg-stabs { max-width: 560px; margin-top: 16px; }
+  html body.dg-saved-page #main .dg-stabs .dg-stab { font-size: 14px; padding: 4px 12px; gap: 6px; }
+  html body.dg-saved-page #main .dg-saved-toolbar { gap: 6px 8px; margin: 16px 0 20px; }
+  html body.dg-saved-page #main .dg-saved-toolbar :is(#dgShareLine, #dgCopyList, [data-cmp-open], [data-cmp-clear]) { flex: 0 0 auto; padding: 4px 16px; font-size: 13px; }
+  html body.dg-saved-page #main .dg-saved-toolbar .dg-share-box .dg-note { flex: 1 1 auto; width: auto; margin-left: 8px !important; font-size: 12.5px; }
+  html body.dg-saved-page #main .dg-slist { gap: 16px; }
+  html body.dg-saved-page #main article.dg-si { padding: 12px; gap: 14px; border-color: #E6E0D9; }
+  html body.dg-saved-page #main article.dg-si .dg-si-b h3 { font-size: 18px; line-height: 1.35; }
+}
