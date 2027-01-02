@@ -1678,7 +1678,7 @@
         navigator.geolocation.getCurrentPosition(function(pos){
           if(id!==session || !overlay) return;
           var allHaveCoords=projects.every(function(p){return validCoord(p.lat,p.lng);});
-          var loading=allHaveCoords?Promise.resolve({projects:{}}):fetch(BASE+'data/project-coords.json?v=20270102p1').then(function(r){if(!r.ok)throw new Error('coords');return r.json();});
+          var loading=allHaveCoords?Promise.resolve({projects:{}}):fetch(BASE+'data/project-coords.json?v=20270102m19').then(function(r){if(!r.ok)throw new Error('coords');return r.json();});
           loading.then(function(d){
             if(id!==session || !overlay) return;
             var coords=d.projects||{}, missing=0;
