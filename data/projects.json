@@ -137,15 +137,15 @@
    "station": "BTS อ่อนนุช",
    "walk": 14,
    "count": 5,
-   "soon": 1,
+   "soon": 0,
    "priceMin": 20000,
    "priceMax": 28000,
    "rooms": [
+    "MC-462",
     "MC-153",
     "MC-366",
     "MC-011",
-    "MC-318",
-    "MC-462"
+    "MC-318"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/mori-haus/"
   },
@@ -911,15 +911,15 @@
    "station": "BTS ทองหล่อ",
    "walk": 20,
    "count": 5,
-   "soon": 1,
+   "soon": 0,
    "priceMin": 23000,
    "priceMax": 32000,
    "rooms": [
     "MC-078",
+    "MC-460",
     "MC-117",
     "MC-454",
-    "MC-118",
-    "MC-460"
+    "MC-118"
    ],
    "url": "https://banditkmc23-ai.github.io/movecondo/condo/ceil-by-sansiri/"
   },
@@ -1728,12 +1728,11 @@
    "areaSlug": "phrakhanong",
    "station": "BTS พระโขนง",
    "walk": 7,
-   "count": 5,
+   "count": 4,
    "soon": 0,
-   "priceMin": 12000,
+   "priceMin": 12900,
    "priceMax": 16000,
    "rooms": [
-    "MC-177",
     "MC-299",
     "MC-170",
     "MC-383",
@@ -2818,7 +2817,7 @@
    "station": "BTS เอกมัย",
    "walk": 2,
    "count": 1,
-   "soon": 1,
+   "soon": 0,
    "priceMin": 20000,
    "priceMax": 20000,
    "rooms": [
