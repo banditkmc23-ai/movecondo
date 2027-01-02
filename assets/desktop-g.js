@@ -2137,6 +2137,14 @@
         if (qs.get('beds')) hrState.beds = qs.get('beds');
         if (qs.get('smin')) hrState.smin = qs.get('smin');
         if (qs.get('smax')) hrState.smax = qs.get('smax');
+        if ((Number(qs.get('smin')) === 80 && Number(qs.get('smax')) === 120) ||
+            (Number(qs.get('smin')) === 120 && !qs.get('smax'))) {
+          hrState.smin = '80';
+          hrState.smax = '';
+          qs.set('smin', '80');
+          qs.delete('smax');
+          history.replaceState(history.state, '', location.pathname + '?' + qs.toString() + location.hash);
+        }
         if (qs.get('walk5') === '1') hrState.walk5 = true;
         if (qs.get('furn') === '1') hrState.furn = true;
         if (qs.get('ready') === '1') hrState.ready = true;
@@ -2482,8 +2490,7 @@
                 '<button type="button" class="mc-fchip" data-smin="45" data-smax="50">45–50</button>' +
                 '<button type="button" class="mc-fchip" data-smin="50" data-smax="60">50–60</button>' +
                 '<button type="button" class="mc-fchip" data-smin="60" data-smax="80">60–80</button>' +
-                '<button type="button" class="mc-fchip" data-smin="80" data-smax="120">80–120</button>' +
-                '<button type="button" class="mc-fchip" data-smin="120" data-smax="">120+</button>' +
+                '<button type="button" class="mc-fchip" data-smin="80" data-smax="">80+</button>' +
               '</div>' +
               '<div class="mc-frange">' +
                 '<input type="number" id="mcFsSmin" min="0" step="any" inputmode="decimal" placeholder="' + L('ต่ำสุด เช่น 30', 'Min e.g. 30') + '" aria-label="' + L('ขนาดห้องต่ำสุด (ตร.ม.)', 'Minimum room size (sq.m.)') + '">' +
