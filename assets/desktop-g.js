@@ -2752,10 +2752,10 @@
         var h2 = content.querySelector('.dghs-title');
         if (h2) {
           h2.innerHTML =
-            '<span class="mc-hero-h"><span class="t-th">ค้นหาคอนโดที่ใช่ ในแบบที่คุณต้องการ</span><span class="t-en">Find the right condo, your way</span></span>' +
+            '<span class="mc-hero-h"><span class="t-th"><span class="mc-hero-line">ค้นหาคอนโดที่ใช่</span><br class="mc-hero-br"> <span class="mc-hero-line">ในแบบที่คุณต้องการ</span></span><span class="t-en">Find the right condo,<br class="mc-hero-br"> your way</span></span>' +
             '<span class="mc-hero-sub">' +
               '<span class="mc-hero-line-ic" aria-hidden="true">' + SVG.line + '</span>' +
-              '<span><span class="t-th">ห้องว่างพร้อมเข้าอยู่ อ่อนนุช–อโศก และพระราม 9 · ทักไลน์ได้ทันที</span><span class="t-en">Ready-to-move condos · On Nut–Asoke &amp; Rama 9 · Chat on LINE</span></span>' +
+              '<span><span class="mc-sub-desktop"><span class="t-th">ห้องว่างพร้อมเข้าอยู่ อ่อนนุช–อโศก และพระราม 9 · ทักไลน์ได้ทันที</span><span class="t-en">Ready-to-move condos · On Nut–Asoke &amp; Rama 9 · Chat on LINE</span></span><span class="mc-sub-mobile"><span class="t-th">อ่อนนุช–อโศก และพระราม 9 · ทักไลน์</span><span class="t-en">Rent or buy · On Nut–Asoke &amp; Rama 9</span></span></span>' +
             '</span>';
         }
         if (!content.querySelector('.mc-hero-cta-row')) {
@@ -2791,7 +2791,7 @@
           '<div class="mc-hr-search-row">' +
             '<form class="mc-hr-input-wrap" id="mcHomeSearchForm" role="search">' +
               '<button type="submit" class="mc-hr-mag" aria-label="' + L('ค้นหา', 'Search') + '">' + SVG.search + '</button>' +
-              '<input type="search" id="mcHomeSearchInput" class="mc-hr-input" autocomplete="off" enterkeyhint="search" placeholder="' + L('ค้นหาชื่อคอนโด ทำเล หรือสถานี BTS...', 'Search condo, area, or BTS station...') + '" aria-label="' + L('ค้นหาชื่อคอนโด ทำเล หรือสถานี BTS', 'Search condo, area, or BTS station') + '">' +
+              '<input type="search" id="mcHomeSearchInput" class="mc-hr-input" autocomplete="off" enterkeyhint="search" placeholder="' + (isDesktop ? L('ค้นหาชื่อคอนโด ทำเล หรือสถานี BTS...', 'Search condo, area, or BTS station...') : L('คอนโด ทำเล หรือ BTS', 'Condo, area or BTS')) + '" aria-label="' + L('ค้นหาชื่อคอนโด ทำเล หรือสถานี BTS', 'Search condo, area, or BTS station') + '">' +
               '<button type="button" class="mc-hr-clear" aria-label="' + L('ล้างคำค้นหา', 'Clear search') + '" hidden>×</button>' +
               '<div class="mc-ac-box" id="mcHomeSuggest" hidden role="listbox"></div>' +
             '</form>' +
@@ -2840,7 +2840,7 @@
         sticky.innerHTML =
           '<form class="mc-hr-input-wrap" id="mcStickySearchForm" role="search">' +
             '<button type="submit" class="mc-hr-mag" aria-label="' + L('ค้นหา', 'Search') + '">' + SVG.search + '</button>' +
-            '<input type="search" id="mcStickySearchInput" class="mc-hr-input" autocomplete="off" enterkeyhint="search" placeholder="' + L('ค้นหาคอนโด ทำเล หรือ BTS...', 'Search condo, area, BTS...') + '">' +
+            '<input type="search" id="mcStickySearchInput" class="mc-hr-input" autocomplete="off" enterkeyhint="search" placeholder="' + L('คอนโด ทำเล หรือ BTS', 'Condo, area or BTS') + '">' +
             '<button type="button" class="mc-hr-clear" aria-label="' + L('ล้างคำค้นหา', 'Clear search') + '" hidden>×</button>' +
             '<div class="mc-ac-box" id="mcStickySuggest" hidden role="listbox"></div>' +
           '</form>' +
@@ -2898,6 +2898,17 @@
       }
       bindSearchBox('mcHomeSearchForm', 'mcHomeSearchInput', 'mcHomeSuggest');
       bindSearchBox('mcStickySearchForm', 'mcStickySearchInput', 'mcStickySuggest');
+
+      var searchMq = window.matchMedia('(min-width: 1024px)');
+      function updateSearchPlaceholder(){
+        var mainInput = document.getElementById('mcHomeSearchInput');
+        if (mainInput) mainInput.setAttribute('placeholder', searchMq.matches
+          ? L('ค้นหาชื่อคอนโด ทำเล หรือสถานี BTS...', 'Search condo, area, or BTS station...')
+          : L('คอนโด ทำเล หรือ BTS', 'Condo, area or BTS'));
+      }
+      updateSearchPlaceholder();
+      if (searchMq.addEventListener) searchMq.addEventListener('change', updateSearchPlaceholder);
+      else if (searchMq.addListener) searchMq.addListener(updateSearchPlaceholder);
 
       // Scroll listener for Sticky Search + Back-to-Top
       if (!hrInited) {

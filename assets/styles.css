@@ -9744,3 +9744,168 @@ footer.site {
   .dg-feed > .dghs.dghs-home .mc-hero-h { font-size: 23px !important; line-height: 1.24 !important; }
   .dg-feed > .dghs.dghs-home .mc-hero-sub { font-size: 13.5px !important; margin-top: 6px !important; }
 }
+
+/* ---- Mobile fit: compact header, shorter hero, full-width search ---- */
+.mc-hero-br, .mc-sub-mobile { display: none; }
+
+@media (max-width: 1023px) {
+  html body header.app {
+    left: 0; right: 0; width: 100%; max-width: 100%; box-sizing: border-box;
+  }
+  html body header.app .app-inner {
+    display: flex !important;
+    align-items: center;
+    justify-content: space-between;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding: 8px calc(12px + env(safe-area-inset-right)) 8px calc(12px + env(safe-area-inset-left)) !important;
+    gap: 8px !important;
+    box-sizing: border-box !important;
+  }
+  html body header.app .brand { flex: 0 0 auto !important; width: auto; max-width: 100%; gap: 6px; }
+  html body header.app .brand .logo { flex: none; }
+  html body header.app nav.main { flex: 0 0 auto; }
+  html body header.app .header-cta {
+    flex: 0 0 auto !important;
+    width: auto !important;
+    min-width: 0;
+    margin-left: auto;
+    gap: 5px !important;
+  }
+  html body header.app .header-cta > * { flex: 0 0 auto; box-sizing: border-box; margin: 0; }
+  html body header.app .lang-toggle { padding: 2px; gap: 0; min-height: 36px; height: 36px; }
+  html body header.app .lang-toggle a {
+    box-sizing: border-box; min-width: 30px; width: auto; height: 30px; min-height: 30px;
+    padding: 0 6px; font-size: 13px;
+  }
+  html body header.app .dg-saved-btn,
+  html body header.app .mc-ham-btn {
+    width: 34px; min-width: 34px; height: 36px; min-height: 36px; padding: 0;
+  }
+  html body header.app .btn-line-text {
+    width: auto; min-width: 0; height: 36px; min-height: 36px;
+    padding: 0 8px !important; gap: 3px; font-size: 13px; white-space: nowrap;
+  }
+  html body header.app .btn-line-text svg { width: 15px; height: 15px; flex: none; }
+
+  html body #view-home #dg-feed > .dghs.dghs-home {
+    display: flex !important;
+    flex-direction: column;
+    justify-content: flex-end;
+    box-sizing: border-box !important;
+    height: auto !important;
+    min-height: 256px !important;
+    padding: 32px 0 14px !important;
+  }
+  html body #view-home #dg-feed > .dghs.dghs-home::before { display: none !important; }
+  html body #view-home #dg-feed > .dghs.dghs-home .dghs-content {
+    width: 100% !important;
+    box-sizing: border-box !important;
+    padding: 0 16px !important;
+  }
+  html body #view-home #dg-feed > .dghs.dghs-home .dg-intro { display: none !important; }
+  html body #view-home #dg-feed > .dghs.dghs-home .dghs-title {
+    width: 100% !important;
+    text-wrap: initial !important;
+    margin: 0 0 10px !important;
+  }
+  html body #view-home #dg-feed > .dghs.dghs-home .mc-hero-h {
+    font-size: 25px !important;
+    line-height: 1.26 !important;
+  }
+  .mc-hero-br { display: inline; }
+  .mc-hero-line { white-space: nowrap; }
+  html body #view-home #dg-feed > .dghs.dghs-home .mc-hero-sub {
+    display: flex !important;
+    margin-top: 6px !important;
+    font-size: 14px !important;
+    line-height: 1.4 !important;
+  }
+  .mc-sub-desktop { display: none; }
+  .mc-sub-mobile { display: inline; }
+  html body #view-home #dg-feed > .dghs.dghs-home .mc-hero-cta-row {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+    margin: 0 !important;
+  }
+  html body #view-home #dg-feed > .dghs.dghs-home .mc-hero-cta {
+    flex: 0 0 auto;
+    min-height: 42px;
+    padding: 0 16px;
+    white-space: nowrap;
+  }
+  html body #view-home #dg-feed > .dghs.dghs-home .mc-hero-trust {
+    flex: 1 1 auto;
+    min-width: 0;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    font-size: 14px;
+    line-height: 1.35;
+  }
+  html body #view-home #dg-feed > .dghs.dghs-home.dghs .dghs-bar {
+    position: absolute !important;
+    top: 8px !important;
+    bottom: auto !important;
+    right: 12px !important;
+    left: auto !important;
+    width: auto !important;
+    height: 22px !important;
+    justify-content: flex-end !important;
+    z-index: 4;
+  }
+
+  .mc-hr-search-card .mc-hr-search-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: stretch;
+    gap: 8px;
+    padding: 10px;
+  }
+  .mc-hr-search-card .mc-seg { grid-column: 1; grid-row: 1; }
+  .mc-hr-search-card .mc-hr-search-row { display: contents; }
+  .mc-hr-search-card .mc-filter-trigger {
+    grid-column: 2; grid-row: 1; min-height: 44px; padding: 0 12px;
+  }
+  .mc-hr-search-card #mcHomeSearchForm {
+    grid-column: 1 / -1; grid-row: 2; width: 100%; box-sizing: border-box;
+  }
+  .mc-hr-input { box-sizing: border-box; width: 100%; text-overflow: ellipsis; }
+  .mc-hr-clear[hidden] { display: none !important; }
+
+  .mc-sticky-search { left: 0; right: 0; box-sizing: border-box; padding-left: 12px; padding-right: 12px; }
+}
+
+@media (max-width: 389px) {
+  html body #view-home #dg-feed > .dghs.dghs-home .mc-hero-cta-row { gap: 8px; }
+  html body #view-home #dg-feed > .dghs.dghs-home .mc-hero-cta { padding: 0 12px; font-size: 14px; }
+  html body #view-home #dg-feed > .dghs.dghs-home .mc-hero-trust { gap: 4px; }
+}
+@media (max-width: 359px) {
+  html body header.app .brand .brand-text { display: none !important; }
+  html body header.app .app-inner { gap: 6px !important; }
+  html body header.app .header-cta { gap: 5px !important; }
+  html body header.app .btn-line-text { padding: 0 7px !important; }
+}
+@media (max-width: 340px) {
+  html body #view-home #dg-feed > .dghs.dghs-home .mc-hero-h { font-size: 22px !important; }
+  html body #view-home #dg-feed > .dghs.dghs-home .dghs-content { padding-left: 14px !important; padding-right: 14px !important; }
+}
+
+@media (max-width: 1023px) {
+  html body #view-home #dg-feed > .dghs.dghs-home { padding-top: 26px !important; padding-bottom: 12px !important; }
+  html body #view-home #dg-feed > .dghs.dghs-home .dghs-title { margin-bottom: 8px !important; }
+  html body #view-home #dg-feed > .dghs.dghs-home .mc-hero-cta-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 7px;
+  }
+  html body #view-home #dg-feed > .dghs.dghs-home .mc-hero-trust { flex: 0 0 auto; white-space: nowrap; }
+}
